@@ -116,7 +116,11 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
+      # Publishing gains nothing from the Gradle cache, and restoring it has crashed the action
+      # (RangeError: Maximum call stack size exceeded), skipping Maven Central and the SwiftPM tag.
       - uses: gradle/actions/setup-gradle@v5
+        with:
+          cache-disabled: true
       - name: Publish to Maven Central
         working-directory: kotlin
         env:
