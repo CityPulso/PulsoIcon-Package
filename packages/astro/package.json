@@ -1,6 +1,6 @@
 {
   "name": "pulsoicon-astro",
-  "version": "6.2.0",
+  "version": "6.2.1",
   "description": "9955 animated Astro icons, each with its own hand-written motion. Rendered on the server; only the icons on the page ship their motion. The same icons, props and motion as pulsoicon-react.",
   "type": "module",
   "sideEffects": false,
@@ -45,7 +45,7 @@
     "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
-    "pulsoicon-core": "6.2.0"
+    "pulsoicon-core": "6.2.1"
   },
   "peerDependencies": {
     "astro": ">=5.0.0",

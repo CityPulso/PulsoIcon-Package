@@ -2,7 +2,7 @@ import type { MotionStyle, Variants } from "motion/react";
 import type { ElementType, ForwardRefExoticComponent, RefAttributes, SVGProps } from "react";
 import type { IconMotion, IconNode, IconNodeTag, IconSpec, SolidNode, SolidRole } from "pulsoicon-core";
 
-import { createElement, forwardRef, useCallback, useEffect, useId, useImperativeHandle, useRef } from "react";
+import { createElement, forwardRef, useCallback, useEffect, useId, useImperativeHandle, useLayoutEffect, useRef } from "react";
 import { motion, useAnimation } from "motion/react";
 import { RECIPES, SOLID_FALLBACK, solidNodes } from "pulsoicon-core";
 
@@ -159,11 +159,22 @@ export function createIcon(displayName: string, iconName: string, spec: IconSpec
     const svgRef = useRef<SVGSVGElement>(null);
     const maskId = `pulsoicon${useId().replace(/[^\w-]/g, "")}`;
 
+    // A trigger can fire after the icon left the page (focus leaves a button while its icon is being swapped out);
+    // Motion's controls throw once the component is gone, so a late call does nothing.
+    // Same moment as Motion's own controls.mount (a layout effect right after useAnimation), so a play started from a
+    // parent's layout effect still runs exactly as before.
+    const mounted = useRef(false);
+    useLayoutEffect(() => {
+      mounted.current = true;
+      return () => {
+        mounted.current = false;
+      };
+    }, []);
     const start = useCallback(async () => {
-      if (animated && !prefersReducedMotion()) await controls.start("animate");
+      if (mounted.current && animated && !prefersReducedMotion()) await controls.start("animate");
     }, [animated, controls]);
     const stop = useCallback(async () => {
-      if (animated) await controls.start("normal");
+      if (mounted.current && animated) await controls.start("normal");
     }, [animated, controls]);
 
     useImperativeHandle(ref, () => ({ startAnimation: start, stopAnimation: stop }), [start, stop]);

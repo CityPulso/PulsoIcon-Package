@@ -1,5 +1,15 @@
 # Changelog
 
+## 6.2.1
+
+### Fixed
+
+- **React: no error when an icon has already left the page.** Hovering or focusing a button plays its icon; if the
+  icon was swapped out or unmounted before the button lost focus, the late "back to rest" call made Motion throw
+  `controls.start() should only be called after a component has mounted`. The icon now ignores play / rest calls
+  after it unmounts. Nothing changes while it is on the page: the guard turns on at the same moment as Motion's own
+  controls, so plays started from a parent's layout effect still run.
+
 ## 6.2.0
 
 ### Added

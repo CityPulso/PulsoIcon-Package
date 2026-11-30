@@ -1,6 +1,6 @@
 {
   "name": "pulsoicon-core",
-  "version": "6.2.0",
+  "version": "6.2.1",
   "description": "Framework-free data and motion for PulsoIcon: 9955 icons, their per-shape motion recipes and the solid drawings. Used by pulsoicon-react, -vue, -svelte, -solid, -preact, -angular and -astro.",
   "type": "module",
   "sideEffects": false,
