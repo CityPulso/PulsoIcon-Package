@@ -249,6 +249,24 @@ The Kotlin and Swift recipes are written by hand; their tests check them against
 
 `package.json` at the root holds the one version of every package. `npm run set-version -- 6.1.0` sets it everywhere; push that to `main` and CI publishes the npm packages and the Maven artifact that are not out yet, then tags `6.1.0` for Swift Package Manager.
 
+## Inside CityPulso / 在 CityPulso 里
+
+CityPulso 的所有客户端图标都来自这里，版本号在根目录 `package.json`（现在 6.2.1）。
+
+| 使用方 | 怎么接 |
+|---|---|
+| PulsoLink-Package、PulsoFluid | 只在 `peerDependencies` 写 `pulsoicon-react`，不自带图标代码 |
+| PulsoLink-WEB、PulsoLoop-WEB、PulsoNear-WEB、CityPulso-WEB | 各自安装 `pulsoicon-react`（`pulsoicon-core` 随它安装，不单独写）；运行时不 import `pulsoicon-react/all` / `/names` |
+| CityPulso-Android | `gradle/libs.versions.toml` 的 `pulsoiconCompose`，`:pulsokit` 的 `api` 依赖；页面用 kit 的 `com.citypulso.pulsokit.icon.PulsoIcon` |
+| CityPulso-Ios | `PulsoKit/Package.swift` 的 `PulsoIcon` 远程包（`exact:`），页面用 `PulsoIconImage` |
+
+- 预览端口：React 10205、Vue 10206、Svelte 10207 在 CityPulso 前端 dev 端口段里登记（`.claude/CLAUDE.md`）；Solid / Preact / Angular / Astro 默认 10208–10211，可以用 `.env` 的 `PULSOICON_PORT_<FRAMEWORK>` 改（见 `.env.example`）。
+- 测试都在 `tests/`：`tests/unit`（每个框架 + `structure.test.ts`）、`tests/e2e/motion`（`npm run test:browser`）、`tests/config`。
+- 发布由用户做：改版本推到 `main`，`.github/workflows/ci.yml` 发 npm（Trusted Publishing）、Maven Central，并打 SwiftPM 标签。
+- 新图标在这里做，发布后各 WEB 升级 `pulsoicon-react`、Android 升级 `pulsoiconCompose`。规则见 [`../../.claude/rules/frontend/toolchain.md`](../../.claude/rules/frontend/toolchain.md)。
+
+All CityPulso clients take their icons from this repo: the Package and PulsoFluid declare `pulsoicon-react` as a peer, the four WEBs install it, Android uses `pulsoicon-compose` through `:pulsokit`, iOS the Swift package through `PulsoKit`. React / Vue / Svelte previews sit on the registered CityPulso ports 10205–10207; the other galleries default to 10208–10211.
+
 ## License
 
 PulsoIcon is open source under the [ISC license](./LICENSE) © CityPulso.
