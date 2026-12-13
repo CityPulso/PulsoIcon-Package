@@ -86,38 +86,17 @@ jobs:
       id-token: write
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
-        with:
-          node-version: "24"
-          registry-url: "https://registry.npmjs.org"
-          package-manager-cache: false
       - name: Version
         id: v
         run: echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
-
-      # Trusted publishing (OIDC) needs npm 11.5.1 or newer.
-      - run: npm install -g npm@latest
-      - run: npm ci
-      - run: npm run build
-      - name: Publish to npm
-        run: |
-          for pkg in core react vue svelte solid preact angular astro; do
-            name=$(node -p "require('./packages/$pkg/package.json').name")
-            if npm view "$name@${{ steps.v.outputs.version }}" version >/dev/null 2>&1; then
-              echo "$name@${{ steps.v.outputs.version }} is already on npm"
-            elif [ "$pkg" = angular ]; then
-              npm publish ./packages/angular/dist
-            else
-              npm publish --workspace "packages/$pkg"
-            fi
-          done
 
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "21"
-      # Publishing gains nothing from the Gradle cache, and restoring it has crashed the action
-      # (RangeError: Maximum call stack size exceeded), skipping Maven Central and the SwiftPM tag.
+      # Maven Central first, on the clean checkout: setup-gradle validates every gradle-wrapper.jar it finds by walking
+      # the whole tree, and after `npm ci` / `npm run build` the walk through node_modules and dist overflowed its stack
+      # (RangeError: Maximum call stack size exceeded), which skipped Maven Central and the SwiftPM tag.
       - uses: gradle/actions/setup-gradle@v5
         with:
           cache-disabled: true
@@ -139,6 +118,28 @@ jobs:
           else
             ./gradlew :pulsoicon:publishAndReleaseToMavenCentral --console=plain --no-configuration-cache
           fi
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+          package-manager-cache: false
+      # Trusted publishing (OIDC) needs npm 11.5.1 or newer.
+      - run: npm install -g npm@latest
+      - run: npm ci
+      - run: npm run build
+      - name: Publish to npm
+        run: |
+          for pkg in core react vue svelte solid preact angular astro; do
+            name=$(node -p "require('./packages/$pkg/package.json').name")
+            if npm view "$name@${{ steps.v.outputs.version }}" version >/dev/null 2>&1; then
+              echo "$name@${{ steps.v.outputs.version }} is already on npm"
+            elif [ "$pkg" = angular ]; then
+              npm publish ./packages/angular/dist
+            else
+              npm publish --workspace "packages/$pkg"
+            fi
+          done
 
       # Last, so a SwiftPM version always has its npm and Maven twins.
       - name: Tag for SwiftPM
