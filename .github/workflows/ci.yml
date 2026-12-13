@@ -1,6 +1,8 @@
-# Every push and pull request: test every package. Pushes to main also release whatever the root package.json
-# version has not released yet: npm (pulsoicon-core, -react, -vue, -svelte, -solid, -preact, -angular, -astro), Maven Central
-# (com.citypulso:pulsoicon-compose) and the git tag SwiftPM installs from. Changing that version is how a release starts.
+# Pull requests test every platform. A push first checks what of the root package.json version is already out, then
+# tests and releases only the platforms still missing it, each on its own: Web tests → npm (pulsoicon-core, -react, -vue,
+# -svelte, -solid, -preact, -angular, -astro), Kotlin tests → Maven Central (com.citypulso:pulsoicon-compose), Swift
+# tests → the git tag SwiftPM installs from (last, once npm and Maven are out). Releases happen on main only.
+# Changing that version is how a release starts; pushing a version that is already out runs only the status check.
 #
 # npm uses Trusted Publishing (OIDC), no NPM_TOKEN. A package's first version is published by hand (npm can only
 # trust a publisher for a package that exists), then on npmjs.com → the package → Settings → Trusted Publisher:
@@ -23,8 +25,35 @@ concurrency:
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
+  # What of the root package.json version is already out: each platform's tests and release run only while its part is missing.
+  status:
+    name: Release status
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.out.outputs.version }}
+      maven: ${{ steps.out.outputs.maven }}
+      npm: ${{ steps.out.outputs.npm }}
+      tag: ${{ steps.out.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: out
+        run: |
+          v=$(node -p "require('./package.json').version")
+          maven=false; npm=true; tag=false
+          curl -sfI "https://repo1.maven.org/maven2/com/citypulso/pulsoicon-compose/$v/pulsoicon-compose-$v.pom" >/dev/null && maven=true
+          for pkg in core react vue svelte solid preact angular astro; do
+            name=$(node -p "require('./packages/$pkg/package.json').name")
+            npm view "$name@$v" version >/dev/null 2>&1 || npm=false
+          done
+          git ls-remote --exit-code --tags origin "refs/tags/$v" >/dev/null && tag=true
+          echo "$v · Maven Central: $maven · npm (all 8): $npm · SwiftPM tag: $tag"
+          { echo "version=$v"; echo "maven=$maven"; echo "npm=$npm"; echo "tag=$tag"; } >> "$GITHUB_OUTPUT"
+
   web:
     name: Web (core, React, Vue, Svelte, Solid, Preact, Angular, Astro)
+    needs: status
+    # Only while an npm package of this version is missing; pull requests are always tested.
+    if: github.event_name == 'pull_request' || needs.status.outputs.npm != 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -47,6 +76,9 @@ jobs:
 
   kotlin:
     name: Kotlin (Compose)
+    needs: status
+    # Only while the Maven Central artifact of this version is missing; pull requests are always tested.
+    if: github.event_name == 'pull_request' || needs.status.outputs.maven != 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -61,6 +93,9 @@ jobs:
 
   swift-linux:
     name: Swift tests (Linux)
+    needs: status
+    # Only while the SwiftPM tag of this version is missing; pull requests are always tested.
+    if: github.event_name == 'pull_request' || needs.status.outputs.tag != 'true'
     runs-on: ubuntu-latest
     container: swift:6.2
     steps:
@@ -69,6 +104,9 @@ jobs:
 
   swift-apple:
     name: Swift (iOS, SwiftUI)
+    needs: status
+    # Only while the SwiftPM tag of this version is missing; pull requests are always tested.
+    if: github.event_name == 'pull_request' || needs.status.outputs.tag != 'true'
     runs-on: macos-26
     steps:
       - uses: actions/checkout@v5
@@ -76,27 +114,53 @@ jobs:
         # -quiet prints only warnings and errors, so the compiler's messages are never cut off.
         run: xcodebuild -quiet -scheme PulsoIcon -destination 'generic/platform=iOS' -skipPackagePluginValidation build
 
-  release:
-    name: Release
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-    needs: [web, kotlin, swift-linux, swift-apple]
+  # Each platform releases on its own once its tests pass: npm after Web, Maven Central after Kotlin. The SwiftPM tag
+  # comes last, after both (or once they were already out), so a SwiftPM version always has its npm and Maven twins.
+  release-npm:
+    name: Release npm
+    needs: [status, web]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.status.outputs.npm != 'true'
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
       id-token: write
     steps:
       - uses: actions/checkout@v5
-      - name: Version
-        id: v
-        run: echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+          package-manager-cache: false
+      # Trusted publishing (OIDC) needs npm 11.5.1 or newer.
+      - run: npm install -g npm@latest
+      - run: npm ci
+      - run: npm run build
+      - name: Publish to npm
+        run: |
+          for pkg in core react vue svelte solid preact angular astro; do
+            name=$(node -p "require('./packages/$pkg/package.json').name")
+            if npm view "$name@${{ needs.status.outputs.version }}" version >/dev/null 2>&1; then
+              echo "$name@${{ needs.status.outputs.version }} is already on npm"
+            elif [ "$pkg" = angular ]; then
+              npm publish ./packages/angular/dist
+            else
+              npm publish --workspace "packages/$pkg"
+            fi
+          done
 
+  release-maven:
+    name: Release Maven Central
+    needs: [status, kotlin]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.status.outputs.maven != 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
           java-version: "21"
-      # Maven Central first, on the clean checkout: setup-gradle validates every gradle-wrapper.jar it finds by walking
-      # the whole tree, and after `npm ci` / `npm run build` the walk through node_modules and dist overflowed its stack
-      # (RangeError: Maximum call stack size exceeded), which skipped Maven Central and the SwiftPM tag.
       - uses: gradle/actions/setup-gradle@v5
         with:
           cache-disabled: true
@@ -112,42 +176,22 @@ jobs:
             echo "No Maven Central secrets: skipped"
             exit 0
           fi
-          v="${{ steps.v.outputs.version }}"
-          if curl -sfI "https://repo1.maven.org/maven2/com/citypulso/pulsoicon-compose/$v/pulsoicon-compose-$v.pom" >/dev/null; then
-            echo "com.citypulso:pulsoicon-compose:$v is already on Maven Central"
-          else
-            ./gradlew :pulsoicon:publishAndReleaseToMavenCentral --console=plain --no-configuration-cache
-          fi
+          ./gradlew :pulsoicon:publishAndReleaseToMavenCentral --console=plain --no-configuration-cache
 
-      - uses: actions/setup-node@v5
-        with:
-          node-version: "24"
-          registry-url: "https://registry.npmjs.org"
-          package-manager-cache: false
-      # Trusted publishing (OIDC) needs npm 11.5.1 or newer.
-      - run: npm install -g npm@latest
-      - run: npm ci
-      - run: npm run build
-      - name: Publish to npm
-        run: |
-          for pkg in core react vue svelte solid preact angular astro; do
-            name=$(node -p "require('./packages/$pkg/package.json').name")
-            if npm view "$name@${{ steps.v.outputs.version }}" version >/dev/null 2>&1; then
-              echo "$name@${{ steps.v.outputs.version }} is already on npm"
-            elif [ "$pkg" = angular ]; then
-              npm publish ./packages/angular/dist
-            else
-              npm publish --workspace "packages/$pkg"
-            fi
-          done
-
-      # Last, so a SwiftPM version always has its npm and Maven twins.
+  release-tag:
+    name: Release SwiftPM tag
+    needs: [status, swift-linux, swift-apple, release-npm, release-maven]
+    # Runs when npm and Maven were released here or were already out (skipped), never after one of them failed.
+    if: >-
+      !cancelled() && !contains(needs.*.result, 'failure') &&
+      github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.status.outputs.tag != 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
       - name: Tag for SwiftPM
         run: |
-          v="${{ steps.v.outputs.version }}"
-          if git ls-remote --exit-code --tags origin "refs/tags/$v" >/dev/null; then
-            echo "Tag $v exists"
-          else
-            git tag "$v"
-            git push origin "refs/tags/$v"
-          fi
+          v="${{ needs.status.outputs.version }}"
+          git tag "$v"
+          git push origin "refs/tags/$v"
