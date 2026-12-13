@@ -68,14 +68,15 @@ function shape(tag: IconNodeTag, own: Readonly<Record<string, string>>, m: IconM
   if (!m) return { tag, attrs, children: [] };
   const motion = variantsOf(m, filled);
   const { normal } = motion;
+  // The dash pattern as Motion renders it: the gap is 1 − pathLength, and the offset is written only when the state has one.
   if (normal.pathLength !== undefined) {
     attrs.pathLength = "1";
-    attrs["stroke-dashoffset"] = `${-(Number(normal.pathOffset ?? 0)) || 0}`;
-    attrs["stroke-dasharray"] = `${normal.pathLength} 1`;
+    if (normal.pathOffset !== undefined) attrs["stroke-dashoffset"] = `${-Number(normal.pathOffset) || 0}`;
+    attrs["stroke-dasharray"] = `${normal.pathLength} ${1 - Number(normal.pathLength)}`;
   }
   const [x, y] = m.o ?? [12, 12];
   const rest = restingStyle(normal);
-  attrs.style = ["transform-box:view-box", rest.transform && `transform:${rest.transform}`, rest.opacity && `opacity:${rest.opacity}`, `transform-origin:${x}px ${y}px 0`]
+  attrs.style = ["transform-box:view-box", rest.opacity && `opacity:${rest.opacity}`, `transform-origin:${x}px ${y}px 0`, rest.transform && `transform:${rest.transform}`]
     .filter(Boolean)
     .join(";");
   const element: FrameElement = { tag, attrs, children: [], motion };

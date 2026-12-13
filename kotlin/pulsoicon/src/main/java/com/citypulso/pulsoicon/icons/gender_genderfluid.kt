@@ -22,7 +22,7 @@ val PulsoIcons.GenderGenderfluid: PulsoIconSpec
         path("M5.5 8.5l3 -3", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M21 21l-6 -6", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M17 20l3 -3", motion = IconMotion(Recipe.Draw, d = 0.2f))
-        path("M3 7v-4h4", motion = IconMotion(Recipe.Draw, d = 0.2f))
+        path("M3 7v-4h4", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
         path("M10 15.464a4 4 0 1 0 4 -6.928a4 4 0 0 0 -4 6.928", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f))
         path("M15.464 14l3 -5.196", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), fill = false)
@@ -32,5 +32,5 @@ val PulsoIcons.GenderGenderfluid: PulsoIconSpec
         path("M5.5 8.5l3 -3", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
         path("M21 21l-6 -6", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M17 20l3 -3", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
-        path("M3 7v-4h4", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
+        path("M3 7v-4h4", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
     }).also { _genderGenderfluid = it }

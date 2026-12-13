@@ -13,9 +13,9 @@ private var _rotate360: PulsoIconSpec? = null
 
 val PulsoIcons.Rotate360: PulsoIconSpec
     get() = _rotate360 ?: icon("Rotate360", "rotate-360", outline = {
-        path("M12 16h4v4", motion = IconMotion(Recipe.Slide, d = 0.4f, x = 0.7f, y = 0.7f, a = 1.2f, ox = 14f, oy = 18f))
+        path("M12 16h4v4", motion = IconMotion(Recipe.Slide, d = 0.4f, x = 0.7f, y = -0.7f, a = 1.2f, ox = 14f, oy = 18f))
         path("M19.458 11.042c.86 -2.366 .722 -4.58 -.6 -5.9c-2.272 -2.274 -7.185 -1.045 -10.973 2.743c-3.788 3.788 -5.017 8.701 -2.744 10.974c2.227 2.226 6.987 1.093 10.74 -2.515", motion = IconMotion(Recipe.Draw))
     }, solid = {
-        path("M12 16h4v4", motion = IconMotion(Recipe.Slide, d = 0.4f, x = 0.7f, y = 0.7f, a = 1.2f, ox = 14f, oy = 18f), fill = false)
+        path("M12 16h4v4", motion = IconMotion(Recipe.Slide, d = 0.4f, x = 0.7f, y = -0.7f, a = 1.2f, ox = 14f, oy = 18f), fill = false)
         path("M19.458 11.042c.86 -2.366 .722 -4.58 -.6 -5.9c-2.272 -2.274 -7.185 -1.045 -10.973 2.743c-3.788 3.788 -5.017 8.701 -2.744 10.974c2.227 2.226 6.987 1.093 10.74 -2.515", motion = IconMotion(Recipe.Draw), fill = false)
     }).also { _rotate360 = it }

@@ -22,3 +22,6 @@ packages/svelte/.svelte-kit/
 
 # Test output
 tests/.output/
+
+# Angular build cache
+.angular/

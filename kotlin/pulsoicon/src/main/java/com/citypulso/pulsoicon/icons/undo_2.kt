@@ -14,8 +14,8 @@ private var _undo2: PulsoIconSpec? = null
 val PulsoIcons.Undo2: PulsoIconSpec
     get() = _undo2 ?: icon("Undo2", "undo-2", outline = {
         path("M9 14 4 9l5-5", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f, ox = 6.5f, oy = 9f))
-        path("M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 14.5f))
+        path("M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 12f, oy = 14.5f))
     }, solid = {
         path("M9 14 4 9l5-5", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f, ox = 6.5f, oy = 9f), fill = false)
-        path("M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 14.5f), fill = false)
+        path("M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 12f, oy = 14.5f), fill = false)
     }).also { _undo2 = it }

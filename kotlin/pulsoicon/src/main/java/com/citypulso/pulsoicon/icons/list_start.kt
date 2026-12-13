@@ -16,12 +16,12 @@ val PulsoIcons.ListStart: PulsoIconSpec
         path("M3 5h6", motion = IconMotion(Recipe.GrowX, ox = 3f, oy = 12f))
         path("M3 12h13", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 3f, oy = 12f))
         path("M3 19h13", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 3f, oy = 12f))
-        path("m16 8-3-3 3-3", motion = IconMotion(Recipe.Redraw, d = 0.15f, ox = 17f, oy = 10.5f))
-        path("M21 19V7a2 2 0 0 0-2-2h-6", motion = IconMotion(Recipe.Redraw, d = 0.15f, ox = 17f, oy = 10.5f))
+        path("m16 8-3-3 3-3", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 17f, oy = 10.5f))
+        path("M21 19V7a2 2 0 0 0-2-2h-6", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 17f, oy = 10.5f))
     }, solid = {
         path("M3 5h6", motion = IconMotion(Recipe.GrowX, ox = 3f, oy = 12f), fill = false)
         path("M3 12h13", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 3f, oy = 12f), fill = false)
         path("M3 19h13", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 3f, oy = 12f), fill = false)
-        path("m16 8-3-3 3-3", motion = IconMotion(Recipe.Redraw, d = 0.15f, ox = 17f, oy = 10.5f), fill = false)
-        path("M21 19V7a2 2 0 0 0-2-2h-6", motion = IconMotion(Recipe.Redraw, d = 0.15f, ox = 17f, oy = 10.5f), fill = false)
+        path("m16 8-3-3 3-3", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 17f, oy = 10.5f), fill = false)
+        path("M21 19V7a2 2 0 0 0-2-2h-6", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 17f, oy = 10.5f), fill = false)
     }).also { _listStart = it }

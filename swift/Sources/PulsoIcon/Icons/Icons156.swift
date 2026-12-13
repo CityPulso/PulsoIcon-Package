@@ -469,14 +469,14 @@ extension PulsoIcon {
     ])
 
     public static let pictureInPicture = PulsoIcon("PictureInPicture", "picture-in-picture", nodes: [
-        .path("M2 10h6V4", motion: IconMotion(.slide, x: -1, y: -1, a: 1.5, ox: 5, oy: 7)),
-        .path("m2 4 6 6", motion: IconMotion(.slide, x: -1, y: -1, a: 1.5, ox: 5, oy: 7)),
+        .path("M2 10h6V4", motion: IconMotion(.slide, x: 1, y: 1, a: 1.5, ox: 5, oy: 7)),
+        .path("m2 4 6 6", motion: IconMotion(.slide, x: 1, y: 1, a: 1.5, ox: 5, oy: 7)),
         .path("M21 10V7a2 2 0 0 0-2-2h-7", motion: IconMotion(.fade, ox: 12, oy: 11.5)),
         .path("M3 14v2a2 2 0 0 0 2 2h3", motion: IconMotion(.fade, ox: 12, oy: 11.5)),
         .rect(12, 14, 10, 7, rx: 1, ry: 1, motion: IconMotion(.pop, d: 0.1, ox: 17, oy: 17.5)),
     ], solid: [
-        .path("M2 10h6V4", motion: IconMotion(.slide, x: -1, y: -1, a: 1.5, ox: 5, oy: 7), fill: false),
-        .path("m2 4 6 6", motion: IconMotion(.slide, x: -1, y: -1, a: 1.5, ox: 5, oy: 7), fill: false),
+        .path("M2 10h6V4", motion: IconMotion(.slide, x: 1, y: 1, a: 1.5, ox: 5, oy: 7), fill: false),
+        .path("m2 4 6 6", motion: IconMotion(.slide, x: 1, y: 1, a: 1.5, ox: 5, oy: 7), fill: false),
         .path("M21 10V7a2 2 0 0 0-2-2h-7", motion: IconMotion(.fade, ox: 12, oy: 11.5), fill: false),
         .path("M3 14v2a2 2 0 0 0 2 2h3", motion: IconMotion(.fade, ox: 12, oy: 11.5), fill: false),
         .rect(12, 14, 10, 7, rx: 1, ry: 1, motion: IconMotion(.pop, d: 0.1, ox: 17, oy: 17.5)),
@@ -505,13 +505,13 @@ extension PulsoIcon {
     public static let pictureInPictureOff = PulsoIcon("PictureInPictureOff", "picture-in-picture-off", nodes: [
         .path("M11 19h-6a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4"),
         .path("M14 15a1 1 0 0 1 1 -1h5a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-5a1 1 0 0 1 -1 -1l0 -3", motion: IconMotion(.pop, ox: 17.5, oy: 16.5)),
-        .path("M7 9l4 4", motion: IconMotion(.draw, d: 0.2, ox: 12, oy: 12)),
-        .path("M7 12v-3h3", motion: IconMotion(.draw, d: 0.3, ox: 12, oy: 12)),
+        .path("M7 9l4 4", motion: IconMotion(.drawBack, d: 0.2, ox: 12, oy: 12)),
+        .path("M7 12v-3h3", motion: IconMotion(.draw, d: 0.4, ox: 12, oy: 12)),
     ], solid: [
         .path("M11 19h-6a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4"),
         .path("M14 15a1 1 0 0 1 1 -1h5a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-5a1 1 0 0 1 -1 -1l0 -3", motion: IconMotion(.pop, ox: 17.5, oy: 16.5)),
-        .path("M7 9l4 4", motion: IconMotion(.draw, d: 0.2, ox: 12, oy: 12), role: .line),
-        .path("M7 12v-3h3", motion: IconMotion(.draw, d: 0.3, ox: 12, oy: 12), role: .line),
+        .path("M7 9l4 4", motion: IconMotion(.drawBack, d: 0.2, ox: 12, oy: 12), role: .line),
+        .path("M7 12v-3h3", motion: IconMotion(.draw, d: 0.4, ox: 12, oy: 12), role: .line),
     ])
 
     public static let pictureInPictureTop = PulsoIcon("PictureInPictureTop", "picture-in-picture-top", nodes: [

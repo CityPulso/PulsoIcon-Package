@@ -15,14 +15,14 @@ val PulsoIcons.GitPullRequestCreateArrow: PulsoIconSpec
     get() = _gitPullRequestCreateArrow ?: icon("GitPullRequestCreateArrow", "git-pull-request-create-arrow", outline = {
         circle(5f, 6f, 3f, motion = IconMotion(Recipe.Pop, ox = 5f, oy = 6f))
         path("M5 9v12", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 5f, oy = 9f))
-        path("m15 9-3-3 3-3", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 15.5f, oy = 7f))
+        path("m15 9-3-3 3-3", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 15.5f, oy = 7f))
         path("M12 6h5a2 2 0 0 1 2 2v3", motion = IconMotion(Recipe.DrawBack, d = 0.15f, ox = 15.5f, oy = 7f))
         path("M19 15v6", motion = IconMotion(Recipe.Spin, d = 0.3f, a = 90f, ox = 19f, oy = 18f))
         path("M22 18h-6", motion = IconMotion(Recipe.Spin, d = 0.3f, a = 90f, ox = 19f, oy = 18f))
     }, solid = {
         circle(5f, 6f, 3f, motion = IconMotion(Recipe.Pop, ox = 5f, oy = 6f))
         path("M5 9v12", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 5f, oy = 9f), fill = false)
-        path("m15 9-3-3 3-3", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 15.5f, oy = 7f), fill = false)
+        path("m15 9-3-3 3-3", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 15.5f, oy = 7f), fill = false)
         path("M12 6h5a2 2 0 0 1 2 2v3", motion = IconMotion(Recipe.DrawBack, d = 0.15f, ox = 15.5f, oy = 7f), fill = false)
         path("M19 15v6", motion = IconMotion(Recipe.Spin, d = 0.3f, a = 90f, ox = 19f, oy = 18f), fill = false)
         path("M22 18h-6", motion = IconMotion(Recipe.Spin, d = 0.3f, a = 90f, ox = 19f, oy = 18f), fill = false)

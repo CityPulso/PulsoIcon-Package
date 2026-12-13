@@ -393,17 +393,17 @@ extension PulsoIcon {
     ])
 
     public static let cloudSync = PulsoIcon("CloudSync", "cloud-sync", nodes: [
-        .path("m17 18-1.535 1.605a5 5 0 0 1-8-1.5", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 12, oy: 16)),
-        .path("M17 22v-4h-4", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 12, oy: 16)),
+        .path("m17 18-1.535 1.605a5 5 0 0 1-8-1.5", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 12, oy: 16)),
+        .path("M17 22v-4h-4", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 12, oy: 16)),
         .path("M20.996 15.251A4.5 4.5 0 0 0 17.495 8h-1.79a7 7 0 1 0-12.709 5.607", motion: IconMotion(.float, a: 1, ox: 11.967, oy: 9.128)),
-        .path("M7 10v4h4", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 12, oy: 16)),
-        .path("m7 14 1.535-1.605a5 5 0 0 1 8 1.5", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 12, oy: 16)),
+        .path("M7 10v4h4", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 12, oy: 16)),
+        .path("m7 14 1.535-1.605a5 5 0 0 1 8 1.5", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 12, oy: 16)),
     ], solid: [
-        .path("m17 18-1.535 1.605a5 5 0 0 1-8-1.5", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 12, oy: 16), fill: false),
-        .path("M17 22v-4h-4", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 12, oy: 16), fill: false),
+        .path("m17 18-1.535 1.605a5 5 0 0 1-8-1.5", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 12, oy: 16), fill: false),
+        .path("M17 22v-4h-4", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 12, oy: 16), fill: false),
         .path("M20.996 15.251A4.5 4.5 0 0 0 17.495 8h-1.79a7 7 0 1 0-12.709 5.607", motion: IconMotion(.float, a: 1, ox: 11.967, oy: 9.128), fill: false),
-        .path("M7 10v4h4", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 12, oy: 16), fill: false),
-        .path("m7 14 1.535-1.605a5 5 0 0 1 8 1.5", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 12, oy: 16), fill: false),
+        .path("M7 10v4h4", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 12, oy: 16), fill: false),
+        .path("m7 14 1.535-1.605a5 5 0 0 1 8 1.5", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 12, oy: 16), fill: false),
     ])
 
     public static let cloudUp = PulsoIcon("CloudUp", "cloud-up", nodes: [

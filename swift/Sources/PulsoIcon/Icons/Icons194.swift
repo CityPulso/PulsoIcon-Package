@@ -193,10 +193,10 @@ extension PulsoIcon {
 
     public static let view360Arrow = PulsoIcon("View360Arrow", "view-360-arrow", nodes: [
         .path("M17 15.328c2.414 -.718 4 -1.94 4 -3.328c0 -2.21 -4.03 -4 -9 -4s-9 1.79 -9 4s4.03 4 9 4", motion: IconMotion(.draw)),
-        .path("M9 13l3 3l-3 3", motion: IconMotion(.slide, d: 0.4, x: -1, a: 1.5, ox: 10.5, oy: 16)),
+        .path("M9 13l3 3l-3 3", motion: IconMotion(.slide, d: 0.4, x: 1, a: 1.5, ox: 10.5, oy: 16)),
     ], solid: [
         .path("M17 15.328c2.414 -.718 4 -1.94 4 -3.328c0 -2.21 -4.03 -4 -9 -4s-9 1.79 -9 4s4.03 4 9 4", motion: IconMotion(.draw), fill: false),
-        .path("M9 13l3 3l-3 3", motion: IconMotion(.slide, d: 0.4, x: -1, a: 1.5, ox: 10.5, oy: 16), fill: false),
+        .path("M9 13l3 3l-3 3", motion: IconMotion(.slide, d: 0.4, x: 1, a: 1.5, ox: 10.5, oy: 16), fill: false),
     ])
 
     public static let view360Number = PulsoIcon("View360Number", "view-360-number", nodes: [

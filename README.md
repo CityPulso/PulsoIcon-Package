@@ -63,18 +63,18 @@ Every one of the 9955 motions is written for this set. About 3,700 icons are dra
 
 One version number covers every package.
 
-| Platform                  | Install                                                                          | Guide                                          |
-| ------------------------- | -------------------------------------------------------------------------------- | ---------------------------------------------- |
-| React 18+                 | `npm install pulsoicon-react`                                                    | [React README](./packages/react/README.md)     |
-| Vue 3.5+                  | `npm install pulsoicon-vue`                                                      | [Vue README](./packages/vue/README.md)         |
-| Svelte 5                  | `npm install pulsoicon-svelte`                                                   | [Svelte README](./packages/svelte/README.md)   |
-| Solid 1.8+                | `npm install pulsoicon-solid`                                                    | [Solid README](./packages/solid/README.md)     |
-| Preact 10.11+             | `npm install pulsoicon-preact`                                                   | [Preact README](./packages/preact/README.md)   |
-| Angular 19+               | `npm install pulsoicon-angular`                                                  | [Angular README](./packages/angular/README.md) |
-| Astro 5+                  | `npm install pulsoicon-astro`                                                    | [Astro README](./packages/astro/README.md)     |
-| Android (Jetpack Compose) | `implementation("com.citypulso:pulsoicon-compose:<version>")`                    | [Android README](./kotlin/README.md)           |
+| Platform                  | Install                                                                                  | Guide                                          |
+| ------------------------- | ---------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| React 18+                 | `npm install pulsoicon-react`                                                            | [React README](./packages/react/README.md)     |
+| Vue 3.5+                  | `npm install pulsoicon-vue`                                                              | [Vue README](./packages/vue/README.md)         |
+| Svelte 5                  | `npm install pulsoicon-svelte`                                                           | [Svelte README](./packages/svelte/README.md)   |
+| Solid 1.8+                | `npm install pulsoicon-solid`                                                            | [Solid README](./packages/solid/README.md)     |
+| Preact 10.11+             | `npm install pulsoicon-preact`                                                           | [Preact README](./packages/preact/README.md)   |
+| Angular 19+               | `npm install pulsoicon-angular`                                                          | [Angular README](./packages/angular/README.md) |
+| Astro 5+                  | `npm install pulsoicon-astro`                                                            | [Astro README](./packages/astro/README.md)     |
+| Android (Jetpack Compose) | `implementation("com.citypulso:pulsoicon-compose:<version>")`                            | [Android README](./kotlin/README.md)           |
 | iOS / macOS (SwiftUI)     | `.package(url: "https://github.com/CityPulso/PulsoIcon-Package.git", from: "<version>")` | [iOS / macOS README](./swift/README.md)        |
-| Any other framework       | `npm install pulsoicon-core`                                                     | [Core README](./packages/core/README.md)       |
+| Any other framework       | `npm install pulsoicon-core`                                                             | [Core README](./packages/core/README.md)       |
 
 Each guide has the install, a quick start, every prop and how to play icons from code on that platform.
 
@@ -238,7 +238,7 @@ Each icon is one data file in `packages/core/src/icons/<name>.ts`, shared by eve
 | ------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | `packages/core`                                               | `pulsoicon-core`: the icons, recipes, solid drawings and the framework-free player |
 | `packages/react`, `vue`, `svelte`, `solid`, `preact`, `astro` | The web packages; their icon files are generated and committed                     |
-| `packages/angular`                                            | The Angular library, built by ng-packagr; npm publishes its `dist/`                |
+| `packages/angular`                                            | The Angular library, built by @angular/build:library; npm publishes its `dist/`    |
 | `kotlin/`                                                     | The Android library (Gradle); `icons/` is generated and committed                  |
 | `swift/` and `Package.swift`                                  | The Swift package; `Icons/` is generated and committed                             |
 | `preview/`                                                    | One gallery per web framework; `preview/shared` holds what they share              |
@@ -251,14 +251,14 @@ The Kotlin and Swift recipes are written by hand; their tests check them against
 
 ## Inside CityPulso / 在 CityPulso 里
 
-CityPulso 的所有客户端图标都来自这里，版本号在根目录 `package.json`（现在 6.2.1）。
+CityPulso 的所有客户端图标都来自这里，版本号在根目录 `package.json`（现在 6.3.0）。
 
-| 使用方 | 怎么接 |
-|---|---|
-| PulsoLink-Package、PulsoFluid | 只在 `peerDependencies` 写 `pulsoicon-react`，不自带图标代码 |
-| PulsoLink-WEB、PulsoLoop-WEB、PulsoNear-WEB、CityPulso-WEB | 各自安装 `pulsoicon-react`（`pulsoicon-core` 随它安装，不单独写）；运行时不 import `pulsoicon-react/all` / `/names` |
-| CityPulso-Android | `gradle/libs.versions.toml` 的 `pulsoiconCompose`，`:pulsokit` 的 `api` 依赖；页面用 kit 的 `com.citypulso.pulsokit.icon.PulsoIcon` |
-| CityPulso-Ios | `PulsoKit/Package.swift` 的 `PulsoIcon` 远程包（`exact:`），页面用 `PulsoIconImage` |
+| 使用方                                                     | 怎么接                                                                                                                              |
+| ---------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| PulsoLink-Package、PulsoFluid                              | 只在 `peerDependencies` 写 `pulsoicon-react`，不自带图标代码                                                                        |
+| PulsoLink-WEB、PulsoLoop-WEB、PulsoNear-WEB、CityPulso-WEB | 各自安装 `pulsoicon-react`（`pulsoicon-core` 随它安装，不单独写）；运行时不 import `pulsoicon-react/all` / `/names`                 |
+| CityPulso-Android                                          | `gradle/libs.versions.toml` 的 `pulsoiconCompose`，`:pulsokit` 的 `api` 依赖；页面用 kit 的 `com.citypulso.pulsokit.icon.PulsoIcon` |
+| CityPulso-Ios                                              | `PulsoKit/Package.swift` 的 `PulsoIcon` 远程包（`exact:`），页面用 `PulsoIconImage`                                                 |
 
 - 预览端口：React 10205、Vue 10206、Svelte 10207 在 CityPulso 前端 dev 端口段里登记（`.claude/CLAUDE.md`）；Solid / Preact / Angular / Astro 默认 10208–10211，可以用 `.env` 的 `PULSOICON_PORT_<FRAMEWORK>` 改（见 `.env.example`）。
 - 测试都在 `tests/`：`tests/unit`（每个框架 + `structure.test.ts`）、`tests/e2e/motion`（`npm run test:browser`）、`tests/config`。

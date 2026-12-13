@@ -14,14 +14,14 @@ private var _genderBigender: PulsoIconSpec? = null
 val PulsoIcons.GenderBigender: PulsoIconSpec
     get() = _genderBigender ?: icon("GenderBigender", "gender-bigender", outline = {
         path("M7 11a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", motion = IconMotion(Recipe.Pulse, ox = 11f, oy = 11f))
-        path("M19 3l-5 5", motion = IconMotion(Recipe.Draw, d = 0.1f))
-        path("M15 3h4v4", motion = IconMotion(Recipe.Draw, d = 0.1f))
+        path("M19 3l-5 5", motion = IconMotion(Recipe.DrawBack, d = 0.1f))
+        path("M15 3h4v4", motion = IconMotion(Recipe.Draw, d = 0.3f))
         path("M11 16v6", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M8 19h6", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
         path("M7 11a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", motion = IconMotion(Recipe.Pulse, ox = 11f, oy = 11f))
-        path("M19 3l-5 5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M15 3h4v4", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
+        path("M19 3l-5 5", motion = IconMotion(Recipe.DrawBack, d = 0.1f), fill = false)
+        path("M15 3h4v4", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
         path("M11 16v6", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
         path("M8 19h6", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
     }).also { _genderBigender = it }

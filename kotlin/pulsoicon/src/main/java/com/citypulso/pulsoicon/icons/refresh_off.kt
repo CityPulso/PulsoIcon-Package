@@ -7,20 +7,20 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _refreshOff: PulsoIconSpec? = null
 
 val PulsoIcons.RefreshOff: PulsoIconSpec
     get() = _refreshOff ?: icon("RefreshOff", "refresh-off", outline = {
-        path("M20 11a8.1 8.1 0 0 0 -11.271 -6.305m-2.41 1.624a8.083 8.083 0 0 0 -1.819 2.681m-.5 -4v4h4", motion = IconMotion(Recipe.Turn, a = 30f, ox = 12f, oy = 12f))
-        path("M4 13a8.1 8.1 0 0 0 13.671 4.691m2.329 -1.691v-1h-1", motion = IconMotion(Recipe.Turn, a = 30f, ox = 12f, oy = 12f))
+        path("M20 11a8.1 8.1 0 0 0 -11.271 -6.305m-2.41 1.624a8.083 8.083 0 0 0 -1.819 2.681m-.5 -4v4h4", motion = IconMotion(Recipe.Turn, a = -30f, ox = 12f, oy = 12f))
+        path("M4 13a8.1 8.1 0 0 0 13.671 4.691m2.329 -1.691v-1h-1", motion = IconMotion(Recipe.Turn, a = -30f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8", motion = IconMotion(Recipe.Turn, a = 30f, ox = 12f, oy = 12f), fill = false)
-        path("M21 3v5h-5", motion = IconMotion(Recipe.Turn, a = 30f, ox = 12f, oy = 12f), fill = false)
-        path("M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16", motion = IconMotion(Recipe.Turn, a = 30f, ox = 12f, oy = 12f), fill = false)
-        path("M8 16H3v5", motion = IconMotion(Recipe.Turn, a = 30f, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
+        path("M20 11a 8.1 8.1 0 0 0 -11.271 -6.305", motion = IconMotion(Recipe.Turn, a = -30f, ox = 12f, oy = 12f), fill = false)
+        path("M6.319 6.319a 8.083 8.083 0 0 0 -1.819 2.681", motion = IconMotion(Recipe.Turn, a = -30f, ox = 12f, oy = 12f), fill = false)
+        path("M4 5v 4 h 4", motion = IconMotion(Recipe.Turn, a = -30f, ox = 12f, oy = 12f), fill = false)
+        path("M4 13a 8.1 8.1 0 0 0 13.671 4.691", motion = IconMotion(Recipe.Turn, a = -30f, ox = 12f, oy = 12f), fill = false)
+        path("M20 16v -1 h -1", motion = IconMotion(Recipe.Turn, a = -30f, ox = 12f, oy = 12f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
     }).also { _refreshOff = it }

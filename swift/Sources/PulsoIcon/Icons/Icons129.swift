@@ -3,11 +3,11 @@
 
 extension PulsoIcon {
     public static let iterationCw = PulsoIcon("IterationCw", "iteration-cw", nodes: [
-        .path("M4 10a8 8 0 1 1 8 8H4", motion: IconMotion(.redraw, ox: 12, oy: 10)),
-        .path("m8 22-4-4 4-4", motion: IconMotion(.slide, d: 0.2, x: 1, a: 1.5, ox: 6, oy: 18)),
+        .path("M4 10a8 8 0 1 1 8 8H4", motion: IconMotion(.draw, ox: 12, oy: 10)),
+        .path("m8 22-4-4 4-4", motion: IconMotion(.slide, d: 0.2, x: -1, a: 1.5, ox: 6, oy: 18)),
     ], solid: [
-        .path("M4 10a8 8 0 1 1 8 8H4", motion: IconMotion(.redraw, ox: 12, oy: 10), fill: false),
-        .path("m8 22-4-4 4-4", motion: IconMotion(.slide, d: 0.2, x: 1, a: 1.5, ox: 6, oy: 18), fill: false),
+        .path("M4 10a8 8 0 1 1 8 8H4", motion: IconMotion(.draw, ox: 12, oy: 10), fill: false),
+        .path("m8 22-4-4 4-4", motion: IconMotion(.slide, d: 0.2, x: -1, a: 1.5, ox: 6, oy: 18), fill: false),
     ])
 
     public static let ivBag = PulsoIcon("IvBag", "iv-bag", nodes: [
@@ -394,11 +394,11 @@ extension PulsoIcon {
 
     public static let keyReturn = PulsoIcon("KeyReturn", "key-return", nodes: [
         .rect(2, 4, 20, 16, rx: 2, ry: 2, motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12)),
-        .path("M17 8v3a2 2 0 0 1-2 2H7", motion: IconMotion(.redraw, d: 0.1, ox: 12, oy: 10.5)),
+        .path("M17 8v3a2 2 0 0 1-2 2H7", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 10.5)),
         .path("m10 10-3 3 3 3", motion: IconMotion(.slide, d: 0.25, x: -1, a: 1.5, ox: 8.5, oy: 13)),
     ], solid: [
         .rect(2, 4, 20, 16, rx: 2, ry: 2, motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12)),
-        .path("M17 8v3a2 2 0 0 1-2 2H7", motion: IconMotion(.redraw, d: 0.1, ox: 12, oy: 10.5), role: .line),
+        .path("M17 8v3a2 2 0 0 1-2 2H7", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 10.5), role: .line),
         .path("m10 10-3 3 3 3", motion: IconMotion(.slide, d: 0.25, x: -1, a: 1.5, ox: 8.5, oy: 13), role: .line),
     ])
 

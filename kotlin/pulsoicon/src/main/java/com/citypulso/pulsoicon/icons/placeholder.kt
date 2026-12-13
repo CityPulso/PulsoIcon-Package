@@ -13,11 +13,11 @@ private var _placeholder: PulsoIconSpec? = null
 
 val PulsoIcons.Placeholder: PulsoIconSpec
     get() = _placeholder ?: icon("Placeholder", "placeholder", outline = {
-        path("M10 20.415a8 8 0 1 0 3 -15.415h-3", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12.5f))
-        path("M13 8l-3 -3l3 -3", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12.5f))
+        path("M10 20.415a8 8 0 1 0 3 -15.415h-3", motion = IconMotion(Recipe.Spin, a = -360f, ox = 12f, oy = 12.5f))
+        path("M13 8l-3 -3l3 -3", motion = IconMotion(Recipe.Spin, a = -360f, ox = 12f, oy = 12.5f))
         path("M7 17l4 -4l-4 -4l-4 4l4 4", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 7f, oy = 13f))
     }, solid = {
-        path("M10 20.415a8 8 0 1 0 3 -15.415h-3", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12.5f), fill = false)
-        path("M13 8l-3 -3l3 -3", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12.5f), fill = false)
+        path("M10 20.415a8 8 0 1 0 3 -15.415h-3", motion = IconMotion(Recipe.Spin, a = -360f, ox = 12f, oy = 12.5f), fill = false)
+        path("M13 8l-3 -3l3 -3", motion = IconMotion(Recipe.Spin, a = -360f, ox = 12f, oy = 12.5f), fill = false)
         path("M7 17l4 -4l-4 -4l-4 4l4 4", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 7f, oy = 13f))
     }).also { _placeholder = it }

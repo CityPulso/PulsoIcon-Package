@@ -13,15 +13,15 @@ private var _cloudSync: PulsoIconSpec? = null
 
 val PulsoIcons.CloudSync: PulsoIconSpec
     get() = _cloudSync ?: icon("CloudSync", "cloud-sync", outline = {
-        path("m17 18-1.535 1.605a5 5 0 0 1-8-1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 16f))
-        path("M17 22v-4h-4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 16f))
+        path("m17 18-1.535 1.605a5 5 0 0 1-8-1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f))
+        path("M17 22v-4h-4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f))
         path("M20.996 15.251A4.5 4.5 0 0 0 17.495 8h-1.79a7 7 0 1 0-12.709 5.607", motion = IconMotion(Recipe.Float, a = 1f, ox = 11.967f, oy = 9.128f))
-        path("M7 10v4h4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 16f))
-        path("m7 14 1.535-1.605a5 5 0 0 1 8 1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 16f))
+        path("M7 10v4h4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f))
+        path("m7 14 1.535-1.605a5 5 0 0 1 8 1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f))
     }, solid = {
-        path("m17 18-1.535 1.605a5 5 0 0 1-8-1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 16f), fill = false)
-        path("M17 22v-4h-4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 16f), fill = false)
+        path("m17 18-1.535 1.605a5 5 0 0 1-8-1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f), fill = false)
+        path("M17 22v-4h-4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f), fill = false)
         path("M20.996 15.251A4.5 4.5 0 0 0 17.495 8h-1.79a7 7 0 1 0-12.709 5.607", motion = IconMotion(Recipe.Float, a = 1f, ox = 11.967f, oy = 9.128f), fill = false)
-        path("M7 10v4h4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 16f), fill = false)
-        path("m7 14 1.535-1.605a5 5 0 0 1 8 1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 16f), fill = false)
+        path("M7 10v4h4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f), fill = false)
+        path("m7 14 1.535-1.605a5 5 0 0 1 8 1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f), fill = false)
     }).also { _cloudSync = it }

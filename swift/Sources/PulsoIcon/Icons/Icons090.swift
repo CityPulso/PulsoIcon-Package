@@ -356,15 +356,15 @@ extension PulsoIcon {
     ])
 
     public static let clipboardPaste = PulsoIcon("ClipboardPaste", "clipboard-paste", nodes: [
-        .path("M11 14h10", motion: IconMotion(.bounce, d: 0.1, x: -1, a: 2, ox: 16, oy: 14)),
+        .path("M11 14h10", motion: IconMotion(.bounce, d: 0.1, x: 1, a: 2, ox: 16, oy: 14)),
         .path("M16 4h2a2 2 0 0 1 2 2v1.344", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 13)),
-        .path("m17 18 4-4-4-4", motion: IconMotion(.bounce, d: 0.1, x: -1, a: 2, ox: 16, oy: 14)),
+        .path("m17 18 4-4-4-4", motion: IconMotion(.bounce, d: 0.1, x: 1, a: 2, ox: 16, oy: 14)),
         .path("M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 1.793-1.113", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 13)),
         .rect(8, 2, 8, 4, rx: 1, ry: 1, motion: IconMotion(.lift, ox: 12, oy: 4)),
     ], solid: [
-        .path("M11 14h10", motion: IconMotion(.bounce, d: 0.1, x: -1, a: 2, ox: 16, oy: 14), fill: false),
+        .path("M11 14h10", motion: IconMotion(.bounce, d: 0.1, x: 1, a: 2, ox: 16, oy: 14), fill: false),
         .path("M16 4h2a2 2 0 0 1 2 2v1.344", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 13), fill: false),
-        .path("m17 18 4-4-4-4", motion: IconMotion(.bounce, d: 0.1, x: -1, a: 2, ox: 16, oy: 14), fill: false),
+        .path("m17 18 4-4-4-4", motion: IconMotion(.bounce, d: 0.1, x: 1, a: 2, ox: 16, oy: 14), fill: false),
         .path("M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 1.793-1.113", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 13), fill: false),
         .rect(8, 2, 8, 4, rx: 1, ry: 1, motion: IconMotion(.lift, ox: 12, oy: 4)),
     ])

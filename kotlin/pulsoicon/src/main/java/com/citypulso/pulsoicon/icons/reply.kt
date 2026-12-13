@@ -13,9 +13,9 @@ private var _reply: PulsoIconSpec? = null
 
 val PulsoIcons.Reply: PulsoIconSpec
     get() = _reply ?: icon("Reply", "reply", outline = {
-        path("M20 18v-2a4 4 0 0 0-4-4H4", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 15f))
+        path("M20 18v-2a4 4 0 0 0-4-4H4", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 15f))
         path("m9 17-5-5 5-5", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f, ox = 6.5f, oy = 12f))
     }, solid = {
-        path("M20 18v-2a4 4 0 0 0-4-4H4", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 15f), fill = false)
+        path("M20 18v-2a4 4 0 0 0-4-4H4", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 15f), fill = false)
         path("m9 17-5-5 5-5", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f, ox = 6.5f, oy = 12f), fill = false)
     }).also { _reply = it }

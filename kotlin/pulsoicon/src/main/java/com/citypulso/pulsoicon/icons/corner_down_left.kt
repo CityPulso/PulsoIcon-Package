@@ -13,9 +13,9 @@ private var _cornerDownLeft: PulsoIconSpec? = null
 
 val PulsoIcons.CornerDownLeft: PulsoIconSpec
     get() = _cornerDownLeft ?: icon("CornerDownLeft", "corner-down-left", outline = {
-        path("M20 4v7a4 4 0 0 1-4 4H4", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 9.5f))
+        path("M20 4v7a4 4 0 0 1-4 4H4", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 9.5f))
         path("m9 10-5 5 5 5", motion = IconMotion(Recipe.Slide, d = 0.2f, x = -1f, a = 1.5f, ox = 6.5f, oy = 15f))
     }, solid = {
-        path("M20 4v7a4 4 0 0 1-4 4H4", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 9.5f), fill = false)
+        path("M20 4v7a4 4 0 0 1-4 4H4", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 9.5f), fill = false)
         path("m9 10-5 5 5 5", motion = IconMotion(Recipe.Slide, d = 0.2f, x = -1f, a = 1.5f, ox = 6.5f, oy = 15f), fill = false)
     }).also { _cornerDownLeft = it }

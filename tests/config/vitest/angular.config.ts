@@ -6,7 +6,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../../.
 const packages = path.join(root, "packages");
 const here = path.join(packages, "angular");
 
-// The tests run the ng-packagr output (partial Ivy, linked at runtime by @angular/compiler), so `npm run build` comes first.
+// The tests run the library build output (@angular/build:library) (partial Ivy, linked at runtime by @angular/compiler), so `npm run build` comes first.
 export default defineConfig({
   root,
   resolve: {

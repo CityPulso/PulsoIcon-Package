@@ -15,10 +15,10 @@ private var _keyReturn: PulsoIconSpec? = null
 val PulsoIcons.KeyReturn: PulsoIconSpec
     get() = _keyReturn ?: icon("KeyReturn", "key-return", outline = {
         rect(2f, 4f, 20f, 16f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
-        path("M17 8v3a2 2 0 0 1-2 2H7", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 10.5f))
+        path("M17 8v3a2 2 0 0 1-2 2H7", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 10.5f))
         path("m10 10-3 3 3 3", motion = IconMotion(Recipe.Slide, d = 0.25f, x = -1f, a = 1.5f, ox = 8.5f, oy = 13f))
     }, solid = {
         rect(2f, 4f, 20f, 16f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
-        path("M17 8v3a2 2 0 0 1-2 2H7", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 10.5f), role = SolidRole.Line)
+        path("M17 8v3a2 2 0 0 1-2 2H7", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 10.5f), role = SolidRole.Line)
         path("m10 10-3 3 3 3", motion = IconMotion(Recipe.Slide, d = 0.25f, x = -1f, a = 1.5f, ox = 8.5f, oy = 13f), role = SolidRole.Line)
     }).also { _keyReturn = it }

@@ -13,10 +13,10 @@ extension PulsoIcon {
 
     public static let cornerDownRight = PulsoIcon("CornerDownRight", "corner-down-right", nodes: [
         .path("m15 10 5 5-5 5", motion: IconMotion(.slide, d: 0.2, x: 1, a: 1.5, ox: 17.5, oy: 15)),
-        .path("M4 4v7a4 4 0 0 0 4 4h12", motion: IconMotion(.redraw, ox: 12, oy: 9.5)),
+        .path("M4 4v7a4 4 0 0 0 4 4h12", motion: IconMotion(.draw, ox: 12, oy: 9.5)),
     ], solid: [
         .path("m15 10 5 5-5 5", motion: IconMotion(.slide, d: 0.2, x: 1, a: 1.5, ox: 17.5, oy: 15), fill: false),
-        .path("M4 4v7a4 4 0 0 0 4 4h12", motion: IconMotion(.redraw, ox: 12, oy: 9.5), fill: false),
+        .path("M4 4v7a4 4 0 0 0 4 4h12", motion: IconMotion(.draw, ox: 12, oy: 9.5), fill: false),
     ])
 
     public static let cornerDownRightDouble = PulsoIcon("CornerDownRightDouble", "corner-down-right-double", nodes: [
@@ -30,10 +30,10 @@ extension PulsoIcon {
 
     public static let cornerLeftDown = PulsoIcon("CornerLeftDown", "corner-left-down", nodes: [
         .path("m14 15-5 5-5-5", motion: IconMotion(.slide, d: 0.2, y: 1, a: 1.5, ox: 9, oy: 17.5)),
-        .path("M20 4h-7a4 4 0 0 0-4 4v12", motion: IconMotion(.redraw, ox: 14.5, oy: 12)),
+        .path("M20 4h-7a4 4 0 0 0-4 4v12", motion: IconMotion(.draw, ox: 14.5, oy: 12)),
     ], solid: [
         .path("m14 15-5 5-5-5", motion: IconMotion(.slide, d: 0.2, y: 1, a: 1.5, ox: 9, oy: 17.5), fill: false),
-        .path("M20 4h-7a4 4 0 0 0-4 4v12", motion: IconMotion(.redraw, ox: 14.5, oy: 12), fill: false),
+        .path("M20 4h-7a4 4 0 0 0-4 4v12", motion: IconMotion(.draw, ox: 14.5, oy: 12), fill: false),
     ])
 
     public static let cornerLeftDownDouble = PulsoIcon("CornerLeftDownDouble", "corner-left-down-double", nodes: [
@@ -47,10 +47,10 @@ extension PulsoIcon {
 
     public static let cornerLeftUp = PulsoIcon("CornerLeftUp", "corner-left-up", nodes: [
         .path("M14 9 9 4 4 9", motion: IconMotion(.slide, d: 0.2, y: -1, a: 1.5, ox: 9, oy: 6.5)),
-        .path("M20 20h-7a4 4 0 0 1-4-4V4", motion: IconMotion(.redraw, ox: 14.5, oy: 12)),
+        .path("M20 20h-7a4 4 0 0 1-4-4V4", motion: IconMotion(.draw, ox: 14.5, oy: 12)),
     ], solid: [
         .path("M14 9 9 4 4 9", motion: IconMotion(.slide, d: 0.2, y: -1, a: 1.5, ox: 9, oy: 6.5), fill: false),
-        .path("M20 20h-7a4 4 0 0 1-4-4V4", motion: IconMotion(.redraw, ox: 14.5, oy: 12), fill: false),
+        .path("M20 20h-7a4 4 0 0 1-4-4V4", motion: IconMotion(.draw, ox: 14.5, oy: 12), fill: false),
     ])
 
     public static let cornerLeftUpDouble = PulsoIcon("CornerLeftUpDouble", "corner-left-up-double", nodes: [
@@ -64,10 +64,10 @@ extension PulsoIcon {
 
     public static let cornerRightDown = PulsoIcon("CornerRightDown", "corner-right-down", nodes: [
         .path("m10 15 5 5 5-5", motion: IconMotion(.slide, d: 0.2, y: 1, a: 1.5, ox: 15, oy: 17.5)),
-        .path("M4 4h7a4 4 0 0 1 4 4v12", motion: IconMotion(.redraw, ox: 9.5, oy: 12)),
+        .path("M4 4h7a4 4 0 0 1 4 4v12", motion: IconMotion(.draw, ox: 9.5, oy: 12)),
     ], solid: [
         .path("m10 15 5 5 5-5", motion: IconMotion(.slide, d: 0.2, y: 1, a: 1.5, ox: 15, oy: 17.5), fill: false),
-        .path("M4 4h7a4 4 0 0 1 4 4v12", motion: IconMotion(.redraw, ox: 9.5, oy: 12), fill: false),
+        .path("M4 4h7a4 4 0 0 1 4 4v12", motion: IconMotion(.draw, ox: 9.5, oy: 12), fill: false),
     ])
 
     public static let cornerRightDownDouble = PulsoIcon("CornerRightDownDouble", "corner-right-down-double", nodes: [
@@ -81,10 +81,10 @@ extension PulsoIcon {
 
     public static let cornerRightUp = PulsoIcon("CornerRightUp", "corner-right-up", nodes: [
         .path("m10 9 5-5 5 5", motion: IconMotion(.slide, d: 0.2, y: -1, a: 1.5, ox: 15, oy: 6.5)),
-        .path("M4 20h7a4 4 0 0 0 4-4V4", motion: IconMotion(.redraw, ox: 9.5, oy: 12)),
+        .path("M4 20h7a4 4 0 0 0 4-4V4", motion: IconMotion(.draw, ox: 9.5, oy: 12)),
     ], solid: [
         .path("m10 9 5-5 5 5", motion: IconMotion(.slide, d: 0.2, y: -1, a: 1.5, ox: 15, oy: 6.5), fill: false),
-        .path("M4 20h7a4 4 0 0 0 4-4V4", motion: IconMotion(.redraw, ox: 9.5, oy: 12), fill: false),
+        .path("M4 20h7a4 4 0 0 0 4-4V4", motion: IconMotion(.draw, ox: 9.5, oy: 12), fill: false),
     ])
 
     public static let cornerRightUpDouble = PulsoIcon("CornerRightUpDouble", "corner-right-up-double", nodes: [
@@ -109,10 +109,10 @@ extension PulsoIcon {
     ])
 
     public static let cornerUpLeft = PulsoIcon("CornerUpLeft", "corner-up-left", nodes: [
-        .path("M20 20v-7a4 4 0 0 0-4-4H4", motion: IconMotion(.redraw, ox: 12, oy: 14.5)),
+        .path("M20 20v-7a4 4 0 0 0-4-4H4", motion: IconMotion(.draw, ox: 12, oy: 14.5)),
         .path("M9 14 4 9l5-5", motion: IconMotion(.slide, d: 0.2, x: -1, a: 1.5, ox: 6.5, oy: 9)),
     ], solid: [
-        .path("M20 20v-7a4 4 0 0 0-4-4H4", motion: IconMotion(.redraw, ox: 12, oy: 14.5), fill: false),
+        .path("M20 20v-7a4 4 0 0 0-4-4H4", motion: IconMotion(.draw, ox: 12, oy: 14.5), fill: false),
         .path("M9 14 4 9l5-5", motion: IconMotion(.slide, d: 0.2, x: -1, a: 1.5, ox: 6.5, oy: 9), fill: false),
     ])
 
@@ -127,10 +127,10 @@ extension PulsoIcon {
 
     public static let cornerUpRight = PulsoIcon("CornerUpRight", "corner-up-right", nodes: [
         .path("m15 14 5-5-5-5", motion: IconMotion(.slide, d: 0.2, x: 1, a: 1.5, ox: 17.5, oy: 9)),
-        .path("M4 20v-7a4 4 0 0 1 4-4h12", motion: IconMotion(.redraw, ox: 12, oy: 14.5)),
+        .path("M4 20v-7a4 4 0 0 1 4-4h12", motion: IconMotion(.draw, ox: 12, oy: 14.5)),
     ], solid: [
         .path("m15 14 5-5-5-5", motion: IconMotion(.slide, d: 0.2, x: 1, a: 1.5, ox: 17.5, oy: 9), fill: false),
-        .path("M4 20v-7a4 4 0 0 1 4-4h12", motion: IconMotion(.redraw, ox: 12, oy: 14.5), fill: false),
+        .path("M4 20v-7a4 4 0 0 1 4-4h12", motion: IconMotion(.draw, ox: 12, oy: 14.5), fill: false),
     ])
 
     public static let cornerUpRightDouble = PulsoIcon("CornerUpRightDouble", "corner-up-right-double", nodes: [

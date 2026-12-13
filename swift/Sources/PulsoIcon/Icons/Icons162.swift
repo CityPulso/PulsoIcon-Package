@@ -79,11 +79,11 @@ extension PulsoIcon {
     public static let receiptRefund = PulsoIcon("ReceiptRefund", "receipt-refund", nodes: [
         .path("M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z", motion: IconMotion(.jelly, a: 0.05, ox: 12, oy: 22)),
         .path("m10 13-3-3 3-3", motion: IconMotion(.slide, d: 0.1, x: -1, a: 1.5, ox: 11, oy: 11.5)),
-        .path("M7 10h6a3 3 0 0 1 0 6h-2", motion: IconMotion(.redraw, d: 0.1, ox: 11, oy: 11.5)),
+        .path("M7 10h6a3 3 0 0 1 0 6h-2", motion: IconMotion(.drawBack, d: 0.1, ox: 11, oy: 11.5)),
     ], solid: [
         .path("M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z", motion: IconMotion(.jelly, a: 0.05, ox: 12, oy: 22)),
         .path("m10 13-3-3 3-3", motion: IconMotion(.slide, d: 0.1, x: -1, a: 1.5, ox: 11, oy: 11.5), role: .line),
-        .path("M7 10h6a3 3 0 0 1 0 6h-2", motion: IconMotion(.redraw, d: 0.1, ox: 11, oy: 11.5), role: .cut),
+        .path("M7 10h6a3 3 0 0 1 0 6h-2", motion: IconMotion(.drawBack, d: 0.1, ox: 11, oy: 11.5), role: .cut),
     ])
 
     public static let receiptRussianRuble = PulsoIcon("ReceiptRussianRuble", "receipt-russian-ruble", nodes: [
@@ -455,10 +455,10 @@ extension PulsoIcon {
 
     public static let redo2 = PulsoIcon("Redo2", "redo-2", nodes: [
         .path("m15 14 5-5-5-5", motion: IconMotion(.slide, x: 1, a: 2, ox: 17.5, oy: 9)),
-        .path("M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13", motion: IconMotion(.redraw, d: 0.1, ox: 12, oy: 14.5)),
+        .path("M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13", motion: IconMotion(.drawBack, d: 0.1, ox: 12, oy: 14.5)),
     ], solid: [
         .path("m15 14 5-5-5-5", motion: IconMotion(.slide, x: 1, a: 2, ox: 17.5, oy: 9), fill: false),
-        .path("M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13", motion: IconMotion(.redraw, d: 0.1, ox: 12, oy: 14.5), fill: false),
+        .path("M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13", motion: IconMotion(.drawBack, d: 0.1, ox: 12, oy: 14.5), fill: false),
     ])
 
     public static let redoAction = PulsoIcon("RedoAction", "redo-action", nodes: [

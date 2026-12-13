@@ -9,7 +9,7 @@ import { FRAMEWORKS, PORTS } from "./frameworks.js";
 const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const src = (pkg: string, file: string) => path.join(repo, "packages", pkg, "src", file);
 
-/** Every package read from source (Angular from its ng-packagr build, which `npm run preview:angular` makes first). */
+/** Every package read from source (Angular from its library build, which `npm run preview:angular` makes first). */
 export const PACKAGE_ALIASES = [
   { find: /^pulsoicon-astro\/icons\/(.*)$/, replacement: src("astro", "icons/$1.astro") },
   ...["core", "react", "vue", "svelte", "solid", "preact", "astro"].flatMap((pkg) => [

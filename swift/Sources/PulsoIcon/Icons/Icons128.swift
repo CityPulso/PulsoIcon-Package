@@ -513,10 +513,10 @@ extension PulsoIcon {
     ])
 
     public static let iterationCcw = PulsoIcon("IterationCcw", "iteration-ccw", nodes: [
-        .path("m16 14 4 4-4 4", motion: IconMotion(.slide, d: 0.2, x: -1, a: 1.5, ox: 18, oy: 18)),
-        .path("M20 10a8 8 0 1 0-8 8h8", motion: IconMotion(.redraw, ox: 12, oy: 10)),
+        .path("m16 14 4 4-4 4", motion: IconMotion(.slide, d: 0.2, x: 1, a: 1.5, ox: 18, oy: 18)),
+        .path("M20 10a8 8 0 1 0-8 8h8", motion: IconMotion(.draw, ox: 12, oy: 10)),
     ], solid: [
-        .path("m16 14 4 4-4 4", motion: IconMotion(.slide, d: 0.2, x: -1, a: 1.5, ox: 18, oy: 18), fill: false),
-        .path("M20 10a8 8 0 1 0-8 8h8", motion: IconMotion(.redraw, ox: 12, oy: 10), fill: false),
+        .path("m16 14 4 4-4 4", motion: IconMotion(.slide, d: 0.2, x: 1, a: 1.5, ox: 18, oy: 18), fill: false),
+        .path("M20 10a8 8 0 1 0-8 8h8", motion: IconMotion(.draw, ox: 12, oy: 10), fill: false),
     ])
 }

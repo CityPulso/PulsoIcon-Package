@@ -628,14 +628,14 @@ extension PulsoIcon {
         .path("M16 5H3", motion: IconMotion(.growX, ox: 3, oy: 12)),
         .path("M16 12H3", motion: IconMotion(.growX, d: 0.05, ox: 3, oy: 12)),
         .path("M9 19H3", motion: IconMotion(.growX, d: 0.1, ox: 3, oy: 12)),
-        .path("m16 16-3 3 3 3", motion: IconMotion(.redraw, d: 0.15, ox: 17, oy: 13.5)),
-        .path("M21 5v12a2 2 0 0 1-2 2h-6", motion: IconMotion(.redraw, d: 0.15, ox: 17, oy: 13.5)),
+        .path("m16 16-3 3 3 3", motion: IconMotion(.draw, d: 0.35, ox: 17, oy: 13.5)),
+        .path("M21 5v12a2 2 0 0 1-2 2h-6", motion: IconMotion(.draw, d: 0.15, ox: 17, oy: 13.5)),
     ], solid: [
         .path("M16 5H3", motion: IconMotion(.growX, ox: 3, oy: 12), fill: false),
         .path("M16 12H3", motion: IconMotion(.growX, d: 0.05, ox: 3, oy: 12), fill: false),
         .path("M9 19H3", motion: IconMotion(.growX, d: 0.1, ox: 3, oy: 12), fill: false),
-        .path("m16 16-3 3 3 3", motion: IconMotion(.redraw, d: 0.15, ox: 17, oy: 13.5), fill: false),
-        .path("M21 5v12a2 2 0 0 1-2 2h-6", motion: IconMotion(.redraw, d: 0.15, ox: 17, oy: 13.5), fill: false),
+        .path("m16 16-3 3 3 3", motion: IconMotion(.draw, d: 0.35, ox: 17, oy: 13.5), fill: false),
+        .path("M21 5v12a2 2 0 0 1-2 2h-6", motion: IconMotion(.draw, d: 0.15, ox: 17, oy: 13.5), fill: false),
     ])
 
     public static let listFilter = PulsoIcon("ListFilter", "list-filter", nodes: [

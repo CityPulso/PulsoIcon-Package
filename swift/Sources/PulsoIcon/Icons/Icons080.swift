@@ -129,20 +129,20 @@ extension PulsoIcon {
     ])
 
     public static let calendarSync = PulsoIcon("CalendarSync", "calendar-sync", nodes: [
-        .path("M11 10v4h4", motion: IconMotion(.spin, d: 0.1, a: 360, ox: 16, oy: 16)),
-        .path("m11 14 1.535-1.605a5 5 0 018 1.5", motion: IconMotion(.spin, d: 0.1, a: 360, ox: 16, oy: 16)),
+        .path("M11 10v4h4", motion: IconMotion(.spin, d: 0.1, a: -360, ox: 16, oy: 16)),
+        .path("m11 14 1.535-1.605a5 5 0 018 1.5", motion: IconMotion(.spin, d: 0.1, a: -360, ox: 16, oy: 16)),
         .path("M16 2v3", motion: IconMotion(.lift, ox: 12, oy: 3.5)),
-        .path("m21 18-1.535 1.605a5 5 0 01-8-1.5", motion: IconMotion(.spin, d: 0.1, a: 360, ox: 16, oy: 16)),
-        .path("M21 22v-4h-4", motion: IconMotion(.spin, d: 0.1, a: 360, ox: 16, oy: 16)),
+        .path("m21 18-1.535 1.605a5 5 0 01-8-1.5", motion: IconMotion(.spin, d: 0.1, a: -360, ox: 16, oy: 16)),
+        .path("M21 22v-4h-4", motion: IconMotion(.spin, d: 0.1, a: -360, ox: 16, oy: 16)),
         .path("M21 8.517V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.517", motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12)),
         .path("M3 9h4", motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12)),
         .path("M8 2v3", motion: IconMotion(.lift, d: 0.06, ox: 12, oy: 3.5)),
     ], solid: [
-        .path("M11 10v4h4", motion: IconMotion(.spin, d: 0.1, a: 360, ox: 16, oy: 16), fill: false),
-        .path("m11 14 1.535-1.605a5 5 0 018 1.5", motion: IconMotion(.spin, d: 0.1, a: 360, ox: 16, oy: 16), fill: false),
+        .path("M11 10v4h4", motion: IconMotion(.spin, d: 0.1, a: -360, ox: 16, oy: 16), fill: false),
+        .path("m11 14 1.535-1.605a5 5 0 018 1.5", motion: IconMotion(.spin, d: 0.1, a: -360, ox: 16, oy: 16), fill: false),
         .path("M16 2v3", motion: IconMotion(.lift, ox: 12, oy: 3.5), fill: false),
-        .path("m21 18-1.535 1.605a5 5 0 01-8-1.5", motion: IconMotion(.spin, d: 0.1, a: 360, ox: 16, oy: 16), fill: false),
-        .path("M21 22v-4h-4", motion: IconMotion(.spin, d: 0.1, a: 360, ox: 16, oy: 16), fill: false),
+        .path("m21 18-1.535 1.605a5 5 0 01-8-1.5", motion: IconMotion(.spin, d: 0.1, a: -360, ox: 16, oy: 16), fill: false),
+        .path("M21 22v-4h-4", motion: IconMotion(.spin, d: 0.1, a: -360, ox: 16, oy: 16), fill: false),
         .path("M21 8.517V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.517", motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12), fill: false),
         .path("M3 9h4", motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12), fill: false),
         .path("M8 2v3", motion: IconMotion(.lift, d: 0.06, ox: 12, oy: 3.5), fill: false),

@@ -15,11 +15,11 @@ val PulsoIcons.TimerReset: PulsoIconSpec
     get() = _timerReset ?: icon("TimerReset", "timer-reset", outline = {
         path("M10 2h4", motion = IconMotion(Recipe.Press, a = 0.2f, ox = 12f, oy = 2f))
         path("M12 14v-4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 14f))
-        path("M4 13a8 8 0 0 1 8-7 8 8 0 1 1-5.3 14L4 17.6", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -90f, ox = 12f, oy = 14f))
+        path("M4 13a8 8 0 0 1 8-7 8 8 0 1 1-5.3 14L4 17.6", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 90f, ox = 12f, oy = 14f))
         path("M9 17H4v5", motion = IconMotion(Recipe.Fade, ox = 6.5f, oy = 19.5f))
     }, solid = {
         path("M10 2h4", motion = IconMotion(Recipe.Press, a = 0.2f, ox = 12f, oy = 2f), fill = false)
         path("M12 14v-4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 14f), fill = false)
-        path("M4 13a8 8 0 0 1 8-7 8 8 0 1 1-5.3 14L4 17.6", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -90f, ox = 12f, oy = 14f), fill = false)
+        path("M4 13a8 8 0 0 1 8-7 8 8 0 1 1-5.3 14L4 17.6", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 90f, ox = 12f, oy = 14f), fill = false)
         path("M9 17H4v5", motion = IconMotion(Recipe.Fade, ox = 6.5f, oy = 19.5f), fill = false)
     }).also { _timerReset = it }

@@ -11,6 +11,6 @@ export const GenderGenderfluid = icon("GenderGenderfluid", "gender-genderfluid",
     ["path", { d: "M5.5 8.5l3 -3" }, { r: "draw", d: 0.2 }],
     ["path", { d: "M21 21l-6 -6" }, { r: "draw", d: 0.1 }],
     ["path", { d: "M17 20l3 -3" }, { r: "draw", d: 0.2 }],
-    ["path", { d: "M3 7v-4h4" }, { r: "draw", d: 0.2 }],
+    ["path", { d: "M3 7v-4h4" }, { r: "draw", d: 0.3 }],
   ],
 });

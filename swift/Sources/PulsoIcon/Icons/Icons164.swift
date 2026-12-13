@@ -591,10 +591,10 @@ extension PulsoIcon {
     ])
 
     public static let rotate360 = PulsoIcon("Rotate360", "rotate-360", nodes: [
-        .path("M12 16h4v4", motion: IconMotion(.slide, d: 0.4, x: 0.7, y: 0.7, a: 1.2, ox: 14, oy: 18)),
+        .path("M12 16h4v4", motion: IconMotion(.slide, d: 0.4, x: 0.7, y: -0.7, a: 1.2, ox: 14, oy: 18)),
         .path("M19.458 11.042c.86 -2.366 .722 -4.58 -.6 -5.9c-2.272 -2.274 -7.185 -1.045 -10.973 2.743c-3.788 3.788 -5.017 8.701 -2.744 10.974c2.227 2.226 6.987 1.093 10.74 -2.515", motion: IconMotion(.draw)),
     ], solid: [
-        .path("M12 16h4v4", motion: IconMotion(.slide, d: 0.4, x: 0.7, y: 0.7, a: 1.2, ox: 14, oy: 18), fill: false),
+        .path("M12 16h4v4", motion: IconMotion(.slide, d: 0.4, x: 0.7, y: -0.7, a: 1.2, ox: 14, oy: 18), fill: false),
         .path("M19.458 11.042c.86 -2.366 .722 -4.58 -.6 -5.9c-2.272 -2.274 -7.185 -1.045 -10.973 2.743c-3.788 3.788 -5.017 8.701 -2.744 10.974c2.227 2.226 6.987 1.093 10.74 -2.515", motion: IconMotion(.draw), fill: false),
     ])
 

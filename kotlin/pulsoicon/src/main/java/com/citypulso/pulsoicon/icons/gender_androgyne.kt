@@ -15,11 +15,11 @@ val PulsoIcons.GenderAndrogyne: PulsoIconSpec
     get() = _genderAndrogyne ?: icon("GenderAndrogyne", "gender-androgyne", outline = {
         path("M13 11l6 -6", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M4 15a5 5 0 1 0 10 0a5 5 0 1 0 -10 0", motion = IconMotion(Recipe.Pulse, ox = 9f, oy = 15f))
-        path("M19 9v-4h-4", motion = IconMotion(Recipe.Draw, d = 0.1f))
+        path("M19 9v-4h-4", motion = IconMotion(Recipe.Draw, d = 0.3f))
         path("M16.5 10.5l-3 -3", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
         path("M13 11l6 -6", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M4 15a5 5 0 1 0 10 0a5 5 0 1 0 -10 0", motion = IconMotion(Recipe.Pulse, ox = 9f, oy = 15f))
-        path("M19 9v-4h-4", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
+        path("M19 9v-4h-4", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
         path("M16.5 10.5l-3 -3", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
     }).also { _genderAndrogyne = it }

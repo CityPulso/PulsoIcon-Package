@@ -14,8 +14,8 @@ private var _forward: PulsoIconSpec? = null
 val PulsoIcons.Forward: PulsoIconSpec
     get() = _forward ?: icon("Forward", "forward", outline = {
         path("m15 17 5-5-5-5", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 17.5f, oy = 12f))
-        path("M4 18v-2a4 4 0 0 1 4-4h12", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 15f))
+        path("M4 18v-2a4 4 0 0 1 4-4h12", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 15f))
     }, solid = {
         path("m15 17 5-5-5-5", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 17.5f, oy = 12f), fill = false)
-        path("M4 18v-2a4 4 0 0 1 4-4h12", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 15f), fill = false)
+        path("M4 18v-2a4 4 0 0 1 4-4h12", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 15f), fill = false)
     }).also { _forward = it }

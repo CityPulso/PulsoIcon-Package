@@ -14,8 +14,8 @@ private var _cornerRightUp: PulsoIconSpec? = null
 val PulsoIcons.CornerRightUp: PulsoIconSpec
     get() = _cornerRightUp ?: icon("CornerRightUp", "corner-right-up", outline = {
         path("m10 9 5-5 5 5", motion = IconMotion(Recipe.Slide, d = 0.2f, y = -1f, a = 1.5f, ox = 15f, oy = 6.5f))
-        path("M4 20h7a4 4 0 0 0 4-4V4", motion = IconMotion(Recipe.Redraw, ox = 9.5f, oy = 12f))
+        path("M4 20h7a4 4 0 0 0 4-4V4", motion = IconMotion(Recipe.Draw, ox = 9.5f, oy = 12f))
     }, solid = {
         path("m10 9 5-5 5 5", motion = IconMotion(Recipe.Slide, d = 0.2f, y = -1f, a = 1.5f, ox = 15f, oy = 6.5f), fill = false)
-        path("M4 20h7a4 4 0 0 0 4-4V4", motion = IconMotion(Recipe.Redraw, ox = 9.5f, oy = 12f), fill = false)
+        path("M4 20h7a4 4 0 0 0 4-4V4", motion = IconMotion(Recipe.Draw, ox = 9.5f, oy = 12f), fill = false)
     }).also { _cornerRightUp = it }

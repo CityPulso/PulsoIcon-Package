@@ -273,25 +273,25 @@ extension PulsoIcon {
     public static let genderAndrogyne = PulsoIcon("GenderAndrogyne", "gender-androgyne", nodes: [
         .path("M13 11l6 -6", motion: IconMotion(.draw, d: 0.1)),
         .path("M4 15a5 5 0 1 0 10 0a5 5 0 1 0 -10 0", motion: IconMotion(.pulse, ox: 9, oy: 15)),
-        .path("M19 9v-4h-4", motion: IconMotion(.draw, d: 0.1)),
+        .path("M19 9v-4h-4", motion: IconMotion(.draw, d: 0.3)),
         .path("M16.5 10.5l-3 -3", motion: IconMotion(.draw, d: 0.25)),
     ], solid: [
         .path("M13 11l6 -6", motion: IconMotion(.draw, d: 0.1), fill: false),
         .path("M4 15a5 5 0 1 0 10 0a5 5 0 1 0 -10 0", motion: IconMotion(.pulse, ox: 9, oy: 15)),
-        .path("M19 9v-4h-4", motion: IconMotion(.draw, d: 0.1), fill: false),
+        .path("M19 9v-4h-4", motion: IconMotion(.draw, d: 0.3), fill: false),
         .path("M16.5 10.5l-3 -3", motion: IconMotion(.draw, d: 0.25), fill: false),
     ])
 
     public static let genderBigender = PulsoIcon("GenderBigender", "gender-bigender", nodes: [
         .path("M7 11a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", motion: IconMotion(.pulse, ox: 11, oy: 11)),
-        .path("M19 3l-5 5", motion: IconMotion(.draw, d: 0.1)),
-        .path("M15 3h4v4", motion: IconMotion(.draw, d: 0.1)),
+        .path("M19 3l-5 5", motion: IconMotion(.drawBack, d: 0.1)),
+        .path("M15 3h4v4", motion: IconMotion(.draw, d: 0.3)),
         .path("M11 16v6", motion: IconMotion(.draw, d: 0.2)),
         .path("M8 19h6", motion: IconMotion(.draw, d: 0.3)),
     ], solid: [
         .path("M7 11a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", motion: IconMotion(.pulse, ox: 11, oy: 11)),
-        .path("M19 3l-5 5", motion: IconMotion(.draw, d: 0.1), fill: false),
-        .path("M15 3h4v4", motion: IconMotion(.draw, d: 0.1), fill: false),
+        .path("M19 3l-5 5", motion: IconMotion(.drawBack, d: 0.1), fill: false),
+        .path("M15 3h4v4", motion: IconMotion(.draw, d: 0.3), fill: false),
         .path("M11 16v6", motion: IconMotion(.draw, d: 0.2), fill: false),
         .path("M8 19h6", motion: IconMotion(.draw, d: 0.3), fill: false),
     ])
@@ -347,7 +347,7 @@ extension PulsoIcon {
         .path("M5.5 8.5l3 -3", motion: IconMotion(.draw, d: 0.2)),
         .path("M21 21l-6 -6", motion: IconMotion(.draw, d: 0.1)),
         .path("M17 20l3 -3", motion: IconMotion(.draw, d: 0.2)),
-        .path("M3 7v-4h4", motion: IconMotion(.draw, d: 0.2)),
+        .path("M3 7v-4h4", motion: IconMotion(.draw, d: 0.3)),
     ], solid: [
         .path("M10 15.464a4 4 0 1 0 4 -6.928a4 4 0 0 0 -4 6.928", motion: IconMotion(.spin, a: 360, ox: 12, oy: 12)),
         .path("M15.464 14l3 -5.196", motion: IconMotion(.spin, a: 360, ox: 12, oy: 12), fill: false),
@@ -357,7 +357,7 @@ extension PulsoIcon {
         .path("M5.5 8.5l3 -3", motion: IconMotion(.draw, d: 0.2), fill: false),
         .path("M21 21l-6 -6", motion: IconMotion(.draw, d: 0.1), fill: false),
         .path("M17 20l3 -3", motion: IconMotion(.draw, d: 0.2), fill: false),
-        .path("M3 7v-4h4", motion: IconMotion(.draw, d: 0.2), fill: false),
+        .path("M3 7v-4h4", motion: IconMotion(.draw, d: 0.3), fill: false),
     ])
 
     public static let genderGenderless = PulsoIcon("GenderGenderless", "gender-genderless", nodes: [

@@ -14,13 +14,13 @@ private var _summary: PulsoIconSpec? = null
 val PulsoIcons.Summary: PulsoIconSpec
     get() = _summary ?: icon("Summary", "summary", outline = {
         path("M15 4H7", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 7f, oy = 4f))
-        path("m18 16 3 3-3 3", motion = IconMotion(Recipe.Slide, d = 0.2f, y = 1f, a = 1f, ox = 19.5f, oy = 19f))
+        path("m18 16 3 3-3 3", motion = IconMotion(Recipe.Slide, d = 0.2f, x = 1f, a = 1f, ox = 19.5f, oy = 19f))
         path("M3 4v13a2 2 0 0 0 2 2h16", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 11.5f))
         path("M7 14h7", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 7f, oy = 14f))
         path("M7 9h12", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 7f, oy = 9f))
     }, solid = {
         path("M15 4H7", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 7f, oy = 4f), fill = false)
-        path("m18 16 3 3-3 3", motion = IconMotion(Recipe.Slide, d = 0.2f, y = 1f, a = 1f, ox = 19.5f, oy = 19f), fill = false)
+        path("m18 16 3 3-3 3", motion = IconMotion(Recipe.Slide, d = 0.2f, x = 1f, a = 1f, ox = 19.5f, oy = 19f), fill = false)
         path("M3 4v13a2 2 0 0 0 2 2h16", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 11.5f), fill = false)
         path("M7 14h7", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 7f, oy = 14f), fill = false)
         path("M7 9h12", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 7f, oy = 9f), fill = false)

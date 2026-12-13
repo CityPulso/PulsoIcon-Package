@@ -13,8 +13,8 @@ private var _arrowForward: PulsoIconSpec? = null
 
 val PulsoIcons.ArrowForward: PulsoIconSpec
     get() = _arrowForward ?: icon("ArrowForward", "arrow-forward", outline = {
-        path("M15 11l4 4l-4 4m4 -4h-11a4 4 0 0 1 0 -8h1", motion = IconMotion(Recipe.Draw, ox = 13f, oy = 13f))
+        path("M15 11l4 4l-4 4m4 -4h-11a4 4 0 0 1 0 -8h1", motion = IconMotion(Recipe.DrawBack, ox = 13f, oy = 13f))
     }, solid = {
-        path("M15 11l 4 4 l -4 4", motion = IconMotion(Recipe.Draw, ox = 13f, oy = 13f), fill = false)
-        path("M19 15h -11 a 4 4 0 0 1 0 -8 h 1", motion = IconMotion(Recipe.Draw, ox = 13f, oy = 13f), fill = false)
+        path("M15 11l 4 4 l -4 4", motion = IconMotion(Recipe.DrawBack, ox = 13f, oy = 13f), fill = false)
+        path("M19 15h -11 a 4 4 0 0 1 0 -8 h 1", motion = IconMotion(Recipe.DrawBack, ox = 13f, oy = 13f), fill = false)
     }).also { _arrowForward = it }

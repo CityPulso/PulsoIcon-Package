@@ -50,9 +50,8 @@ const prefersReducedMotion = () => typeof window !== "undefined" && window.match
 function play(element: Element, state: RecipeState) {
   const { transition = {}, ...values } = state;
   const { opacity: opacityTransition, ...timing } = transition;
-  // React's motion keeps the dash gap at 1 (pathSpacing); the plain animate() would shrink it to 1 − pathLength.
-  const run = (v: Record<string, unknown>, t: Transition) =>
-    animate(element, { ...v, ...(v.pathLength !== undefined ? { pathSpacing: 1 } : {}) } as never, { ...t, ...(t.times ? { times: [...t.times] } : {}) } as never);
+  // animate() draws the dash gap as 1 − pathLength, the same as Motion in React.
+  const run = (v: Record<string, unknown>, t: Transition) => animate(element, v as never, { ...t, ...(t.times ? { times: [...t.times] } : {}) } as never);
   if (opacityTransition && values.opacity !== undefined) {
     const { opacity, ...rest } = values;
     return [run(rest, timing), run({ opacity }, opacityTransition)];

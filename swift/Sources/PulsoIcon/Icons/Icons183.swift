@@ -399,17 +399,17 @@ extension PulsoIcon {
     ])
 
     public static let switchCamera = PulsoIcon("SwitchCamera", "switch-camera", nodes: [
-        .path("M11 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5", motion: IconMotion(.slide, x: -1, a: 1, ox: 6.5, oy: 10.5)),
-        .path("M13 5h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5", motion: IconMotion(.slide, x: 1, a: 1, ox: 17.5, oy: 13.5)),
+        .path("M11 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5", motion: IconMotion(.slide, x: 1, a: 1, ox: 6.5, oy: 10.5)),
+        .path("M13 5h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5", motion: IconMotion(.slide, x: -1, a: 1, ox: 17.5, oy: 13.5)),
         .circle(12, 12, 3, motion: IconMotion(.spin, a: 180, ox: 12, oy: 12)),
-        .path("m18 22-3-3 3-3", motion: IconMotion(.slide, x: 1, a: 1, ox: 17.5, oy: 13.5)),
-        .path("m6 2 3 3-3 3", motion: IconMotion(.slide, x: -1, a: 1, ox: 6.5, oy: 10.5)),
+        .path("m18 22-3-3 3-3", motion: IconMotion(.slide, x: -1, a: 1, ox: 17.5, oy: 13.5)),
+        .path("m6 2 3 3-3 3", motion: IconMotion(.slide, x: 1, a: 1, ox: 6.5, oy: 10.5)),
     ], solid: [
-        .path("M11 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5", motion: IconMotion(.slide, x: -1, a: 1, ox: 6.5, oy: 10.5), fill: false),
-        .path("M13 5h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5", motion: IconMotion(.slide, x: 1, a: 1, ox: 17.5, oy: 13.5), fill: false),
+        .path("M11 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5", motion: IconMotion(.slide, x: 1, a: 1, ox: 6.5, oy: 10.5), fill: false),
+        .path("M13 5h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5", motion: IconMotion(.slide, x: -1, a: 1, ox: 17.5, oy: 13.5), fill: false),
         .circle(12, 12, 3, motion: IconMotion(.spin, a: 180, ox: 12, oy: 12)),
-        .path("m18 22-3-3 3-3", motion: IconMotion(.slide, x: 1, a: 1, ox: 17.5, oy: 13.5), fill: false),
-        .path("m6 2 3 3-3 3", motion: IconMotion(.slide, x: -1, a: 1, ox: 6.5, oy: 10.5), fill: false),
+        .path("m18 22-3-3 3-3", motion: IconMotion(.slide, x: -1, a: 1, ox: 17.5, oy: 13.5), fill: false),
+        .path("m6 2 3 3-3 3", motion: IconMotion(.slide, x: 1, a: 1, ox: 6.5, oy: 10.5), fill: false),
     ])
 
     public static let sword = PulsoIcon("Sword", "sword", nodes: [

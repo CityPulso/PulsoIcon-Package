@@ -294,12 +294,12 @@ extension PulsoIcon {
     ])
 
     public static let placeholder = PulsoIcon("Placeholder", "placeholder", nodes: [
-        .path("M10 20.415a8 8 0 1 0 3 -15.415h-3", motion: IconMotion(.spin, ox: 12, oy: 12.5)),
-        .path("M13 8l-3 -3l3 -3", motion: IconMotion(.spin, ox: 12, oy: 12.5)),
+        .path("M10 20.415a8 8 0 1 0 3 -15.415h-3", motion: IconMotion(.spin, a: -360, ox: 12, oy: 12.5)),
+        .path("M13 8l-3 -3l3 -3", motion: IconMotion(.spin, a: -360, ox: 12, oy: 12.5)),
         .path("M7 17l4 -4l-4 -4l-4 4l4 4", motion: IconMotion(.pop, d: 0.3, ox: 7, oy: 13)),
     ], solid: [
-        .path("M10 20.415a8 8 0 1 0 3 -15.415h-3", motion: IconMotion(.spin, ox: 12, oy: 12.5), fill: false),
-        .path("M13 8l-3 -3l3 -3", motion: IconMotion(.spin, ox: 12, oy: 12.5), fill: false),
+        .path("M10 20.415a8 8 0 1 0 3 -15.415h-3", motion: IconMotion(.spin, a: -360, ox: 12, oy: 12.5), fill: false),
+        .path("M13 8l-3 -3l3 -3", motion: IconMotion(.spin, a: -360, ox: 12, oy: 12.5), fill: false),
         .path("M7 17l4 -4l-4 -4l-4 4l4 4", motion: IconMotion(.pop, d: 0.3, ox: 7, oy: 13)),
     ])
 

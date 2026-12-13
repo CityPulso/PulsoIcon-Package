@@ -285,10 +285,10 @@ extension PulsoIcon {
     ])
 
     public static let arrowCapsule = PulsoIcon("ArrowCapsule", "arrow-capsule", nodes: [
-        .path("M18 15a6 6 0 1 1 -12 0v-6a6 6 0 1 1 12 0v2", motion: IconMotion(.redraw, ox: 12, oy: 12)),
+        .path("M18 15a6 6 0 1 1 -12 0v-6a6 6 0 1 1 12 0v2", motion: IconMotion(.draw, ox: 12, oy: 12)),
         .path("M15 8l3 3l3 -3", motion: IconMotion(.bounce, d: 0.2, y: 1, a: 1.5, ox: 18, oy: 9.5)),
     ], solid: [
-        .path("M18 15a6 6 0 1 1 -12 0v-6a6 6 0 1 1 12 0v2", motion: IconMotion(.redraw, ox: 12, oy: 12), fill: false),
+        .path("M18 15a6 6 0 1 1 -12 0v-6a6 6 0 1 1 12 0v2", motion: IconMotion(.draw, ox: 12, oy: 12), fill: false),
         .path("M15 8l3 3l3 -3", motion: IconMotion(.bounce, d: 0.2, y: 1, a: 1.5, ox: 18, oy: 9.5), fill: false),
     ])
 

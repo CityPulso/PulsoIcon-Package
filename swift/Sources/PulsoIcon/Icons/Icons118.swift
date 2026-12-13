@@ -190,18 +190,18 @@ extension PulsoIcon {
 
     public static let gitCompareArrows = PulsoIcon("GitCompareArrows", "git-compare-arrows", nodes: [
         .circle(5, 6, 3, motion: IconMotion(.pop, ox: 5, oy: 6)),
-        .path("M12 6h5a2 2 0 0 1 2 2v7", motion: IconMotion(.slide, d: 0.1, x: 1, a: 1.5, ox: 15.5, oy: 9)),
-        .path("m15 9-3-3 3-3", motion: IconMotion(.slide, d: 0.1, x: 1, a: 1.5, ox: 15.5, oy: 9)),
+        .path("M12 6h5a2 2 0 0 1 2 2v7", motion: IconMotion(.slide, d: 0.1, x: -1, a: 1.5, ox: 15.5, oy: 9)),
+        .path("m15 9-3-3 3-3", motion: IconMotion(.slide, d: 0.1, x: -1, a: 1.5, ox: 15.5, oy: 9)),
         .circle(19, 18, 3, motion: IconMotion(.pop, d: 0.1, ox: 19, oy: 18)),
-        .path("M12 18H7a2 2 0 0 1-2-2V9", motion: IconMotion(.slide, d: 0.1, x: -1, a: 1.5, ox: 8.5, oy: 15)),
-        .path("m9 15 3 3-3 3", motion: IconMotion(.slide, d: 0.1, x: -1, a: 1.5, ox: 8.5, oy: 15)),
+        .path("M12 18H7a2 2 0 0 1-2-2V9", motion: IconMotion(.slide, d: 0.1, x: 1, a: 1.5, ox: 8.5, oy: 15)),
+        .path("m9 15 3 3-3 3", motion: IconMotion(.slide, d: 0.1, x: 1, a: 1.5, ox: 8.5, oy: 15)),
     ], solid: [
         .circle(5, 6, 3, motion: IconMotion(.pop, ox: 5, oy: 6)),
-        .path("M12 6h5a2 2 0 0 1 2 2v7", motion: IconMotion(.slide, d: 0.1, x: 1, a: 1.5, ox: 15.5, oy: 9), fill: false),
-        .path("m15 9-3-3 3-3", motion: IconMotion(.slide, d: 0.1, x: 1, a: 1.5, ox: 15.5, oy: 9), fill: false),
+        .path("M12 6h5a2 2 0 0 1 2 2v7", motion: IconMotion(.slide, d: 0.1, x: -1, a: 1.5, ox: 15.5, oy: 9), fill: false),
+        .path("m15 9-3-3 3-3", motion: IconMotion(.slide, d: 0.1, x: -1, a: 1.5, ox: 15.5, oy: 9), fill: false),
         .circle(19, 18, 3, motion: IconMotion(.pop, d: 0.1, ox: 19, oy: 18)),
-        .path("M12 18H7a2 2 0 0 1-2-2V9", motion: IconMotion(.slide, d: 0.1, x: -1, a: 1.5, ox: 8.5, oy: 15), fill: false),
-        .path("m9 15 3 3-3 3", motion: IconMotion(.slide, d: 0.1, x: -1, a: 1.5, ox: 8.5, oy: 15), fill: false),
+        .path("M12 18H7a2 2 0 0 1-2-2V9", motion: IconMotion(.slide, d: 0.1, x: 1, a: 1.5, ox: 8.5, oy: 15), fill: false),
+        .path("m9 15 3 3-3 3", motion: IconMotion(.slide, d: 0.1, x: 1, a: 1.5, ox: 8.5, oy: 15), fill: false),
     ])
 
     public static let gitFork = PulsoIcon("GitFork", "git-fork", nodes: [
@@ -306,13 +306,13 @@ extension PulsoIcon {
         .circle(5, 6, 3, motion: IconMotion(.pop, ox: 5, oy: 6)),
         .path("M5 9v12", motion: IconMotion(.grow, d: 0.1, ox: 5, oy: 9)),
         .circle(19, 18, 3, motion: IconMotion(.pop, d: 0.1, ox: 19, oy: 18)),
-        .path("m15 9-3-3 3-3", motion: IconMotion(.draw, d: 0.2, ox: 15.5, oy: 9)),
+        .path("m15 9-3-3 3-3", motion: IconMotion(.draw, d: 0.4, ox: 15.5, oy: 9)),
         .path("M12 6h5a2 2 0 0 1 2 2v7", motion: IconMotion(.drawBack, d: 0.2, ox: 15.5, oy: 9)),
     ], solid: [
         .circle(5, 6, 3, motion: IconMotion(.pop, ox: 5, oy: 6)),
         .path("M5 9v12", motion: IconMotion(.grow, d: 0.1, ox: 5, oy: 9), fill: false),
         .circle(19, 18, 3, motion: IconMotion(.pop, d: 0.1, ox: 19, oy: 18)),
-        .path("m15 9-3-3 3-3", motion: IconMotion(.draw, d: 0.2, ox: 15.5, oy: 9), fill: false),
+        .path("m15 9-3-3 3-3", motion: IconMotion(.draw, d: 0.4, ox: 15.5, oy: 9), fill: false),
         .path("M12 6h5a2 2 0 0 1 2 2v7", motion: IconMotion(.drawBack, d: 0.2, ox: 15.5, oy: 9), fill: false),
     ])
 
@@ -387,14 +387,14 @@ extension PulsoIcon {
     public static let gitPullRequestCreateArrow = PulsoIcon("GitPullRequestCreateArrow", "git-pull-request-create-arrow", nodes: [
         .circle(5, 6, 3, motion: IconMotion(.pop, ox: 5, oy: 6)),
         .path("M5 9v12", motion: IconMotion(.grow, d: 0.1, ox: 5, oy: 9)),
-        .path("m15 9-3-3 3-3", motion: IconMotion(.draw, d: 0.15, ox: 15.5, oy: 7)),
+        .path("m15 9-3-3 3-3", motion: IconMotion(.draw, d: 0.35, ox: 15.5, oy: 7)),
         .path("M12 6h5a2 2 0 0 1 2 2v3", motion: IconMotion(.drawBack, d: 0.15, ox: 15.5, oy: 7)),
         .path("M19 15v6", motion: IconMotion(.spin, d: 0.3, a: 90, ox: 19, oy: 18)),
         .path("M22 18h-6", motion: IconMotion(.spin, d: 0.3, a: 90, ox: 19, oy: 18)),
     ], solid: [
         .circle(5, 6, 3, motion: IconMotion(.pop, ox: 5, oy: 6)),
         .path("M5 9v12", motion: IconMotion(.grow, d: 0.1, ox: 5, oy: 9), fill: false),
-        .path("m15 9-3-3 3-3", motion: IconMotion(.draw, d: 0.15, ox: 15.5, oy: 7), fill: false),
+        .path("m15 9-3-3 3-3", motion: IconMotion(.draw, d: 0.35, ox: 15.5, oy: 7), fill: false),
         .path("M12 6h5a2 2 0 0 1 2 2v3", motion: IconMotion(.drawBack, d: 0.15, ox: 15.5, oy: 7), fill: false),
         .path("M19 15v6", motion: IconMotion(.spin, d: 0.3, a: 90, ox: 19, oy: 18), fill: false),
         .path("M22 18h-6", motion: IconMotion(.spin, d: 0.3, a: 90, ox: 19, oy: 18), fill: false),

@@ -248,10 +248,10 @@ extension PulsoIcon {
 
     public static let undo2 = PulsoIcon("Undo2", "undo-2", nodes: [
         .path("M9 14 4 9l5-5", motion: IconMotion(.slide, x: -1, a: 2, ox: 6.5, oy: 9)),
-        .path("M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11", motion: IconMotion(.redraw, d: 0.1, ox: 12, oy: 14.5)),
+        .path("M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11", motion: IconMotion(.drawBack, d: 0.1, ox: 12, oy: 14.5)),
     ], solid: [
         .path("M9 14 4 9l5-5", motion: IconMotion(.slide, x: -1, a: 2, ox: 6.5, oy: 9), fill: false),
-        .path("M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11", motion: IconMotion(.redraw, d: 0.1, ox: 12, oy: 14.5), fill: false),
+        .path("M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11", motion: IconMotion(.drawBack, d: 0.1, ox: 12, oy: 14.5), fill: false),
     ])
 
     public static let undoAction = PulsoIcon("UndoAction", "undo-action", nodes: [
@@ -265,11 +265,11 @@ extension PulsoIcon {
     ])
 
     public static let undoCircle = PulsoIcon("UndoCircle", "undo-circle", nodes: [
-        .path("M7 10.625H14.2C14.2 10.625 14.2 10.625 14.2 10.625C14.2 10.625 17 10.625 17 13.625C17 17 14.2 17 14.2 17H13.4", motion: IconMotion(.draw, d: 0.05)),
+        .path("M7 10.625H14.2C14.2 10.625 14.2 10.625 14.2 10.625C14.2 10.625 17 10.625 17 13.625C17 17 14.2 17 14.2 17H13.4", motion: IconMotion(.drawBack, d: 0.05)),
         .path("M10.5 14L7 10.625L10.5 7", motion: IconMotion(.slide, x: -1)),
         .path("M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"),
     ], solid: [
-        .path("M7 10.625H14.2C14.2 10.625 14.2 10.625 14.2 10.625C14.2 10.625 17 10.625 17 13.625C17 17 14.2 17 14.2 17H13.4", motion: IconMotion(.draw, d: 0.05), role: .line),
+        .path("M7 10.625H14.2C14.2 10.625 14.2 10.625 14.2 10.625C14.2 10.625 17 10.625 17 13.625C17 17 14.2 17 14.2 17H13.4", motion: IconMotion(.drawBack, d: 0.05), role: .line),
         .path("M10.5 14L7 10.625L10.5 7", motion: IconMotion(.slide, x: -1), role: .line),
         .path("M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"),
     ])

@@ -13,14 +13,14 @@ private var _pictureInPicture: PulsoIconSpec? = null
 
 val PulsoIcons.PictureInPicture: PulsoIconSpec
     get() = _pictureInPicture ?: icon("PictureInPicture", "picture-in-picture", outline = {
-        path("M2 10h6V4", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1.5f, ox = 5f, oy = 7f))
-        path("m2 4 6 6", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1.5f, ox = 5f, oy = 7f))
+        path("M2 10h6V4", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 5f, oy = 7f))
+        path("m2 4 6 6", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 5f, oy = 7f))
         path("M21 10V7a2 2 0 0 0-2-2h-7", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 11.5f))
         path("M3 14v2a2 2 0 0 0 2 2h3", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 11.5f))
         rect(12f, 14f, 10f, 7f, 1f, 1f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 17f, oy = 17.5f))
     }, solid = {
-        path("M2 10h6V4", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1.5f, ox = 5f, oy = 7f), fill = false)
-        path("m2 4 6 6", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1.5f, ox = 5f, oy = 7f), fill = false)
+        path("M2 10h6V4", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 5f, oy = 7f), fill = false)
+        path("m2 4 6 6", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 5f, oy = 7f), fill = false)
         path("M21 10V7a2 2 0 0 0-2-2h-7", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 11.5f), fill = false)
         path("M3 14v2a2 2 0 0 0 2 2h3", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 11.5f), fill = false)
         rect(12f, 14f, 10f, 7f, 1f, 1f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 17f, oy = 17.5f))

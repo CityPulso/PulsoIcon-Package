@@ -13,9 +13,9 @@ private var _iterationCcw: PulsoIconSpec? = null
 
 val PulsoIcons.IterationCcw: PulsoIconSpec
     get() = _iterationCcw ?: icon("IterationCcw", "iteration-ccw", outline = {
-        path("m16 14 4 4-4 4", motion = IconMotion(Recipe.Slide, d = 0.2f, x = -1f, a = 1.5f, ox = 18f, oy = 18f))
-        path("M20 10a8 8 0 1 0-8 8h8", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 10f))
+        path("m16 14 4 4-4 4", motion = IconMotion(Recipe.Slide, d = 0.2f, x = 1f, a = 1.5f, ox = 18f, oy = 18f))
+        path("M20 10a8 8 0 1 0-8 8h8", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 10f))
     }, solid = {
-        path("m16 14 4 4-4 4", motion = IconMotion(Recipe.Slide, d = 0.2f, x = -1f, a = 1.5f, ox = 18f, oy = 18f), fill = false)
-        path("M20 10a8 8 0 1 0-8 8h8", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 10f), fill = false)
+        path("m16 14 4 4-4 4", motion = IconMotion(Recipe.Slide, d = 0.2f, x = 1f, a = 1.5f, ox = 18f, oy = 18f), fill = false)
+        path("M20 10a8 8 0 1 0-8 8h8", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 10f), fill = false)
     }).also { _iterationCcw = it }

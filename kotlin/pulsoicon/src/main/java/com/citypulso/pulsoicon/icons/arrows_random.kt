@@ -13,21 +13,21 @@ private var _arrowsRandom: PulsoIconSpec? = null
 
 val PulsoIcons.ArrowsRandom: PulsoIconSpec
     get() = _arrowsRandom ?: icon("ArrowsRandom", "arrows-random", outline = {
-        path("M20 21h-4v-4", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 18f, oy = 19f))
-        path("M16 21l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 18.5f, oy = 18.5f))
+        path("M20 21h-4v-4", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1.5f, ox = 18f, oy = 19f))
+        path("M16 21l5 -5", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1.5f, ox = 18.5f, oy = 18.5f))
         path("M6.5 9.504l-3.5 -2l2 -3.504", motion = IconMotion(Recipe.Slide, d = 0.08f, x = -1f, y = -1f, a = 1.5f, ox = 5f, oy = 6f))
         path("M3 7.504l6.83 -1.87", motion = IconMotion(Recipe.Slide, d = 0.08f, x = -1f, y = -1f, a = 1.5f, ox = 6.5f, oy = 6.5f))
-        path("M4 16l4 -1l1 4", motion = IconMotion(Recipe.Slide, d = 0.16f, x = -1f, y = 1f, a = 1.5f, ox = 6f, oy = 17f))
-        path("M8 15l-3.5 6", motion = IconMotion(Recipe.Slide, d = 0.16f, x = -1f, y = 1f, a = 1.5f, ox = 6f, oy = 18f))
-        path("M21 5l-.5 4l-4 -.5", motion = IconMotion(Recipe.Slide, d = 0.24f, x = 1f, y = -1f, a = 1.5f, ox = 19f, oy = 7f))
-        path("M20.5 9l-4.5 -5.5", motion = IconMotion(Recipe.Slide, d = 0.24f, x = 1f, y = -1f, a = 1.5f, ox = 18f, oy = 6.5f))
+        path("M4 16l4 -1l1 4", motion = IconMotion(Recipe.Slide, d = 0.16f, x = 0.5f, y = -0.85f, a = 1.5f, ox = 6f, oy = 17f))
+        path("M8 15l-3.5 6", motion = IconMotion(Recipe.Slide, d = 0.16f, x = 0.5f, y = -0.85f, a = 1.5f, ox = 6f, oy = 18f))
+        path("M21 5l-.5 4l-4 -.5", motion = IconMotion(Recipe.Slide, d = 0.24f, x = 0.6f, y = 0.8f, a = 1.5f, ox = 19f, oy = 7f))
+        path("M20.5 9l-4.5 -5.5", motion = IconMotion(Recipe.Slide, d = 0.24f, x = 0.6f, y = 0.8f, a = 1.5f, ox = 18f, oy = 6.5f))
     }, solid = {
-        path("M20 21h-4v-4", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 18f, oy = 19f), fill = false)
-        path("M16 21l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 18.5f, oy = 18.5f), fill = false)
+        path("M20 21h-4v-4", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1.5f, ox = 18f, oy = 19f), fill = false)
+        path("M16 21l5 -5", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1.5f, ox = 18.5f, oy = 18.5f), fill = false)
         path("M6.5 9.504l-3.5 -2l2 -3.504", motion = IconMotion(Recipe.Slide, d = 0.08f, x = -1f, y = -1f, a = 1.5f, ox = 5f, oy = 6f), fill = false)
         path("M3 7.504l6.83 -1.87", motion = IconMotion(Recipe.Slide, d = 0.08f, x = -1f, y = -1f, a = 1.5f, ox = 6.5f, oy = 6.5f), fill = false)
-        path("M4 16l4 -1l1 4", motion = IconMotion(Recipe.Slide, d = 0.16f, x = -1f, y = 1f, a = 1.5f, ox = 6f, oy = 17f), fill = false)
-        path("M8 15l-3.5 6", motion = IconMotion(Recipe.Slide, d = 0.16f, x = -1f, y = 1f, a = 1.5f, ox = 6f, oy = 18f), fill = false)
-        path("M21 5l-.5 4l-4 -.5", motion = IconMotion(Recipe.Slide, d = 0.24f, x = 1f, y = -1f, a = 1.5f, ox = 19f, oy = 7f), fill = false)
-        path("M20.5 9l-4.5 -5.5", motion = IconMotion(Recipe.Slide, d = 0.24f, x = 1f, y = -1f, a = 1.5f, ox = 18f, oy = 6.5f), fill = false)
+        path("M4 16l4 -1l1 4", motion = IconMotion(Recipe.Slide, d = 0.16f, x = 0.5f, y = -0.85f, a = 1.5f, ox = 6f, oy = 17f), fill = false)
+        path("M8 15l-3.5 6", motion = IconMotion(Recipe.Slide, d = 0.16f, x = 0.5f, y = -0.85f, a = 1.5f, ox = 6f, oy = 18f), fill = false)
+        path("M21 5l-.5 4l-4 -.5", motion = IconMotion(Recipe.Slide, d = 0.24f, x = 0.6f, y = 0.8f, a = 1.5f, ox = 19f, oy = 7f), fill = false)
+        path("M20.5 9l-4.5 -5.5", motion = IconMotion(Recipe.Slide, d = 0.24f, x = 0.6f, y = 0.8f, a = 1.5f, ox = 18f, oy = 6.5f), fill = false)
     }).also { _arrowsRandom = it }

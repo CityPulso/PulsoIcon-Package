@@ -14,8 +14,8 @@ private var _redo2: PulsoIconSpec? = null
 val PulsoIcons.Redo2: PulsoIconSpec
     get() = _redo2 ?: icon("Redo2", "redo-2", outline = {
         path("m15 14 5-5-5-5", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 17.5f, oy = 9f))
-        path("M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 14.5f))
+        path("M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 12f, oy = 14.5f))
     }, solid = {
         path("m15 14 5-5-5-5", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 17.5f, oy = 9f), fill = false)
-        path("M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 14.5f), fill = false)
+        path("M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 12f, oy = 14.5f), fill = false)
     }).also { _redo2 = it }

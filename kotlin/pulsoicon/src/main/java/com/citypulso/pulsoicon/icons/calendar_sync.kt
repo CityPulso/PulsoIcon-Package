@@ -13,20 +13,20 @@ private var _calendarSync: PulsoIconSpec? = null
 
 val PulsoIcons.CalendarSync: PulsoIconSpec
     get() = _calendarSync ?: icon("CalendarSync", "calendar-sync", outline = {
-        path("M11 10v4h4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 16f, oy = 16f))
-        path("m11 14 1.535-1.605a5 5 0 018 1.5", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 16f, oy = 16f))
+        path("M11 10v4h4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = -360f, ox = 16f, oy = 16f))
+        path("m11 14 1.535-1.605a5 5 0 018 1.5", motion = IconMotion(Recipe.Spin, d = 0.1f, a = -360f, ox = 16f, oy = 16f))
         path("M16 2v3", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 3.5f))
-        path("m21 18-1.535 1.605a5 5 0 01-8-1.5", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 16f, oy = 16f))
-        path("M21 22v-4h-4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 16f, oy = 16f))
+        path("m21 18-1.535 1.605a5 5 0 01-8-1.5", motion = IconMotion(Recipe.Spin, d = 0.1f, a = -360f, ox = 16f, oy = 16f))
+        path("M21 22v-4h-4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = -360f, ox = 16f, oy = 16f))
         path("M21 8.517V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.517", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
         path("M3 9h4", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
         path("M8 2v3", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3.5f))
     }, solid = {
-        path("M11 10v4h4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 16f, oy = 16f), fill = false)
-        path("m11 14 1.535-1.605a5 5 0 018 1.5", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 16f, oy = 16f), fill = false)
+        path("M11 10v4h4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = -360f, ox = 16f, oy = 16f), fill = false)
+        path("m11 14 1.535-1.605a5 5 0 018 1.5", motion = IconMotion(Recipe.Spin, d = 0.1f, a = -360f, ox = 16f, oy = 16f), fill = false)
         path("M16 2v3", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 3.5f), fill = false)
-        path("m21 18-1.535 1.605a5 5 0 01-8-1.5", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 16f, oy = 16f), fill = false)
-        path("M21 22v-4h-4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 16f, oy = 16f), fill = false)
+        path("m21 18-1.535 1.605a5 5 0 01-8-1.5", motion = IconMotion(Recipe.Spin, d = 0.1f, a = -360f, ox = 16f, oy = 16f), fill = false)
+        path("M21 22v-4h-4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = -360f, ox = 16f, oy = 16f), fill = false)
         path("M21 8.517V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h3.517", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
         path("M3 9h4", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
         path("M8 2v3", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3.5f), fill = false)

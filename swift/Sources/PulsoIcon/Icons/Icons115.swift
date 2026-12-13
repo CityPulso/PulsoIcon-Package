@@ -174,10 +174,10 @@ extension PulsoIcon {
 
     public static let forward = PulsoIcon("Forward", "forward", nodes: [
         .path("m15 17 5-5-5-5", motion: IconMotion(.slide, x: 1, a: 2, ox: 17.5, oy: 12)),
-        .path("M4 18v-2a4 4 0 0 1 4-4h12", motion: IconMotion(.redraw, d: 0.1, ox: 12, oy: 15)),
+        .path("M4 18v-2a4 4 0 0 1 4-4h12", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 15)),
     ], solid: [
         .path("m15 17 5-5-5-5", motion: IconMotion(.slide, x: 1, a: 2, ox: 17.5, oy: 12), fill: false),
-        .path("M4 18v-2a4 4 0 0 1 4-4h12", motion: IconMotion(.redraw, d: 0.1, ox: 12, oy: 15), fill: false),
+        .path("M4 18v-2a4 4 0 0 1 4-4h12", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 15), fill: false),
     ])
 
     public static let forward15 = PulsoIcon("Forward15", "forward-15", nodes: [

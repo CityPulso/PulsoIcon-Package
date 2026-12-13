@@ -125,10 +125,10 @@ extension PulsoIcon {
     ])
 
     public static let arrowForward = PulsoIcon("ArrowForward", "arrow-forward", nodes: [
-        .path("M15 11l4 4l-4 4m4 -4h-11a4 4 0 0 1 0 -8h1", motion: IconMotion(.draw, ox: 13, oy: 13)),
+        .path("M15 11l4 4l-4 4m4 -4h-11a4 4 0 0 1 0 -8h1", motion: IconMotion(.drawBack, ox: 13, oy: 13)),
     ], solid: [
-        .path("M15 11l 4 4 l -4 4", motion: IconMotion(.draw, ox: 13, oy: 13), fill: false),
-        .path("M19 15h -11 a 4 4 0 0 1 0 -8 h 1", motion: IconMotion(.draw, ox: 13, oy: 13), fill: false),
+        .path("M15 11l 4 4 l -4 4", motion: IconMotion(.drawBack, ox: 13, oy: 13), fill: false),
+        .path("M19 15h -11 a 4 4 0 0 1 0 -8 h 1", motion: IconMotion(.drawBack, ox: 13, oy: 13), fill: false),
     ])
 
     public static let arrowForwardUpDouble = PulsoIcon("ArrowForwardUpDouble", "arrow-forward-up-double", nodes: [

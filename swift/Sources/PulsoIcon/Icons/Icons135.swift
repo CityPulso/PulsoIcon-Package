@@ -190,14 +190,14 @@ extension PulsoIcon {
         .path("M3 5h6", motion: IconMotion(.growX, ox: 3, oy: 12)),
         .path("M3 12h13", motion: IconMotion(.growX, d: 0.05, ox: 3, oy: 12)),
         .path("M3 19h13", motion: IconMotion(.growX, d: 0.1, ox: 3, oy: 12)),
-        .path("m16 8-3-3 3-3", motion: IconMotion(.redraw, d: 0.15, ox: 17, oy: 10.5)),
-        .path("M21 19V7a2 2 0 0 0-2-2h-6", motion: IconMotion(.redraw, d: 0.15, ox: 17, oy: 10.5)),
+        .path("m16 8-3-3 3-3", motion: IconMotion(.draw, d: 0.35, ox: 17, oy: 10.5)),
+        .path("M21 19V7a2 2 0 0 0-2-2h-6", motion: IconMotion(.draw, d: 0.15, ox: 17, oy: 10.5)),
     ], solid: [
         .path("M3 5h6", motion: IconMotion(.growX, ox: 3, oy: 12), fill: false),
         .path("M3 12h13", motion: IconMotion(.growX, d: 0.05, ox: 3, oy: 12), fill: false),
         .path("M3 19h13", motion: IconMotion(.growX, d: 0.1, ox: 3, oy: 12), fill: false),
-        .path("m16 8-3-3 3-3", motion: IconMotion(.redraw, d: 0.15, ox: 17, oy: 10.5), fill: false),
-        .path("M21 19V7a2 2 0 0 0-2-2h-6", motion: IconMotion(.redraw, d: 0.15, ox: 17, oy: 10.5), fill: false),
+        .path("m16 8-3-3 3-3", motion: IconMotion(.draw, d: 0.35, ox: 17, oy: 10.5), fill: false),
+        .path("M21 19V7a2 2 0 0 0-2-2h-6", motion: IconMotion(.draw, d: 0.15, ox: 17, oy: 10.5), fill: false),
     ])
 
     public static let listTodo = PulsoIcon("ListTodo", "list-todo", nodes: [

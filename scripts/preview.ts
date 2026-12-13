@@ -7,7 +7,7 @@
  * Ports: 10205 (React) to 10211 (Astro), or PULSOICON_PORT_<FRAMEWORK> from the shell, .env.local or .env (see
  * .env.example). A port another program holds moves to the next free one, and every gallery is told where the others are.
  *
- * The Angular gallery reads pulsoicon-angular from its ng-packagr build (the library's signal inputs need the Angular
+ * The Angular gallery reads pulsoicon-angular from its library build (@angular/build:library) (the library's signal inputs need the Angular
  * compiler), so pulsoicon-core and pulsoicon-angular are built first when their dist is missing or older than the source.
  */
 import { spawn, spawnSync } from "node:child_process";
@@ -55,7 +55,7 @@ function buildIfStale(pkg: string, output: string, sources: string[]): void {
 
 if (chosen.some((f) => f.id === FrameworkEnum.ANGULAR)) {
   buildIfStale("core", "dist/index.js", ["src", "package.json", "tsconfig.build.json"]);
-  buildIfStale("angular", "dist/fesm2022/pulsoicon-angular.mjs", ["src", "all", "names", "package.json", "ng-package.json", "tsconfig.lib.json"]);
+  buildIfStale("angular", "dist/fesm2022/pulsoicon-angular.mjs", ["src", "all", "names", "package.json", "angular.json", "tsconfig.lib.json"]);
 }
 
 const command = (id: FrameworkEnum): [string, string[]] =>

@@ -1,5 +1,35 @@
 # Changelog
 
+## 6.3.0
+
+### Fixed
+
+- **Arrows move the way they point.** Every arrow now draws from its tail to its head, and a part that slides, shoots
+  or turns goes in the direction the arrow points; 42 icons changed:
+  - Shafts drawn with `redraw` (which erased from one end and redrew from the other) or drawn from the head backwards now
+    draw from the tail: `corner-*` (8), `forward`, `reply`, `key-return`, `iteration-cw`, `iteration-ccw`, `list-end`,
+    `list-start`, `arrow-capsule`, `undo-2`, `redo-2`, `receipt-refund`, `undo-circle`, `arrow-forward`,
+    `gender-bigender`, `picture-in-picture-off`.
+  - A head drawn on its own starts once its shaft has mostly arrived: `list-end`, `list-start`, `gender-androgyne`,
+    `gender-bigender`, `gender-genderfluid`, `git-pull-request-arrow`, `git-pull-request-create-arrow`,
+    `picture-in-picture-off`.
+  - Circular arrows turn their own way: `calendar-sync`, `cloud-sync`, `folder-sync` and `placeholder` turn
+    counter-clockwise; `timer-reset` and `history-off` clockwise; `refresh-off` counter-clockwise. `history-off` and
+    `refresh-off` drop their borrowed solid drawing, whose arrows pointed the other way: solid now draws their own strokes.
+  - Heads and shafts that slid against their arrow now slide with it: `arrows-random`, `clipboard-paste`,
+    `picture-in-picture`, `git-compare-arrows`, `iteration-cw`, `iteration-ccw`, `rotate-360`, `summary`,
+    `switch-camera`, `view-360-arrow`.
+  - A unit test finds every arrow (a head plus a shaft leading into its tip) in both drawings and checks these rules, so
+    new icons follow them too.
+
+### Changed
+
+- **Angular: built by the Angular CLI library builder (`@angular/build:library`).** ng-packagr is deprecated; the
+  published `dist/` keeps the same layout, entry points (`pulsoicon-angular`, `/all`, `/names`) and partial-Ivy code.
+- **Works with Motion 15.** `pulsoicon-core` renders and plays icons the way Motion 15 does in React, so Vue, Svelte,
+  Solid, Preact and Astro stay identical to React: the resting inline style writes `transform` last, and a drawn stroke's
+  dash gap is `1 − pathLength` (`stroke-dashoffset` only when the motion has an offset).
+
 ## 6.2.1
 
 ### Fixed

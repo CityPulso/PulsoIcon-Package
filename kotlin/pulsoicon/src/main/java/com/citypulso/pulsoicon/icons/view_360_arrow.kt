@@ -14,8 +14,8 @@ private var _view360Arrow: PulsoIconSpec? = null
 val PulsoIcons.View360Arrow: PulsoIconSpec
     get() = _view360Arrow ?: icon("View360Arrow", "view-360-arrow", outline = {
         path("M17 15.328c2.414 -.718 4 -1.94 4 -3.328c0 -2.21 -4.03 -4 -9 -4s-9 1.79 -9 4s4.03 4 9 4", motion = IconMotion(Recipe.Draw))
-        path("M9 13l3 3l-3 3", motion = IconMotion(Recipe.Slide, d = 0.4f, x = -1f, a = 1.5f, ox = 10.5f, oy = 16f))
+        path("M9 13l3 3l-3 3", motion = IconMotion(Recipe.Slide, d = 0.4f, x = 1f, a = 1.5f, ox = 10.5f, oy = 16f))
     }, solid = {
         path("M17 15.328c2.414 -.718 4 -1.94 4 -3.328c0 -2.21 -4.03 -4 -9 -4s-9 1.79 -9 4s4.03 4 9 4", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M9 13l3 3l-3 3", motion = IconMotion(Recipe.Slide, d = 0.4f, x = -1f, a = 1.5f, ox = 10.5f, oy = 16f), fill = false)
+        path("M9 13l3 3l-3 3", motion = IconMotion(Recipe.Slide, d = 0.4f, x = 1f, a = 1.5f, ox = 10.5f, oy = 16f), fill = false)
     }).also { _view360Arrow = it }

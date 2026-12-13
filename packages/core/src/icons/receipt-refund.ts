@@ -10,6 +10,6 @@ export const ReceiptRefund = icon("ReceiptRefund", "receipt-refund", {
       { r: "jelly", a: 0.05, o: [12, 22] },
     ],
     ["path", { d: "m10 13-3-3 3-3" }, { r: "slide", d: 0.1, x: -1, a: 1.5, o: [11, 11.5] }],
-    ["path", { d: "M7 10h6a3 3 0 0 1 0 6h-2" }, { r: "redraw", d: 0.1, o: [11, 11.5] }],
+    ["path", { d: "M7 10h6a3 3 0 0 1 0 6h-2" }, { r: "drawBack", d: 0.1, o: [11, 11.5] }],
   ],
 });

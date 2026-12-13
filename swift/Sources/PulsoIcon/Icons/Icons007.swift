@@ -311,23 +311,23 @@ extension PulsoIcon {
     ])
 
     public static let arrowsRandom = PulsoIcon("ArrowsRandom", "arrows-random", nodes: [
-        .path("M20 21h-4v-4", motion: IconMotion(.slide, x: 1, y: 1, a: 1.5, ox: 18, oy: 19)),
-        .path("M16 21l5 -5", motion: IconMotion(.slide, x: 1, y: 1, a: 1.5, ox: 18.5, oy: 18.5)),
+        .path("M20 21h-4v-4", motion: IconMotion(.slide, x: -1, y: 1, a: 1.5, ox: 18, oy: 19)),
+        .path("M16 21l5 -5", motion: IconMotion(.slide, x: -1, y: 1, a: 1.5, ox: 18.5, oy: 18.5)),
         .path("M6.5 9.504l-3.5 -2l2 -3.504", motion: IconMotion(.slide, d: 0.08, x: -1, y: -1, a: 1.5, ox: 5, oy: 6)),
         .path("M3 7.504l6.83 -1.87", motion: IconMotion(.slide, d: 0.08, x: -1, y: -1, a: 1.5, ox: 6.5, oy: 6.5)),
-        .path("M4 16l4 -1l1 4", motion: IconMotion(.slide, d: 0.16, x: -1, y: 1, a: 1.5, ox: 6, oy: 17)),
-        .path("M8 15l-3.5 6", motion: IconMotion(.slide, d: 0.16, x: -1, y: 1, a: 1.5, ox: 6, oy: 18)),
-        .path("M21 5l-.5 4l-4 -.5", motion: IconMotion(.slide, d: 0.24, x: 1, y: -1, a: 1.5, ox: 19, oy: 7)),
-        .path("M20.5 9l-4.5 -5.5", motion: IconMotion(.slide, d: 0.24, x: 1, y: -1, a: 1.5, ox: 18, oy: 6.5)),
+        .path("M4 16l4 -1l1 4", motion: IconMotion(.slide, d: 0.16, x: 0.5, y: -0.85, a: 1.5, ox: 6, oy: 17)),
+        .path("M8 15l-3.5 6", motion: IconMotion(.slide, d: 0.16, x: 0.5, y: -0.85, a: 1.5, ox: 6, oy: 18)),
+        .path("M21 5l-.5 4l-4 -.5", motion: IconMotion(.slide, d: 0.24, x: 0.6, y: 0.8, a: 1.5, ox: 19, oy: 7)),
+        .path("M20.5 9l-4.5 -5.5", motion: IconMotion(.slide, d: 0.24, x: 0.6, y: 0.8, a: 1.5, ox: 18, oy: 6.5)),
     ], solid: [
-        .path("M20 21h-4v-4", motion: IconMotion(.slide, x: 1, y: 1, a: 1.5, ox: 18, oy: 19), fill: false),
-        .path("M16 21l5 -5", motion: IconMotion(.slide, x: 1, y: 1, a: 1.5, ox: 18.5, oy: 18.5), fill: false),
+        .path("M20 21h-4v-4", motion: IconMotion(.slide, x: -1, y: 1, a: 1.5, ox: 18, oy: 19), fill: false),
+        .path("M16 21l5 -5", motion: IconMotion(.slide, x: -1, y: 1, a: 1.5, ox: 18.5, oy: 18.5), fill: false),
         .path("M6.5 9.504l-3.5 -2l2 -3.504", motion: IconMotion(.slide, d: 0.08, x: -1, y: -1, a: 1.5, ox: 5, oy: 6), fill: false),
         .path("M3 7.504l6.83 -1.87", motion: IconMotion(.slide, d: 0.08, x: -1, y: -1, a: 1.5, ox: 6.5, oy: 6.5), fill: false),
-        .path("M4 16l4 -1l1 4", motion: IconMotion(.slide, d: 0.16, x: -1, y: 1, a: 1.5, ox: 6, oy: 17), fill: false),
-        .path("M8 15l-3.5 6", motion: IconMotion(.slide, d: 0.16, x: -1, y: 1, a: 1.5, ox: 6, oy: 18), fill: false),
-        .path("M21 5l-.5 4l-4 -.5", motion: IconMotion(.slide, d: 0.24, x: 1, y: -1, a: 1.5, ox: 19, oy: 7), fill: false),
-        .path("M20.5 9l-4.5 -5.5", motion: IconMotion(.slide, d: 0.24, x: 1, y: -1, a: 1.5, ox: 18, oy: 6.5), fill: false),
+        .path("M4 16l4 -1l1 4", motion: IconMotion(.slide, d: 0.16, x: 0.5, y: -0.85, a: 1.5, ox: 6, oy: 17), fill: false),
+        .path("M8 15l-3.5 6", motion: IconMotion(.slide, d: 0.16, x: 0.5, y: -0.85, a: 1.5, ox: 6, oy: 18), fill: false),
+        .path("M21 5l-.5 4l-4 -.5", motion: IconMotion(.slide, d: 0.24, x: 0.6, y: 0.8, a: 1.5, ox: 19, oy: 7), fill: false),
+        .path("M20.5 9l-4.5 -5.5", motion: IconMotion(.slide, d: 0.24, x: 0.6, y: 0.8, a: 1.5, ox: 18, oy: 6.5), fill: false),
     ])
 
     public static let arrowsRight = PulsoIcon("ArrowsRight", "arrows-right", nodes: [

@@ -13,15 +13,15 @@ private var _switchCamera: PulsoIconSpec? = null
 
 val PulsoIcons.SwitchCamera: PulsoIconSpec
     get() = _switchCamera ?: icon("SwitchCamera", "switch-camera", outline = {
-        path("M11 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 6.5f, oy = 10.5f))
-        path("M13 5h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 17.5f, oy = 13.5f))
+        path("M11 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 6.5f, oy = 10.5f))
+        path("M13 5h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 17.5f, oy = 13.5f))
         circle(12f, 12f, 3f, motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
-        path("m18 22-3-3 3-3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 17.5f, oy = 13.5f))
-        path("m6 2 3 3-3 3", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 6.5f, oy = 10.5f))
+        path("m18 22-3-3 3-3", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 17.5f, oy = 13.5f))
+        path("m6 2 3 3-3 3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 6.5f, oy = 10.5f))
     }, solid = {
-        path("M11 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 6.5f, oy = 10.5f), fill = false)
-        path("M13 5h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 17.5f, oy = 13.5f), fill = false)
+        path("M11 19H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 6.5f, oy = 10.5f), fill = false)
+        path("M13 5h7a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-5", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 17.5f, oy = 13.5f), fill = false)
         circle(12f, 12f, 3f, motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
-        path("m18 22-3-3 3-3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 17.5f, oy = 13.5f), fill = false)
-        path("m6 2 3 3-3 3", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 6.5f, oy = 10.5f), fill = false)
+        path("m18 22-3-3 3-3", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 17.5f, oy = 13.5f), fill = false)
+        path("m6 2 3 3-3 3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 6.5f, oy = 10.5f), fill = false)
     }).also { _switchCamera = it }

@@ -638,10 +638,10 @@ extension PulsoIcon {
     ])
 
     public static let cornerDownLeft = PulsoIcon("CornerDownLeft", "corner-down-left", nodes: [
-        .path("M20 4v7a4 4 0 0 1-4 4H4", motion: IconMotion(.redraw, ox: 12, oy: 9.5)),
+        .path("M20 4v7a4 4 0 0 1-4 4H4", motion: IconMotion(.draw, ox: 12, oy: 9.5)),
         .path("m9 10-5 5 5 5", motion: IconMotion(.slide, d: 0.2, x: -1, a: 1.5, ox: 6.5, oy: 15)),
     ], solid: [
-        .path("M20 4v7a4 4 0 0 1-4 4H4", motion: IconMotion(.redraw, ox: 12, oy: 9.5), fill: false),
+        .path("M20 4v7a4 4 0 0 1-4 4H4", motion: IconMotion(.draw, ox: 12, oy: 9.5), fill: false),
         .path("m9 10-5 5 5 5", motion: IconMotion(.slide, d: 0.2, x: -1, a: 1.5, ox: 6.5, oy: 15), fill: false),
     ])
 }

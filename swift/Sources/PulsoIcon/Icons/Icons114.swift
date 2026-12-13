@@ -478,16 +478,16 @@ extension PulsoIcon {
 
     public static let folderSync = PulsoIcon("FolderSync", "folder-sync", nodes: [
         .path("M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v.5", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 20)),
-        .path("M12 10v4h4", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 16, oy: 16)),
-        .path("m12 14 1.535-1.605a5 5 0 0 1 8 1.5", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 16, oy: 16)),
-        .path("M22 22v-4h-4", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 16, oy: 16)),
-        .path("m22 18-1.535 1.605a5 5 0 0 1-8-1.5", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 16, oy: 16)),
+        .path("M12 10v4h4", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 16, oy: 16)),
+        .path("m12 14 1.535-1.605a5 5 0 0 1 8 1.5", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 16, oy: 16)),
+        .path("M22 22v-4h-4", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 16, oy: 16)),
+        .path("m22 18-1.535 1.605a5 5 0 0 1-8-1.5", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 16, oy: 16)),
     ], solid: [
         .path("M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v.5", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 20), fill: false),
-        .path("M12 10v4h4", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 16, oy: 16), fill: false),
-        .path("m12 14 1.535-1.605a5 5 0 0 1 8 1.5", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 16, oy: 16), fill: false),
-        .path("M22 22v-4h-4", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 16, oy: 16), fill: false),
-        .path("m22 18-1.535 1.605a5 5 0 0 1-8-1.5", motion: IconMotion(.spin, d: 0.05, a: 360, ox: 16, oy: 16), fill: false),
+        .path("M12 10v4h4", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 16, oy: 16), fill: false),
+        .path("m12 14 1.535-1.605a5 5 0 0 1 8 1.5", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 16, oy: 16), fill: false),
+        .path("M22 22v-4h-4", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 16, oy: 16), fill: false),
+        .path("m22 18-1.535 1.605a5 5 0 0 1-8-1.5", motion: IconMotion(.spin, d: 0.05, a: -360, ox: 16, oy: 16), fill: false),
     ])
 
     public static let folderTransfer = PulsoIcon("FolderTransfer", "folder-transfer", nodes: [

@@ -3,15 +3,16 @@
 
 extension PulsoIcon {
     public static let refreshOff = PulsoIcon("RefreshOff", "refresh-off", nodes: [
-        .path("M20 11a8.1 8.1 0 0 0 -11.271 -6.305m-2.41 1.624a8.083 8.083 0 0 0 -1.819 2.681m-.5 -4v4h4", motion: IconMotion(.turn, a: 30, ox: 12, oy: 12)),
-        .path("M4 13a8.1 8.1 0 0 0 13.671 4.691m2.329 -1.691v-1h-1", motion: IconMotion(.turn, a: 30, ox: 12, oy: 12)),
+        .path("M20 11a8.1 8.1 0 0 0 -11.271 -6.305m-2.41 1.624a8.083 8.083 0 0 0 -1.819 2.681m-.5 -4v4h4", motion: IconMotion(.turn, a: -30, ox: 12, oy: 12)),
+        .path("M4 13a8.1 8.1 0 0 0 13.671 4.691m2.329 -1.691v-1h-1", motion: IconMotion(.turn, a: -30, ox: 12, oy: 12)),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.1)),
     ], solid: [
-        .path("M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8", motion: IconMotion(.turn, a: 30, ox: 12, oy: 12), fill: false),
-        .path("M21 3v5h-5", motion: IconMotion(.turn, a: 30, ox: 12, oy: 12), fill: false),
-        .path("M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16", motion: IconMotion(.turn, a: 30, ox: 12, oy: 12), fill: false),
-        .path("M8 16H3v5", motion: IconMotion(.turn, a: 30, ox: 12, oy: 12), fill: false),
-        .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.1), role: .line),
+        .path("M20 11a 8.1 8.1 0 0 0 -11.271 -6.305", motion: IconMotion(.turn, a: -30, ox: 12, oy: 12), fill: false),
+        .path("M6.319 6.319a 8.083 8.083 0 0 0 -1.819 2.681", motion: IconMotion(.turn, a: -30, ox: 12, oy: 12), fill: false),
+        .path("M4 5v 4 h 4", motion: IconMotion(.turn, a: -30, ox: 12, oy: 12), fill: false),
+        .path("M4 13a 8.1 8.1 0 0 0 13.671 4.691", motion: IconMotion(.turn, a: -30, ox: 12, oy: 12), fill: false),
+        .path("M20 16v -1 h -1", motion: IconMotion(.turn, a: -30, ox: 12, oy: 12), fill: false),
+        .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.1), fill: false),
     ])
 
     public static let refrigerator = PulsoIcon("Refrigerator", "refrigerator", nodes: [
@@ -320,10 +321,10 @@ extension PulsoIcon {
     ])
 
     public static let reply = PulsoIcon("Reply", "reply", nodes: [
-        .path("M20 18v-2a4 4 0 0 0-4-4H4", motion: IconMotion(.redraw, d: 0.1, ox: 12, oy: 15)),
+        .path("M20 18v-2a4 4 0 0 0-4-4H4", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 15)),
         .path("m9 17-5-5 5-5", motion: IconMotion(.slide, x: -1, a: 2, ox: 6.5, oy: 12)),
     ], solid: [
-        .path("M20 18v-2a4 4 0 0 0-4-4H4", motion: IconMotion(.redraw, d: 0.1, ox: 12, oy: 15), fill: false),
+        .path("M20 18v-2a4 4 0 0 0-4-4H4", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 15), fill: false),
         .path("m9 17-5-5 5-5", motion: IconMotion(.slide, x: -1, a: 2, ox: 6.5, oy: 12), fill: false),
     ])
 

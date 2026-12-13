@@ -16,9 +16,9 @@ val PulsoIcons.ReceiptRefund: PulsoIconSpec
     get() = _receiptRefund ?: icon("ReceiptRefund", "receipt-refund", outline = {
         path("M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z", motion = IconMotion(Recipe.Jelly, a = 0.05f, ox = 12f, oy = 22f))
         path("m10 13-3-3 3-3", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f, ox = 11f, oy = 11.5f))
-        path("M7 10h6a3 3 0 0 1 0 6h-2", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 11f, oy = 11.5f))
+        path("M7 10h6a3 3 0 0 1 0 6h-2", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 11f, oy = 11.5f))
     }, solid = {
         path("M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z", motion = IconMotion(Recipe.Jelly, a = 0.05f, ox = 12f, oy = 22f))
         path("m10 13-3-3 3-3", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f, ox = 11f, oy = 11.5f), role = SolidRole.Line)
-        path("M7 10h6a3 3 0 0 1 0 6h-2", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 11f, oy = 11.5f), role = SolidRole.Cut)
+        path("M7 10h6a3 3 0 0 1 0 6h-2", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 11f, oy = 11.5f), role = SolidRole.Cut)
     }).also { _receiptRefund = it }

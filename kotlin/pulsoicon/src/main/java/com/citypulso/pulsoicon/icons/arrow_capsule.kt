@@ -13,9 +13,9 @@ private var _arrowCapsule: PulsoIconSpec? = null
 
 val PulsoIcons.ArrowCapsule: PulsoIconSpec
     get() = _arrowCapsule ?: icon("ArrowCapsule", "arrow-capsule", outline = {
-        path("M18 15a6 6 0 1 1 -12 0v-6a6 6 0 1 1 12 0v2", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f))
+        path("M18 15a6 6 0 1 1 -12 0v-6a6 6 0 1 1 12 0v2", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 12f))
         path("M15 8l3 3l3 -3", motion = IconMotion(Recipe.Bounce, d = 0.2f, y = 1f, a = 1.5f, ox = 18f, oy = 9.5f))
     }, solid = {
-        path("M18 15a6 6 0 1 1 -12 0v-6a6 6 0 1 1 12 0v2", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f), fill = false)
+        path("M18 15a6 6 0 1 1 -12 0v-6a6 6 0 1 1 12 0v2", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 12f), fill = false)
         path("M15 8l3 3l3 -3", motion = IconMotion(Recipe.Bounce, d = 0.2f, y = 1f, a = 1.5f, ox = 18f, oy = 9.5f), fill = false)
     }).also { _arrowCapsule = it }

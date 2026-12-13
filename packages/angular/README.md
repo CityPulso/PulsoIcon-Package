@@ -29,7 +29,7 @@ Angular icons that play their own motion when someone hovers or focuses the butt
 npm install pulsoicon-angular
 ```
 
-Works with Angular 19 or newer. The package is built with ng-packagr in the Angular Package Format (partial Ivy), so the Angular CLI links it like any other library. [Motion](https://motion.dev) (12 or newer) plays the icons; npm installs it for you.
+Works with Angular 19 or newer. The package is built with the Angular CLI library builder in the Angular Package Format (partial Ivy), so the Angular CLI links it like any other library. [Motion](https://motion.dev) (12 or newer) plays the icons; npm installs it for you.
 
 ## Quick start
 

@@ -341,13 +341,14 @@ extension PulsoIcon {
     ])
 
     public static let historyOff = PulsoIcon("HistoryOff", "history-off", nodes: [
-        .path("M3.05 11a8.975 8.975 0 0 1 2.54 -5.403m2.314 -1.697a9 9 0 0 1 12.113 12.112m-1.695 2.312a9 9 0 0 1 -14.772 -3.324m-.5 5v-5h5", motion: IconMotion(.turn, a: -60, ox: 12, oy: 12)),
+        .path("M3.05 11a8.975 8.975 0 0 1 2.54 -5.403m2.314 -1.697a9 9 0 0 1 12.113 12.112m-1.695 2.312a9 9 0 0 1 -14.772 -3.324m-.5 5v-5h5", motion: IconMotion(.turn, a: 60, ox: 12, oy: 12)),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.2)),
     ], solid: [
-        .path("M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8", motion: IconMotion(.turn, a: -60, ox: 12, oy: 12), fill: false),
-        .path("M3 3v5h5", motion: IconMotion(.turn, a: -60, ox: 12, oy: 12), fill: false),
-        .path("M12 7v5l4 2", motion: IconMotion(.turn, a: -60, ox: 12, oy: 12), fill: false),
-        .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.2), role: .line),
+        .path("M3.05 11a 8.975 8.975 0 0 1 2.54 -5.403", motion: IconMotion(.turn, a: 60, ox: 12, oy: 12), fill: false),
+        .path("M7.904 3.9a 9 9 0 0 1 12.113 12.112", motion: IconMotion(.turn, a: 60, ox: 12, oy: 12), fill: false),
+        .path("M18.322 18.324a 9 9 0 0 1 -14.772 -3.324", motion: IconMotion(.turn, a: 60, ox: 12, oy: 12), fill: false),
+        .path("M3.05 20v -5 h 5", motion: IconMotion(.turn, a: 60, ox: 12, oy: 12), fill: false),
+        .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.2), fill: false),
     ])
 
     public static let hockey = PulsoIcon("Hockey", "hockey", nodes: [

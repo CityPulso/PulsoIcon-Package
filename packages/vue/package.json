@@ -1,6 +1,6 @@
 {
   "name": "pulsoicon-vue",
-  "version": "6.2.1",
+  "version": "6.3.0",
   "description": "9955 animated Vue icons, each with its own hand-written motion. The same icons, props and motion as pulsoicon-react.",
   "type": "module",
   "sideEffects": false,
@@ -56,7 +56,7 @@
     "prepublishOnly": "npm run typecheck && npm test && npm run build"
   },
   "dependencies": {
-    "pulsoicon-core": "6.2.1"
+    "pulsoicon-core": "6.3.0"
   },
   "peerDependencies": {
     "motion": ">=12.0.0",

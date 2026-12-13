@@ -375,13 +375,13 @@ extension PulsoIcon {
 
     public static let summary = PulsoIcon("Summary", "summary", nodes: [
         .path("M15 4H7", motion: IconMotion(.growX, d: 0.05, ox: 7, oy: 4)),
-        .path("m18 16 3 3-3 3", motion: IconMotion(.slide, d: 0.2, y: 1, a: 1, ox: 19.5, oy: 19)),
+        .path("m18 16 3 3-3 3", motion: IconMotion(.slide, d: 0.2, x: 1, a: 1, ox: 19.5, oy: 19)),
         .path("M3 4v13a2 2 0 0 0 2 2h16", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 11.5)),
         .path("M7 14h7", motion: IconMotion(.growX, d: 0.15, ox: 7, oy: 14)),
         .path("M7 9h12", motion: IconMotion(.growX, d: 0.1, ox: 7, oy: 9)),
     ], solid: [
         .path("M15 4H7", motion: IconMotion(.growX, d: 0.05, ox: 7, oy: 4), fill: false),
-        .path("m18 16 3 3-3 3", motion: IconMotion(.slide, d: 0.2, y: 1, a: 1, ox: 19.5, oy: 19), fill: false),
+        .path("m18 16 3 3-3 3", motion: IconMotion(.slide, d: 0.2, x: 1, a: 1, ox: 19.5, oy: 19), fill: false),
         .path("M3 4v13a2 2 0 0 0 2 2h16", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 11.5), fill: false),
         .path("M7 14h7", motion: IconMotion(.growX, d: 0.15, ox: 7, oy: 14), fill: false),
         .path("M7 9h12", motion: IconMotion(.growX, d: 0.1, ox: 7, oy: 9), fill: false),
