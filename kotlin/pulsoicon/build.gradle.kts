@@ -1,3 +1,6 @@
+import com.vanniktech.maven.publish.AndroidSingleVariantLibrary
+import com.vanniktech.maven.publish.JavadocJar
+import com.vanniktech.maven.publish.SourcesJar
 import groovy.json.JsonSlurper
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
@@ -56,6 +59,10 @@ dependencies {
 
 mavenPublishing {
     publishToMavenCentral()
+    // Maven Central asks for a javadoc jar; an empty one is accepted. The generated HTML (a page for each of the
+    // 10380 icon properties) was 31 MB of the 57 MB of a release, with nothing the sources jar does not say, and
+    // Central limits how many MB an organization releases a month.
+    configure(AndroidSingleVariantLibrary(javadocJar = JavadocJar.Empty(), sourcesJar = SourcesJar.Sources(), variant = "release"))
     // Signs only when a key is configured (CI release); local publishToMavenLocal works without one.
     if (providers.gradleProperty("signingInMemoryKey").isPresent) signAllPublications()
     coordinates("com.citypulso", "pulsoicon-compose", pulsoIconVersion)

@@ -65,6 +65,8 @@ This is a major version because solid icons look different; props, names and out
   `animate()` does not move, turn or scale SVG elements, so most icons stood still. Motion 13, 14 and 15 are unchanged.
 - **pulsoicon-solid declares SolidJS 1.8 – 1.9** (`^1.8.0`; it was `>=1.8.0`). Solid 2 moved the APIs the package is
   built on, and npm now installs Solid 2 by default, which did not work. Solid 2 is not supported yet.
+- Android: the Maven Central release carries an empty javadoc jar. The generated HTML was 31 MB of a 57 MB release and
+  said nothing the sources jar does not; a release is now 25 MB.
 - Releasing: the version is written only in the root `package.json`; CI copies it into the eight npm packages before
   it tests and publishes, so a release can no longer fail because a package was left on the old version.
 
