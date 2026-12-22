@@ -18,6 +18,10 @@ val PulsoIcons.BrandLanggraph: PulsoIconSpec
         path("M14.5 14.5h6a6 6 0 0 1-6 6z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 18f, oy = 18f))
         path("M9.5 14.5v6a6 6 0 0 1-6-6z", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f, ox = 6f, oy = 18f))
     }, solid = {
+        path("M8.38 4.63L8.5 4.63L8.5 8.5L4.63 8.5L4.88 7.63L5.5 6.5L6.88 5.25Z", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 6f, oy = 6f))
+        path("M15.5 4.63L16.38 4.88L17.5 5.5L18.75 6.88L19.38 8.5L15.5 8.5Z", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1f, ox = 18f, oy = 6f))
+        path("M4.63 15.5L8.5 15.5L8.5 19.38L7.63 19.13L6.5 18.5L5.25 17.13Z", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f, ox = 6f, oy = 18f))
+        path("M15.5 15.5L19.38 15.5L19.38 15.63L18.75 17.13L17.5 18.5L16.38 19.13L15.5 19.38Z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 18f, oy = 18f))
         path("M9.5 9.5H3.5a6 6 0 0 1 6-6z", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 6f, oy = 6f), fill = false)
         path("M14.5 9.5v-6a6 6 0 0 1 6 6z", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1f, ox = 18f, oy = 6f), fill = false)
         path("M14.5 14.5h6a6 6 0 0 1-6 6z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 18f, oy = 18f), fill = false)

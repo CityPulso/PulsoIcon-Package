@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cashBanknoteEdit: PulsoIconSpec? = null
@@ -18,8 +19,9 @@ val PulsoIcons.CashBanknoteEdit: PulsoIconSpec
         path("M6 12h.01")
         path("M18.42 15.61a2.1 2.1 0 1 1 2.97 2.97l-3.39 3.42h-3v-3l3.42 -3.39", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 15f, oy = 21f))
     }, solid = {
-        path("M11 18h-6a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v3", fill = false)
+        path("M11 18h-6a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v3L11 11Z")
         path("M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0")
-        path("M6 12h.01", fill = false)
+        circle(12f, 12f, 5f, role = SolidRole.Cut)
+        path("M6 12h.01", role = SolidRole.Line)
         path("M18.42 15.61a2.1 2.1 0 1 1 2.97 2.97l-3.39 3.42h-3v-3l3.42 -3.39", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 15f, oy = 21f))
     }).also { _cashBanknoteEdit = it }

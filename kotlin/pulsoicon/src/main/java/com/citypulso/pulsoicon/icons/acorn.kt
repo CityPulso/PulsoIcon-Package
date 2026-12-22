@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _acorn: PulsoIconSpec? = null
@@ -17,5 +18,10 @@ val PulsoIcons.Acorn: PulsoIconSpec
         path("M12 5c0-1.5.5-2.5 1.5-3", motion = IconMotion(Recipe.Drop, a = 3f, ox = 12f, oy = 12f))
         path("M6 10c0 5 3 9 6 11 3-2 6-6 6-11", motion = IconMotion(Recipe.Drop, a = 3f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M21.75 9.75a5.256 5.256 0 0 0-5.25-5.25H12.75a2.25 2.25 0 0 1 2.25-2.25 0.75 0.75 0 0 0 0-1.5 3.75 3.75 0 0 0-3.75 3.75H7.5a5.256 5.256 0 0 0-5.25 5.25 1.5 1.5 0 0 0 0.75 1.297V12c0 3.331 3.105 5.824 5.601 7.827C9.718 20.725 11.25 21.954 11.25 22.5a0.75 0.75 0 0 0 1.5 0c0-0.546 1.532-1.775 2.649-2.673C17.895 17.824 21 15.331 21 12V11.047A1.5 1.5 0 0 0 21.75 9.75Zm-7.289 8.906c-0.996 0.799-1.875 1.5-2.461 2.191-0.586-0.686-1.465-1.392-2.461-2.191C7.294 16.855 4.5 14.612 4.5 12v-0.75H19.5v0.75C19.5 14.612 16.706 16.855 14.461 18.656Z", motion = IconMotion(Recipe.Drop, a = 3f, ox = 12f, oy = 12f), stroke = false)
+        path("M11.75 6L14.88 6.38L16.13 7L16.75 7.13L17.5 7.63L18.5 8.63L18.63 9L5.38 9L5.5 8.63L6.5 7.63L7.25 7.13L7.88 7L9.13 6.38L11.63 6.13Z", motion = IconMotion(Recipe.Drop, a = 3f, ox = 12f, oy = 12f))
+        path("M7.13 11L16.88 11L16.88 11.75L16.75 11.88L16.5 13.38L15.63 15.5L14.13 17.75L12 19.75L9.88 17.75L8.38 15.5L7.5 13.38L7.38 12.38L7.13 11.75Z", motion = IconMotion(Recipe.Drop, a = 3f, ox = 12f, oy = 12f))
+        path("M4 10a8 5 0 0 1 16 0Z", motion = IconMotion(Recipe.Drop, a = 3f, ox = 12f, oy = 12f), fill = false)
+        path("M18 10L6 10", motion = IconMotion(Recipe.Drop, a = 3f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M12 5c0-1.5.5-2.5 1.5-3", motion = IconMotion(Recipe.Drop, a = 3f, ox = 12f, oy = 12f), fill = false)
+        path("M6 10c0 5 3 9 6 11 3-2 6-6 6-11", motion = IconMotion(Recipe.Drop, a = 3f, ox = 12f, oy = 12f), fill = false)
     }).also { _acorn = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandFacebookLive: PulsoIconSpec? = null
@@ -19,9 +20,11 @@ val PulsoIcons.BrandFacebookLive: PulsoIconSpec
         path("M17 8.5a5 5 0 0 1 0 7", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 17f, oy = 12f))
         path("M19.8 5.7a9 9 0 0 1 0 12.6", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 19.8f, oy = 12f))
     }, solid = {
+        path("M8 7L8.13 7.13L9.38 7.25L10.13 7.5L8.88 7.5L8.13 7.88L7.38 8.63L7 9.38L7 11.5L6.25 11.5L5.5 12.25L5.5 12.75L6 13.38L6.25 13.5L7 13.5L7 16.75L6.63 16.75L5.88 16.5L5.13 15.88L4.75 15.75L4.25 15.25L4.13 14.88L3.38 13.88L3.25 12.75L3 12L3.13 11.88L3.38 10.13L4.13 9.13L4.25 8.75L4.75 8.25L5.13 8.13L6.13 7.38L7.25 7.25Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 8f, oy = 12f))
+        path("M10.88 8.13L11.25 8.25L11.75 8.75L11.88 9.13L12.63 10.13L12.75 11.25L13 12L12.75 12.75L12.75 13.38L12.5 14.13L11.88 14.88L11.75 15.25L11.25 15.75L10.88 15.88L9.88 16.63L9 16.75L9 13.5L10.25 13.5L11 12.75L11 12.25L10.5 11.63L10.25 11.5L9 11.5L9 9.88L9.38 9.5L10.25 9.5L10.5 9.38L11 8.75L11 8.25Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 8f, oy = 12f))
         circle(8f, 12f, 6f, motion = IconMotion(Recipe.Press, a = 0.06f, ox = 8f, oy = 12f), fill = false)
-        path("M10 8.5h-.5A1.5 1.5 0 0 0 8 10v8", motion = IconMotion(Recipe.Draw, d = 0.05f, ox = 9f, oy = 13f), fill = false)
-        path("M6.5 12.5H10", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 8f, oy = 12.5f), fill = false)
+        path("M10 8.5h-.5A1.5 1.5 0 0 0 8 10v8", motion = IconMotion(Recipe.Draw, d = 0.05f, ox = 9f, oy = 13f), role = SolidRole.Cut)
+        path("M6.5 12.5H10", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 8f, oy = 12.5f), role = SolidRole.Cut)
         path("M17 8.5a5 5 0 0 1 0 7", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 17f, oy = 12f), fill = false)
         path("M19.8 5.7a9 9 0 0 1 0 12.6", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 19.8f, oy = 12f), fill = false)
     }).also { _brandFacebookLive = it }

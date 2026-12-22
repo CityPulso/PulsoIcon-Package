@@ -16,6 +16,6 @@ val PulsoIcons.BookmarkEdit: PulsoIconSpec
         path("M12 17l-6 4v-14a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v4")
         path("M18.42 15.61a2.1 2.1 0 1 1 2.97 2.97l-3.39 3.42h-3v-3l3.42 -3.39", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 15f, oy = 21f))
     }, solid = {
-        path("M12 17l-6 4v-14a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v4", fill = false)
+        path("M12 17l-6 4v-14a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v4L12 11Z")
         path("M18.42 15.61a2.1 2.1 0 1 1 2.97 2.97l-3.39 3.42h-3v-3l3.42 -3.39", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 15f, oy = 21f))
     }).also { _bookmarkEdit = it }

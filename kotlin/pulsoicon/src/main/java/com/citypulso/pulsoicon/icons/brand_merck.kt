@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandMerck: PulsoIconSpec? = null
@@ -18,8 +19,18 @@ val PulsoIcons.BrandMerck: PulsoIconSpec
         circle(6f, 12f, 3.5f)
         circle(18f, 12f, 3.5f)
     }, solid = {
-        circle(12f, 6f, 3.5f)
-        circle(12f, 18f, 3.5f)
+        path("M12 3.5L12.13 3.63L13 3.75L13.75 4.25L14.25 5L14.38 5.88L14.5 6L14.38 6.13L14.25 7L13.75 7.75L13 8.25L12.13 8.38L12 8.5L11.88 8.38L11 8.25L10.25 7.75L9.75 7L9.63 6.13L9.5 6L9.63 5.88L9.75 5L10.25 4.25L11 3.75L11.88 3.63Z")
+        path("M6 9.5L6.13 9.63L7 9.75L7.75 10.25L8.25 11L8.38 11.88L8.5 12L8.38 12.13L8.25 13L7.75 13.75L7 14.25L6.13 14.38L6 14.5L5.88 14.38L5 14.25L4.25 13.75L3.75 13L3.63 12.13L3.5 12L3.63 11.88L3.75 11L4.25 10.25L5 9.75L5.88 9.63Z")
+        path("M18 9.5L18.13 9.63L19 9.75L19.75 10.25L20.25 11L20.38 11.88L20.5 12L20.38 12.13L20.25 13L19.75 13.75L19 14.25L18.13 14.38L18 14.5L17.88 14.38L17 14.25L16.25 13.75L15.75 13L15.63 12.13L15.5 12L15.63 11.88L15.75 11L16.25 10.25L17 9.75L17.88 9.63Z")
+        path("M10.13 10.13L11.5 10.5L12.5 10.5L13.88 10.13L13.5 11.5L13.5 12.5L13.88 13.88L12.5 13.5L11.5 13.5L10.13 13.88L10.5 12.5L10.5 11.5Z")
+        path("M12 15.5L12.13 15.63L13 15.75L13.75 16.25L14.25 17L14.38 17.88L14.5 18L14.38 18.13L14.25 19L13.75 19.75L13 20.25L12.13 20.38L12 20.5L11.88 20.38L11 20.25L10.25 19.75L9.75 19L9.63 18.13L9.5 18L9.63 17.88L9.75 17L10.25 16.25L11 15.75L11.88 15.63Z")
+        circle(12f, 6f, 3.5f, fill = false)
+        path("M14.73 8.1L14.47 8.47L13.34 9.23L12 9.5L10.66 9.23L9.53 8.47L9.27 8.1", role = SolidRole.Cut)
+        circle(12f, 18f, 3.5f, fill = false)
+        path("M9.27 15.9L9.53 15.53L10.66 14.77L12 14.5L13.34 14.77L14.47 15.53L14.73 15.9", role = SolidRole.Cut)
         circle(6f, 12f, 3.5f, fill = false)
+        path("M9.5 12L9.23 13.34L8.47 14.47L8.1 14.73", role = SolidRole.Cut)
+        path("M8.1 9.27L8.47 9.53L9.23 10.66L9.5 12", role = SolidRole.Cut)
         circle(18f, 12f, 3.5f, fill = false)
+        path("M15.9 14.73L15.53 14.47L14.77 13.34L14.5 12L14.77 10.66L15.53 9.53L15.9 9.27", role = SolidRole.Cut)
     }).also { _brandMerck = it }

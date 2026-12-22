@@ -20,6 +20,6 @@ val PulsoIcons.PrinterCheck: PulsoIconSpec
     }, solid = {
         path("M13.5 22H7a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v.5", motion = IconMotion(Recipe.Slide, d = 0.05f, y = 1f, a = 1.5f, ox = 12f, oy = 18f), fill = false)
         path("m16 19 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 19f, oy = 19f), fill = false)
-        path("M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 10f), fill = false)
+        path("M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v2L6 13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 10f))
         path("M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 10f), fill = false)
     }).also { _printerCheck = it }

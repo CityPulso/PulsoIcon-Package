@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandPerplexity: PulsoIconSpec? = null
@@ -19,8 +18,8 @@ val PulsoIcons.BrandPerplexity: PulsoIconSpec
         path("M6 16H3V8h18v8h-3", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.05f, ox = 12f, oy = 12f))
         path("M12 8l-6 5.5V21l6-6 6 6v-7.5z", motion = IconMotion(Recipe.Fold, d = 0.1f, ox = 12f, oy = 8f))
     }, solid = {
-        path("M12 2v20", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 22f), role = SolidRole.Line)
+        path("M12 2v20", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 22f), fill = false)
         path("M5 8V2.5L12 8l7-5.5V8", motion = IconMotion(Recipe.Fold, d = 0.05f, ox = 12f, oy = 8f), fill = false)
-        path("M6 16H3V8h18v8h-3", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.05f, ox = 12f, oy = 12f))
-        path("M12 8l-6 5.5V21l6-6 6 6v-7.5z", motion = IconMotion(Recipe.Fold, d = 0.1f, ox = 12f, oy = 8f))
+        path("M6 16H3V8h18v8h-3", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.05f, ox = 12f, oy = 12f), fill = false)
+        path("M12 8l-6 5.5V21l6-6 6 6v-7.5z", motion = IconMotion(Recipe.Fold, d = 0.1f, ox = 12f, oy = 8f), fill = false)
     }).also { _brandPerplexity = it }

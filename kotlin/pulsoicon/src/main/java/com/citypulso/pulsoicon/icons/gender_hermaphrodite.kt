@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _genderHermaphrodite: PulsoIconSpec? = null
@@ -18,8 +19,12 @@ val PulsoIcons.GenderHermaphrodite: PulsoIconSpec
         path("M12 6a4 4 0 1 1 0 8a4 4 0 0 1 0 -8", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 10f))
         path("M15 3a3 3 0 1 1 -6 0", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M12 14v7", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
+        path("M12 7L12.13 7.13L13.13 7.25L14.13 7.88L14.75 8.88L14.88 9.88L15 10L14.88 10.13L14.75 11.13L14.13 12.13L13.13 12.75L12.13 12.88L12 13L11.88 12.88L10.88 12.75L9.88 12.13L9.25 11.13L9.13 10.13L9 10L9.13 9.88L9.25 8.88L9.88 7.88L10.88 7.25L11.88 7.13Z", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 10f))
+        path("M12 14v7", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
         path("M9 18h6", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
-        path("M12 6a4 4 0 1 1 0 8a4 4 0 0 1 0 -8", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 10f))
-        path("M15 3a3 3 0 1 1 -6 0", motion = IconMotion(Recipe.Draw, d = 0.15f))
+        path("M12 6a4 4 0 1 1 0 8a4 4 0 0 1 0 -8", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 10f), fill = false)
+        path("M13.09 6.22L13.53 6.3", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 10f), role = SolidRole.Cut)
+        path("M12.22 13.96L11.78 13.96", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 10f), role = SolidRole.Cut)
+        path("M10.47 6.3L10.91 6.22", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 10f), role = SolidRole.Cut)
+        path("M15 3a3 3 0 1 1 -6 0", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _genderHermaphrodite = it }

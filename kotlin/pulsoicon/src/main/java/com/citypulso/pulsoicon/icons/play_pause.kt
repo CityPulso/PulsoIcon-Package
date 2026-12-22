@@ -17,6 +17,7 @@ val PulsoIcons.PlayPause: PulsoIconSpec
         path("M15 6v12", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 15f, oy = 18f))
         path("M20 6v12", motion = IconMotion(Recipe.Grow, d = 0.18f, ox = 20f, oy = 18f))
     }, solid = {
+        path("M3.13 7.5L3.5 7.5L9.13 10.88L10.63 11.63L10.88 11.88L10.88 12.13L3.5 16.5L3.13 16.5L3 16.38L3 7.63Z", motion = IconMotion(Recipe.Pop, a = 0.25f, ox = 6.5f, oy = 12f))
         path("M2 7.66a1.24 1.24 0 0 1 1.865-1.071l7.438 4.338a1.24 1.24 0 0 1 .002 2.144l-7.44 4.34A1.24 1.24 0 0 1 2 16.34z", motion = IconMotion(Recipe.Pop, a = 0.25f, ox = 6.5f, oy = 12f), fill = false)
         path("M15 6v12", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 15f, oy = 18f), fill = false)
         path("M20 6v12", motion = IconMotion(Recipe.Grow, d = 0.18f, ox = 20f, oy = 18f), fill = false)

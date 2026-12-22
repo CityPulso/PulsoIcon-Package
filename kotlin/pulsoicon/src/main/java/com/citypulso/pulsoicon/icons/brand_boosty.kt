@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandBoosty: PulsoIconSpec? = null
@@ -16,6 +17,7 @@ val PulsoIcons.BrandBoosty: PulsoIconSpec
         path("M9 2L4.42 11.61A7 7 0 1 0 16.36 9.5")
         path("M12.5 7.5L9.5 13.5h4l-2.5 5", motion = IconMotion(Recipe.Flicker))
     }, solid = {
+        path("M9.63 3L15.5 8.88L15.38 9.88L16.88 13L16.75 14.75L16.63 14.88L16.63 16L15.5 17.5L15.38 17.88L14.75 18.63L12 19.88L9 19.63L7.5 18.5L7.13 18.38L6.38 17.75L5.13 15L5.38 11.88L7.5 7.63L7.5 7.38L7.88 6.88L7.88 6.63Z")
         path("M9 2L4.42 11.61A7 7 0 1 0 16.36 9.5", fill = false)
-        path("M12.5 7.5L9.5 13.5h4l-2.5 5", motion = IconMotion(Recipe.Flicker), fill = false)
+        path("M12.5 7.5L9.5 13.5h4l-2.5 5", motion = IconMotion(Recipe.Flicker), role = SolidRole.Cut)
     }).also { _brandBoosty = it }

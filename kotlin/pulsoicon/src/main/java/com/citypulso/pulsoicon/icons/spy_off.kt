@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _spyOff: PulsoIconSpec? = null
@@ -21,10 +20,13 @@ val PulsoIcons.SpyOff: PulsoIconSpec
         path("M10 17h4")
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M3 11h18", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 11f), fill = false)
-        path("M5 11v-4a3 3 0 0 1 3 -3h8a3 3 0 0 1 3 3v4", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 11f), fill = false)
-        path("M4 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Blink, ox = 7f, oy = 17f))
-        path("M14 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Blink, ox = 17f, oy = 17f))
+        path("M6 7.38L8.63 10L6 10Z", motion = IconMotion(Recipe.Draw, d = 0.2f))
+        path("M7 15L8.13 15.38L8.63 15.88L9 17L8.63 18.13L8.13 18.63L7 19L5.88 18.63L5.38 18.13L5 17L5.38 15.88L5.88 15.38Z", motion = IconMotion(Recipe.Blink, ox = 7f, oy = 17f))
+        path("M15.13 16.5L17.5 18.88L17.13 18.88L17 19L15.88 18.63L15.38 18.13L15.13 17.63L15.13 17.13L15 17L15.13 16.88Z", motion = IconMotion(Recipe.Blink, ox = 17f, oy = 17f))
+        path("M3 11h8m4 0h6", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 11f), fill = false)
+        path("M5 11v-4c0 -.571 .16 -1.105 .437 -1.56m2.563 -1.44h8a3 3 0 0 1 3 3v4", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 11f), fill = false)
+        path("M4 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Blink, ox = 7f, oy = 17f), fill = false)
+        path("M14.88 14.877a3 3 0 1 0 4.239 4.247m.59 -3.414a3.012 3.012 0 0 0 -1.425 -1.422", motion = IconMotion(Recipe.Blink, ox = 17f, oy = 17f), fill = false)
         path("M10 17h4", fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _spyOff = it }

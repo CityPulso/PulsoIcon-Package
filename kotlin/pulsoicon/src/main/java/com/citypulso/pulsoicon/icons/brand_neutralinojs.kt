@@ -17,7 +17,7 @@ val PulsoIcons.BrandNeutralinojs: PulsoIconSpec
         ellipse(12f, 12f, 10f, 4f, motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 12f, oy = 12f), matrix = floatArrayOf(0.866025f, -0.5f, 0.5f, 0.866025f, -4.392305f, 7.607695f))
         path("M12 13.5l-1.5-1.5a1 1 0 0 1 1.5-1.3a1 1 0 0 1 1.5 1.3z", motion = IconMotion(Recipe.Beat, ox = 12f, oy = 12f))
     }, solid = {
-        ellipse(12f, 12f, 10f, 4f, motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), matrix = floatArrayOf(0.866025f, 0.5f, -0.5f, 0.866025f, 7.607695f, -4.392305f))
-        ellipse(12f, 12f, 10f, 4f, motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 12f, oy = 12f), matrix = floatArrayOf(0.866025f, -0.5f, 0.5f, 0.866025f, -4.392305f, 7.607695f))
-        path("M12 13.5l-1.5-1.5a1 1 0 0 1 1.5-1.3a1 1 0 0 1 1.5 1.3z", motion = IconMotion(Recipe.Beat, ox = 12f, oy = 12f))
+        ellipse(12f, 12f, 10f, 4f, motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false, matrix = floatArrayOf(0.866025f, 0.5f, -0.5f, 0.866025f, 7.607695f, -4.392305f))
+        ellipse(12f, 12f, 10f, 4f, motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 12f, oy = 12f), fill = false, matrix = floatArrayOf(0.866025f, -0.5f, 0.5f, 0.866025f, -4.392305f, 7.607695f))
+        path("M12 13.5l-1.5-1.5a1 1 0 0 1 1.5-1.3a1 1 0 0 1 1.5 1.3z", motion = IconMotion(Recipe.Beat, ox = 12f, oy = 12f), fill = false)
     }).also { _brandNeutralinojs = it }

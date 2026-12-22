@@ -18,7 +18,7 @@ val PulsoIcons.VideoSparkle: PulsoIconSpec
         rect(2f, 6f, 14f, 12f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 12f))
         path("M9 9c.3 1.6.9 2.2 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.3 2.2-.9 2.5-2.5z", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 9f, oy = 11.5f))
     }, solid = {
-        path("m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 19f, oy = 12f))
+        path("m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 19f, oy = 12f), fill = false)
         rect(2f, 6f, 14f, 12f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 12f))
         path("M9 9c.3 1.6.9 2.2 2.5 2.5-1.6.3-2.2.9-2.5 2.5-.3-1.6-.9-2.2-2.5-2.5 1.6-.3 2.2-.9 2.5-2.5z", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 9f, oy = 11.5f), role = SolidRole.Cut)
     }).also { _videoSparkle = it }

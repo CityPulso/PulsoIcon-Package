@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandMdbook: PulsoIconSpec? = null
@@ -16,6 +17,9 @@ val PulsoIcons.BrandMdbook: PulsoIconSpec
         path("M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f))
         path("M9.5 13V7l2.5 3 2.5-3v6", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
+        path("M6.25 3L19 3L19 16L6 16L5.88 16.13L5.38 16.13L5 16.38L5 4.25L5.25 3.63L5.63 3.25Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f))
+        path("M6.5 18L19 18L19 21L6.5 21L5.5 20.63L5 19.5L5.38 18.5Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f))
         path("M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f), fill = false)
-        path("M9.5 13V7l2.5 3 2.5-3v6", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
+        path("M4.6 17.93L4.73 17.73L5.54 17.19L6.5 17L19.5 17", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M9.5 13V7l2.5 3 2.5-3v6", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Cut)
     }).also { _brandMdbook = it }

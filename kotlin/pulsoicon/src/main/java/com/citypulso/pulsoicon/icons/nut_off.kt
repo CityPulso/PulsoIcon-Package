@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _nutOff: PulsoIconSpec? = null
@@ -19,9 +20,13 @@ val PulsoIcons.NutOff: PulsoIconSpec
         path("M20.707 20.707A1 1 0 0120 21h-1c-1.069 0-1.648.242-2.485.552A7.2 7.2 0 019.002 20l-3.155-3.153", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f))
         path("M8.356 2.7a10 10 0 019.974 1.56c.43.35.4.97-.12 1.17a10 10 0 01-1.363.417", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M5 6.38L9.75 11.13L8.25 11L6.88 10.5L6.25 10.5L5.63 11L5.5 11.25L5.5 12.63L5.38 12.75L5.25 14.75L5.13 14.88L4.75 17.13L4.63 17.13L4.13 16.38L4 15.88L3.5 15L3.38 14L3.13 13.5L3 11.5L3.13 11.38L3.13 10.63L3.63 8.75L4 7.88Z", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f))
+        path("M7.5 12.88L8.38 13L8.5 13.13L9.5 13.13L9.63 13.25L11.75 13.13L18.63 20L17.88 20L15.75 20.75L14.75 20.88L14.63 21L13.5 21L13.38 20.88L12.75 20.88L11.5 20.5L10.38 19.88L7 16.63Z", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f))
         path("M11.868 11.868a.88.88 0 01-.488.252c-1.78.28-3.54-.17-4.88-.62 0 1.272-.229 3.578-.653 5.347a10 10 0 01-.417 1.363c-.21.52-.82.55-1.17.12a10 10 0 01.677-13.393", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("M11.45 12.11L10.71 12.19L9.41 12.17L8.16 11.97L6.5 11.5L6.24 14.71L5.71 17.36", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M12.14 6.485a27.4 27.4 0 004.707-.638L20 9a7.23 7.23 0 011.706 7.05", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
         path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), fill = false)
         path("M20.707 20.707A1 1 0 0120 21h-1c-1.069 0-1.648.242-2.485.552A7.2 7.2 0 019.002 20l-3.155-3.153", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("M6.2 17.2L5.85 16.85", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M8.356 2.7a10 10 0 019.974 1.56c.43.35.4.97-.12 1.17a10 10 0 01-1.363.417", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
     }).also { _nutOff = it }

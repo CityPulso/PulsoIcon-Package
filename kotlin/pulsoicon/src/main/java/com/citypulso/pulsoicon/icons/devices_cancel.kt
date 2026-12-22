@@ -20,8 +20,8 @@ val PulsoIcons.DevicesCancel: PulsoIconSpec
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f))
         path("M16 9h2")
     }, solid = {
-        path("M13 15.5v-6.5a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v3.5", fill = false)
-        path("M18 8v-3a1 1 0 0 0 -1 -1h-13a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h8", fill = false)
+        path("M13 15.5v-6.5a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v3.5L13 12.5Z")
+        path("M18 8v-3a1 1 0 0 0 -1 -1h-13a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h8L12 8Z")
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Line)
         path("M16 9h2", fill = false)

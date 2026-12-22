@@ -22,6 +22,6 @@ val PulsoIcons.OpenSelect: PulsoIconSpec
         path("M18.8 13.2L18.8 9.2A1.6 1.6 0 0 0 17.2 7.6A1.6 1.6 0 0 0 15.6 9.2", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 14f, oy = 16f), fill = false)
         path("M15.6 12.4L15.6 7.6A1.6 1.6 0 0 0 14 6A1.6 1.6 0 0 0 12.4 7.6L12.4 9.2", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 14f, oy = 16f), fill = false)
         path("M12.4 12.8L12.4 9.2A1.6 1.6 0 0 0 10.8 7.6A1.6 1.6 0 0 0 9.2 9.2L9.2 15.6", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 14f, oy = 16f), fill = false)
-        path("M18.8 10.8A1.6 1.6 0 1 1 22 10.8L22 15.6A6.4 6.4 0 0 1 15.6 22L14 22C11.76 22 10.4 21.312 9.208 20.128L6.328 17.248A1.6 1.6 0 0 1 8.592 14.992L10 16.4", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 14f, oy = 16f), fill = false)
+        path("M18.8 10.8A1.6 1.6 0 1 1 22 10.8L22 15.6A6.4 6.4 0 0 1 15.6 22L14 22C11.76 22 10.4 21.312 9.208 20.128L6.328 17.248A1.6 1.6 0 0 1 8.592 14.992L10 16.4L18.8 16.4Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 14f, oy = 16f))
         path("M9.495 4.445A5.5 5.5 0 0 1 18.505 4.445", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.3f, ox = 14f, oy = 7.6f), fill = false)
     }).also { _openSelect = it }

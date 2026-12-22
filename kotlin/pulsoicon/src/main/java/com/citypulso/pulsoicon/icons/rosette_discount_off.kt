@@ -20,9 +20,10 @@ val PulsoIcons.RosetteDiscountOff: PulsoIconSpec
         path("M8.887 4.89a2.2 2.2 0 0 0 .863 -.53l.7 -.7a2.2 2.2 0 0 1 3.12 0l.7 .7c.412 .41 .97 .64 1.55 .64h1a2.2 2.2 0 0 1 2.2 2.2v1c0 .58 .23 1.138 .64 1.55l.7 .7a2.2 2.2 0 0 1 0 3.12l-.7 .7a2.2 2.2 0 0 0 -.528 .858m-.757 3.248a2.193 2.193 0 0 1 -1.555 .644h-1a2.2 2.2 0 0 0 -1.55 .64l-.7 .7a2.2 2.2 0 0 1 -3.12 0l-.7 -.7a2.2 2.2 0 0 0 -1.55 -.64h-1a2.2 2.2 0 0 1 -2.2 -2.2v-1a2.2 2.2 0 0 0 -.64 -1.55l-.7 -.7a2.2 2.2 0 0 1 0 -3.12l.7 -.7a2.2 2.2 0 0 0 .64 -1.55v-1c0 -.604 .244 -1.152 .638 -1.55", motion = IconMotion(Recipe.Spin, a = 45f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z", motion = IconMotion(Recipe.Spin, a = 45f, ox = 12f, oy = 12f))
-        path("m15 9-6 6", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M9 9h.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 9.5f, oy = 9.5f), role = SolidRole.Line)
-        path("M15 15h.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 14.5f, oy = 14.5f), role = SolidRole.Line)
+        path("M9 15l 3 -3", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M14 10l 1 -1", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M9.148 9.145a.498 .498 0 0 0 .352 .855a.5 .5 0 0 0 .35 -.142", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 9.5f, oy = 9.5f), role = SolidRole.Line)
+        path("M14.148 14.145a.498 .498 0 0 0 .352 .855a.5 .5 0 0 0 .35 -.142", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 14.5f, oy = 14.5f), role = SolidRole.Line)
+        path("M8.887 4.89a 2.2 2.2 0 0 0 0.863 -0.53 l 0.7 -0.7 a 2.2 2.2 0 0 1 3.12 0 l 0.7 0.7 c 0.412 0.41 0.97 0.64 1.55 0.64 h 1 a 2.2 2.2 0 0 1 2.2 2.2 v 1 c 0 0.58 0.23 1.138 0.64 1.55 l 0.7 0.7 a 2.2 2.2 0 0 1 0 3.12 l -0.7 0.7 a 2.2 2.2 0 0 0 -0.528 0.858L18.375 18.376a 2.193 2.193 0 0 1 -1.555 0.644 h -1 a 2.2 2.2 0 0 0 -1.55 0.64 l -0.7 0.7 a 2.2 2.2 0 0 1 -3.12 0 l -0.7 -0.7 a 2.2 2.2 0 0 0 -1.55 -0.64 h -1 a 2.2 2.2 0 0 1 -2.2 -2.2 v -1 a 2.2 2.2 0 0 0 -0.64 -1.55 l -0.7 -0.7 a 2.2 2.2 0 0 1 0 -3.12 l 0.7 -0.7 a 2.2 2.2 0 0 0 0.64 -1.55 v -1 c 0 -0.604 0.244 -1.152 0.638 -1.55Z", motion = IconMotion(Recipe.Spin, a = 45f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _rosetteDiscountOff = it }

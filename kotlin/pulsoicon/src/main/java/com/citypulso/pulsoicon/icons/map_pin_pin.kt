@@ -19,8 +19,8 @@ val PulsoIcons.MapPinPin: PulsoIconSpec
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0")
-        path("M12.783 21.326a2 2 0 0 1 -2.196 -.426l-4.244 -4.243a8 8 0 1 1 13.657 -5.62", fill = false)
+        path("M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0", role = SolidRole.Cut)
+        path("M12.783 21.326a2 2 0 0 1 -2.196 -.426l-4.244 -4.243a8 8 0 1 1 13.657 -5.62L12.783 11.037Z")
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 19f, oy = 19f), role = SolidRole.Line)
     }).also { _mapPinPin = it }

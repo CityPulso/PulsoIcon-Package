@@ -16,6 +16,6 @@ val PulsoIcons.HeartCheck: PulsoIconSpec
         path("M21.955 8.774a5.5 5.5 0 0 0-9.546-2.95.6.6 0 0 1-.818 0A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.508 5.332a2 2 0 0 0 2.57.352", motion = IconMotion(Recipe.Beat, ox = 11.978f, oy = 12.498f))
         path("m15 15 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 18f, oy = 15f))
     }, solid = {
-        path("M21.955 8.774a5.5 5.5 0 0 0-9.546-2.95.6.6 0 0 1-.818 0A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.508 5.332a2 2 0 0 0 2.57.352", motion = IconMotion(Recipe.Beat, ox = 11.978f, oy = 12.498f), fill = false)
+        path("M21.955 8.774a5.5 5.5 0 0 0-9.546-2.95.6.6 0 0 1-.818 0A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.508 5.332a2 2 0 0 0 2.57.352L13.078 8.774Z", motion = IconMotion(Recipe.Beat, ox = 11.978f, oy = 12.498f))
         path("m15 15 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 18f, oy = 15f), fill = false)
     }).also { _heartCheck = it }

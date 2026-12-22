@@ -16,12 +16,8 @@ val PulsoIcons.HorizDistributionRight: PulsoIconSpec
         path("M5 17V7M5 17H10.4C10.7314 17 11 16.7314 11 16.4V7.6C11 7.26863 10.7314 7 10.4 7H5M5 17V20M5 7V4", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f))
         path("M15 17V7M15 17H18.4C18.7314 17 19 16.7314 19 16.4V7.6C19 7.26863 18.7314 7 18.4 7H15M15 17V20M15 7V4", motion = IconMotion(Recipe.Slide, x = 1f))
     }, solid = {
-        path("M5 17V 7", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f), fill = false)
-        path("M5 17H 10.4 C 10.7314 17 11 16.7314 11 16.4 V 7.6 C 11 7.26863 10.7314 7 10.4 7 H 5", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f), fill = false)
-        path("M5 17V 20", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f), fill = false)
-        path("M5 7V 4", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f), fill = false)
-        path("M15 17V 7", motion = IconMotion(Recipe.Slide, x = 1f), fill = false)
-        path("M15 17H 18.4 C 18.7314 17 19 16.7314 19 16.4 V 7.6 C 19 7.26863 18.7314 7 18.4 7 H 15", motion = IconMotion(Recipe.Slide, x = 1f), fill = false)
-        path("M15 17V 20", motion = IconMotion(Recipe.Slide, x = 1f), fill = false)
-        path("M15 7V 4", motion = IconMotion(Recipe.Slide, x = 1f), fill = false)
+        path("M6 8L10 8L10 16L6 16Z", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f))
+        path("M16 8L18 8L18 16L16 16Z", motion = IconMotion(Recipe.Slide, x = 1f))
+        path("M5 17V7M5 17H10.4C10.7314 17 11 16.7314 11 16.4V7.6C11 7.26863 10.7314 7 10.4 7H5M5 17V20M5 7V4", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f), fill = false)
+        path("M15 17V7M15 17H18.4C18.7314 17 19 16.7314 19 16.4V7.6C19 7.26863 18.7314 7 18.4 7H15M15 17V20M15 7V4", motion = IconMotion(Recipe.Slide, x = 1f), fill = false)
     }).also { _horizDistributionRight = it }

@@ -19,10 +19,11 @@ val PulsoIcons.WallpaperOff: PulsoIconSpec
         path("M8 18v-10m-3.427 -3.402c-.353 .362 -.573 .856 -.573 1.402v12", motion = IconMotion(Recipe.Press, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M12 17v4", motion = IconMotion(Recipe.Roll, a = 0.5f, ox = 6f, oy = 18f), fill = false)
-        path("M8 21h8", motion = IconMotion(Recipe.Roll, a = 0.5f, ox = 6f, oy = 18f), fill = false)
-        path("m9 17 6.1-6.1a2 2 0 0 1 2.81.01L22 15", motion = IconMotion(Recipe.Press, ox = 12f, oy = 12f), role = SolidRole.Line)
-        circle(8f, 9f, 2f, motion = IconMotion(Recipe.Press, ox = 12f, oy = 12f), role = SolidRole.Cut)
-        rect(2f, 3f, 20f, 14f, 2f, 2f, motion = IconMotion(Recipe.Press, ox = 12f, oy = 12f))
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M5 6.38L7 8.38L7 15.13L6.63 15.13L6.5 15L5 15.13Z", motion = IconMotion(Recipe.Press, ox = 12f, oy = 12f))
+        path("M9 10.38L17.63 19L8.88 19L8.88 18.63L9 18.5Z", motion = IconMotion(Recipe.Draw, d = 0.2f))
+        path("M10 6h8a2 2 0 0 1 2 2v8m-.58 3.409a2 2 0 0 1 -1.42 .591h-12", motion = IconMotion(Recipe.Press, ox = 12f, oy = 12f), fill = false)
+        path("M4 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Roll, a = 0.5f, ox = 6f, oy = 18f), fill = false)
+        path("M8 18v-10m-3.427 -3.402c-.353 .362 -.573 .856 -.573 1.402v12", motion = IconMotion(Recipe.Press, ox = 12f, oy = 12f), fill = false)
+        path("M8 16.5L8 8.75", motion = IconMotion(Recipe.Press, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _wallpaperOff = it }

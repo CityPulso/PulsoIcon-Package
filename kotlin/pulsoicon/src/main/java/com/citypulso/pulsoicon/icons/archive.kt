@@ -19,6 +19,6 @@ val PulsoIcons.Archive: PulsoIconSpec
         path("M10 12h4", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
         rect(2f, 3f, 20f, 5f, 1f, 1f, motion = IconMotion(Recipe.Lift, a = -6f, ox = 2f, oy = 8f))
-        path("M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 21f))
+        path("M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 21f))
         path("M10 12h4", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _archive = it }

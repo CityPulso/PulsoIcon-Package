@@ -19,8 +19,12 @@ val PulsoIcons.Whisk: PulsoIconSpec
         path("M12 15v1")
         rect(10.5f, 16f, 3f, 6f, 1.5f, 1.5f)
     }, solid = {
-        path("M12 15C8.5 12.5 7 9.5 7 7.5a5 5 0 0 1 10 0c0 2-1.5 5-5 7.5z", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 9f))
-        path("M12 15c-1.5-2.5-2.5-5-2.5-7.5a2.5 2.5 0 0 1 5 0c0 2.5-1 5-2.5 7.5", motion = IconMotion(Recipe.Flip, d = 0.1f, ox = 12f, oy = 9f), role = SolidRole.Cut)
-        path("M12 15v1", fill = false)
-        rect(10.5f, 16f, 3f, 6f, 1.5f, 1.5f)
+        path("M12 3.5L12.13 3.63L13.25 3.75L14.25 4.25L14.88 4.75L15.63 5.88L16 7.88L15.63 9.25L15.25 10L15.38 8.88L15.5 8.75L15.5 7L15.38 6.88L15.38 6.38L14.88 5.5L14 4.63L13.13 4.13L12.63 4.13L12.5 4L10.88 4.13L10 4.63L9.13 5.5L8.63 6.38L8.63 6.88L8.5 7L8.5 8.75L8.63 8.88L8.75 10L8.38 9.25L8 7.88L8.38 5.88L9.13 4.75L9.75 4.25L10.38 3.88L11.88 3.63Z", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 9f))
+        path("M12 6L13 6.38L13.5 7.5L13.38 9.13L13.25 9.25L13.13 10.13L12.63 11.63L12 12.88L11.38 11.63L10.88 10.13L10.88 9.75L10.63 9.13L10.63 8.25L10.5 8.13L10.5 7.5L10.88 6.5Z", motion = IconMotion(Recipe.Flip, d = 0.1f, ox = 12f, oy = 9f))
+        path("M11.5 17L12.5 17L12.5 21L11.5 21Z")
+        path("M12 15C8.5 12.5 7 9.5 7 7.5a5 5 0 0 1 10 0c0 2-1.5 5-5 7.5z", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 9f), fill = false)
+        path("M12 15c-1.5-2.5-2.5-5-2.5-7.5a2.5 2.5 0 0 1 5 0c0 2.5-1 5-2.5 7.5", motion = IconMotion(Recipe.Flip, d = 0.1f, ox = 12f, oy = 9f), role = SolidRole.Line)
+        path("M12 15v1", role = SolidRole.Line)
+        rect(10.5f, 16f, 3f, 6f, 1.5f, 1.5f, fill = false)
+        path("M11.25 16L12.75 16", role = SolidRole.Cut)
     }).also { _whisk = it }

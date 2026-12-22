@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _dropletHalf: PulsoIconSpec? = null
@@ -16,6 +17,8 @@ val PulsoIcons.DropletHalf: PulsoIconSpec
         path("M7.502 19.423c2.602 2.105 6.395 2.105 8.996 0c2.602 -2.105 3.262 -5.708 1.566 -8.546l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 12f))
         path("M12 3v18", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
+        path("M11 5.13L11 19.88L10.75 19.88L9 19.25L8.13 18.63L7.25 17.75L6.88 17.25L6.25 15.88L6.13 14.75L6 14.63L6 13.88L6.13 13.75L6.13 13.13L6.38 12.63L6.38 12.25L6.88 11.25L8.25 9.38L8.38 9L9 8.25L9.13 7.88L9.75 7.13L9.88 6.75Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 12f))
+        path("M13 5.13L14.13 6.75L14.25 7.13L14.88 7.88L15 8.25L15.63 9L15.75 9.38L17.13 11.25L17.63 12.25L17.63 12.63L17.88 13.13L17.88 13.75L18 13.88L18 14.63L17.88 14.75L17.75 15.88L17.13 17.25L16.75 17.75L15.88 18.63L15 19.25L13.25 19.88L13 19.88Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 12f))
         path("M7.502 19.423c2.602 2.105 6.395 2.105 8.996 0c2.602 -2.105 3.262 -5.708 1.566 -8.546l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 12f), fill = false)
-        path("M12 3v18", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
+        path("M12 3v18", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
     }).also { _dropletHalf = it }

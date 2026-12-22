@@ -8,10 +8,4 @@ export const SkateboardOff = icon("SkateboardOff", "skateboard-off", {
     ["path", { d: "M3 9c0 .552 .895 1 2 1h5m4 0h5c1.105 0 2 -.448 2 -1" }, { r: "bounce", d: 0.05, x: 0, y: -1, a: 1 }],
     ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15 }],
   ],
-  solid: [
-    ["path", { d: "M2 11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2", fill: "none" }, { r: "bounce", d: 0.05, x: 0, y: -1, a: 1 }],
-    ["circle", { cx: "7", cy: "17", r: "2" }, { r: "spin", d: 0, o: [7, 15] }],
-    ["circle", { cx: "17", cy: "17", r: "2" }, { r: "spin", d: 0, o: [17, 15] }],
-    ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15 }, "line"],
-  ],
 });

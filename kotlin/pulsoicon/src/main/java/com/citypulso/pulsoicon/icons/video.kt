@@ -16,6 +16,6 @@ val PulsoIcons.Video: PulsoIconSpec
         path("m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1.5f, ox = 19f, oy = 11.968f))
         rect(2f, 6f, 14f, 12f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 12f))
     }, solid = {
-        path("m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1.5f, ox = 19f, oy = 11.968f))
+        path("m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1.5f, ox = 19f, oy = 11.968f), fill = false)
         rect(2f, 6f, 14f, 12f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 12f))
     }).also { _video = it }

@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandDataAi: PulsoIconSpec? = null
@@ -17,8 +16,6 @@ val PulsoIcons.BrandDataAi: PulsoIconSpec
         path("M6 4h12l4 5-10 12L2 9z", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f))
         path("M2 9h20M9 9l3 12 3-12M6 4l3 5 3-5 3 5 3-5", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f))
     }, solid = {
-        path("M6 4h12l4 5-10 12L2 9z", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f))
-        path("M2 9h 20", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M9 9l 3 12 3 -12", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f), role = SolidRole.Cut)
-        path("M6 4l 3 5 3 -5 3 5 3 -5", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M6 4h12l4 5-10 12L2 9z", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f), fill = false)
+        path("M2 9h20M9 9l3 12 3-12M6 4l3 5 3-5 3 5 3-5", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f), fill = false)
     }).also { _brandDataAi = it }

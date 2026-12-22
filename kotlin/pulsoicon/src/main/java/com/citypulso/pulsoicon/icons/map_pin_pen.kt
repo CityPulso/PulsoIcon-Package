@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _mapPinPen: PulsoIconSpec? = null
@@ -17,7 +18,8 @@ val PulsoIcons.MapPinPen: PulsoIconSpec
         path("M21.378 16.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 14f, oy = 21f))
         circle(10f, 10f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 9.985f, oy = 11.732f))
     }, solid = {
-        path("M17.97 9.304A8 8 0 0 0 2 10c0 4.69 4.887 9.562 7.022 11.468", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 9.985f, oy = 11.732f), fill = false)
+        path("M17.97 9.304A8 8 0 0 0 2 10c0 4.69 4.887 9.562 7.022 11.468L9.022 9.304Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 9.985f, oy = 11.732f))
         path("M21.378 16.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 14f, oy = 21f))
         circle(10f, 10f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 9.985f, oy = 11.732f))
+        circle(10f, 10f, 5f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 9.985f, oy = 11.732f), role = SolidRole.Cut)
     }).also { _mapPinPen = it }

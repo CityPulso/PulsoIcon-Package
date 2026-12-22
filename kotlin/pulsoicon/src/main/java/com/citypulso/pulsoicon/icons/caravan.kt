@@ -19,9 +19,11 @@ val PulsoIcons.Caravan: PulsoIconSpec
         path("M22 17v1a1 1 0 0 1-1 1H10v-9a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v9", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 12f))
         circle(8f, 19f, 2f, motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 8f, oy = 19f))
     }, solid = {
-        path("M18 19V9a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v8a2 2 0 0 0 2 2h2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 12f))
-        path("M2 9h3a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Cut)
-        path("M22 17v1a1 1 0 0 1-1 1H10v-9a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v9", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        circle(8f, 19f, 2f, motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 8f, oy = 19f))
-        circle(8f, 19f, 4f, motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 8f, oy = 19f), role = SolidRole.Cut)
+        path("M5.75 6L14.25 6L14.38 6.13L15.25 6.25L16.25 7L16.75 7.75L16.88 8.63L17 8.75L17 18L15 18L15 9.5L14.63 8.75L14.25 8.38L13.5 8L10.5 8L9.75 8.38L9.38 8.75L9 9.5L9 16.13L8.63 16.13L8.5 16L7 16.13L6.13 16.63L5.63 17.13L5.13 18L3.88 18L3.5 17.88L3.13 17.5L3 17.13L3 14L5.5 14L6.25 13.63L6.63 13.25L7 12.5L7 9.5L6.63 8.75L6.25 8.38L5.5 8L3.25 8L3.25 7.75L4 6.75L4.75 6.25L5.63 6.13Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 12f))
+        path("M11 10L13 10L13 18L11 18Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 12f))
+        path("M18 19V9a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v8a2 2 0 0 0 2 2h2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
+        path("M2 9h3a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
+        path("M22 17v1a1 1 0 0 1-1 1H10v-9a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v9", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
+        path("M10 17.5L10 10L10.08 9.62L10.29 9.29L10.8 9.02L13.2 9.02L13.71 9.29L13.92 9.62L14 10L14 18.5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        circle(8f, 19f, 2f, motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 8f, oy = 19f), fill = false)
     }).also { _caravan = it }

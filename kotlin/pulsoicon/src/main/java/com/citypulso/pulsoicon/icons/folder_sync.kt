@@ -19,7 +19,7 @@ val PulsoIcons.FolderSync: PulsoIconSpec
         path("M22 22v-4h-4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 16f, oy = 16f))
         path("m22 18-1.535 1.605a5 5 0 0 1-8-1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 16f, oy = 16f))
     }, solid = {
-        path("M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), fill = false)
+        path("M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v.5L9 8.5Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
         path("M12 10v4h4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 16f, oy = 16f), fill = false)
         path("m12 14 1.535-1.605a5 5 0 0 1 8 1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 16f, oy = 16f), fill = false)
         path("M22 22v-4h-4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 16f, oy = 16f), fill = false)

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _wallet: PulsoIconSpec? = null
@@ -16,6 +17,11 @@ val PulsoIcons.Wallet: PulsoIconSpec
         path("M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1.5f, ox = 12.5f, oy = 9.5f))
         path("M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f))
     }, solid = {
+        path("M5 4L18 4L18 6L5 6L4.38 5.75L4 5L4.25 4.38Z", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1.5f, ox = 12.5f, oy = 9.5f))
+        path("M4 7.88L4.38 7.88L4.5 8L20 8L20 11L17.5 11L17.38 11.13L17 11.13L16.13 11.63L15.63 12.13L15.13 13L15.13 13.38L15 13.5L15.13 15L15.63 15.88L16.13 16.38L17 16.88L17.38 16.88L17.5 17L20 17L20 20L4.88 20L4.5 19.88L4.13 19.5L4 19.13Z", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1.5f, ox = 12.5f, oy = 9.5f))
+        path("M18 13L21 13L21 15L18 15L17.38 14.75L17 14L17.13 13.63L17.38 13.25Z", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1.5f, ox = 12.5f, oy = 9.5f))
         path("M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1.5f, ox = 12.5f, oy = 9.5f), fill = false)
+        path("M3.48 6.25L3.59 6.41L4.23 6.85L5 7L19 7", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1.5f, ox = 12.5f, oy = 9.5f), role = SolidRole.Cut)
+        path("M20.5 12L18 12L17.23 12.15L16.59 12.59L16.48 12.75L16.15 13.23L16 14L16.15 14.77L16.48 15.25L16.59 15.41L17.23 15.85L18 16L20.5 16", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1.5f, ox = 12.5f, oy = 9.5f), role = SolidRole.Cut)
         path("M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f), fill = false)
     }).also { _wallet = it }

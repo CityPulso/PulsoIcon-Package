@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandItchIo: PulsoIconSpec? = null
@@ -18,9 +19,11 @@ val PulsoIcons.BrandItchIo: PulsoIconSpec
         path("M4.5 11.5V19a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-7.5")
         path("M12 18v-4.5M9.75 15.5L12 13.25l2.25 2.25", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f))
     }, solid = {
+        path("M5.63 4.5L18.38 4.5L18.75 5.38L19 5.63L19.25 6.38L19.5 6.63L19.5 6.88L19.88 7.5L19.88 8L19.25 8.63L18.88 8.63L18.75 8.75L18.63 8.63L18.25 8.63L17.75 8.25L17.38 7L16.75 6.5L16.25 6.5L15.63 7L15.25 8.25L15 8.5L14.25 8.75L14.13 8.63L13.75 8.63L13.25 8.25L13 7.25L12.5 6.63L11.75 6.5L11.13 7L10.75 8.25L10.5 8.5L9.75 8.75L9.63 8.63L9.25 8.63L8.75 8.25L8.5 7.25L8 6.63L7.25 6.5L6.63 7L6.25 8.25L6 8.5L5.25 8.75L5.13 8.63L4.75 8.63L4.25 8.25L4.13 7.5Z", motion = IconMotion(Recipe.Swing, a = 4f, ox = 12f, oy = 3.5f))
+        path("M7.5 9.88L8.38 10.5L9.25 10.75L10.88 10.63L12 9.88L12.88 10.5L13.75 10.75L15.38 10.63L16.5 9.88L17.63 10.63L18.88 10.75L18.5 11.25L18.5 19.13L18.38 19.5L18 19.88L17.63 20L6.38 20L6 19.88L5.63 19.5L5.5 19.13L5.5 11.25L5.13 10.75L6.38 10.63Z")
         path("M3 7.5l2-4h14l2 4", motion = IconMotion(Recipe.Swing, a = 4f, ox = 12f, oy = 3.5f), fill = false)
         path("M3 7.5a2.25 2.25 0 0 0 4.5 0 2.25 2.25 0 0 0 4.5 0 2.25 2.25 0 0 0 4.5 0 2.25 2.25 0 0 0 4.5 0", motion = IconMotion(Recipe.Swing, a = 4f, ox = 12f, oy = 3.5f), fill = false)
+        path("M5.47 9.71L6.11 9.58L6.84 9.09L7.33 8.36L7.5 7.5L7.67 8.36L7.79 8.54L8.16 9.09L8.89 9.58L9.75 9.75L10.61 9.58L10.98 9.33L11.34 9.09L11.83 8.36L12 7.5L12.17 8.36L12.66 9.09L13.02 9.33L13.39 9.58L14.25 9.75L15.11 9.58L15.84 9.09L16.08 8.73L16.33 8.36L16.5 7.5L16.67 8.36L17.16 9.09L17.89 9.58L18.53 9.71", motion = IconMotion(Recipe.Swing, a = 4f, ox = 12f, oy = 3.5f), role = SolidRole.Cut)
         path("M4.5 11.5V19a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-7.5", fill = false)
-        path("M12 18v -4.5", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f), fill = false)
-        path("M9.75 15.5L 12 13.25 l 2.25 2.25", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f), fill = false)
+        path("M12 18v-4.5M9.75 15.5L12 13.25l2.25 2.25", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f), role = SolidRole.Line)
     }).also { _brandItchIo = it }

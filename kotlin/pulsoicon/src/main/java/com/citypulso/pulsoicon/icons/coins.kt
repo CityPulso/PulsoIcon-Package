@@ -19,8 +19,9 @@ val PulsoIcons.Coins: PulsoIconSpec
         path("m6.134 14.768.866-.5 2 3.464", motion = IconMotion(Recipe.Bounce, d = 0.15f, y = -1f, a = 1.5f, ox = 7.872f, oy = 16.128f))
         circle(16f, 8f, 6f, motion = IconMotion(Recipe.Flip, ox = 16f, oy = 8f))
     }, solid = {
+        path("M16 3L16.13 3.13L17.88 3.38L18.88 4.13L19.25 4.25L19.75 4.75L19.88 5.13L20.63 6.13L20.75 7.25L21 8L20.88 8.13L20.63 9.88L19.88 10.88L19.75 11.25L19.25 11.75L18.88 11.88L17.88 12.63L16.75 12.75L16 13L15.88 12.88L14.13 12.63L13.13 11.88L12.75 11.75L12.25 11.25L12.13 10.88L11.38 9.88L11.25 8.75L11 8L11.13 7.88L11.38 6.13L12.13 5.13L12.25 4.75L12.75 4.25L13.13 4.13L14.13 3.38L15.25 3.25Z", motion = IconMotion(Recipe.Flip, ox = 16f, oy = 8f))
         path("M13.744 17.736a6 6 0 1 1-7.48-7.48", motion = IconMotion(Recipe.Bounce, d = 0.15f, y = -1f, a = 1.5f, ox = 7.872f, oy = 16.128f), fill = false)
-        path("M15 6h1v4", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 15.5f, oy = 8f), role = SolidRole.Line)
+        path("M15 6h1v4", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 15.5f, oy = 8f), role = SolidRole.Cut)
         path("m6.134 14.768.866-.5 2 3.464", motion = IconMotion(Recipe.Bounce, d = 0.15f, y = -1f, a = 1.5f, ox = 7.872f, oy = 16.128f), fill = false)
-        circle(16f, 8f, 6f, motion = IconMotion(Recipe.Flip, ox = 16f, oy = 8f))
+        circle(16f, 8f, 6f, motion = IconMotion(Recipe.Flip, ox = 16f, oy = 8f), fill = false)
     }).also { _coins = it }

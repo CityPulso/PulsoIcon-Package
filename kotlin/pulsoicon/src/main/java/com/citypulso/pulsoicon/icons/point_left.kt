@@ -21,5 +21,5 @@ val PulsoIcons.PointLeft: PulsoIconSpec
         path("M11 18L10 18A2 2 0 0 1 8 16A2 2 0 0 1 10 14", motion = IconMotion(Recipe.Bounce, x = -1f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
         path("M10 14L9 14A2 2 0 0 1 7 12A2 2 0 0 1 9 10L10 10", motion = IconMotion(Recipe.Bounce, x = -1f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
         path("M9.5 10L4 10A2 2 0 0 1 2 8A2 2 0 0 1 4 6L14 6", motion = IconMotion(Recipe.Bounce, x = -1f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
-        path("M11 18A2 2 0 1 0 11 22L14 22A8 8 0 0 0 22 14L22 12C22 9.2 21.14 7.5 19.66 6.01L16.06 2.41A2 2 0 0 0 13.24 5.24L15 7", motion = IconMotion(Recipe.Bounce, x = -1f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
+        path("M11 18A2 2 0 1 0 11 22L14 22A8 8 0 0 0 22 14L22 12C22 9.2 21.14 7.5 19.66 6.01L16.06 2.41A2 2 0 0 0 13.24 5.24L15 7L15 18Z", motion = IconMotion(Recipe.Bounce, x = -1f, a = 1.5f, ox = 12f, oy = 12f))
     }).also { _pointLeft = it }

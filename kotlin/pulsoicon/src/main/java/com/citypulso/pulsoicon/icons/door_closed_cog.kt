@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _doorClosedCog: PulsoIconSpec? = null
@@ -30,12 +31,12 @@ val PulsoIcons.DoorClosedCog: PulsoIconSpec
         path("m15.229 16.852-.924-.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m16.852 15.228-.383-.923", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m16.852 20.773-.383.924", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 18f), fill = false)
-        path("M19 10.35V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
+        path("M19 10.35V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16L11.305 21L11.305 11.305L19 11.305Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f))
         path("m19.148 15.228.383-.923", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m19.53 21.697-.382-.924", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("M2 21h8.58", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
         path("m20.773 16.852.922-.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m20.773 19.148.922.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 18f), fill = false)
-        path("M9 12h.01", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
+        path("M9 12h.01", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Line)
         circle(18f, 18f, 3f, motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 18f))
     }).also { _doorClosedCog = it }

@@ -18,7 +18,7 @@ val PulsoIcons.BellUp: PulsoIconSpec
         path("M19 22v-6", motion = IconMotion(Recipe.Slide, y = -1f, a = 2f))
         path("M22 19l-3 -3l-3 3", motion = IconMotion(Recipe.Slide, y = -1f, a = 2f))
     }, solid = {
-        path("M12.5 17h-8.5a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6a2 2 0 1 1 4 0a7 7 0 0 1 4 6v1", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f), fill = false)
+        path("M12.5 17h-8.5a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6a2 2 0 1 1 4 0a7 7 0 0 1 4 6v1L12.5 12Z", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f))
         path("M9 17v1a3 3 0 0 0 3.49 2.96", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f), fill = false)
         path("M19 22v-6", motion = IconMotion(Recipe.Slide, y = -1f, a = 2f), fill = false)
         path("M22 19l-3 -3l-3 3", motion = IconMotion(Recipe.Slide, y = -1f, a = 2f), fill = false)

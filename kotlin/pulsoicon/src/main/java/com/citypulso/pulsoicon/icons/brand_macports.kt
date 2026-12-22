@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandMacports: PulsoIconSpec? = null
@@ -18,6 +19,6 @@ val PulsoIcons.BrandMacports: PulsoIconSpec
         path("M15 16V8h2a2 2 0 0 1 0 4h-2", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
         path("M2.5 17V7l3.5 5 3.5-5v10", motion = IconMotion(Recipe.Draw), fill = false)
-        rect(12f, 4f, 9f, 16f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.06f, ox = 16.5f, oy = 20f), fill = false)
-        path("M15 16V8h2a2 2 0 0 1 0 4h-2", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
+        rect(12f, 4f, 9f, 16f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.06f, ox = 16.5f, oy = 20f))
+        path("M15 16V8h2a2 2 0 0 1 0 4h-2", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _brandMacports = it }

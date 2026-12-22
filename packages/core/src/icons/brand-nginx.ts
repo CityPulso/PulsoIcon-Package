@@ -1,0 +1,15 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "brand-nginx" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const BrandNginx = icon("BrandNginx", "brand-nginx", {
+  nodes: [
+    [
+      "path",
+      {
+        d: "M19.875 6.27a2.225 2.225 0 0 1 1.125 1.948v7.284c0 .809 -.443 1.555 -1.158 1.948l-6.75 4.27a2.269 2.269 0 0 1 -2.184 0l-6.75 -4.27a2.225 2.225 0 0 1 -1.158 -1.948v-7.285c0 -.809 .443 -1.554 1.158 -1.947l6.75 -3.98a2.33 2.33 0 0 1 2.25 0l6.75 3.98h-.033",
+      },
+      { r: "press", a: 0.05, o: [12, 12] },
+    ],
+    ["path", { d: "M9 16v-8l6 8v-8" }, { r: "draw", d: 0.1 }],
+  ],
+});

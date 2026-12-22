@@ -1,0 +1,12 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "cash-banknote-bolt" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const CashBanknoteBolt = icon("CashBanknoteBolt", "cash-banknote-bolt", {
+  nodes: [
+    ["path", { d: "M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" }],
+    ["path", { d: "M13.121 18h-8.121c-1.105 0 -2 -.895 -2 -2v-8c0 -1.105 .895 -2 2 -2h14c1.105 0 2 .895 2 2v4.536" }],
+    ["path", { d: "M18 12h.01" }],
+    ["path", { d: "M6 12h.01" }],
+    ["path", { d: "M19 16l-2 3h4l-2 3" }, { r: "flicker" }],
+  ],
+});

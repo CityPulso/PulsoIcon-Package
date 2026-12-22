@@ -20,10 +20,11 @@ val PulsoIcons.ExposureOff: PulsoIconSpec
         path("M7 3h12a2 2 0 0 1 2 2v12m-.5 3.5c-.362 .36 -.95 .5 -1.5 .5h-14a2 2 0 0 1 -2 -2v-14c0 -.541 .215 -1.033 .565 -1.393")
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M3.6 20.4l16.8 -16.8", role = SolidRole.Line)
-        path("M6 8h 4", motion = IconMotion(Recipe.Pop, ox = 7f, oy = 9f), role = SolidRole.Line)
-        path("M8 6v 4", motion = IconMotion(Recipe.Pop, ox = 7f, oy = 9f), role = SolidRole.Line)
-        path("M14 16h4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 15f, oy = 16f), role = SolidRole.Line)
-        path("M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2l0 -14")
+        path("M3.6 20.4l 8.371 -8.371", role = SolidRole.Line)
+        path("M14.011 9.989l 6.389 -6.389", role = SolidRole.Line)
+        path("M6 8h 2", motion = IconMotion(Recipe.Pop, ox = 7f, oy = 9f), role = SolidRole.Line)
+        path("M8 8v 2", motion = IconMotion(Recipe.Pop, ox = 7f, oy = 9f), role = SolidRole.Line)
+        path("M14 16h2", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 15f, oy = 16f), role = SolidRole.Line)
+        path("M7 3h 12 a 2 2 0 0 1 2 2 v 12L20.5 20.5c -0.362 0.36 -0.95 0.5 -1.5 0.5 h -14 a 2 2 0 0 1 -2 -2 v -14 c 0 -0.541 0.215 -1.033 0.565 -1.393Z")
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _exposureOff = it }

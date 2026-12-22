@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _mapPinBolt: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.MapPinBolt: PulsoIconSpec
         path("M13.414 20.9a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 13.591 -4.629")
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker, d = 0.1f))
     }, solid = {
-        path("M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0")
-        path("M13.414 20.9a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 13.591 -4.629", fill = false)
+        path("M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0", role = SolidRole.Cut)
+        path("M13.414 20.9a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 13.591 -4.629L13.414 12.028Z")
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker, d = 0.1f), fill = false)
     }).also { _mapPinBolt = it }

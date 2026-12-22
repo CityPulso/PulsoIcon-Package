@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _window: PulsoIconSpec? = null
@@ -17,7 +18,11 @@ val PulsoIcons.Window: PulsoIconSpec
         path("M5 13l14 0", motion = IconMotion(Recipe.Draw, d = 0.15f))
         path("M12 3l0 18", motion = IconMotion(Recipe.Draw))
     }, solid = {
+        path("M10.75 4.13L11 4.13L11 12L6 12L6.13 8.75L6.5 7.63L7 6.75L8.5 5.13L9.63 4.5Z")
+        path("M13 4.13L14.38 4.5L15.13 4.88L17 6.75L17.5 7.63L17.88 8.75L18 12L13 12Z")
+        path("M6 14L11 14L11 20L6 20Z")
+        path("M13 14L18 14L18 20L13 20Z")
         path("M12 3c-3.866 0 -7 3.272 -7 7v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1 -1v-10c0 -3.728 -3.134 -7 -7 -7", fill = false)
-        path("M5 13l14 0", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
-        path("M12 3l0 18", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M5 13l14 0", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Cut)
+        path("M12 3l0 18", motion = IconMotion(Recipe.Draw), role = SolidRole.Cut)
     }).also { _window = it }

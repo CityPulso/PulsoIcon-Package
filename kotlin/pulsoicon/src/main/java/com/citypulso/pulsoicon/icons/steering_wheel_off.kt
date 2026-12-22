@@ -21,6 +21,10 @@ val PulsoIcons.SteeringWheelOff: PulsoIconSpec
         path("M15.542 11.543l5.208 -1.543", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M17 3.34a10 10 0 1 1 -15 8.66l.005 -.324a10 10 0 0 1 14.995 -8.336m-13 8.66a8 8 0 0 0 7 7.937v-5.107a3 3 0 0 1 -1.898 -2.05l-5.07 -1.504q -.031 .36 -.032 .725m15.967 -.725l-5.069 1.503a3 3 0 0 1 -1.897 2.051v5.108a8 8 0 0 0 6.985 -8.422zm-11.967 -6.204a8 8 0 0 0 -3.536 4.244l4.812 1.426a3 3 0 0 1 5.448 0l4.812 -1.426a8 8 0 0 0 -11.536 -4.244", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), stroke = false)
+        path("M20.04 16.048a 9 9 0 0 0 -12.083 -12.09L5.637 5.636a 9 9 0 1 0 12.737 12.719Z", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f))
+        path("M10.595 10.576a2 2 0 1 0 2.827 2.83", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 14v7", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M10 12l-6.75 -2", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M15.542 11.543l5.208 -1.543", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _steeringWheelOff = it }

@@ -19,7 +19,7 @@ val PulsoIcons.FlagPin: PulsoIconSpec
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12.857 14.675a5.016 5.016 0 0 1 -.857 -.675a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v6", motion = IconMotion(Recipe.Swing, a = 4f, ox = 5f, oy = 9.5f), fill = false)
+        path("M12.857 14.675a5.016 5.016 0 0 1 -.857 -.675a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v6L12.857 11Z", motion = IconMotion(Recipe.Swing, a = 4f, ox = 5f, oy = 9.5f))
         path("M5 21v-7", fill = false)
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f), role = SolidRole.Line)

@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _serverCog: PulsoIconSpec? = null
@@ -27,16 +26,17 @@ val PulsoIcons.ServerCog: PulsoIconSpec
         path("m9.228 10.852-.923-.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f))
         path("m9.228 13.148-.923.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f))
     }, solid = {
-        path("m10.852 14.772-.383.923", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("m13.148 9.228.383-.923", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 10L13.13 10.38L13.63 10.88L14 12L13.63 13.13L13.13 13.63L12 14L10.88 13.63L10.38 13.13L10 12L10.38 10.88L10.88 10.38Z", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f))
+        path("m10.852 14.772-.383.923", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("m13.148 9.228.383-.923", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), fill = false)
         path("m14.772 10.852.923-.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), fill = false)
         path("m14.772 13.148.923.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), fill = false)
-        path("M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f))
-        path("M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f))
-        path("M6 18h.01", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M6 6h.01", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
+        path("M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
+        path("M6 18h.01", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
         path("m9.228 10.852-.923-.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), fill = false)
         path("m9.228 13.148-.923.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("M6 6h.01", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
     }).also { _serverCog = it }

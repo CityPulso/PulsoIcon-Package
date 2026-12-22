@@ -19,7 +19,7 @@ val PulsoIcons.SmartphoneCode: PulsoIconSpec
         path("M11 4h2")
         path("M12 17v.01")
     }, solid = {
-        path("M11.5 21h-3.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8", fill = false)
+        path("M11.5 21h-3.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8L11.5 13Z")
         path("M20 21l2 -2l-2 -2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f), fill = false)
         path("M17 17l-2 2l2 2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f), fill = false)
         path("M11 4h2", fill = false)

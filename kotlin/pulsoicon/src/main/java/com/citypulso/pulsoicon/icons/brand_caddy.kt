@@ -24,5 +24,5 @@ val PulsoIcons.BrandCaddy: PulsoIconSpec
         circle(5.64f, 18.36f, 1.5f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f))
         circle(18.36f, 5.64f, 1.5f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f))
         rect(8.5f, 11f, 7f, 5.5f, 1f, 1f)
-        path("M10 11V9.5a2 2 0 0 1 4 0V11", motion = IconMotion(Recipe.Lift, y = -0.4f, ox = 12f, oy = 11f))
+        path("M10 11V9.5a2 2 0 0 1 4 0V11", motion = IconMotion(Recipe.Lift, y = -0.4f, ox = 12f, oy = 11f), fill = false)
     }).also { _brandCaddy = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _dogBowl: PulsoIconSpec? = null
@@ -17,7 +18,14 @@ val PulsoIcons.DogBowl: PulsoIconSpec
         path("M12 13l-3.586 -3.585a2 2 0 1 0 -3.414 -1.415a2 2 0 1 0 1.413 3.414l3.587 3.586", motion = IconMotion(Recipe.Swing, a = -8f, ox = 12f, oy = 15f))
         path("M3 20h18c-.175 -1.671 -.046 -3.345 -2 -5h-14c-1.333 1 -2 2.667 -2 5")
     }, solid = {
-        path("M10 15l5.586 -5.585a2 2 0 1 1 3.414 -1.415a2 2 0 1 1 -1.413 3.414l-3.587 3.586", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 15f))
-        path("M12 13l-3.586 -3.585a2 2 0 1 0 -3.414 -1.415a2 2 0 1 0 1.413 3.414l3.587 3.586", motion = IconMotion(Recipe.Swing, a = -8f, ox = 12f, oy = 15f))
-        path("M3 20h18c-.175 -1.671 -.046 -3.345 -2 -5h-14c-1.333 1 -2 2.667 -2 5")
+        path("M6.63 7.13L7.38 7.13L7.75 7.38L8 7.88L7.88 8L7.88 8.38L7.38 9.13L7.38 9.63L10.63 13L10 13.63L6.88 10.5L6.13 10.38L5.63 10.75L4.88 11L4.38 10.75L4.13 10.38L4.13 9.63L4.25 9.38L4.63 9.13L5.5 8.88L5.88 8.5L6.13 7.63Z", motion = IconMotion(Recipe.Swing, a = -8f, ox = 12f, oy = 15f))
+        path("M16.63 7.13L17.38 7.13L17.88 7.63L18 8.25L18.5 8.88L19.63 9.25L19.88 9.63L19.88 10.38L19.63 10.75L19.13 11L19 10.88L18.63 10.88L17.88 10.38L17.38 10.38L13.63 14L12.38 14L16.5 9.88L16.63 9.13L16.25 8.63L16 7.88L16.25 7.38Z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 15f))
+        path("M5.38 16L18.63 16L19.5 17.13L19.75 17.88L19.88 19L4.13 19L4.13 18.38L4.38 17.5L4.75 16.75Z")
+        path("M10 15l5.586 -5.585a2 2 0 1 1 3.414 -1.415a2 2 0 1 1 -1.413 3.414l-3.587 3.586", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 15f), fill = false)
+        path("M10 15L11.92 13.08", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 15f), role = SolidRole.Cut)
+        path("M14.85 14.15L14 15", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 15f), role = SolidRole.Cut)
+        path("M12 13l-3.586 -3.585a2 2 0 1 0 -3.414 -1.415a2 2 0 1 0 1.413 3.414l3.587 3.586", motion = IconMotion(Recipe.Swing, a = -8f, ox = 12f, oy = 15f), fill = false)
+        path("M9.15 14.15L10 15", motion = IconMotion(Recipe.Swing, a = -8f, ox = 12f, oy = 15f), role = SolidRole.Cut)
+        path("M3 20h18c-.175 -1.671 -.046 -3.345 -2 -5h-14c-1.333 1 -2 2.667 -2 5", fill = false)
+        path("M15.75 15L8.25 15", role = SolidRole.Cut)
     }).also { _dogBowl = it }

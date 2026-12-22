@@ -21,6 +21,6 @@ val PulsoIcons.FileUser: PulsoIconSpec
     }, solid = {
         path("M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
-        path("M16 22a4 4 0 0 0-8 0", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 1f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M16 22a4 4 0 0 0-8 0", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 1f, ox = 12f, oy = 20f), role = SolidRole.Line)
         circle(12f, 15f, 3f, motion = IconMotion(Recipe.Float, d = 0.1f, a = 1.5f, ox = 12f, oy = 15f), role = SolidRole.Cut)
     }).also { _fileUser = it }

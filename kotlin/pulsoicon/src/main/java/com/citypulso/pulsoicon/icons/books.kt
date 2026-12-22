@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _books: PulsoIconSpec? = null
@@ -21,11 +22,25 @@ val PulsoIcons.Books: PulsoIconSpec
         path("M14 9l4 -1", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f))
         path("M16 16l3.923 -.98", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f))
     }, solid = {
+        path("M6 5L8 5L8 7L6 7Z", motion = IconMotion(Recipe.Float, d = 0.05f))
+        path("M10 5L12 5L12 15L10 15Z", motion = IconMotion(Recipe.Float, d = 0.15f))
+        path("M16.13 5L16.38 5.25L16.38 5.63L16.63 6.13L16.88 7.25L14.63 7.75L14.25 6.13L14 5.63Z", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f))
+        path("M6 9L8 9L8 19L6 19Z", motion = IconMotion(Recipe.Float, d = 0.05f))
+        path("M17 9.25L17.38 9.25L17.5 9.38L18.13 12L18.5 12.88L18.75 14.25L16.63 14.75L16.25 13.88L15.25 9.75Z", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f))
+        path("M19.13 16.25L19.38 16.25L19.75 17.88L20 18.38L17.75 19L17.13 16.75L17.5 16.75L18 16.5L19 16.38Z", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f))
+        path("M10 17L12 17L12 19L10 19Z", motion = IconMotion(Recipe.Float, d = 0.15f))
         path("M5 5a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -14", motion = IconMotion(Recipe.Float, d = 0.05f), fill = false)
+        path("M8.98 4.8L8.98 19.2", motion = IconMotion(Recipe.Float, d = 0.05f), role = SolidRole.Cut)
         path("M9 5a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -14", motion = IconMotion(Recipe.Float, d = 0.15f), fill = false)
-        path("M5 8h4", motion = IconMotion(Recipe.Float, d = 0.05f), fill = false)
-        path("M9 16h4", motion = IconMotion(Recipe.Float, d = 0.15f), fill = false)
+        path("M12.98 4.8L13 13", motion = IconMotion(Recipe.Float, d = 0.15f), role = SolidRole.Cut)
+        path("M9.02 19.2L9 5", motion = IconMotion(Recipe.Float, d = 0.15f), role = SolidRole.Cut)
+        path("M5 8h4", motion = IconMotion(Recipe.Float, d = 0.05f), role = SolidRole.Line)
+        path("M9 16h4", motion = IconMotion(Recipe.Float, d = 0.15f), role = SolidRole.Line)
         path("M13.803 4.56l2.184 -.53c.562 -.135 1.133 .19 1.282 .732l3.695 13.418a1.02 1.02 0 0 1 -.634 1.219l-.133 .041l-2.184 .53c-.562 .135 -1.133 -.19 -1.282 -.732l-3.695 -13.418a1.02 1.02 0 0 1 .634 -1.219l.133 -.041", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f), fill = false)
+        path("M14.62 11.57L14.16 9.89", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f), role = SolidRole.Cut)
+        path("M13.76 8.46L13 5.63L13.05 5.26L13.22 4.93", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f), role = SolidRole.Cut)
         path("M14 9l4 -1", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f), fill = false)
+        path("M14 9L17.53 8.12", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f), role = SolidRole.Cut)
         path("M16 16l3.923 -.98", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f), fill = false)
+        path("M16.46 15.88L19.69 15.08", motion = IconMotion(Recipe.Swing, d = 0.2f, a = 6f, ox = 19f, oy = 19f), role = SolidRole.Cut)
     }).also { _books = it }

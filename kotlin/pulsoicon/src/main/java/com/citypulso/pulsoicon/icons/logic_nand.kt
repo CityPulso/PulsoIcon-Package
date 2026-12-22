@@ -20,10 +20,10 @@ val PulsoIcons.LogicNand: PulsoIconSpec
         path("M7 5c6 0 8 3.5 8 7s-2 7 -8 7h-2v-14h2", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f))
         path("M15 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17f, oy = 12f))
     }, solid = {
+        path("M6 6L8.88 6.13L10.63 6.63L11.63 7.13L12.38 7.75L13.13 8.63L13.5 9.38L13.88 10.63L13.88 11.25L14 11.38L14 12.63L13.88 12.75L13.88 13.38L13.5 14.63L13.13 15.38L12.38 16.25L11.63 16.88L10.63 17.38L8.88 17.88L6 18Z", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f))
         path("M22 12h-3", motion = IconMotion(Recipe.Draw, d = 0.4f), fill = false)
-        path("M2 9h3", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M2 15h3", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M7 5c6 0 8 3.5 8 7s-2 7 -8 7h-2v-14h2", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f))
-        path("M15 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17f, oy = 12f))
-        circle(17f, 12f, 4f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17f, oy = 12f), role = SolidRole.Cut)
+        path("M2 9h3", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M2 15h3", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M7 5c6 0 8 3.5 8 7s-2 7 -8 7h-2v-14h2", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f), fill = false)
+        path("M15 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17f, oy = 12f), fill = false)
     }).also { _logicNand = it }

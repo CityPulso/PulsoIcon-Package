@@ -17,7 +17,7 @@ val PulsoIcons.Stamp: PulsoIconSpec
         path("M20 15.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1z", motion = IconMotion(Recipe.Stamp, a = 0.25f, ox = 12f, oy = 22f))
         path("M5 22h14", motion = IconMotion(Recipe.GrowX, d = 0.25f, ox = 12f, oy = 22f))
     }, solid = {
-        path("M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13", motion = IconMotion(Recipe.Stamp, a = 0.25f, ox = 12f, oy = 22f))
+        path("M14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13", motion = IconMotion(Recipe.Stamp, a = 0.25f, ox = 12f, oy = 22f), fill = false)
         path("M20 15.5a2.5 2.5 0 0 0-2.5-2.5h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1z", motion = IconMotion(Recipe.Stamp, a = 0.25f, ox = 12f, oy = 22f))
         path("M5 22h14", motion = IconMotion(Recipe.GrowX, d = 0.25f, ox = 12f, oy = 22f), fill = false)
     }).also { _stamp = it }

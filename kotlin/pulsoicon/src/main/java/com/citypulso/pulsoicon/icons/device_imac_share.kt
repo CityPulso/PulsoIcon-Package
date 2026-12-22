@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _deviceImacShare: PulsoIconSpec? = null
@@ -20,8 +21,8 @@ val PulsoIcons.DeviceImacShare: PulsoIconSpec
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1.2f, ox = 18.5f, oy = 19.5f))
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1.2f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12.5 17h-8.5a1 1 0 0 1 -1 -1v-12a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v9", fill = false)
-        path("M3 13h18", fill = false)
+        path("M12.5 17h-8.5a1 1 0 0 1 -1 -1v-12a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v9L12.5 13Z")
+        path("M3 13h18", role = SolidRole.Line)
         path("M8 21h4", fill = false)
         path("M10 17l-.5 4", fill = false)
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1.2f, ox = 18.5f, oy = 19.5f), fill = false)

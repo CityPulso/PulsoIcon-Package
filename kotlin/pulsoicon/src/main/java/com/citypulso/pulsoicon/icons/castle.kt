@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _castle: PulsoIconSpec? = null
@@ -22,12 +23,16 @@ val PulsoIcons.Castle: PulsoIconSpec
         path("M22 9v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
         path("M6 3v8", motion = IconMotion(Recipe.Grow, d = 0.25f, ox = 6f, oy = 7f))
     }, solid = {
+        path("M7 6L17 6L17 10L7 10Z", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12f, oy = 8f))
+        path("M3 12L21 12L21 19.13L20.88 19.5L20.5 19.88L20.13 20L16 20L16 17.5L15.88 17.38L15.75 16.5L15.25 15.63L14.38 14.75L13.5 14.25L12.63 14.13L12.5 14L11.5 14L10 14.5L8.5 16L8 17.5L8 20L3.88 20L3.5 19.88L3.13 19.5L3 19.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
+        path("M12 16L13.13 16.38L13.63 16.88L14 18L14 20L10 20L10 18L10.13 17.88L10.13 17.38L10.38 16.88L10.88 16.38Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
         path("M10 5V3", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 10f, oy = 4f), fill = false)
         path("M14 5V3", motion = IconMotion(Recipe.Grow, d = 0.15f, ox = 14f, oy = 4f), fill = false)
-        path("M15 21v-3a3 3 0 0 0-6 0v3", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
+        path("M15 21v-3a3 3 0 0 0-6 0v3", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), role = SolidRole.Cut)
         path("M18 3v8", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 18f, oy = 7f), fill = false)
         path("M18 5H6", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12f, oy = 8f), fill = false)
         path("M22 11H2", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12f, oy = 8f), fill = false)
+        path("M18 11L6 11", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12f, oy = 8f), role = SolidRole.Cut)
         path("M22 9v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), fill = false)
         path("M6 3v8", motion = IconMotion(Recipe.Grow, d = 0.25f, ox = 6f, oy = 7f), fill = false)
     }).also { _castle = it }

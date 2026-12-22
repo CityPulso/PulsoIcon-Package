@@ -17,7 +17,7 @@ val PulsoIcons.FunnelCode: PulsoIconSpec
         path("M20 21l2 -2l-2 -2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
         path("M17 17l-2 2l2 2", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f))
     }, solid = {
-        path("M11.19 20.27l-2.19 .73v-8.5l-4.48 -4.928a2 2 0 0 1 -.52 -1.345v-2.227h16v2.172a2 2 0 0 1 -.586 1.414l-4.414 4.414v1.5", fill = false)
+        path("M11.19 20.27l-2.19 .73v-8.5l-4.48 -4.928a2 2 0 0 1 -.52 -1.345v-2.227h16v2.172a2 2 0 0 1 -.586 1.414l-4.414 4.414v1.5L11.19 13.5Z")
         path("M20 21l2 -2l-2 -2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), fill = false)
         path("M17 17l-2 2l2 2", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f), fill = false)
     }).also { _funnelCode = it }

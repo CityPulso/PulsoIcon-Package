@@ -17,9 +17,7 @@ val PulsoIcons.BrandDts: PulsoIconSpec
         path("M11 8v6a2 2 0 0 0 2 2M10 10.5h3", motion = IconMotion(Recipe.Draw, d = 0.12f))
         path("M21 11h-4a1.25 1.25 0 0 0 0 2.5h2a1.25 1.25 0 0 1 0 2.5h-4", motion = IconMotion(Recipe.Draw, d = 0.24f))
     }, solid = {
-        path("M8 7v 9", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M8 13.5a 2.5 2.5 0 1 0 -5 0 a 2.5 2.5 0 1 0 5 0", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M11 8v 6 a 2 2 0 0 0 2 2", motion = IconMotion(Recipe.Draw, d = 0.12f), fill = false)
-        path("M10 10.5h 3", motion = IconMotion(Recipe.Draw, d = 0.12f), fill = false)
+        path("M8 7v9M8 13.5a2.5 2.5 0 1 0-5 0a2.5 2.5 0 1 0 5 0", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M11 8v6a2 2 0 0 0 2 2M10 10.5h3", motion = IconMotion(Recipe.Draw, d = 0.12f), fill = false)
         path("M21 11h-4a1.25 1.25 0 0 0 0 2.5h2a1.25 1.25 0 0 1 0 2.5h-4", motion = IconMotion(Recipe.Draw, d = 0.24f), fill = false)
     }).also { _brandDts = it }

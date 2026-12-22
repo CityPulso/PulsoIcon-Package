@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _clipboard: PulsoIconSpec? = null
@@ -16,6 +17,9 @@ val PulsoIcons.Clipboard: PulsoIconSpec
         rect(8f, 2f, 8f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f))
         path("M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f))
     }, solid = {
-        rect(8f, 2f, 8f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f))
+        path("M9 3L15 3L15 5L9 5Z", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f))
+        path("M5.88 5L7 5L7 6.25L7.75 7L16.25 7L17 6.25L17 5L18.13 5L18.5 5.13L18.88 5.5L19 5.88L19 20.13L18.88 20.5L18.5 20.88L18.13 21L5.88 21L5.5 20.88L5.13 20.5L5 20.13L5 5.88L5.13 5.5L5.5 5.13Z", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f))
+        rect(8f, 2f, 8f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f), fill = false)
+        path("M16 4L16 6L8 6L8 4", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f), role = SolidRole.Cut)
         path("M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
     }).also { _clipboard = it }

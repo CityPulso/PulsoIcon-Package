@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandPhosphorIcons: PulsoIconSpec? = null
@@ -18,9 +19,17 @@ val PulsoIcons.BrandPhosphorIcons: PulsoIconSpec
         path("M7 3h5v9H7zM7 3l5 9", motion = IconMotion(Recipe.Draw, d = 0.24f))
         path("M7 12h5v9a5 5 0 0 1-5-5z", motion = IconMotion(Recipe.Draw, d = 0.36f))
     }, solid = {
+        path("M8.75 4L11 4L11 8.13Z", motion = IconMotion(Recipe.Draw, d = 0.24f))
+        path("M13 4L14.75 4.25L15.63 4.75L16.25 5.38L16.63 6L16.88 7.38L17 7.5L16.88 7.63L16.75 8.75L16.25 9.63L15.63 10.25L15 10.63L13.63 10.88L13.5 11L13 11Z", motion = IconMotion(Recipe.Draw, d = 0.12f))
+        path("M8 6.88L10.25 11L8 11Z", motion = IconMotion(Recipe.Draw, d = 0.24f))
+        path("M8 13L11 13L11 19.88L9.88 19.38L9.38 19L8.63 18.13L8.25 17.38L8.13 16.5L8 16.38Z", motion = IconMotion(Recipe.Draw, d = 0.36f))
         path("M12 3v18", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M12 3.5L12 11.75", motion = IconMotion(Recipe.Draw), role = SolidRole.Cut)
         path("M12 3h1.5a4.5 4.5 0 0 1 0 9H12", motion = IconMotion(Recipe.Draw, d = 0.12f), fill = false)
-        path("M7 3h 5 v 9 H 7 z", motion = IconMotion(Recipe.Draw, d = 0.24f), fill = false)
-        path("M7 3l 5 9", motion = IconMotion(Recipe.Draw, d = 0.24f), fill = false)
-        path("M7 12h5v9a5 5 0 0 1-5-5z", motion = IconMotion(Recipe.Draw, d = 0.36f))
+        path("M7 3h5v9H7zM7 3l5 9", motion = IconMotion(Recipe.Draw, d = 0.24f), fill = false)
+        path("M12 3.5L12 11.75", motion = IconMotion(Recipe.Draw, d = 0.24f), role = SolidRole.Cut)
+        path("M11.75 12L7.5 12", motion = IconMotion(Recipe.Draw, d = 0.24f), role = SolidRole.Cut)
+        path("M7.6 4.07L11.4 10.93", motion = IconMotion(Recipe.Draw, d = 0.24f), role = SolidRole.Cut)
+        path("M7 12h5v9a5 5 0 0 1-5-5z", motion = IconMotion(Recipe.Draw, d = 0.36f), fill = false)
+        path("M7.5 12L11.75 12", motion = IconMotion(Recipe.Draw, d = 0.36f), role = SolidRole.Cut)
     }).also { _brandPhosphorIcons = it }

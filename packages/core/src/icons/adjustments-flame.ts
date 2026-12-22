@@ -1,0 +1,21 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "adjustments-flame" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const AdjustmentsFlame = icon("AdjustmentsFlame", "adjustments-flame", {
+  nodes: [
+    ["path", { d: "M4 10a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" }],
+    ["path", { d: "M6 4v4" }],
+    ["path", { d: "M6 12v8" }],
+    ["path", { d: "M12 14c-.076 0 -.151 .004 -.225 .013c-.999 .112 -1.775 .959 -1.775 1.987c0 .317 .074 .617 .205 .883" }],
+    ["path", { d: "M12 4v9.765v.235" }],
+    ["path", { d: "M16 7a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" }],
+    ["path", { d: "M18 4v1" }],
+    [
+      "path",
+      {
+        d: "M15.5 16q 2.5 1.5 2.5 -1v-2c0 0 4 1.06 4 5c0 1.664 -.649 3.338 -2 4v-.25c0 -.957 -1.053 -1.75 -2 -1.75c-.947 0 -2 .793 -2 1.75v.25c-1.351 -.662 -2 -2 -2 -3.5c0 -1.5 1.5 -2.5 1.5 -2.5",
+      },
+      { r: "sway", a: 5, o: [18, 22] },
+    ],
+  ],
+});

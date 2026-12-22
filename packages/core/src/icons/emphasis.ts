@@ -2,6 +2,7 @@ import { icon } from "../icon.js";
 
 // Adapted from Tabler Icons "emphasis" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
 export const Emphasis = icon("Emphasis", "emphasis", {
+  text: true,
   nodes: [
     ["path", { d: "M16 5h-8v10h8m-1 -5h-7" }, { r: "pop", o: [12, 10] }],
     ["path", { d: "M6 20l0 .01" }, { r: "pop", d: 0.17, o: [6, 20] }],

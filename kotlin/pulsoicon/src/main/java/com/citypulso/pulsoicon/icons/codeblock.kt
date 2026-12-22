@@ -21,5 +21,5 @@ val PulsoIcons.Codeblock: PulsoIconSpec
         path("M5 4l-2 2l2 2", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f), fill = false)
         path("M12 4l2 2l-2 2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
         path("M8 8l1 -4", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M17 6a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-7", fill = false)
+        path("M17 6a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-7L17 11Z")
     }).also { _codeblock = it }

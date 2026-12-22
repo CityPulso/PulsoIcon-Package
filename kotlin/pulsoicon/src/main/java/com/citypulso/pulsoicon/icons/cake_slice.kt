@@ -21,6 +21,6 @@ val PulsoIcons.CakeSlice: PulsoIconSpec
     }, solid = {
         path("M16 13H3", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 9.5f, oy = 13f), role = SolidRole.Line)
         path("M16 17H3", motion = IconMotion(Recipe.GrowX, d = 0.28f, ox = 9.5f, oy = 17f), role = SolidRole.Line)
-        path("m7.2 7.9-3.388 2.5A2 2 0 0 0 3 12.01V20a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-8.654c0-2-2.44-6.026-6.44-8.026a1 1 0 0 0-1.082.057L10.4 5.6", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 21f))
+        path("m7.2 7.9-3.388 2.5A2 2 0 0 0 3 12.01V20a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-8.654c0-2-2.44-6.026-6.44-8.026a1 1 0 0 0-1.082.057L10.4 5.6Z", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 21f))
         circle(9f, 7f, 2f, motion = IconMotion(Recipe.Float, d = 0.1f, ox = 9f, oy = 7f), role = SolidRole.Cut)
     }).also { _cakeSlice = it }

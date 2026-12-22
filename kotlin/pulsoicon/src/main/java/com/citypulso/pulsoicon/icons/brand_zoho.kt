@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandZoho: PulsoIconSpec? = null
@@ -18,8 +19,18 @@ val PulsoIcons.BrandZoho: PulsoIconSpec
         polygon(floatArrayOf(11.5f, 9.97f, 16.43f, 9.1f, 17.3f, 14.03f, 12.37f, 14.9f), motion = IconMotion(Recipe.Bounce, d = 0.16f, y = -1f, a = 1.5f, ox = 14.4f, oy = 12f))
         polygon(floatArrayOf(17.32f, 9.03f, 22.22f, 10.07f, 21.18f, 14.97f, 16.28f, 13.93f), motion = IconMotion(Recipe.Bounce, d = 0.24f, y = -1f, a = 1.5f, ox = 19.25f, oy = 12f))
     }, solid = {
+        path("M5.63 10.25L5.88 10.25L6 11.13L6.13 11.25L5.75 13.25L3.63 13.75L3 10.88L3.88 10.75L5 10.38L5.5 10.38Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 4.75f, oy = 12f))
+        path("M8.38 10.25L9.25 10.5L10.5 10.63L10.63 10.75L10.88 12.63L11 12.75L10.88 13.63L10.75 13.75L10 13.5L8.63 13.38L8.38 11.75L8.25 11.63Z", motion = IconMotion(Recipe.Bounce, d = 0.08f, y = -1f, a = 1.5f, ox = 9.6f, oy = 12f))
+        path("M15.5 10.25L15.63 10.25L15.63 10.75L15.75 10.88L15.75 11.63L15.63 11.75L15.38 13.38L14 13.5L13.25 13.75L13.13 13.63L13 12.75L13.13 12.63L13.38 10.75L13.5 10.63L14.75 10.5Z", motion = IconMotion(Recipe.Bounce, d = 0.16f, y = -1f, a = 1.5f, ox = 14.4f, oy = 12f))
+        path("M18.13 10.25L21 10.88L20.38 13.75L18.25 13.25L18 12.38L18 11.75L17.88 11.63Z", motion = IconMotion(Recipe.Bounce, d = 0.24f, y = -1f, a = 1.5f, ox = 19.25f, oy = 12f))
         polygon(floatArrayOf(1.78f, 10.07f, 6.68f, 9.03f, 7.72f, 13.93f, 2.82f, 14.97f), motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 4.75f, oy = 12f), fill = false)
+        path("M6.78 9.5L7.67 13.7", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 4.75f, oy = 12f), role = SolidRole.Cut)
         polygon(floatArrayOf(7.57f, 9.1f, 12.5f, 9.97f, 11.63f, 14.9f, 6.7f, 14.03f), motion = IconMotion(Recipe.Bounce, d = 0.08f, y = -1f, a = 1.5f, ox = 9.6f, oy = 12f), fill = false)
+        path("M12.42 10.44L11.75 14.2", motion = IconMotion(Recipe.Bounce, d = 0.08f, y = -1f, a = 1.5f, ox = 9.6f, oy = 12f), role = SolidRole.Cut)
+        path("M6.78 13.56L7.45 9.8", motion = IconMotion(Recipe.Bounce, d = 0.08f, y = -1f, a = 1.5f, ox = 9.6f, oy = 12f), role = SolidRole.Cut)
         polygon(floatArrayOf(11.5f, 9.97f, 16.43f, 9.1f, 17.3f, 14.03f, 12.37f, 14.9f), motion = IconMotion(Recipe.Bounce, d = 0.16f, y = -1f, a = 1.5f, ox = 14.4f, oy = 12f), fill = false)
+        path("M16.55 9.8L17.22 13.56", motion = IconMotion(Recipe.Bounce, d = 0.16f, y = -1f, a = 1.5f, ox = 14.4f, oy = 12f), role = SolidRole.Cut)
+        path("M12.25 14.2L11.58 10.44", motion = IconMotion(Recipe.Bounce, d = 0.16f, y = -1f, a = 1.5f, ox = 14.4f, oy = 12f), role = SolidRole.Cut)
         polygon(floatArrayOf(17.32f, 9.03f, 22.22f, 10.07f, 21.18f, 14.97f, 16.28f, 13.93f), motion = IconMotion(Recipe.Bounce, d = 0.24f, y = -1f, a = 1.5f, ox = 19.25f, oy = 12f), fill = false)
+        path("M16.33 13.7L17.22 9.5", motion = IconMotion(Recipe.Bounce, d = 0.24f, y = -1f, a = 1.5f, ox = 19.25f, oy = 12f), role = SolidRole.Cut)
     }).also { _brandZoho = it }

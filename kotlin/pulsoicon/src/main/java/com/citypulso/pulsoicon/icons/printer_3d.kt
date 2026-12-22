@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _printer3d: PulsoIconSpec? = null
@@ -21,11 +22,11 @@ val PulsoIcons.Printer3d: PulsoIconSpec
         path("M4 8h4", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 8f))
         path("M8.635 10.093A2 2 0 018 8.631V7a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 01-.293.707l-1 1a1 1 0 01-1.414 0z", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 10f, oy = 9f))
     }, solid = {
-        path("M10 11v1", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 10f, oy = 9f), fill = false)
-        path("M12 8h8", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 8f), fill = false)
-        path("M15 20v-3a1 1 0 00-1-1H9a1 1 0 00-1 1v3", motion = IconMotion(Recipe.Grow, d = 0.15f, ox = 12f, oy = 20f), fill = false)
-        path("M4 20h16", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
-        path("M4 22V4a2 2 0 012-2h12a2 2 0 012 2v18", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
-        path("M4 8h4", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 8f), fill = false)
-        path("M8.635 10.093A2 2 0 018 8.631V7a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 01-.293.707l-1 1a1 1 0 01-1.414 0z", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 10f, oy = 9f))
+        path("M10 11v1", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 10f, oy = 9f), role = SolidRole.Line)
+        path("M12 8h8", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 8f), role = SolidRole.Line)
+        path("M15 20v-3a1 1 0 00-1-1H9a1 1 0 00-1 1v3", motion = IconMotion(Recipe.Grow, d = 0.15f, ox = 12f, oy = 20f), role = SolidRole.Line)
+        path("M4 20h16", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M4 22V4a2 2 0 012-2h12a2 2 0 012 2v18Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f))
+        path("M4 8h4", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 8f), role = SolidRole.Line)
+        path("M8.635 10.093A2 2 0 018 8.631V7a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 01-.293.707l-1 1a1 1 0 01-1.414 0z", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 10f, oy = 9f), role = SolidRole.Cut)
     }).also { _printer3d = it }

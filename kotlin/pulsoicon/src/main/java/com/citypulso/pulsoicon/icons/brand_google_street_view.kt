@@ -22,5 +22,5 @@ val PulsoIcons.BrandGoogleStreetView: PulsoIconSpec
         rect(3f, 3f, 18f, 18f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M9.75 6.75A2.5 2.5 0 1 0 10.5 8.5h-2.5", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 8f, oy = 8.5f), role = SolidRole.Line)
         circle(15.5f, 9f, 2.75f, motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 15.5f, oy = 9f), role = SolidRole.Line)
-        path("M10.5 21v-3.5a5 5 0 0 1 10 0V21", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 15.5f, oy = 18f), role = SolidRole.Cut)
+        path("M10.5 21v-3.5a5 5 0 0 1 10 0V21", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 15.5f, oy = 18f), role = SolidRole.Line)
     }).also { _brandGoogleStreetView = it }

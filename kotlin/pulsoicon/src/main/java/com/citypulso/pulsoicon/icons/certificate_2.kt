@@ -22,5 +22,5 @@ val PulsoIcons.Certificate2: PulsoIconSpec
         path("M9 15a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Swing, d = 0.15f, a = 10f, ox = 12f, oy = 15f), role = SolidRole.Cut)
         path("M10 7h4", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 10f, oy = 7f), role = SolidRole.Line)
         path("M10 18v4l2 -1l2 1v-4", motion = IconMotion(Recipe.Swing, d = 0.15f, a = 10f, ox = 12f, oy = 15f))
-        path("M10 19h-2a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M10 19h-2a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-2Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }).also { _certificate2 = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _deviceIpadUp: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.DeviceIpadUp: PulsoIconSpec
         path("M22 19l-3 -3l-3 3", motion = IconMotion(Recipe.Slide, d = 0.1f, y = -1f, a = 1.5f, ox = 19f, oy = 17.5f))
         path("M13.5 21h-6.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v7")
     }, solid = {
-        path("M9 18h3", fill = false)
+        path("M9 18h3", role = SolidRole.Line)
         path("M19 22v-6", motion = IconMotion(Recipe.Slide, d = 0.1f, y = -1f, a = 1.5f, ox = 19f, oy = 19f), fill = false)
         path("M22 19l-3 -3l-3 3", motion = IconMotion(Recipe.Slide, d = 0.1f, y = -1f, a = 1.5f, ox = 19f, oy = 17.5f), fill = false)
-        path("M13.5 21h-6.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v7", fill = false)
+        path("M13.5 21h-6.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v7L13.5 12Z")
     }).also { _deviceIpadUp = it }

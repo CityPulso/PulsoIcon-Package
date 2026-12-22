@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _playstationGamepad: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.PlaystationGamepad: PulsoIconSpec
         path("M8 16C9.10457 16 10 15.1046 10 14C10 12.8954 9.10457 12 8 12C6.89543 12 6 12.8954 6 14C6 15.1046 6.89543 16 8 16Z", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.25f, ox = 8f, oy = 14f))
         path("M16 16C17.1046 16 18 15.1046 18 14C18 12.8954 17.1046 12 16 12C14.8954 12 14 12.8954 14 14C14 15.1046 14.8954 16 16 16Z", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.25f, ox = 16f, oy = 14f))
     }, solid = {
-        path("M17.5 17.5C20 21 23.9486 18.4151 23 15C21.5753 9.87113 20.8001 7.01556 20.3969 5.50793C20.1597 4.62136 19.3562 4 18.4384 4L5.56155 4C4.64382 4 3.844 4.62481 3.62085 5.515C2.7815 8.86349 2.0326 11.8016 1.14415 15C0.195501 18.4151 4.14415 21 6.64415 17.5", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
-        path("M16 4V6C16 7.10457 15.1046 8 14 8H10C8.89543 8 8 7.10457 8 6L8 4", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
-        path("M8 16C9.10457 16 10 15.1046 10 14C10 12.8954 9.10457 12 8 12C6.89543 12 6 12.8954 6 14C6 15.1046 6.89543 16 8 16Z", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.25f, ox = 8f, oy = 14f))
-        path("M16 16C17.1046 16 18 15.1046 18 14C18 12.8954 17.1046 12 16 12C14.8954 12 14 12.8954 14 14C14 15.1046 14.8954 16 16 16Z", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.25f, ox = 16f, oy = 14f))
+        path("M17.5 17.5C20 21 23.9486 18.4151 23 15C21.5753 9.87113 20.8001 7.01556 20.3969 5.50793C20.1597 4.62136 19.3562 4 18.4384 4L5.56155 4C4.64382 4 3.844 4.62481 3.62085 5.515C2.7815 8.86349 2.0326 11.8016 1.14415 15C0.195501 18.4151 4.14415 21 6.64415 17.5Z", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f))
+        path("M16 4V6C16 7.10457 15.1046 8 14 8H10C8.89543 8 8 7.10457 8 6L8 4", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M8 16C9.10457 16 10 15.1046 10 14C10 12.8954 9.10457 12 8 12C6.89543 12 6 12.8954 6 14C6 15.1046 6.89543 16 8 16Z", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.25f, ox = 8f, oy = 14f), role = SolidRole.Cut)
+        path("M16 16C17.1046 16 18 15.1046 18 14C18 12.8954 17.1046 12 16 12C14.8954 12 14 12.8954 14 14C14 15.1046 14.8954 16 16 16Z", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.25f, ox = 16f, oy = 14f), role = SolidRole.Cut)
     }).also { _playstationGamepad = it }

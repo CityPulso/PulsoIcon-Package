@@ -19,6 +19,6 @@ val PulsoIcons.MarkerCircle: PulsoIconSpec
         path("M10 14l2-7 2 7", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 15f))
     }, solid = {
         circle(12f, 12f, 10f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
-        path("M8 21.2V14h8v7.2", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 15f), role = SolidRole.Cut)
+        path("M8 21.2V14h8v7.2", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 15f), role = SolidRole.Line)
         path("M10 14l2-7 2 7", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 15f), role = SolidRole.Cut)
     }).also { _markerCircle = it }

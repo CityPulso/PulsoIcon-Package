@@ -23,6 +23,6 @@ val PulsoIcons.Salt: PulsoIconSpec
         path("M12 13v.01", motion = IconMotion(Recipe.Drop, d = 0.25f, a = 3f), role = SolidRole.Line)
         path("M10 16v.01", motion = IconMotion(Recipe.Drop, d = 0.3f, a = 3f), role = SolidRole.Line)
         path("M14 16v.01", motion = IconMotion(Recipe.Drop, d = 0.35f, a = 3f), role = SolidRole.Line)
-        path("M7.5 8h9l-.281 -2.248a2 2 0 0 0 -1.985 -1.752h-4.468a2 2 0 0 0 -1.986 1.752l-.28 2.248", motion = IconMotion(Recipe.Lift, y = -1f))
-        path("M7.5 8l-1.612 9.671a2 2 0 0 0 1.973 2.329h8.278a2 2 0 0 0 1.973 -2.329l-1.612 -9.671", motion = IconMotion(Recipe.Shake, d = 0.05f, ox = 12f, oy = 14f))
+        path("M7.5 8h9l-.281 -2.248a2 2 0 0 0 -1.985 -1.752h-4.468a2 2 0 0 0 -1.986 1.752l-.28 2.248", motion = IconMotion(Recipe.Lift, y = -1f), fill = false)
+        path("M7.5 8l-1.612 9.671a2 2 0 0 0 1.973 2.329h8.278a2 2 0 0 0 1.973 -2.329l-1.612 -9.671Z", motion = IconMotion(Recipe.Shake, d = 0.05f, ox = 12f, oy = 14f))
     }).also { _salt = it }

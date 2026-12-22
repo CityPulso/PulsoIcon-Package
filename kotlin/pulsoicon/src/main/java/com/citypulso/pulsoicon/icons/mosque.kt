@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _mosque: PulsoIconSpec? = null
@@ -20,10 +21,18 @@ val PulsoIcons.Mosque: PulsoIconSpec
         path("M3 9h4", motion = IconMotion(Recipe.Fade, d = 0.15f, ox = 5f, oy = 9f))
         path("M7 22V6a5 5 0 00-2-4 5 5 0 00-2 4v14a2 2 0 002 2h14a2 2 0 002-2v-7", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f))
     }, solid = {
+        path("M5 3.38L5.63 4.25L5.88 5L5.88 5.5L6 5.63L6 8L4 8L4 5.63L4.13 5.5L4.13 5L4.38 4.25Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f))
+        path("M13.38 9L14.63 9L16.63 9.63L16.88 9.88L17.5 10.13L18.38 10.88L19.25 12L8.75 12L9.13 11.38L10.5 10.13L11.63 9.5Z", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1f, ox = 14f, oy = 10.5f))
+        path("M4 10L6 10L6 21L4.88 21L4.5 20.88L4.13 20.5L4 20.13Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f))
+        path("M8 14L20 14L20 20.13L19.88 20.5L19.5 20.88L19.13 21L17 21L17 18.5L16.88 18.38L16.88 18L16.38 17.13L15.88 16.63L15 16.13L13.5 16L13.38 16.13L13 16.13L12.13 16.63L11.38 17.5L11 18.5L11 21L8 21Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f))
         path("M12.268 2a2 2 0 003.465 2", motion = IconMotion(Recipe.Swing, a = 10f, ox = 14f, oy = 8f), fill = false)
-        path("M14 5 L14 8", motion = IconMotion(Recipe.Swing, a = 10f, ox = 14f, oy = 8f), fill = false)
-        path("M16 22v-3a2 2 0 00-4 0v3", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 14f, oy = 22f))
-        path("M21 13c-.662-1.497-1.666-2.753-2.9-3.63C16.825 8.47 15.422 8 14 8s-2.826.47-4.1 1.37C8.668 10.248 7.663 11.504 7 13z", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1f, ox = 14f, oy = 10.5f))
+        path("M14 5 L14 8", motion = IconMotion(Recipe.Swing, a = 10f, ox = 14f, oy = 8f), role = SolidRole.Line)
+        path("M16 22v-3a2 2 0 00-4 0v3", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 14f, oy = 22f), fill = false)
+        path("M21 13c-.662-1.497-1.666-2.753-2.9-3.63C16.825 8.47 15.422 8 14 8s-2.826.47-4.1 1.37C8.668 10.248 7.663 11.504 7 13z", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1f, ox = 14f, oy = 10.5f), fill = false)
+        path("M14.18 8.01L13.82 8.01", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1f, ox = 14f, oy = 10.5f), role = SolidRole.Cut)
+        path("M8.12 11.11L7.56 11.93L7 13L20.25 13", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1f, ox = 14f, oy = 10.5f), role = SolidRole.Cut)
         path("M3 9h4", motion = IconMotion(Recipe.Fade, d = 0.15f, ox = 5f, oy = 9f), fill = false)
+        path("M3.5 9L6.5 9", motion = IconMotion(Recipe.Fade, d = 0.15f, ox = 5f, oy = 9f), role = SolidRole.Cut)
         path("M7 22V6a5 5 0 00-2-4 5 5 0 00-2 4v14a2 2 0 002 2h14a2 2 0 002-2v-7", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), fill = false)
+        path("M7 21.5L7 10.5", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), role = SolidRole.Cut)
     }).also { _mosque = it }

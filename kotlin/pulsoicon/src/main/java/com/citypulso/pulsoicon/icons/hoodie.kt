@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _hoodie: PulsoIconSpec? = null
@@ -22,12 +23,12 @@ val PulsoIcons.Hoodie: PulsoIconSpec
         path("M13.5 9v3", motion = IconMotion(Recipe.Swing, d = 0.15f, a = 15f, ox = 13.5f, oy = 9f))
         path("M9 17h6", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f))
     }, solid = {
-        path("M8 5 4 6.4a2 2 0 0 0-1.3 1.8L2 19a1 1 0 0 0 1 1h3v1a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-1h3a1 1 0 0 0 1-1l-.7-10.8A2 2 0 0 0 20 6.4L16 5", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f), fill = false)
+        path("M8 5 4 6.4a2 2 0 0 0-1.3 1.8L2 19a1 1 0 0 0 1 1h3v1a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-1h3a1 1 0 0 0 1-1l-.7-10.8A2 2 0 0 0 20 6.4L16 5Z", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f))
         path("M8 6V5a4 3 0 0 1 8 0v1", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f), fill = false)
-        path("M9.5 5.5c0 2 1 3.5 2.5 3.5s2.5-1.5 2.5-3.5", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f), fill = false)
-        path("M6 12v8", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f), fill = false)
-        path("M18 12v8", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f), fill = false)
-        path("M10.5 9v3", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 10.5f, oy = 9f), fill = false)
-        path("M13.5 9v3", motion = IconMotion(Recipe.Swing, d = 0.15f, a = 15f, ox = 13.5f, oy = 9f), fill = false)
-        path("M9 17h6", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f), fill = false)
+        path("M9.5 5.5c0 2 1 3.5 2.5 3.5s2.5-1.5 2.5-3.5", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f), role = SolidRole.Line)
+        path("M6 12v8", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f), role = SolidRole.Line)
+        path("M18 12v8", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f), role = SolidRole.Line)
+        path("M10.5 9v3", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 10.5f, oy = 9f), role = SolidRole.Line)
+        path("M13.5 9v3", motion = IconMotion(Recipe.Swing, d = 0.15f, a = 15f, ox = 13.5f, oy = 9f), role = SolidRole.Line)
+        path("M9 17h6", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 2f), role = SolidRole.Line)
     }).also { _hoodie = it }

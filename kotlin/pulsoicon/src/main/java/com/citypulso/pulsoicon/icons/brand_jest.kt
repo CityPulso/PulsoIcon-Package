@@ -19,9 +19,11 @@ val PulsoIcons.BrandJest: PulsoIconSpec
         circle(17.5f, 13f, 2f, motion = IconMotion(Recipe.Bounce, d = 0.19f, y = -1f, a = 1f))
         path("M5 14.5c-1 3.5 1.5 6.5 6 6.5 4.5 0 8-2.5 8-6.5", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
-        path("M8 3h8l-4 6.5z", motion = IconMotion(Recipe.Drop, y = -1f, a = 2f))
+        path("M9.75 4L14.25 4L12 7.63Z", motion = IconMotion(Recipe.Drop, y = -1f, a = 2f))
+        path("M9.25 14.13L9.63 14.88L10.13 15.38L11 15.88L11.38 15.88L11.5 16L12.5 16L13.5 15.63L14.38 14.88L14.75 14.13L15.13 14.88L16 15.63L17 16L17.75 16L17.5 16.75L17 17.38L16.88 17.75L15 19.13L14.75 19.13L13.75 19.63L12.75 19.75L12.63 19.88L11.63 19.88L11.5 20L9.5 19.88L9 19.63L8.63 19.63L7.38 19L6.63 18.38L5.88 16.88L5.88 15.88L6 16L7 16L8 15.63L8.88 14.88Z", motion = IconMotion(Recipe.Draw, d = 0.25f))
+        path("M8 3h8l-4 6.5z", motion = IconMotion(Recipe.Drop, y = -1f, a = 2f), fill = false)
         circle(6.5f, 13f, 2f, motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f), fill = false)
         circle(12f, 13f, 2f, motion = IconMotion(Recipe.Bounce, d = 0.12f, y = -1f, a = 1f), fill = false)
         circle(17.5f, 13f, 2f, motion = IconMotion(Recipe.Bounce, d = 0.19f, y = -1f, a = 1f), fill = false)
-        path("M5 14.5c-1 3.5 1.5 6.5 6 6.5 4.5 0 8-2.5 8-6.5", motion = IconMotion(Recipe.Draw, d = 0.25f))
+        path("M5 14.5c-1 3.5 1.5 6.5 6 6.5 4.5 0 8-2.5 8-6.5", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
     }).also { _brandJest = it }

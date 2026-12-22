@@ -20,9 +20,13 @@ val PulsoIcons.MusicPin: PulsoIconSpec
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M3 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0")
+        path("M10 5L18 5L18 7L10 7Z")
+        path("M6 15L7.13 15.38L7.63 15.88L8 17L7.63 18.13L7.13 18.63L6 19L4.88 18.63L4.38 18.13L4 17L4.38 15.88L4.88 15.38Z")
+        path("M18.63 16.13L19.38 16.13L20.13 16.38L20.63 17L20.88 17.63L20.88 18.5L20.63 19L20.25 19.63L19.13 20.63L18.88 20.63L17.75 19.63L17.13 18.5L17.13 17.63L17.38 17L17.88 16.38Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 19f))
+        path("M3 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0", fill = false)
+        path("M8.51 15.46L8.12 14.88", role = SolidRole.Cut)
         path("M9 17v-13h10v7", fill = false)
         path("M9 8h10", fill = false)
-        path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 19f))
-        path("M19 18v.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 19f), role = SolidRole.Line)
+        path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 19f), fill = false)
+        path("M19 18v.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 19f), role = SolidRole.Cut)
     }).also { _musicPin = it }

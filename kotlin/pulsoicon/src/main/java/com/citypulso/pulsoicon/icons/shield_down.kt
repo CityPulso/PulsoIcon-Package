@@ -17,7 +17,7 @@ val PulsoIcons.ShieldDown: PulsoIconSpec
         path("M19 16v6", motion = IconMotion(Recipe.Slide, y = 1f, a = 2f))
         path("M22 19l-3 3l-3 -3", motion = IconMotion(Recipe.Slide, y = 1f, a = 2f))
     }, solid = {
-        path("M12.444 20.876c-.147 .044 -.295 .085 -.444 .124a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 .117 6.343", fill = false)
+        path("M12.444 20.876c-.147 .044 -.295 .085 -.444 .124a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 .117 6.343L12.444 12.343Z")
         path("M19 16v6", motion = IconMotion(Recipe.Slide, y = 1f, a = 2f), fill = false)
         path("M22 19l-3 3l-3 -3", motion = IconMotion(Recipe.Slide, y = 1f, a = 2f), fill = false)
     }).also { _shieldDown = it }

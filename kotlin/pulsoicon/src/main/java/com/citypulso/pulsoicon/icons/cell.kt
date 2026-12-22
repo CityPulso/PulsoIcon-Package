@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cell: PulsoIconSpec? = null
@@ -17,7 +18,12 @@ val PulsoIcons.Cell: PulsoIconSpec
         path("M12 11l4 2l4 -2v-5l-4 -2l-4 2", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 16f, oy = 8.5f))
         path("M8 13v5l4 2l4 -2v-5", motion = IconMotion(Recipe.Pop, d = 0.2f, a = 0.15f, ox = 12f, oy = 16.5f))
     }, solid = {
-        path("M8 4l-4 2v5l4 2l4 -2v-5l-4 -2", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 8f, oy = 8.5f))
-        path("M12 11l4 2l4 -2v-5l-4 -2l-4 2", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 16f, oy = 8.5f))
-        path("M8 13v5l4 2l4 -2v-5", motion = IconMotion(Recipe.Pop, d = 0.2f, a = 0.15f, ox = 12f, oy = 16.5f))
+        path("M8 5.13L11 6.63L11 10.38L8 11.88L5 10.38L5 6.63Z", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 8f, oy = 8.5f))
+        path("M16 5.13L19 6.63L19 10.38L16 11.88L13 10.38L13 6.63Z", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 16f, oy = 8.5f))
+        path("M12 12.13L15 13.63L15 17.38L12 18.88L9 17.38L9 13.63Z", motion = IconMotion(Recipe.Pop, d = 0.2f, a = 0.15f, ox = 12f, oy = 16.5f))
+        path("M8 4l-4 2v5l4 2l4 -2v-5l-4 -2", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 8f, oy = 8.5f), fill = false)
+        path("M8.44 12.78L12 11L12 6.5", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 8f, oy = 8.5f), role = SolidRole.Cut)
+        path("M12 11l4 2l4 -2v-5l-4 -2l-4 2", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 16f, oy = 8.5f), fill = false)
+        path("M12 11L15.56 12.78", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 16f, oy = 8.5f), role = SolidRole.Cut)
+        path("M8 13v5l4 2l4 -2v-5", motion = IconMotion(Recipe.Pop, d = 0.2f, a = 0.15f, ox = 12f, oy = 16.5f), fill = false)
     }).also { _cell = it }

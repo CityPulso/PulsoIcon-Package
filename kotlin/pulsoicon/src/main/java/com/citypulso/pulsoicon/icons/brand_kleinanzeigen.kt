@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandKleinanzeigen: PulsoIconSpec? = null
@@ -17,7 +18,14 @@ val PulsoIcons.BrandKleinanzeigen: PulsoIconSpec
         path("M10.5 11a3 3 0 1 1 3 3.5", motion = IconMotion(Recipe.Draw, d = 0.1f))
         circle(15.5f, 17f, 4f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 15.5f, oy = 17f))
     }, solid = {
-        rect(4f, 2f, 6.5f, 20f, 3.25f, 3.25f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 7.25f, oy = 22f))
+        path("M5 3L9.5 3L9.5 21L5 21Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 7.25f, oy = 22f))
+        path("M12.88 9.63L14 9.63L14.63 10L15 10.38L15.38 11.13L15.25 12L13.5 12.38L12.5 13.13L12.13 13.25L11.5 14.13L11.5 11.25L12 10.25Z", motion = IconMotion(Recipe.Draw, d = 0.1f))
+        path("M16.25 14.25L16.63 14.25L17.63 14.88L18.25 15.88L18.38 16.88L18.5 17L18.38 17.13L18.25 18.13L17.63 19.13L16.63 19.75L15.63 19.88L15.5 20L15.38 19.88L14.38 19.75L13.38 19.13L12.75 18.13L12.63 17.13L12.5 17L12.63 16.88L12.75 15.88L13.13 15.38L13.25 15.5L13.88 15.5L14.75 15.13L15.13 15.13L15.63 14.88Z", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 15.5f, oy = 17f))
+        rect(4f, 2f, 6.5f, 20f, 3.25f, 3.25f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 7.25f, oy = 22f), fill = false)
+        path("M10.5 9L10.5 19.25", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 7.25f, oy = 22f), role = SolidRole.Cut)
         path("M10.5 11a3 3 0 1 1 3 3.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
+        path("M10.5 11L11.23 9.49L11.43 9.37", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Cut)
+        path("M15.88 13.1L15.1 14.01L13.5 14.5", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Cut)
         circle(15.5f, 17f, 4f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 15.5f, oy = 17f), fill = false)
+        path("M12.05 18.9L11.8 18.53L11.5 17L11.8 15.47L12.42 14.54L12.67 14.17L13.97 13.3L15.5 13L15.94 13.09", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 15.5f, oy = 17f), role = SolidRole.Cut)
     }).also { _brandKleinanzeigen = it }

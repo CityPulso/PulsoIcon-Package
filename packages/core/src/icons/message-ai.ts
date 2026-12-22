@@ -2,7 +2,6 @@ import { icon } from "../icon.js";
 
 // Adapted from Tabler Icons "message-ai" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
 export const MessageAi = icon("MessageAi", "message-ai", {
-  text: true,
   nodes: [
     ["path", { d: "M8 9h8" }],
     ["path", { d: "M8 13h3.5" }],

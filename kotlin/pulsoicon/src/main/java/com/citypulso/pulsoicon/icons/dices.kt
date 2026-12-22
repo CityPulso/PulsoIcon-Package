@@ -21,10 +21,11 @@ val PulsoIcons.Dices: PulsoIconSpec
         path("M15 6h.01", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 16f, oy = 8f))
         path("M18 9h.01", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 16f, oy = 8f))
     }, solid = {
-        rect(2f, 10f, 12f, 12f, 2f, 2f, motion = IconMotion(Recipe.Spin, a = -90f, ox = 8f, oy = 16f))
+        path("M3 11L13 11L13 21L3 21Z", motion = IconMotion(Recipe.Spin, a = -90f, ox = 8f, oy = 16f))
+        rect(2f, 10f, 12f, 12f, 2f, 2f, motion = IconMotion(Recipe.Spin, a = -90f, ox = 8f, oy = 16f), fill = false)
         path("m17.92 14 3.5-3.5a2.24 2.24 0 0 0 0-3l-5-4.92a2.24 2.24 0 0 0-3 0L10 6", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 16f, oy = 8f), fill = false)
-        path("M6 18h.01", motion = IconMotion(Recipe.Spin, a = -90f, ox = 8f, oy = 16f), role = SolidRole.Line)
-        path("M10 14h.01", motion = IconMotion(Recipe.Spin, a = -90f, ox = 8f, oy = 16f), role = SolidRole.Line)
+        path("M6 18h.01", motion = IconMotion(Recipe.Spin, a = -90f, ox = 8f, oy = 16f), role = SolidRole.Cut)
+        path("M10 14h.01", motion = IconMotion(Recipe.Spin, a = -90f, ox = 8f, oy = 16f), role = SolidRole.Cut)
         path("M15 6h.01", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 16f, oy = 8f), fill = false)
         path("M18 9h.01", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 16f, oy = 8f), fill = false)
     }).also { _dices = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _globeQuestion: PulsoIconSpec? = null
@@ -21,12 +22,12 @@ val PulsoIcons.GlobeQuestion: PulsoIconSpec
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 19f, oy = 22f))
         path("M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M20.975 11.33a9 9 0 1 0 -5.673 9.043", fill = false)
-        path("M3.6 9h16.8", fill = false)
-        path("M3.6 15h9.9", fill = false)
-        path("M11.5 3a17 17 0 0 0 0 18", fill = false)
-        path("M12.5 3a 16.988 16.988 0 0 1 2.57 9.518", fill = false)
-        path("M14.014 17.921a 17 17 0 0 1 -1.514 3.079", fill = false)
+        path("M20.975 11.33a9 9 0 1 0 -5.673 9.043L15.302 11.33Z")
+        path("M3.6 9h16.8", role = SolidRole.Line)
+        path("M3.6 15h9.9", role = SolidRole.Line)
+        path("M11.5 3a17 17 0 0 0 0 18", role = SolidRole.Line)
+        path("M12.5 3a 16.988 16.988 0 0 1 2.57 9.518", role = SolidRole.Line)
+        path("M14.014 17.921a 17 17 0 0 1 -1.514 3.079", role = SolidRole.Line)
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 19f, oy = 22f), fill = false)
         path("M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
     }).also { _globeQuestion = it }

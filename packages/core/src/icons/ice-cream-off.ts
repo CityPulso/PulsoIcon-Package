@@ -9,10 +9,4 @@ export const IceCreamOff = icon("IceCreamOff", "ice-cream-off", {
     ["path", { d: "M8 14.5l4.488 -1.964" }, { r: "sway", a: 4, o: [12, 21] }],
     ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15, o: [12, 12] }],
   ],
-  solid: [
-    ["path", { d: "m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11" }, { r: "sway", a: 4, o: [12, 21] }],
-    ["path", { d: "M17 7A5 5 0 0 0 7 7" }, { r: "sway", a: 4, o: [12, 21] }],
-    ["path", { d: "M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4", fill: "none" }, { r: "sway", a: 4, o: [12, 21] }],
-    ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15, o: [12, 12] }, "line"],
-  ],
 });

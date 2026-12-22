@@ -18,7 +18,7 @@ val PulsoIcons.WatchCheck: PulsoIconSpec
         path("M9 6v-3h6v3")
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M11 18h-2a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v5.5", fill = false)
+        path("M11 18h-2a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v5.5L11 14.5Z")
         path("M9 18v3h2.5", fill = false)
         path("M9 6v-3h6v3", fill = false)
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)

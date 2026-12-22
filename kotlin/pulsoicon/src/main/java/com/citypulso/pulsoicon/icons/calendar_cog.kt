@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _calendarCog: PulsoIconSpec? = null
@@ -29,15 +30,15 @@ val PulsoIcons.CalendarCog: PulsoIconSpec
     }, solid = {
         path("m15.228 16.852-.923-.383", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m15.228 19.148-.923.383", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
-        path("M16 2v3", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 3.5f), fill = false)
+        path("M16 2v3", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 3.5f), role = SolidRole.Line)
         path("m16.47 14.305.382.923", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m16.852 20.772-.383.924", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m19.148 15.228.383-.923", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m19.53 21.696-.382-.924", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m20.773 16.852.924-.383", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m20.773 19.148.924.383", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
-        path("M21 10.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h5.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M3 9h18", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M8 2v3", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3.5f), fill = false)
+        path("M21 10.5V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h5.5L10.5 10.5Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M3 9h18", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M8 2v3", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3.5f), role = SolidRole.Line)
         circle(18f, 18f, 3f, motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f))
     }).also { _calendarCog = it }

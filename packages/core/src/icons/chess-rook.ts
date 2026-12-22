@@ -1,6 +1,5 @@
 import { icon } from "../icon.js";
 
-// Solid from Tabler Icons "chess-rook" filled (MIT, Copyright (c) 2020-2026 Paweł Kuna).
 export const ChessRook = icon("ChessRook", "chess-rook", {
   svg: { r: "stamp", a: 0.3, o: [12, 22] },
   nodes: [
@@ -12,14 +11,24 @@ export const ChessRook = icon("ChessRook", "chess-rook", {
     ["path", { d: "M6 4h12" }],
     ["path", { d: "m7 18 1-9" }],
   ],
+  // Solid drawn from the regions the outline encloses (scripts/solid-regions.ts): fills first, then the strokes.
   solid: [
+    ["path", { d: "M7 5L17 5L17 7.13L16.88 7.5L16.5 7.88L16.13 8L7.88 8L7.5 7.88L7.13 7.5L7 7.13Z" }],
     [
       "path",
       {
-        d: "M14 3a1 1 0 0 1 .993 .883l.007 .117v2h1.652l.362 -2.164a1 1 0 0 1 1.034 -.836l.116 .013a1 1 0 0 1 .836 1.035l-.013 .116l-.5 3a1 1 0 0 1 -.865 .829l-.122 .007h-1.383l.877 7.89a1 1 0 0 1 -.877 1.103l-.117 .007h-8a1 1 0 0 1 -1 -.993l.006 -.117l.877 -7.89h-1.383a1 1 0 0 1 -.96 -.718l-.026 -.118l-.5 -3a1 1 0 0 1 1.947 -.442l.025 .114l.361 2.164h1.653v-2a1 1 0 0 1 1.993 -.117l.007 .117v2h2v-2a1 1 0 0 1 1 -1z",
-        stroke: "none",
+        d: "M8.88 10L15.13 10L15.13 10.88L15.25 11L15.25 12L15.38 12.13L15.38 13.13L15.5 13.25L15.5 14.25L15.63 14.38L15.63 15.38L15.75 15.5L15.88 17L8.13 17L8.25 15.5L8.38 15.38L8.38 14.38L8.5 14.25L8.5 13.25L8.63 13.13L8.63 12.13L8.75 12L8.75 11L8.88 10.88Z",
       },
     ],
-    ["path", { d: "M18 18h-12a1 1 0 0 0 -1 1a2 2 0 0 0 2 2h10a2 2 0 0 0 1.987 -1.768l.011 -.174a1 1 0 0 0 -.998 -1.058z", stroke: "none" }],
+    ["path", { d: "M6.88 19L17.13 19L17.5 19.13L17.88 19.5L18 19.88L18 21L6 21L6 19.88L6.13 19.5L6.5 19.13Z" }],
+    ["path", { d: "M5 20a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z", fill: "none" }],
+    ["path", { d: "M7.25 18L16.75 18" }, undefined, "cut"],
+    ["path", { d: "M10 2v2", fill: "none" }],
+    ["path", { d: "M14 2v2", fill: "none" }],
+    ["path", { d: "m17 18-1-9", fill: "none" }],
+    ["path", { d: "M6 2v5a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2", fill: "none" }],
+    ["path", { d: "M8.25 9L15.75 9" }, undefined, "cut"],
+    ["path", { d: "M6 4h12", fill: "none" }],
+    ["path", { d: "m7 18 1-9", fill: "none" }],
   ],
 });

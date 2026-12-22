@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _calendarUp: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.CalendarUp: PulsoIconSpec
         path("M19 22v-6", motion = IconMotion(Recipe.Slide, y = -1f, a = 2f))
         path("M22 19l-3 -3l-3 3", motion = IconMotion(Recipe.Slide, y = -1f, a = 2f))
     }, solid = {
-        path("M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5", fill = false)
-        path("M16 3v4", fill = false)
-        path("M8 3v4", fill = false)
-        path("M4 11h16", fill = false)
+        path("M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5L12.5 12Z")
+        path("M16 3v4", role = SolidRole.Line)
+        path("M8 3v4", role = SolidRole.Line)
+        path("M4 11h16", role = SolidRole.Line)
         path("M19 22v-6", motion = IconMotion(Recipe.Slide, y = -1f, a = 2f), fill = false)
         path("M22 19l-3 -3l-3 3", motion = IconMotion(Recipe.Slide, y = -1f, a = 2f), fill = false)
     }).also { _calendarUp = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _clipboardCheck: PulsoIconSpec? = null
@@ -18,6 +19,6 @@ val PulsoIcons.ClipboardCheck: PulsoIconSpec
         path("m9 14 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 14f))
     }, solid = {
         rect(8f, 2f, 8f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f))
-        path("M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        path("m9 14 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 14f), fill = false)
+        path("M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2Z", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f))
+        path("m9 14 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 14f), role = SolidRole.Line)
     }).also { _clipboardCheck = it }

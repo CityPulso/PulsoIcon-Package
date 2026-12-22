@@ -9,4 +9,20 @@ export const CloudMoon = icon("CloudMoon", "cloud-moon", {
       { r: "swing", a: 12, o: [16, 8] },
     ],
   ],
+  // Solid drawn from the regions the outline encloses (scripts/solid-regions.ts): fills first, then the strokes.
+  solid: [
+    [
+      "path",
+      {
+        d: "M7.5 13.13L7.88 13.13L9.88 14.25L10.38 15.38L10.63 15.63L10.75 16.13L11.38 16.88L11.63 17L13.63 17.13L14.13 17.38L14.63 17.88L15 19L14.63 20.13L14.13 20.63L13 21L7.13 21L4.75 20.25L3.38 18.5L3.13 16.38L3.88 14.63L4.25 14.25L5.75 13.25L7.38 13.25Z",
+      },
+      { r: "float", d: 0.1, a: 1.5, o: [9, 17] },
+    ],
+    ["path", { d: "M13 16a3 3 0 0 1 0 6H7a5 5 0 1 1 4.9-6z", fill: "none" }, { r: "float", d: 0.1, a: 1.5, o: [9, 17] }],
+    [
+      "path",
+      { d: "M18.376 14.512a6 6 0 0 0 3.461-4.127c.148-.625-.659-.97-1.248-.714a4 4 0 0 1-5.259-5.26c.255-.589-.09-1.395-.716-1.248a6 6 0 0 0-4.594 5.36", fill: "none" },
+      { r: "swing", a: 12, o: [16, 8] },
+    ],
+  ],
 });

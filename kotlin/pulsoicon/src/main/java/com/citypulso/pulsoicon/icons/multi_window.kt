@@ -20,7 +20,7 @@ val PulsoIcons.MultiWindow: PulsoIconSpec
         path("M5 7H6")
     }, solid = {
         path("M7 19V11C7 9.89543 7.89543 9 9 9H20C21.1046 9 22 9.89543 22 11V19C22 20.1046 21.1046 21 20 21H9C7.89543 21 7 20.1046 7 19Z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f))
-        path("M6.5 16H4C2.89543 16 2 15.1046 2 14V6C2 4.89543 2.89543 4 4 4H15C16.1046 4 17 4.89543 17 6V9", fill = false)
+        path("M6.5 16H4C2.89543 16 2 15.1046 2 14V6C2 4.89543 2.89543 4 4 4H15C16.1046 4 17 4.89543 17 6V9L6.5 9Z")
         path("M10 12H11", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f), role = SolidRole.Line)
-        path("M5 7H6", fill = false)
+        path("M5 7H6", role = SolidRole.Line)
     }).also { _multiWindow = it }

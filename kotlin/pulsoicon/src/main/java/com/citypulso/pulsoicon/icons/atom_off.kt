@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _atomOff: PulsoIconSpec? = null
@@ -19,8 +18,8 @@ val PulsoIcons.AtomOff: PulsoIconSpec
         path("M4.929 4.929c-1.562 1.562 .337 6 4.243 9.9c3.905 3.905 8.337 5.804 9.9 4.242m-.072 -4.071c-.767 -1.794 -2.215 -3.872 -4.172 -5.828c-1.944 -1.945 -4.041 -3.402 -5.828 -4.172", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        circle(12f, 12f, 1f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 12f))
-        path("M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
-        path("M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 12v.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 12f), fill = false)
+        path("M9.172 9.172c -3.906 3.905 -5.805 8.337 -4.243 9.9 c 1.562 1.561 6 -0.338 9.9 -4.244L16.713 12.715c 2.587 -3.277 3.642 -6.502 2.358 -7.786 c -1.284 -1.284 -4.508 -0.23 -7.784 2.357Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("M4.929 4.929c -1.562 1.562 0.337 6 4.243 9.9 c 3.905 3.905 8.337 5.804 9.9 4.242L19 15c -0.767 -1.794 -2.215 -3.872 -4.172 -5.828 c -1.944 -1.945 -4.041 -3.402 -5.828 -4.172Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _atomOff = it }

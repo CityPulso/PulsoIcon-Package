@@ -18,7 +18,7 @@ val PulsoIcons.FlagDollar: PulsoIconSpec
         path("M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M19 21v1m0 -8v1", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
-        path("M13.222 14.882a4.998 4.998 0 0 1 -1.222 -.882a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v5", motion = IconMotion(Recipe.Swing, a = 4f, ox = 5f, oy = 9.5f), fill = false)
+        path("M13.222 14.882a4.998 4.998 0 0 1 -1.222 -.882a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v5L13.222 10Z", motion = IconMotion(Recipe.Swing, a = 4f, ox = 5f, oy = 9.5f))
         path("M5 21v-7", fill = false)
         path("M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 21v 1", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)

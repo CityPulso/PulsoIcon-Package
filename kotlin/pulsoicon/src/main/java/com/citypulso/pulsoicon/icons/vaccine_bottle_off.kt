@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _vaccineBottleOff: PulsoIconSpec? = null
@@ -21,10 +20,12 @@ val PulsoIcons.VaccineBottleOff: PulsoIconSpec
         path("M11 15h2", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 15f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M9 4a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -1", motion = IconMotion(Recipe.Lift, y = -1f, a = 1.2f, ox = 12f, oy = 4f))
-        path("M10 6v.98c0 .877 -.634 1.626 -1.5 1.77c-.866 .144 -1.5 .893 -1.5 1.77v8.48a2 2 0 0 0 2 2h6a2 2 0 0 0 2 -2v-8.48c0 -.877 -.634 -1.626 -1.5 -1.77a1.795 1.795 0 0 1 -1.5 -1.77v-.98", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 15f))
-        path("M7 12h10", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 15f), role = SolidRole.Line)
-        path("M7 18h10", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 15f), role = SolidRole.Line)
-        path("M11 15h2", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 15f), role = SolidRole.Line)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M9 5v-1a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-4", motion = IconMotion(Recipe.Lift, y = -1f, a = 1.2f, ox = 12f, oy = 4f))
+        path("M8.7 8.705a 1.806 1.806 0 0 1 -0.2 0.045 c -0.866 0.144 -1.5 0.893 -1.5 1.77 v 8.48 a 2 2 0 0 0 2 2 h 6 a 2 2 0 0 0 2 -2 v -2L8.7 17Z", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 15f))
+        path("M17 13v -2.48 c 0 -0.877 -0.634 -1.626 -1.5 -1.77 a 1.795 1.795 0 0 1 -1.5 -1.77 v -0.98", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 15f), fill = false)
+        path("M7 12h 5", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 15f), fill = false)
+        path("M16 12h 1", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 15f), fill = false)
+        path("M7 18h10", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 15f), fill = false)
+        path("M11 15h2", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 15f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _vaccineBottleOff = it }

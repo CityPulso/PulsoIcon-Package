@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _broom: PulsoIconSpec? = null
@@ -18,5 +19,8 @@ val PulsoIcons.Broom: PulsoIconSpec
         path("m5 18 2-2")
         path("m7.699 10.7 5.602 5.601")
     }, solid = {
-        path("M22.058 20.316C19.956 19.283 18.75 17.074 18.75 14.25V12.627a1.494 1.494 0 0 0-0.946-1.394l-2.686-1.074A0.75 0.75 0 0 1 14.699 9.188l2.093-5.313C17.25 2.699 16.688 1.332 15.501 0.892a2.25 2.25 0 0 0-2.878 1.285L10.523 7.508a0.75 0.75 0 0 1-0.976 0.422L6.854 6.851a1.492 1.492 0 0 0-1.629 0.343C3.251 9.225 2.25 11.598 2.25 14.25a10.456 10.456 0 0 0 2.92 7.268A0.756 0.756 0 0 0 5.719 21.75H21.75a0.75 0.75 0 0 0 0.75-0.704A0.77 0.77 0 0 0 22.058 20.316ZM10.792 20.25a8.205 8.205 0 0 1-2.274-3.91 0.77 0.77 0 0 0-0.867-0.579A0.75 0.75 0 0 0 7.058 16.688a9.875 9.875 0 0 0 1.721 3.563H6.041A8.964 8.964 0 0 1 3.75 14.25a8.055 8.055 0 0 1 0.725-3.403l12.919 5.168c0.281 1.693 0.989 3.141 2.052 4.237Z", stroke = false)
+        path("M13.5 10.5 22 2", fill = false)
+        path("M14.734 13.841a2 2 0 00-.314-2.42L12.58 9.58a2 2 0 00-2.421-.314l-7.657 4.461A1 1 0 002.3 15.3l6.403 6.403a1 1 0 001.571-.204z")
+        path("m5 18 2-2", role = SolidRole.Line)
+        path("m7.699 10.7 5.602 5.601", role = SolidRole.Line)
     }).also { _broom = it }

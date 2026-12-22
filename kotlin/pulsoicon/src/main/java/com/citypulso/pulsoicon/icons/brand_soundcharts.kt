@@ -18,13 +18,11 @@ val PulsoIcons.BrandSoundcharts: PulsoIconSpec
         rect(17f, 3f, 4f, 11f, 0f, 0f, motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 19f, oy = 14f))
         path("M4 18v3M7 18v2M10 18v3M13 18v2M16 18v3M19 18v2", motion = IconMotion(Recipe.Fade, d = 0.25f))
     }, solid = {
+        path("M18 4L20 4L20 13L18 13Z", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 19f, oy = 14f))
+        path("M11 7.5L13 7.5L13 13L11 13Z", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 14f))
+        path("M4 11L6 11L6 13L4 13Z", motion = IconMotion(Recipe.Grow, ox = 5f, oy = 14f))
         rect(3f, 10f, 4f, 4f, 0f, 0f, motion = IconMotion(Recipe.Grow, ox = 5f, oy = 14f), fill = false)
         rect(10f, 6.5f, 4f, 7.5f, 0f, 0f, motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 14f), fill = false)
         rect(17f, 3f, 4f, 11f, 0f, 0f, motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 19f, oy = 14f), fill = false)
-        path("M4 18v 3", motion = IconMotion(Recipe.Fade, d = 0.25f), fill = false)
-        path("M7 18v 2", motion = IconMotion(Recipe.Fade, d = 0.25f), fill = false)
-        path("M10 18v 3", motion = IconMotion(Recipe.Fade, d = 0.25f), fill = false)
-        path("M13 18v 2", motion = IconMotion(Recipe.Fade, d = 0.25f), fill = false)
-        path("M16 18v 3", motion = IconMotion(Recipe.Fade, d = 0.25f), fill = false)
-        path("M19 18v 2", motion = IconMotion(Recipe.Fade, d = 0.25f), fill = false)
+        path("M4 18v3M7 18v2M10 18v3M13 18v2M16 18v3M19 18v2", motion = IconMotion(Recipe.Fade, d = 0.25f), fill = false)
     }).also { _brandSoundcharts = it }

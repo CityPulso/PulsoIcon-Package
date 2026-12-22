@@ -18,7 +18,7 @@ val PulsoIcons.SquareUserRound: PulsoIconSpec
         circle(12f, 11f, 4f, motion = IconMotion(Recipe.Float, d = 0.05f, a = 1.5f, ox = 12f, oy = 11f))
         rect(3f, 3f, 18f, 18f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M18 21a6 6 0 0 0-12 0", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 1f, ox = 12f, oy = 18f), role = SolidRole.Cut)
+        path("M18 21a6 6 0 0 0-12 0", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 1f, ox = 12f, oy = 18f), role = SolidRole.Line)
         circle(12f, 11f, 4f, motion = IconMotion(Recipe.Float, d = 0.05f, a = 1.5f, ox = 12f, oy = 11f), role = SolidRole.Cut)
         rect(3f, 3f, 18f, 18f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }).also { _squareUserRound = it }

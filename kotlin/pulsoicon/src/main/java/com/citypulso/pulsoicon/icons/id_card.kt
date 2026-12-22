@@ -20,7 +20,7 @@ val PulsoIcons.IdCard: PulsoIconSpec
         circle(9f, 12f, 3f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 9f, oy = 12f))
         rect(2f, 5f, 20f, 14f, 2f, 2f, motion = IconMotion(Recipe.Flip, ox = 12f, oy = 12f))
     }, solid = {
-        path("M13 19a4 4 0 00-8 0", motion = IconMotion(Recipe.Rise, d = 0.2f, a = 1f, ox = 9f, oy = 17f), role = SolidRole.Cut)
+        path("M13 19a4 4 0 00-8 0", motion = IconMotion(Recipe.Rise, d = 0.2f, a = 1f, ox = 9f, oy = 17f), role = SolidRole.Line)
         path("M16 10h2", motion = IconMotion(Recipe.GrowX, d = 0.25f, ox = 16f, oy = 12f), role = SolidRole.Line)
         path("M16 14h2", motion = IconMotion(Recipe.GrowX, d = 0.3f, ox = 16f, oy = 12f), role = SolidRole.Line)
         circle(9f, 12f, 3f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 9f, oy = 12f), role = SolidRole.Cut)

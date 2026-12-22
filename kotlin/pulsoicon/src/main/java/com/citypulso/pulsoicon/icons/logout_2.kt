@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _logout2: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.Logout2: PulsoIconSpec
         path("M15 12h-12l3 -3", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f))
         path("M6 15l-3 -3", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f))
     }, solid = {
-        path("M10 8v-2a2 2 0 0 1 2 -2h7a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-2", fill = false)
-        path("M15 12h-12l3 -3", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f), fill = false)
+        path("M10 8v-2a2 2 0 0 1 2 -2h7a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-2Z")
+        path("M15 12h-12l3 -3", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f), role = SolidRole.Line)
         path("M6 15l-3 -3", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f), fill = false)
     }).also { _logout2 = it }

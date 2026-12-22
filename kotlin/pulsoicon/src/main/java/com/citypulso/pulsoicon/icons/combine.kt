@@ -20,6 +20,8 @@ val PulsoIcons.Combine: PulsoIconSpec
         rect(14f, 14f, 7f, 7f, 1f, 1f, motion = IconMotion(Recipe.Stamp, d = 0.2f, a = 0.3f, ox = 17.5f, oy = 17.5f))
         rect(3f, 3f, 7f, 7f, 1f, 1f, motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 6.5f, oy = 6.5f))
     }, solid = {
+        path("M4 4L9 4L9 9L4 9Z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 6.5f, oy = 6.5f))
+        path("M15 15L20 15L20 20L15 20Z", motion = IconMotion(Recipe.Stamp, d = 0.2f, a = 0.3f, ox = 17.5f, oy = 17.5f))
         path("M14 3a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1", motion = IconMotion(Recipe.Slide, d = 0.05f, y = 1f, a = 1f, ox = 17f, oy = 6.5f), fill = false)
         path("M19 3a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1", motion = IconMotion(Recipe.Slide, d = 0.05f, y = 1f, a = 1f, ox = 17f, oy = 6.5f), fill = false)
         path("m7 15 3 3", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 8.5f, oy = 16.5f), fill = false)

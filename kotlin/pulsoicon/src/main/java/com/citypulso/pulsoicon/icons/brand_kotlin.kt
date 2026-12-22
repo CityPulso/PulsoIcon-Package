@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandKotlin: PulsoIconSpec? = null
@@ -18,8 +19,13 @@ val PulsoIcons.BrandKotlin: PulsoIconSpec
         path("M4 12l8 -8", motion = IconMotion(Recipe.Draw, d = 0.25f))
         path("M12 12l8 8", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
+        path("M5 5L9.63 5L5 9.63Z", motion = IconMotion(Recipe.Draw))
+        path("M12.38 5L17.63 5L5 17.63L5 12.38Z", motion = IconMotion(Recipe.Draw, d = 0.15f))
+        path("M12 13.38L17.63 19L6.38 19Z", motion = IconMotion(Recipe.Draw))
         path("M20 20h-16v-16h16", motion = IconMotion(Recipe.Draw), fill = false)
         path("M4 20l16 -16", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
+        path("M5.05 18.95L11.91 12.09", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Cut)
         path("M4 12l8 -8", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
+        path("M4.52 11.48L11.48 4.52", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Cut)
         path("M12 12l8 8", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
     }).also { _brandKotlin = it }

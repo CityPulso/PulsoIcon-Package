@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _squareCheckBig: PulsoIconSpec? = null
@@ -16,6 +17,6 @@ val PulsoIcons.SquareCheckBig: PulsoIconSpec
         path("M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f))
         path("m9 11 3 3L22 4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 15.5f, oy = 9f))
     }, solid = {
-        path("M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f), fill = false)
-        path("m9 11 3 3L22 4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 15.5f, oy = 9f), fill = false)
+        path("M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344L17.344 10.656Z", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f))
+        path("m9 11 3 3L22 4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 15.5f, oy = 9f), role = SolidRole.Line)
     }).also { _squareCheckBig = it }

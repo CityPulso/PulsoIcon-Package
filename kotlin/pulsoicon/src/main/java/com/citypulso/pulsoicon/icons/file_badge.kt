@@ -19,9 +19,8 @@ val PulsoIcons.FileBadge: PulsoIconSpec
         path("m7.69 16.479 1.29 4.88a.5.5 0 0 1-.698.591l-1.843-.849a1 1 0 0 0-.879.001l-1.846.85a.5.5 0 0 1-.692-.593l1.29-4.88", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 12f, ox = 6f, oy = 14f))
         circle(6f, 14f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 12f, ox = 6f, oy = 14f))
     }, solid = {
-        path("M13 22h5a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v3.3", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        path("m7.69 16.479 1.29 4.88a.5.5 0 0 1-.698.591l-1.843-.849a1 1 0 0 0-.879.001l-1.846.85a.5.5 0 0 1-.692-.593l1.29-4.88", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 12f, ox = 6f, oy = 14f))
+        path("M13 22h5a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v3.3L13 7.3Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
+        path("m7.69 16.479 1.29 4.88a.5.5 0 0 1-.698.591l-1.843-.849a1 1 0 0 0-.879.001l-1.846.85a.5.5 0 0 1-.692-.593l1.29-4.88", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 12f, ox = 6f, oy = 14f), fill = false)
         circle(6f, 14f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 12f, ox = 6f, oy = 14f))
-        circle(6f, 14f, 5f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 12f, ox = 6f, oy = 14f), role = SolidRole.Cut)
     }).also { _fileBadge = it }

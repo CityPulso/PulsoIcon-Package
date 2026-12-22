@@ -17,7 +17,7 @@ val PulsoIcons.StarPlus: PulsoIconSpec
         path("M15 18h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 18f, oy = 18f))
         path("M18 15v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 18f, oy = 18f))
     }, solid = {
-        path("M11.013 18.582 6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16l2.309-4.679a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904L20 11.5", motion = IconMotion(Recipe.Twinkle, ox = 11.999f, oy = 11.536f), fill = false)
+        path("M11.013 18.582 6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16l2.309-4.679a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904L20 11.5L11.013 11.5Z", motion = IconMotion(Recipe.Twinkle, ox = 11.999f, oy = 11.536f))
         path("M15 18h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 18f, oy = 18f), fill = false)
         path("M18 15v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 18f, oy = 18f), fill = false)
     }).also { _starPlus = it }

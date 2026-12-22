@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _squareDashedBottomCode: PulsoIconSpec? = null
@@ -19,9 +20,9 @@ val PulsoIcons.SquareDashedBottomCode: PulsoIconSpec
         path("M5 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M9 21h1", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 12f, oy = 21f))
     }, solid = {
-        path("M10 9.5 8 12l2 2.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = -1f, a = 1.5f, ox = 9f, oy = 12f), fill = false)
+        path("M10 9.5 8 12l2 2.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = -1f, a = 1.5f, ox = 9f, oy = 12f), role = SolidRole.Line)
         path("M14 21h1", motion = IconMotion(Recipe.Fade, d = 0.16f, ox = 12f, oy = 21f), fill = false)
-        path("m14 9.5 2 2.5-2 2.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1.5f, ox = 15f, oy = 12f), fill = false)
-        path("M5 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("m14 9.5 2 2.5-2 2.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1.5f, ox = 15f, oy = 12f), role = SolidRole.Line)
+        path("M5 21a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M9 21h1", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 12f, oy = 21f), fill = false)
     }).also { _squareDashedBottomCode = it }

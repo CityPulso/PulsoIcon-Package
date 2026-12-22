@@ -23,5 +23,5 @@ val PulsoIcons.BrandTower: PulsoIconSpec
         path("M5 9h14l-3 5H8z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 14f))
         path("M10.5 9l 0.5 5", role = SolidRole.Line)
         path("M13.5 9l -0.5 5", role = SolidRole.Line)
-        path("M10 14l.5 7h3l.5-7")
+        path("M10 14l.5 7h3l.5-7", fill = false)
     }).also { _brandTower = it }

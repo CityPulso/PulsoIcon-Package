@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _squareScribble: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.SquareScribble: PulsoIconSpec
         path("M6 17.5c1.5-2.5 2.5-3 3-2s0 2.5 1 2.5 1.5-1.5 3-2.5", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M18.5 3.5a2.121 2.121 0 0 1 3 3L16 12l-4 1 1-4z", motion = IconMotion(Recipe.Tilt, d = 0.05f, a = 12f, ox = 12.5f, oy = 12.5f))
     }, solid = {
-        path("M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M6 17.5c1.5-2.5 2.5-3 3-2s0 2.5 1 2.5 1.5-1.5 3-2.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
+        path("M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7L12 12Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M6 17.5c1.5-2.5 2.5-3 3-2s0 2.5 1 2.5 1.5-1.5 3-2.5", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
         path("M18.5 3.5a2.121 2.121 0 0 1 3 3L16 12l-4 1 1-4z", motion = IconMotion(Recipe.Tilt, d = 0.05f, a = 12f, ox = 12.5f, oy = 12.5f))
     }).also { _squareScribble = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _tableOptions: PulsoIconSpec? = null
@@ -24,9 +25,9 @@ val PulsoIcons.TableOptions: PulsoIconSpec
         path("M15.97 17.25l1.3 .75", motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 19f, oy = 19f))
         path("M20.733 20l1.3 .75", motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12 21h-7a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v7", fill = false)
-        path("M3 10h18", fill = false)
-        path("M10 3v18", fill = false)
+        path("M12 21h-7a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v7L12 12Z")
+        path("M3 10h18", role = SolidRole.Line)
+        path("M10 3v18", role = SolidRole.Line)
         path("M17.001 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 19f, oy = 19f))
         path("M19.001 15.5v1.5", motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 19f, oy = 19f), fill = false)
         path("M19.001 21v1.5", motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 19f, oy = 19f), fill = false)

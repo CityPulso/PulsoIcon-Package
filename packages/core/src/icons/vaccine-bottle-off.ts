@@ -16,18 +16,4 @@ export const VaccineBottleOff = icon("VaccineBottleOff", "vaccine-bottle-off", {
     ["path", { d: "M11 15h2" }, { r: "wobble", a: 3, o: [12, 15] }],
     ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15, o: [12, 12] }],
   ],
-  solid: [
-    ["path", { d: "M9 4a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -1" }, { r: "lift", y: -1, a: 1.2, o: [12, 4] }],
-    [
-      "path",
-      {
-        d: "M10 6v.98c0 .877 -.634 1.626 -1.5 1.77c-.866 .144 -1.5 .893 -1.5 1.77v8.48a2 2 0 0 0 2 2h6a2 2 0 0 0 2 -2v-8.48c0 -.877 -.634 -1.626 -1.5 -1.77a1.795 1.795 0 0 1 -1.5 -1.77v-.98",
-      },
-      { r: "wobble", a: 3, o: [12, 15] },
-    ],
-    ["path", { d: "M7 12h10" }, { r: "wobble", a: 3, o: [12, 15] }, "line"],
-    ["path", { d: "M7 18h10" }, { r: "wobble", a: 3, o: [12, 15] }, "line"],
-    ["path", { d: "M11 15h2" }, { r: "wobble", a: 3, o: [12, 15] }, "line"],
-    ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15, o: [12, 12] }, "line"],
-  ],
 });

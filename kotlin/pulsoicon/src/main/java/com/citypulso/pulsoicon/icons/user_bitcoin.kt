@@ -17,12 +17,13 @@ val PulsoIcons.UserBitcoin: PulsoIconSpec
         path("M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 7f))
         path("M6 21v-2a4 4 0 0 1 4 -4h3")
     }, solid = {
+        path("M12 4L12.13 4.13L13.13 4.25L14.13 4.88L14.75 5.88L14.88 6.88L15 7L14.88 7.13L14.75 8.13L14.13 9.13L13.13 9.75L12.13 9.88L12 10L11.88 9.88L10.88 9.75L9.88 9.13L9.25 8.13L9.13 7.13L9 7L9.13 6.88L9.25 5.88L9.88 4.88L10.88 4.25L11.88 4.13Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 7f))
+        path("M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 7f), fill = false)
+        path("M6 21v-2a4 4 0 0 1 4 -4h3", fill = false)
         path("M17 21v -6", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 15v -1.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 22.5v -1.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M17 18h 3", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 18h 0.5 a 1.5 1.5 0 0 1 0 3 h -3.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 18h 0.5 a 1.5 1.5 0 0 0 0 -3 h -3.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 7f))
-        path("M6 21v-2a4 4 0 0 1 4 -4h3", fill = false)
     }).also { _userBitcoin = it }

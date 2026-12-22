@@ -19,7 +19,7 @@ val PulsoIcons.VideoAi: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.45f, ox = 21f, oy = 18f))
     }, solid = {
-        rect(2f, 3f, 13f, 9f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 8.5f, oy = 7.5f), fill = false)
+        rect(2f, 3f, 13f, 9f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 8.5f, oy = 7.5f))
         path("m15 9 4.2 2.6a.5.5 0 0 0 .8-.4V3.8a.5.5 0 0 0-.8-.4L15 6", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 17.5f, oy = 7.5f), fill = false)
         path("M14 21v-4a2 2 0 1 1 4 0v4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 19f), fill = false)
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f), fill = false)

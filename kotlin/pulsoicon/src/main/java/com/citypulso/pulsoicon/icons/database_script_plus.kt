@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _databaseScriptPlus: PulsoIconSpec? = null
@@ -17,11 +18,12 @@ val PulsoIcons.DatabaseScriptPlus: PulsoIconSpec
         path("M16.9922 4H19.9922M22.9922 4L19.9922 4M19.9922 4V1M19.9922 4V7", motion = IconMotion(Recipe.Pop, ox = 20f, oy = 4f))
         path("M12 21H6C3.79086 21 2 19.2091 2 17C2 14.7909 3.79086 13 6 13H17H18C15.7909 13 14 14.7909 14 17C14 19.2091 15.7909 21 18 21C20.2091 21 22 19.2091 22 17V14")
     }, solid = {
-        path("M22 14V 8.5", fill = false)
-        path("M6 13V 6 C 6 4.34315 7.34315 3 9 3 H 14", fill = false)
+        path("M8.63 4L13.88 4L13.88 8.13L14.25 9.13L14.88 9.75L15.38 10L15.88 10L16 10.13L21 10.13L21 17.38L20.5 18.63L20 19.25L18.88 19.88L18.5 19.88L18.38 20L17.13 19.88L15.75 19L15.13 17.88L15.13 17.5L15 17.38L15.13 16.13L15.75 15L17.13 14.13L18.25 14L18.88 13.5L19 12.75L18.5 12.13L18.25 12L7 12L7 5.63L7.5 4.63Z")
+        path("M22 14V8.5M6 13V6C6 4.34315 7.34315 3 9 3H14", fill = false)
+        path("M12 21H6C3.79086 21 2 19.2091 2 17C2 14.7909 3.79086 13 6 13H17H18C15.7909 13 14 14.7909 14 17C14 19.2091 15.7909 21 18 21C20.2091 21 22 19.2091 22 17V14", fill = false)
+        path("M14.75 13L18 13L17.19 13.08L16.44 13.31L15.47 13.93", role = SolidRole.Cut)
         path("M16.992 4H 19.9922", motion = IconMotion(Recipe.Pop, ox = 20f, oy = 4f), fill = false)
         path("M22.992 4L 19.9922 4", motion = IconMotion(Recipe.Pop, ox = 20f, oy = 4f), fill = false)
         path("M19.992 4V 1", motion = IconMotion(Recipe.Pop, ox = 20f, oy = 4f), fill = false)
         path("M19.992 4V 7", motion = IconMotion(Recipe.Pop, ox = 20f, oy = 4f), fill = false)
-        path("M12 21H6C3.79086 21 2 19.2091 2 17C2 14.7909 3.79086 13 6 13H17H18C15.7909 13 14 14.7909 14 17C14 19.2091 15.7909 21 18 21C20.2091 21 22 19.2091 22 17V14", fill = false)
     }).also { _databaseScriptPlus = it }

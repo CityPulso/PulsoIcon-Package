@@ -22,5 +22,5 @@ val PulsoIcons.CloudBitcoin: PulsoIconSpec
         path("M17 18h 3", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 18h 0.5 a 1.5 1.5 0 0 1 0 3 h -3.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 18h 0.5 a 1.5 1.5 0 0 0 0 -3 h -3.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M13.5 18.004h-6.843c-2.572 -.004 -4.657 -2.011 -4.657 -4.487s2.085 -4.482 4.657 -4.482c.393 -1.762 1.794 -3.2 3.675 -3.773c1.88 -.572 3.956 -.193 5.444 1c1.28 1.023 1.957 2.51 1.873 4.027", motion = IconMotion(Recipe.Float, a = 1f), fill = false)
+        path("M13.5 18.004h-6.843c-2.572 -.004 -4.657 -2.011 -4.657 -4.487s2.085 -4.482 4.657 -4.482c.393 -1.762 1.794 -3.2 3.675 -3.773c1.88 -.572 3.956 -.193 5.444 1c1.28 1.023 1.957 2.51 1.873 4.027L13.5 10.289Z", motion = IconMotion(Recipe.Float, a = 1f))
     }).also { _cloudBitcoin = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _circuitDiodeZener: PulsoIconSpec? = null
@@ -18,8 +19,9 @@ val PulsoIcons.CircuitDiodeZener: PulsoIconSpec
         path("M8 7l8 5l-8 5l0 -10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
         path("M14 7h2v10h2", motion = IconMotion(Recipe.Flicker, d = 0.2f))
     }, solid = {
+        path("M9 8.75L10 9.5L11 10L12 10.75L14.13 12L12 13.25L11 14L10 14.5L9 15.25Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
         path("M22 12h-6", fill = false)
-        path("M2 12h6", fill = false)
+        path("M2 12h6", role = SolidRole.Line)
         path("M8 7l8 5l-8 5l0 -10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
         path("M14 7h2v10h2", motion = IconMotion(Recipe.Flicker, d = 0.2f), fill = false)
     }).also { _circuitDiodeZener = it }

@@ -19,7 +19,7 @@ val PulsoIcons.CloudRainWind: PulsoIconSpec
         path("m9 13-3 7", motion = IconMotion(Recipe.Drop, x = -0.4f, a = -3f, ox = 7.5f, oy = 16.5f))
         path("m17 13-3 7", motion = IconMotion(Recipe.Drop, d = 0.2f, x = -0.4f, a = -3f, ox = 15.5f, oy = 16.5f))
     }, solid = {
-        path("M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242", motion = IconMotion(Recipe.Float, a = 1f, ox = 12.002f, oy = 9.622f))
+        path("M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12.002f, oy = 9.622f))
         path("m9.2 22 3-7", motion = IconMotion(Recipe.Drop, d = 0.1f, x = -0.4f, a = -3f, ox = 10.7f, oy = 18.5f), fill = false)
         path("m9 13-3 7", motion = IconMotion(Recipe.Drop, x = -0.4f, a = -3f, ox = 7.5f, oy = 16.5f), role = SolidRole.Line)
         path("m17 13-3 7", motion = IconMotion(Recipe.Drop, d = 0.2f, x = -0.4f, a = -3f, ox = 15.5f, oy = 16.5f), role = SolidRole.Line)

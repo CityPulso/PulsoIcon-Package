@@ -17,7 +17,7 @@ val PulsoIcons.FunnelQuestion: PulsoIconSpec
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f))
         path("M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483", motion = IconMotion(Recipe.Draw))
     }, solid = {
-        path("M15 19l-6 2v-8.5l-4.48 -4.928a2 2 0 0 1 -.52 -1.345v-2.227h16v2.172a2 2 0 0 1 -.586 1.414l-4.414 4.414", fill = false)
+        path("M15 19l-6 2v-8.5l-4.48 -4.928a2 2 0 0 1 -.52 -1.345v-2.227h16v2.172a2 2 0 0 1 -.586 1.414l-4.414 4.414Z")
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f), fill = false)
         path("M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483", motion = IconMotion(Recipe.Draw), fill = false)
     }).also { _funnelQuestion = it }

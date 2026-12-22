@@ -19,6 +19,6 @@ val PulsoIcons.ShirtFolded: PulsoIconSpec
         path("M12 6v15", motion = IconMotion(Recipe.Draw, d = 0.25f, ox = 12f, oy = 13.5f))
     }, solid = {
         rect(4f, 3f, 16f, 18f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 21f))
-        path("M9 3 7.5 8 12 6l4.5 2L15 3", motion = IconMotion(Recipe.Pop, d = 0.15f, a = 0.15f, ox = 12f, oy = 5.5f), role = SolidRole.Cut)
+        path("M9 3 7.5 8 12 6l4.5 2L15 3", motion = IconMotion(Recipe.Pop, d = 0.15f, a = 0.15f, ox = 12f, oy = 5.5f), role = SolidRole.Line)
         path("M12 6v15", motion = IconMotion(Recipe.Draw, d = 0.25f, ox = 12f, oy = 13.5f), role = SolidRole.Line)
     }).also { _shirtFolded = it }

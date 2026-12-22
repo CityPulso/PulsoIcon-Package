@@ -23,6 +23,6 @@ val PulsoIcons.Ship: PulsoIconSpec
         path("M12 2v2", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 20f), fill = false)
         path("M12 9.189V13", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 20f), role = SolidRole.Line)
         path("M19 12V6a2 2 0 00-2-2H7a2 2 0 00-2 2v6", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 20f), fill = false)
-        path("M19.38 19A11.6 11.6 0 0021 13l-8.188-3.639a2 2 0 00-1.624 0L3 13.001a11.6 11.6 0 002.81 7.76", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 20f))
+        path("M19.38 19A11.6 11.6 0 0021 13l-8.188-3.639a2 2 0 00-1.624 0L3 13.001a11.6 11.6 0 002.81 7.76Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 20f))
         path("M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 20f), role = SolidRole.Line)
     }).also { _ship = it }

@@ -1,0 +1,9 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "folder-spark" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const FolderSpark = icon("FolderSpark", "folder-spark", {
+  nodes: [
+    ["path", { d: "M11.5 19h-6.5c-1.105 0 -2 -.895 -2 -2v-11c0 -1.105 .895 -2 2 -2h4l3 3h7c1.105 0 2 .895 2 2v3.013" }],
+    ["path", { d: "M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5" }, { r: "twinkle", o: [19, 19] }],
+  ],
+});

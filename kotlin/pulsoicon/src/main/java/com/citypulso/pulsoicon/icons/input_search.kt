@@ -17,7 +17,7 @@ val PulsoIcons.InputSearch: PulsoIconSpec
         path("M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f))
         path("M20.2 20.2l1.8 1.8", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f))
     }, solid = {
-        path("M20 11v-2a2 2 0 0 0 -2 -2h-12a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h5", fill = false)
+        path("M20 11v-2a2 2 0 0 0 -2 -2h-12a2 2 0 0 0 -2 2v5a2 2 0 0 0 2 2h5L11 11Z")
         path("M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f))
         path("M20.2 20.2l1.8 1.8", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f), fill = false)
     }).also { _inputSearch = it }

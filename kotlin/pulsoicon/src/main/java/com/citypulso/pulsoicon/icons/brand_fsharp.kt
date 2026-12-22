@@ -17,7 +17,8 @@ val PulsoIcons.BrandFsharp: PulsoIconSpec
         path("M11 8.5 7.5 12l3.5 3.5z", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 9.5f, oy = 12f))
         path("M13 3l9 9-9 9v-5l4-4-4-4z", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 17f, oy = 12f))
     }, solid = {
+        path("M14 5.38L20.63 12L14 18.63L14 16.38L18 12.25L17.88 11.5L14 7.63Z", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 17f, oy = 12f))
         path("M11 3 2 12l9 9", motion = IconMotion(Recipe.Draw, ox = 6.5f, oy = 12f), fill = false)
-        path("M11 8.5 7.5 12l3.5 3.5z", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 9.5f, oy = 12f))
-        path("M13 3l9 9-9 9v-5l4-4-4-4z", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 17f, oy = 12f))
+        path("M11 8.5 7.5 12l3.5 3.5z", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 9.5f, oy = 12f), fill = false)
+        path("M13 3l9 9-9 9v-5l4-4-4-4z", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 17f, oy = 12f), fill = false)
     }).also { _brandFsharp = it }

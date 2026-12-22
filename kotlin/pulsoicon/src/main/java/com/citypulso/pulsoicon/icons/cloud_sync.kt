@@ -19,9 +19,10 @@ val PulsoIcons.CloudSync: PulsoIconSpec
         path("M7 10v4h4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f))
         path("m7 14 1.535-1.605a5 5 0 0 1 8 1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f))
     }, solid = {
+        path("M8.5 4.13L9.5 4.13L9.63 4.25L10.13 4.25L10.25 4.38L11.63 4.63L13.13 5.75L13.63 6.25L13.88 6.88L6 6.88L4.88 7.25L4.25 7.88L3.88 9L3.88 13.13L3.13 10.88L3.13 9.63L3.25 9.5L3.25 8.38L4 6.88L4.25 6.63L4.5 6L6.63 4.5L7.13 4.5Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 11.967f, oy = 9.128f))
+        path("M20.996 15.251A4.5 4.5 0 0 0 17.495 8h-1.79a7 7 0 1 0-12.709 5.607", motion = IconMotion(Recipe.Float, a = 1f, ox = 11.967f, oy = 9.128f), fill = false)
         path("m17 18-1.535 1.605a5 5 0 0 1-8-1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f), fill = false)
         path("M17 22v-4h-4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f), fill = false)
-        path("M20.996 15.251A4.5 4.5 0 0 0 17.495 8h-1.79a7 7 0 1 0-12.709 5.607", motion = IconMotion(Recipe.Float, a = 1f, ox = 11.967f, oy = 9.128f), fill = false)
         path("M7 10v4h4", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f), fill = false)
         path("m7 14 1.535-1.605a5 5 0 0 1 8 1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, a = -360f, ox = 12f, oy = 16f), fill = false)
     }).also { _cloudSync = it }

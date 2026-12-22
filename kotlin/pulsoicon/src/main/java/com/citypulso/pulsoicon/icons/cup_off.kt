@@ -20,9 +20,12 @@ val PulsoIcons.CupOff: PulsoIconSpec
         path("M15 5v-2", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 15f, oy = 5f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("m6 8 1.75 12.28a2 2 0 0 0 2 1.72h4.54a2 2 0 0 0 2-1.72L18 8", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 14f))
-        path("M5 8h14", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 14f), fill = false)
-        path("M7 15a6.47 6.47 0 0 1 5 0 6.47 6.47 0 0 0 5 0", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 14f), role = SolidRole.Line)
-        path("m12 8 1-6h2", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 15f, oy = 5f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M7.63 12L10.63 12L15.5 16.88L15.5 17.75L15.38 17.88L15.13 20L8.88 20L8.63 17.88L8.5 17.75L8.5 17L8.38 16.88L8.38 16.13L8.25 16L8 13.75L7.88 13.63L7.88 12.88Z", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 14f))
+        path("M8 8h-3v3h6m4 0h4v-3h-7", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 14f), fill = false)
+        path("M9.25 11L10.25 11", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 14f), role = SolidRole.Cut)
+        path("M17.5 11l-.323 2.154m-.525 3.497l-.652 4.349h-8l-1.5 -10", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 14f), fill = false)
+        path("M16.54 17.38L16.43 18.1", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 14f), role = SolidRole.Cut)
+        path("M6 8v-1c0 -.296 .064 -.577 .18 -.83m2.82 -1.17h7a2 2 0 0 1 2 2v1", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 14f), fill = false)
+        path("M15 5v-2", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 15f, oy = 5f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _cupOff = it }

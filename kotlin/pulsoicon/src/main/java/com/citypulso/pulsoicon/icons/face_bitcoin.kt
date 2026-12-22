@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _faceBitcoin: PulsoIconSpec? = null
@@ -25,8 +26,8 @@ val PulsoIcons.FaceBitcoin: PulsoIconSpec
         path("M17 18h 3", motion = IconMotion(Recipe.Pop, ox = 18.5f, oy = 18f), fill = false)
         path("M19 18h 0.5 a 1.5 1.5 0 0 1 0 3 h -3.5", motion = IconMotion(Recipe.Pop, ox = 18.5f, oy = 18f), fill = false)
         path("M19 18h 0.5 a 1.5 1.5 0 0 0 0 -3 h -3.5", motion = IconMotion(Recipe.Pop, ox = 18.5f, oy = 18f), fill = false)
-        path("M20.87 10.48a9 9 0 1 0 -7.876 10.465", fill = false)
-        path("M9 10h.01", fill = false)
+        path("M20.87 10.48a9 9 0 1 0 -7.876 10.465L12.994 10.48Z")
+        path("M9 10h.01", role = SolidRole.Line)
         path("M15 10h.01", fill = false)
-        path("M9.5 15c.658 .64 1.56 1 2.5 1c.357 0 .709 -.052 1.043 -.151", fill = false)
+        path("M9.5 15c.658 .64 1.56 1 2.5 1c.357 0 .709 -.052 1.043 -.151", role = SolidRole.Line)
     }).also { _faceBitcoin = it }

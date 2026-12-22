@@ -7,7 +7,7 @@
 <p align="center"><a href="https://pulsoicon.com"><strong>pulsoicon.com</strong></a>: browse all icons, try them live and copy the code</p>
 
 <p align="center">
-  <strong>9955 animated icons. Every one has its own motion.</strong>
+  <strong>10380 animated icons. Every one has its own motion.</strong>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@ Astro components for icons that play their own motion when someone hovers or foc
 npm install pulsoicon-astro
 ```
 
-Works with Astro 5 or newer. [Motion](https://motion.dev) (12 or newer) plays the icons; npm installs it for you.
+Works with Astro 5 or newer. [Motion](https://motion.dev) (12.0.8 or newer) plays the icons; it is a peer dependency that npm, pnpm and Bun install for you (with Yarn, add `motion` yourself).
 
 ## Quick start
 
@@ -45,7 +45,7 @@ import Trash2 from "pulsoicon-astro/icons/trash-2";
 <button><Trash2 color="crimson" strokeWidth={1.5} /> Delete</button>
 ```
 
-Hover a button and its icon plays. Named imports work too (`import { Bell } from "pulsoicon-astro"`), but importing each icon from `pulsoicon-astro/icons/<name>` keeps the dev server from compiling all 9955 components.
+Hover a button and its icon plays. Named imports work too (`import { Bell } from "pulsoicon-astro"`), but importing each icon from `pulsoicon-astro/icons/<name>` keeps the dev server from compiling all 10380 components.
 
 ## Props
 
@@ -91,13 +91,13 @@ import Check from "pulsoicon-astro/icons/check";
 
 ## Solid icons
 
-`solid` draws the filled version of an icon, in `color`. About 1,700 icons have a filled drawing; the others fill their closed shapes and cut their inner lines out of the fill.
+`solid` draws the filled version of an icon, in `color`. About 1,550 icons have a filled drawing of their own; the others fill their closed shapes (and bodies opened for a badge) and cut their inner lines out of the fill.
 
 ## Finding icons
 
 Names follow lucide (`Calendar`, `Trash2`), every icon is also exported with an `Icon` suffix (`BellIcon`), and other icon sets' names work too (`Gear` is `Settings`, Tabler's `IconHome` is `Home`). Brand logos start with `Brand` (`BrandGithub`). Browse them all in the [repository README](https://github.com/CityPulso/PulsoIcon-Package#finding-icons).
 
-For icon pickers, `pulsoicon-astro/all` exports every icon component by its kebab-case name (all 9955 of them, so only where you need the full set), and `pulsoicon-astro/names` lists the names without loading any icon. To draw an icon from data you already have, use the generic `Icon` with an icon from `pulsoicon-core`; it renders the `<svg>` without the motion script:
+For icon pickers, `pulsoicon-astro/all` exports every icon component by its kebab-case name (all 10380 of them, so only where you need the full set), and `pulsoicon-astro/names` lists the names without loading any icon. To draw an icon from data you already have, use the generic `Icon` with an icon from `pulsoicon-core`; it renders the `<svg>` without the motion script:
 
 ```astro
 ---

@@ -20,12 +20,9 @@ val PulsoIcons.TelescopeOff: PulsoIconSpec
         path("M14 5l3 5.5", motion = IconMotion(Recipe.Turn, a = -10f, ox = 12f, oy = 13f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44", motion = IconMotion(Recipe.Turn, a = -10f, ox = 12f, oy = 13f), fill = false)
-        path("m13.56 11.747 4.332-.924", motion = IconMotion(Recipe.Turn, a = -10f, ox = 12f, oy = 13f), fill = false)
-        path("m16 21-3.105-6.21", motion = IconMotion(Recipe.Press, ox = 12f, oy = 21f), fill = false)
-        path("M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z", motion = IconMotion(Recipe.Turn, a = -10f, ox = 12f, oy = 13f))
-        path("m6.158 8.633 1.114 4.456", motion = IconMotion(Recipe.Press, ox = 12f, oy = 21f), fill = false)
-        path("m8 21 3.105-6.21", motion = IconMotion(Recipe.Press, ox = 12f, oy = 21f), fill = false)
-        circle(12f, 13f, 2f, motion = IconMotion(Recipe.Turn, a = -10f, ox = 12f, oy = 13f), fill = false)
+        path("M6 21l6 -5l6 5", motion = IconMotion(Recipe.Press, ox = 12f, oy = 21f), fill = false)
+        path("M12 13v8", motion = IconMotion(Recipe.Press, ox = 12f, oy = 21f), fill = false)
+        path("M8.238 8.264l -4.183 2.51 c -1.02 0.614 -1.357 1.898 -0.76 2.906 l 0.165 0.28 c 0.52 0.88 1.624 1.266 2.605 0.91 l 6.457 -2.34L15.429 11.475l 4.878 -1.77 a 1.023 1.023 0 0 0 0.565 -1.455 l -2.62 -4.705 a 1.087 1.087 0 0 0 -1.447 -0.42 l -0.056 0.032 l -6.016 3.61Z", motion = IconMotion(Recipe.Turn, a = -10f, ox = 12f, oy = 13f))
+        path("M14 5l3 5.5", motion = IconMotion(Recipe.Turn, a = -10f, ox = 12f, oy = 13f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _telescopeOff = it }

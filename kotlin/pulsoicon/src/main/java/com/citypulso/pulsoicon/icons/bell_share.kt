@@ -18,7 +18,7 @@ val PulsoIcons.BellShare: PulsoIconSpec
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f))
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f))
     }, solid = {
-        path("M12.5 17h-8.5a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6a2 2 0 1 1 4 0a7 7 0 0 1 4 6v2", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f), fill = false)
+        path("M12.5 17h-8.5a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6a2 2 0 1 1 4 0a7 7 0 0 1 4 6v2L12.5 13Z", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f))
         path("M9 17v1a3 3 0 0 0 3 3", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f), fill = false)
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)

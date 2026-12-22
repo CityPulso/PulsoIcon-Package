@@ -22,7 +22,7 @@ val PulsoIcons.DoorStairwell: PulsoIconSpec
     }, solid = {
         path("M12 17v-3a1 1 0 011-1h6", motion = IconMotion(Recipe.Float, d = 0.08f, a = 1f, ox = 15.5f, oy = 15f), role = SolidRole.Line)
         path("M19 17h-9a1 1 0 00-1 1v3", motion = IconMotion(Recipe.Float, d = 0.16f, a = 1f, ox = 14f, oy = 19f), role = SolidRole.Line)
-        path("M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f))
+        path("M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f))
         path("M19 9h-3a1 1 0 00-1 1v3", motion = IconMotion(Recipe.Float, a = 1f, ox = 17f, oy = 11f), role = SolidRole.Line)
         path("M22 21H2", motion = IconMotion(Recipe.GrowX, ox = 12f, oy = 21f), fill = false)
     }).also { _doorStairwell = it }

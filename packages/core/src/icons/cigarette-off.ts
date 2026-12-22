@@ -9,12 +9,4 @@ export const CigaretteOff = icon("CigaretteOff", "cigarette-off", {
     ["path", { d: "M22 8c0-2.5-2-2.5-2-5" }, { r: "fade", o: [12, 9.5] }],
     ["path", { d: "M7 12v4" }, { r: "fade", o: [12, 9.5] }],
   ],
-  solid: [
-    ["path", { d: "M17 12H3a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h14", fill: "none" }, { r: "fade", o: [12, 9.5] }],
-    ["path", { d: "M18 8c0-2.5-2-2.5-2-5", fill: "none" }, { r: "fade", o: [12, 9.5] }],
-    ["path", { d: "M21 16a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1", fill: "none" }, { r: "fade", o: [12, 9.5] }],
-    ["path", { d: "M22 8c0-2.5-2-2.5-2-5", fill: "none" }, { r: "fade", o: [12, 9.5] }],
-    ["path", { d: "M7 12v4", fill: "none" }, { r: "fade", o: [12, 9.5] }],
-    ["path", { d: "m2 2 20 20" }, { r: "draw", d: 0.1, o: [12, 12] }, "line"],
-  ],
 });

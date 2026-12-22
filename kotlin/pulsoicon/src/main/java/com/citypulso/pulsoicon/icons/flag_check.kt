@@ -17,7 +17,7 @@ val PulsoIcons.FlagCheck: PulsoIconSpec
         path("M5 21v-7")
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M13.767 15.12a4.983 4.983 0 0 1 -1.767 -1.12a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v8.5", motion = IconMotion(Recipe.Swing, a = 4f, ox = 5f, oy = 9.5f), fill = false)
+        path("M13.767 15.12a4.983 4.983 0 0 1 -1.767 -1.12a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v8.5Z", motion = IconMotion(Recipe.Swing, a = 4f, ox = 5f, oy = 9.5f))
         path("M5 21v-7", fill = false)
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
     }).also { _flagCheck = it }

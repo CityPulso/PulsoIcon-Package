@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _buildingOff: PulsoIconSpec? = null
@@ -23,13 +24,15 @@ val PulsoIcons.BuildingOff: PulsoIconSpec
         path("M19 19v2")
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
+        path("M6 7.38L9.63 11L8.75 11L8.5 11.13L8 11.75L8.13 12.5L8.75 13L10.25 13L11 12.38L13.63 15L13 15.75L13.13 16.5L13.75 17L15.25 17L15.5 16.88L18 19.38L18 20L6 20Z", motion = IconMotion(Recipe.Draw, d = 0.15f))
         path("M3 21h18", fill = false)
-        path("M9 12h1", motion = IconMotion(Recipe.Blink, d = 0.1f, ox = 9.5f, oy = 12f), fill = false)
-        path("M9 16h1", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 9.5f, oy = 16f), fill = false)
+        path("M9 12h1", motion = IconMotion(Recipe.Blink, d = 0.1f, ox = 9.5f, oy = 12f), role = SolidRole.Cut)
+        path("M9 16h1", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 9.5f, oy = 16f), role = SolidRole.Cut)
         path("M14 8h1", motion = IconMotion(Recipe.Blink, d = 0.15f, ox = 14.5f, oy = 8f), fill = false)
-        path("M14 16h1", motion = IconMotion(Recipe.Blink, d = 0.25f, ox = 14.5f, oy = 16f), fill = false)
+        path("M14 16h1", motion = IconMotion(Recipe.Blink, d = 0.25f, ox = 14.5f, oy = 16f), role = SolidRole.Cut)
         path("M5 21v-16", fill = false)
         path("M7 3h10c1 0 2 1 2 2v10", fill = false)
         path("M19 19v2", fill = false)
+        path("M19 19.75L19 20.5", role = SolidRole.Cut)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _buildingOff = it }

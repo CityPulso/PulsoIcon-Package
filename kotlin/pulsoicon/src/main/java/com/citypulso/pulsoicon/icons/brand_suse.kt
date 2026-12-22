@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandSuse: PulsoIconSpec? = null
@@ -18,8 +19,11 @@ val PulsoIcons.BrandSuse: PulsoIconSpec
         path("M21 12.5c0 2.2-2.5 4-5.5 4H10", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 16f))
         path("M16.5 10h.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 16.5f, oy = 10f))
     }, solid = {
+        path("M11 7.38L11.38 7.5L12.5 7.5L12.63 7.63L14 7.88L15.13 8.38L16 9L16.13 9.13L15.5 9.75L15.5 10.25L16 10.88L16.75 11L17.5 10.38L18.63 11.5L16.25 11.5L15.5 12.25L15.63 13L16.25 13.5L19.75 13.5L19.5 13.88L18.5 14.75L18 15L17.63 15L17.25 15.25L16.13 15.38L16 15.5L7.13 15.5L5.25 14.88L4.25 13.63L4.13 11.88L4.5 11.13L5 10.88L5.88 9.88L6.38 9.63L8.13 9.75L9.38 10.75L9.63 11.38L9.63 11.75L9.88 12.13L9.88 12.88L9.25 13.25L8.63 12.88L8.38 12L7.75 11.5L7.25 11.5L6.63 12L6.5 12.25L6.5 13L6.88 13.88L7.5 14.63L8.75 15.25L9.75 15.25L10.63 14.88L11.38 14.25L12 13L12 12.13L11.63 11.25L11.38 10L10.88 9.38L9.38 8.13L8.88 7.88L8.88 7.75L9.25 7.75L9.88 7.5L10.88 7.5Z", motion = IconMotion(Recipe.Draw))
         path("M10 16.5H7a4 4 0 1 1 4-4 1.75 1.75 0 0 1-3.5 0", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M6.45 8.6L8.53 8.8L10.33 10.28L11 12.5L10.87 13.17L10.49 13.74L9.92 14.12L9.25 14.25L8.58 14.12L8.01 13.74L7.63 13.17L7.5 12.5", motion = IconMotion(Recipe.Draw), role = SolidRole.Cut)
         path("M4.5 10C6 7.5 9 6 12.5 6.5c3 .4 4.5 2 5.5 3l3 3h-4.5", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 16f), fill = false)
+        path("M20.25 12.5L16.5 12.5", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 16f), role = SolidRole.Cut)
         path("M21 12.5c0 2.2-2.5 4-5.5 4H10", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 16f), fill = false)
-        path("M16.5 10h.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 16.5f, oy = 10f), fill = false)
+        path("M16.5 10h.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 16.5f, oy = 10f), role = SolidRole.Cut)
     }).also { _brandSuse = it }

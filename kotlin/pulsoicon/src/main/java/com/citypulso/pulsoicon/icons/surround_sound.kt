@@ -19,6 +19,7 @@ val PulsoIcons.SurroundSound: PulsoIconSpec
         path("M16.2 7.8c2.3 2.3 2.3 6.1 0 8.4", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 17f, oy = 12f))
         path("M19.1 4.9C23 8.8 23 15.1 19.1 19", motion = IconMotion(Recipe.Slide, d = 0.15f, x = 1f, a = 1f, ox = 21f, oy = 12f))
     }, solid = {
+        path("M11 8L13 8L13 16L11 16Z", motion = IconMotion(Recipe.Beat, ox = 12f, oy = 12f))
         rect(10f, 7f, 4f, 10f, 1f, 1f, motion = IconMotion(Recipe.Beat, ox = 12f, oy = 12f), fill = false)
         path("M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.4", motion = IconMotion(Recipe.Slide, d = 0.05f, x = -1f, a = 1f, ox = 7f, oy = 12f), fill = false)
         path("M4.9 19.1C1 15.2 1 8.8 4.9 4.9", motion = IconMotion(Recipe.Slide, d = 0.15f, x = -1f, a = 1f, ox = 3f, oy = 12f), fill = false)

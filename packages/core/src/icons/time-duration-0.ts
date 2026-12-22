@@ -2,6 +2,7 @@ import { icon } from "../icon.js";
 
 // Adapted from Tabler Icons "time-duration-0" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
 export const TimeDuration0 = icon("TimeDuration0", "time-duration-0", {
+  text: true,
   nodes: [
     ["path", { d: "M3 12v.01" }, { r: "pop", d: 0.0, a: 0.6, o: [3.0, 12.0] }],
     ["path", { d: "M21 12v.01" }, { r: "pop", d: 0.03, a: 0.6, o: [21.0, 12.0] }],

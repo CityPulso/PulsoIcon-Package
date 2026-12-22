@@ -26,5 +26,16 @@ val PulsoIcons.Snowflake: PulsoIconSpec
         path("m7 21 3-6-1.5-3", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f))
         path("m7 3 3 6h4", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M12 2.25A9.75 9.75 0 1 0 21.75 12 9.76 9.76 0 0 0 12 2.25Zm3.972 11.177 1.776-0.634a0.75 0.75 0 1 1 0.504 1.414l-1.451 0.517 0.424 1.582a0.75 0.75 0 0 1-0.531 0.919A0.772 0.772 0 0 1 16.5 17.25a0.75 0.75 0 0 1-0.725-0.556l-0.522-1.95L12.75 13.299v2.89l1.281 1.28a0.75 0.75 0 0 1-1.061 1.061L12 17.56l-0.969 0.97a0.75 0.75 0 0 1-1.061-1.061L11.25 16.19V13.299L8.747 14.744l-0.522 1.95A0.75 0.75 0 0 1 7.5 17.25a0.772 0.772 0 0 1-0.194-0.025 0.75 0.75 0 0 1-0.531-0.919l0.424-1.582-1.451-0.517a0.75 0.75 0 0 1 0.504-1.414l1.776 0.634L10.5 12 8.028 10.573l-1.776 0.634A0.767 0.767 0 0 1 6 11.25a0.75 0.75 0 0 1-0.252-1.457l1.451-0.517L6.775 7.694a0.75 0.75 0 0 1 1.449-0.388l0.522 1.95L11.25 10.701V7.81L9.969 6.531a0.75 0.75 0 0 1 1.061-1.061L12 6.44l0.969-0.97a0.75 0.75 0 0 1 1.061 1.061L12.75 7.81v2.89l2.503-1.445 0.522-1.95a0.75 0.75 0 0 1 1.449 0.388l-0.424 1.582 1.451 0.517A0.75 0.75 0 0 1 18 11.25a0.767 0.767 0 0 1-0.252-0.043l-1.776-0.634L13.5 12Z", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), stroke = false)
+        path("m10 20-1.25-2.5L6 18", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("M10 4 8.75 6.5 6 6", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("m14 20 1.25-2.5L18 18", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("m14 4 1.25 2.5L18 6", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("m17 21-3-6h-4", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("m17 3-3 6 1.5 3", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("M2 12h6.5L10 9", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("m20 10-1.5 2 1.5 2", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("M22 12h-6.5L14 15", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("m4 10 1.5 2L4 14", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("m7 21 3-6-1.5-3", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
+        path("m7 3 3 6h4", motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false)
     }).also { _snowflake = it }

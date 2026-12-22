@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _shapeOff: PulsoIconSpec? = null
@@ -24,13 +23,13 @@ val PulsoIcons.ShapeOff: PulsoIconSpec
         path("M19 7v8", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M3 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0")
+        path("M3.575 3.597a2 2 0 0 0 2.849 2.808", fill = false)
         path("M17 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 5f))
         path("M3 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 5f, oy = 19f))
-        path("M17 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0")
-        path("M5 7l0 10", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 12f, oy = 12f), fill = false)
-        path("M7 5l10 0", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 12f, oy = 12f), fill = false)
-        path("M7 19l10 0", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 12f, oy = 12f), fill = false)
-        path("M19 7l0 10", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M17.574 17.598a2 2 0 0 0 2.826 2.83", fill = false)
+        path("M5 7v10", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 12f, oy = 12f), fill = false)
+        path("M9 5h8", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 12f, oy = 12f), fill = false)
+        path("M7 19h10", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 12f, oy = 12f), fill = false)
+        path("M19 7v8", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 12f, oy = 12f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _shapeOff = it }

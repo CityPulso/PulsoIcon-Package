@@ -16,7 +16,7 @@ val PulsoIcons.BrandRockstarGames: PulsoIconSpec
         path("M3.5 17 6 4h5a3.5 3.5 0 0 1 0 7H7.5M10 11l1 5", motion = IconMotion(Recipe.Draw))
         polygon(floatArrayOf(16.5f, 10.5f, 17.73f, 13.8f, 21.26f, 13.95f, 18.5f, 16.15f, 19.44f, 19.55f, 16.5f, 17.6f, 13.56f, 19.55f, 14.5f, 16.15f, 11.74f, 13.95f, 15.27f, 13.8f), motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 16.5f, oy = 15.5f))
     }, solid = {
-        path("M3.5 17L6 4 h 5 a 3.5 3.5 0 0 1 0 7 H 7.5", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M10 11l 1 5", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M16.5 13.38L16.75 14.13L17.25 14.63L17.88 14.88L18.5 14.88L17.5 15.88L17.5 16.5L17.75 17.25L16.88 16.63L16.13 16.63L15.25 17.25L15.5 16.5L15.5 15.88L14.5 14.88L15.13 14.88L15.75 14.63L16.25 14.13Z", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 16.5f, oy = 15.5f))
+        path("M3.5 17 6 4h5a3.5 3.5 0 0 1 0 7H7.5M10 11l1 5", motion = IconMotion(Recipe.Draw), fill = false)
         polygon(floatArrayOf(16.5f, 10.5f, 17.73f, 13.8f, 21.26f, 13.95f, 18.5f, 16.15f, 19.44f, 19.55f, 16.5f, 17.6f, 13.56f, 19.55f, 14.5f, 16.15f, 11.74f, 13.95f, 15.27f, 13.8f), motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 16.5f, oy = 15.5f), fill = false)
     }).also { _brandRockstarGames = it }

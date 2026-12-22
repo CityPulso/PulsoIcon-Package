@@ -22,7 +22,7 @@ val PulsoIcons.MicAi: PulsoIconSpec
     }, solid = {
         path("M9 15v6", motion = IconMotion(Recipe.Grow, d = 0.15f, ox = 9f, oy = 15f), fill = false)
         path("M14 9v1a5 5 0 0 1-10 0V9", motion = IconMotion(Recipe.Redraw, d = 0.05f, ox = 9f, oy = 12.5f), fill = false)
-        rect(6f, 2f, 6f, 11f, 3f, 3f, motion = IconMotion(Recipe.Pulse, a = 0.08f, ox = 9f, oy = 7.5f), fill = false)
+        rect(6f, 2f, 6f, 11f, 3f, 3f, motion = IconMotion(Recipe.Pulse, a = 0.08f, ox = 9f, oy = 7.5f))
         path("M14 21v-4a2 2 0 1 1 4 0v4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 19f), fill = false)
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f), fill = false)
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.45f, ox = 21f, oy = 18f), fill = false)

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _lollipopOff: PulsoIconSpec? = null
@@ -21,13 +22,12 @@ val PulsoIcons.LollipopOff: PulsoIconSpec
         path("M3 21l6 -6")
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M7.462 7.493a 7 7 0 0 0 9.06 9.039", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f), fill = false)
-        path("M18.938 14.962a 7 7 0 1 0 -9.884 -9.915", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f), fill = false)
-        path("M21 10a3.5 3.5 0 0 0 -7 0", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f))
-        path("M12.71 12.715a3.5 3.5 0 0 1 -5.71 -2.715", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f), fill = false)
+        path("M7.462 7.493a 7 7 0 0 0 9.06 9.039L18.938 14.962a 7 7 0 1 0 -9.884 -9.915Z", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f))
+        path("M21 10a3.5 3.5 0 0 0 -7 0", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f), role = SolidRole.Cut)
+        path("M12.71 12.715a3.5 3.5 0 0 1 -5.71 -2.715", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f), role = SolidRole.Line)
         path("M14 17c 0.838 0 1.607 -0.294 2.209 -0.785", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f), fill = false)
-        path("M17.5 13.5a 3.5 3.5 0 0 0 -3.5 -3.5", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f), fill = false)
-        path("M14 3a3.5 3.5 0 0 0 -3.5 3.5", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f), fill = false)
+        path("M17.5 13.5a 3.5 3.5 0 0 0 -3.5 -3.5", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f), role = SolidRole.Line)
+        path("M14 3a3.5 3.5 0 0 0 -3.5 3.5", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 10f), role = SolidRole.Line)
         path("M3 21l6 -6", fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _lollipopOff = it }

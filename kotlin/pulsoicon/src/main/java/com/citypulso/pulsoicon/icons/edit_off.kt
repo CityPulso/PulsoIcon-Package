@@ -18,9 +18,9 @@ val PulsoIcons.EditOff: PulsoIconSpec
         path("M16 5l3 3", motion = IconMotion(Recipe.Tilt, ox = 10f, oy = 14f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
+        path("M5.88 8L6.63 8L9.13 10.5L8 11.75L8 15.25L8.13 15.5L8.75 16L12.25 16L13.5 14.88L16 17.38L16 18.13L15.88 18.5L15.5 18.88L15.13 19L5.88 19L5.5 18.88L5.13 18.5L5 18.13L5 8.88L5.13 8.5L5.5 8.13Z")
         path("M7 7h-1a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-1", fill = false)
-        path("M10.507 10.498l -1.507 1.502 v 3 h 3 l 1.493 -1.498", motion = IconMotion(Recipe.Tilt, ox = 10f, oy = 14f))
-        path("M15.493 11.492l 4.89 -4.907 a 2.1 2.1 0 0 0 -2.97 -2.97 l -4.913 4.896", motion = IconMotion(Recipe.Tilt, ox = 10f, oy = 14f), fill = false)
+        path("M10.507 10.498l-1.507 1.502v3h3l1.493 -1.498m2 -2.01l4.89 -4.907a2.1 2.1 0 0 0 -2.97 -2.97l-4.913 4.896", motion = IconMotion(Recipe.Tilt, ox = 10f, oy = 14f), fill = false)
         path("M16 5l3 3", motion = IconMotion(Recipe.Tilt, ox = 10f, oy = 14f), fill = false)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _editOff = it }

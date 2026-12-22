@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _webhookOff: PulsoIconSpec? = null
@@ -22,8 +21,11 @@ val PulsoIcons.WebhookOff: PulsoIconSpec
         path("m12 6 .6 1", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
         path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M18 16.98h-5.99c-1.1 0-1.95.94-2.48 1.9A4 4 0 0 1 2 17c.01-.7.2-1.4.57-2", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
-        path("m6 17 3.13-5.78c.53-.97.1-2.18-.5-3.1a4 4 0 1 1 6.89-4.06", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
-        path("m12 6 3.13 5.73C15.66 12.7 16.9 13 18 13a4 4 0 0 1 0 8", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
-        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M17 17h-5c-1.09-.02-1.94.92-2.5 1.9A3 3 0 1 1 2.57 15", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("M9 3.4a4 4 0 0 1 6.52.66", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("m6 17 3.1-5.8a2.5 2.5 0 0 0 .057-2.05", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("M20.3 20.3a4 4 0 0 1-2.3.7", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("M18.6 13a4 4 0 0 1 3.357 3.414", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("m12 6 .6 1", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), fill = false)
     }).also { _webhookOff = it }

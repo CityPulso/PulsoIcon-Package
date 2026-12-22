@@ -21,5 +21,5 @@ val PulsoIcons.BrandKoreader: PulsoIconSpec
         rect(5f, 2f, 14f, 20f, 2f, 2f)
         path("M9 5v 8", motion = IconMotion(Recipe.Draw, d = 0.05f), role = SolidRole.Line)
         path("M14.5 5L10 9 l 4.5 4", motion = IconMotion(Recipe.Draw, d = 0.05f), role = SolidRole.Line)
-        path("M8.5 22a3.5 3.5 0 0 1 7 0", motion = IconMotion(Recipe.Rise, d = 0.2f, y = -1f, a = 1f), role = SolidRole.Cut)
+        path("M8.5 22a3.5 3.5 0 0 1 7 0", motion = IconMotion(Recipe.Rise, d = 0.2f, y = -1f, a = 1f), role = SolidRole.Line)
     }).also { _brandKoreader = it }

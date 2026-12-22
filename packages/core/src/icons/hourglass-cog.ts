@@ -16,4 +16,26 @@ export const HourglassCog = icon("HourglassCog", "hourglass-cog", {
     ["path", { d: "M7 2v4.172a2 2 0 0 0 .586 1.414l5.188 5.188" }, { r: "spin", a: 180, o: [12, 12] }],
     ["circle", { cx: "18", cy: "18", r: "3" }, { r: "spin", d: 0.1, a: 180, o: [18, 18] }],
   ],
+  // Solid drawn from the regions the outline encloses (scripts/solid-regions.ts): fills first, then the strokes.
+  solid: [
+    ["path", { d: "M8 3L16 3L16 6.38L15.75 6.88L12 10.63L8.25 6.88L8 6.38Z" }, { r: "spin", a: 180, o: [12, 12] }],
+    [
+      "path",
+      { d: "M18 16L19.13 16.38L19.63 16.88L20 18L19.63 19.13L19.13 19.63L18 20L16.88 19.63L16.38 19.13L16 18L16.38 16.88L16.88 16.38Z" },
+      { r: "spin", d: 0.1, a: 180, o: [18, 18] },
+    ],
+    ["path", { d: "m14.305 19.53.923-.382", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [18, 18] }],
+    ["path", { d: "m15.228 16.852-.923-.383", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [18, 18] }],
+    ["path", { d: "m16.852 15.228-.383-.923", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [18, 18] }],
+    ["path", { d: "m16.852 20.772-.383.924", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [18, 18] }],
+    ["path", { d: "M17 2v4.172a2 2 0 0 1-.586 1.414l-8.828 8.828A2 2 0 0 0 7 17.828V22", fill: "none" }, { r: "spin", a: 180, o: [12, 12] }],
+    ["path", { d: "m19.148 15.228.383-.923", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [18, 18] }],
+    ["path", { d: "m19.53 21.696-.382-.924", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [18, 18] }],
+    ["path", { d: "m20.772 16.852.924-.383", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [18, 18] }],
+    ["path", { d: "m20.772 19.148.924.383", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [18, 18] }],
+    ["path", { d: "M5 22h6.159", fill: "none" }, { r: "spin", a: 180, o: [12, 12] }],
+    ["path", { d: "M5 2h14", fill: "none" }, { r: "spin", a: 180, o: [12, 12] }],
+    ["path", { d: "M7 2v4.172a2 2 0 0 0 .586 1.414l5.188 5.188", fill: "none" }, { r: "spin", a: 180, o: [12, 12] }],
+    ["circle", { cx: "18", cy: "18", r: "3", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [18, 18] }],
+  ],
 });

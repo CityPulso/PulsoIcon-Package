@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _truckTrailer: PulsoIconSpec? = null
@@ -21,12 +20,11 @@ val PulsoIcons.TruckTrailer: PulsoIconSpec
         circle(10f, 18f, 1.75f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 10f, oy = 18f))
         circle(17f, 18f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 17f, oy = 18f))
     }, solid = {
-        path("M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 11f))
+        path("M15 9L17.5 9L20.88 13.13L21 13.38L21 17L19.88 17L19.38 16.13L18.88 15.63L18 15.13L17.63 15.13L17.5 15L16 15.13L15 15.75Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 11f))
+        path("M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 11f), fill = false)
         path("M12 18h3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 11f), fill = false)
         path("M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 11f), fill = false)
-        circle(4.5f, 18f, 1.75f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 4.5f, oy = 18f))
-        circle(4.5f, 18f, 3.75f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 4.5f, oy = 18f), role = SolidRole.Cut)
-        circle(10f, 18f, 1.75f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 10f, oy = 18f))
-        circle(10f, 18f, 3.75f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 10f, oy = 18f), role = SolidRole.Cut)
-        circle(17f, 18f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 17f, oy = 18f))
+        circle(4.5f, 18f, 1.75f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 4.5f, oy = 18f), fill = false)
+        circle(10f, 18f, 1.75f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 10f, oy = 18f), fill = false)
+        circle(17f, 18f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 17f, oy = 18f), fill = false)
     }).also { _truckTrailer = it }

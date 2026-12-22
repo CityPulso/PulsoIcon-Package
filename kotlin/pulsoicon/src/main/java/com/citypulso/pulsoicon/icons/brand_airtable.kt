@@ -17,7 +17,10 @@ val PulsoIcons.BrandAirtable: PulsoIconSpec
         path("M3 6l9 3l9 -3l-9 -3l-9 3", motion = IconMotion(Recipe.Drop, a = 4f))
         path("M14 12.3v8.7l7 -3v-8l-7 2.3", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17.5f, oy = 15f))
     }, solid = {
+        path("M11.75 4.13L12.25 4.13L17.88 6L12.25 7.88L11.75 7.88L6.13 6Z", motion = IconMotion(Recipe.Drop, a = 4f))
+        path("M20 11.38L20 17.25L19.13 17.75L17.38 18.38L15 19.5L15 13.13L15.75 12.75L16.88 12.5Z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17.5f, oy = 15f))
+        path("M4 11.5L4.38 11.5L5.5 12L9 13.13L9 14.25L8.13 14.75L6.38 15.38L4 16.5Z", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 6.5f, oy = 13f))
         path("M3 10v8l7 -3v-2.6l-7 -2.4", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 6.5f, oy = 13f), fill = false)
-        path("M3 6l9 3l9 -3l-9 -3l-9 3", motion = IconMotion(Recipe.Drop, a = 4f))
+        path("M3 6l9 3l9 -3l-9 -3l-9 3", motion = IconMotion(Recipe.Drop, a = 4f), fill = false)
         path("M14 12.3v8.7l7 -3v-8l-7 2.3", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17.5f, oy = 15f), fill = false)
     }).also { _brandAirtable = it }

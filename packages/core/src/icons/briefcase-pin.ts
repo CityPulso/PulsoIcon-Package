@@ -1,0 +1,13 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "briefcase-pin" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const BriefcasePin = icon("BriefcasePin", "briefcase-pin", {
+  nodes: [
+    ["path", { d: "M12.291 20h-7.291c-1.105 0 -2 -.895 -2 -2v-9c0 -1.105 .895 -2 2 -2h14c1.105 0 2 .895 2 2v2.291" }],
+    ["path", { d: "M8 7v-2a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v2" }],
+    ["path", { d: "M12 12l0 .01" }],
+    ["path", { d: "M3 13c3.018 1.521 6.325 2.231 9.613 2.13" }],
+    ["path", { d: "M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879" }, { r: "bounce", y: -1, a: 2 }],
+    ["path", { d: "M19 18v.01" }, { r: "bounce", y: -1, a: 2 }],
+  ],
+});

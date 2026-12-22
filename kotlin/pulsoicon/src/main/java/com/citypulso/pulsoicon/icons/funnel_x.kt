@@ -17,6 +17,7 @@ val PulsoIcons.FunnelX: PulsoIconSpec
         path("m16.5 3.5 5 5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 19f, oy = 6f))
         path("m21.5 3.5-5 5", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 19f, oy = 6f))
     }, solid = {
+        path("M13.38 3.38L13.38 9.5L13.75 10.63L14.5 11.25L13.5 12.25L13 13.25L13 21L11 20L11 13.25L10.5 12.25L3 4L12.75 4Z", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 9f, oy = 3f))
         path("M12.531 3H3a1 1 0 0 0-.742 1.67l7.225 7.989A2 2 0 0 1 10 14v6a1 1 0 0 0 .553.895l2 1A1 1 0 0 0 14 21v-7a2 2 0 0 1 .517-1.341l.427-.473", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 9f, oy = 3f), fill = false)
         path("m16.5 3.5 5 5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 19f, oy = 6f), fill = false)
         path("m21.5 3.5-5 5", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 19f, oy = 6f), fill = false)

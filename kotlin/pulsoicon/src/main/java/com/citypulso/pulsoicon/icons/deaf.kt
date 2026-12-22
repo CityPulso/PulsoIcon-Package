@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _deaf: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.Deaf: PulsoIconSpec
         path("M5 13l4 4", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M9 13l-4 4", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
-        path("M6 10a7 7 0 1 1 13 3.6a10 10 0 0 1 -2 2a8 8 0 0 0 -2 3a4.5 4.5 0 0 1 -6.8 1.4", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
-        path("M10 10a3 3 0 1 1 5 2.2", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
-        path("M5 13l4 4", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
-        path("M9 13l-4 4", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
+        path("M6 10a7 7 0 1 1 13 3.6a10 10 0 0 1 -2 2a8 8 0 0 0 -2 3a4.5 4.5 0 0 1 -6.8 1.4Z", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f))
+        path("M10 10a3 3 0 1 1 5 2.2", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M5 13l4 4", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M9 13l-4 4", motion = IconMotion(Recipe.Draw, d = 0.3f), role = SolidRole.Line)
     }).also { _deaf = it }

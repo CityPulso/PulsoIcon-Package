@@ -2,7 +2,6 @@ import { icon } from "../icon.js";
 
 // Adapted from Tabler Icons "mail-ai" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
 export const MailAi = icon("MailAi", "mail-ai", {
-  text: true,
   nodes: [
     ["path", { d: "M10 19h-5a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v4" }],
     ["path", { d: "M3 7l8 5.345m4 -1.345l6 -4" }],

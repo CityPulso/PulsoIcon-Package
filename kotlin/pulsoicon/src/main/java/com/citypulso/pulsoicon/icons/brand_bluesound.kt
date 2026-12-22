@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandBluesound: PulsoIconSpec? = null
@@ -17,6 +16,6 @@ val PulsoIcons.BrandBluesound: PulsoIconSpec
         path("M4 3h10a4.5 4.5 0 0 1 0 9 4.5 4.5 0 0 1 0 9H4", motion = IconMotion(Recipe.Draw))
         path("M4 3v3a6 6 0 0 0 6 6 6 6 0 0 0-6 6v3", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M4 3h10a4.5 4.5 0 0 1 0 9 4.5 4.5 0 0 1 0 9H4", motion = IconMotion(Recipe.Draw))
-        path("M4 3v3a6 6 0 0 0 6 6 6 6 0 0 0-6 6v3", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M4 3h10a4.5 4.5 0 0 1 0 9 4.5 4.5 0 0 1 0 9H4v-3a6 6 0 0 1 6-6 6 6 0 0 1-6-6z", motion = IconMotion(Recipe.Draw))
+        path("M4 3v3a6 6 0 0 0 6 6 6 6 0 0 0-6 6v3", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _brandBluesound = it }

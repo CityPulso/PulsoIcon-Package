@@ -18,9 +18,9 @@ val PulsoIcons.BrandComposer: PulsoIconSpec
         path("M8.5 14.5 5 10 4 5", motion = IconMotion(Recipe.Swing, a = 12f, ox = 8.5f, oy = 14.5f))
         path("M15.5 14.5 19 10l1-5M20 5l1.5-2.5", motion = IconMotion(Recipe.Swing, d = 0.1f, a = -12f, ox = 15.5f, oy = 14.5f))
     }, solid = {
+        path("M12 5.5L13 5.88L13.5 7L13.13 8L12 8.5L11 8.13L10.5 7L10.88 6Z")
         circle(12f, 7f, 2.5f, fill = false)
         path("M8.5 21v-5.5a3.5 3.5 0 0 1 7 0V21", fill = false)
         path("M8.5 14.5 5 10 4 5", motion = IconMotion(Recipe.Swing, a = 12f, ox = 8.5f, oy = 14.5f), fill = false)
-        path("M15.5 14.5L19 10 l 1 -5", motion = IconMotion(Recipe.Swing, d = 0.1f, a = -12f, ox = 15.5f, oy = 14.5f), fill = false)
-        path("M20 5l 1.5 -2.5", motion = IconMotion(Recipe.Swing, d = 0.1f, a = -12f, ox = 15.5f, oy = 14.5f), fill = false)
+        path("M15.5 14.5 19 10l1-5M20 5l1.5-2.5", motion = IconMotion(Recipe.Swing, d = 0.1f, a = -12f, ox = 15.5f, oy = 14.5f), fill = false)
     }).also { _brandComposer = it }

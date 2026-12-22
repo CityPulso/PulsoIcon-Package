@@ -15,5 +15,5 @@ val PulsoIcons.DotOutline: PulsoIconSpec
     get() = _dotOutline ?: icon("DotOutline", "dot-outline", outline = {
         circle(12f, 12f, 3f, motion = IconMotion(Recipe.Beat, a = 0.4f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M14.625 12a2.625 2.625 0 1 1-2.625-2.625A2.625 2.625 0 0 1 14.625 12Z", motion = IconMotion(Recipe.Beat, a = 0.4f, ox = 12f, oy = 12f), stroke = false)
+        circle(12f, 12f, 3f, motion = IconMotion(Recipe.Beat, a = 0.4f, ox = 12f, oy = 12f))
     }).also { _dotOutline = it }

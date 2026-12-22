@@ -15,5 +15,12 @@ val PulsoIcons.Bitcoin: PulsoIconSpec
     get() = _bitcoin ?: icon("Bitcoin", "bitcoin", outline = {
         path("M11.767 19.089c4.924.868 6.14-6.025 1.216-6.894m-1.216 6.894L5.86 18.047m5.908 1.042-.347 1.97m1.563-8.864c4.924.869 6.14-6.025 1.215-6.893m-1.215 6.893-3.94-.694m5.155-6.2L8.29 4.26m5.908 1.042.348-1.97M7.48 20.364l3.126-17.727", motion = IconMotion(Recipe.Flip, ox = 11.6f, oy = 11.848f))
     }, solid = {
-        path("M16.5 14.25a1.5 1.5 0 0 1-1.5 1.5H10.5V12.75h4.5A1.5 1.5 0 0 1 16.5 14.25Zm6-2.25A9.75 9.75 0 1 1 12.75 2.25 9.76 9.76 0 0 1 22.5 12Zm-4.5 2.25a3 3 0 0 0-1.454-2.571A3 3 0 0 0 15 6.844V6a0.75 0.75 0 0 0-1.5 0v0.75H12V6a0.75 0.75 0 0 0-1.5 0v0.75H9a0.75 0.75 0 0 0 0 1.5v7.5a0.75 0.75 0 0 0 0 1.5h1.5v0.75a0.75 0.75 0 0 0 1.5 0v-0.75h1.5v0.75a0.75 0.75 0 0 0 1.5 0v-0.75A3 3 0 0 0 18 14.25Zm-2.25-4.5a1.5 1.5 0 0 0-1.5-1.5H10.5v3h3.75A1.5 1.5 0 0 0 15.75 9.75Z", motion = IconMotion(Recipe.Flip, ox = 11.6f, oy = 11.848f), stroke = false)
+        path("M11.767 19.089c 4.924 0.868 6.14 -6.025 1.216 -6.894", motion = IconMotion(Recipe.Flip, ox = 11.6f, oy = 11.848f), fill = false)
+        path("M11.767 19.089L 5.86 18.047", motion = IconMotion(Recipe.Flip, ox = 11.6f, oy = 11.848f), fill = false)
+        path("M11.768 19.089l-0.347 1.97", motion = IconMotion(Recipe.Flip, ox = 11.6f, oy = 11.848f), fill = false)
+        path("M12.984 12.195c 4.924 0.869 6.14 -6.025 1.215 -6.893", motion = IconMotion(Recipe.Flip, ox = 11.6f, oy = 11.848f), fill = false)
+        path("M12.984 12.195l-3.94 -0.694", motion = IconMotion(Recipe.Flip, ox = 11.6f, oy = 11.848f), fill = false)
+        path("M14.199 5.301L 8.29 4.26", motion = IconMotion(Recipe.Flip, ox = 11.6f, oy = 11.848f), fill = false)
+        path("M14.198 5.302l0.348 -1.97", motion = IconMotion(Recipe.Flip, ox = 11.6f, oy = 11.848f), fill = false)
+        path("M7.48 20.364l 3.126 -17.727", motion = IconMotion(Recipe.Flip, ox = 11.6f, oy = 11.848f), fill = false)
     }).also { _bitcoin = it }

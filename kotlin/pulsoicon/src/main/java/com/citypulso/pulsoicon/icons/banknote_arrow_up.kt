@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _banknoteArrowUp: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.BanknoteArrowUp: PulsoIconSpec
         path("M6 12h.01", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 6.005f, oy = 12f))
         circle(12f, 12f, 2f, motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M12 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 12f), fill = false)
+        path("M12 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5L12 13Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 12f))
         path("M18 12h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 18.005f, oy = 12f), fill = false)
         path("M19 22v-6", motion = IconMotion(Recipe.Bounce, d = 0.15f, y = -1f, a = 2f, ox = 19f, oy = 19f), fill = false)
         path("m22 19-3-3-3 3", motion = IconMotion(Recipe.Bounce, d = 0.15f, y = -1f, a = 2f, ox = 19f, oy = 19f), fill = false)
-        path("M6 12h.01", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 6.005f, oy = 12f), fill = false)
-        circle(12f, 12f, 2f, motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 12f))
+        path("M6 12h.01", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 6.005f, oy = 12f), role = SolidRole.Line)
+        circle(12f, 12f, 2f, motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _banknoteArrowUp = it }

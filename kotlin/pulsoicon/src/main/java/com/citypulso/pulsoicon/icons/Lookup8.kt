@@ -7,6 +7,50 @@ import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 
 internal fun chunk8(key: String): PulsoIconSpec? = when (key) {
+    "brand-scylladb" -> PulsoIcons.BrandScylladb
+    "brand-seafile" -> PulsoIcons.BrandSeafile
+    "brand-seagate" -> PulsoIcons.BrandSeagate
+    "brand-searxng" -> PulsoIcons.BrandSearxng
+    "brand-seat" -> PulsoIcons.BrandSeat
+    "brand-seatgeek" -> PulsoIcons.BrandSeatgeek
+    "brand-securityscorecard" -> PulsoIcons.BrandSecurityscorecard
+    "brand-sefaria" -> PulsoIcons.BrandSefaria
+    "brand-selenium" -> PulsoIcons.BrandSelenium
+    "brand-semantic-release" -> PulsoIcons.BrandSemanticRelease
+    "brand-semantic-scholar" -> PulsoIcons.BrandSemanticScholar
+    "brand-semantic-ui-react" -> PulsoIcons.BrandSemanticUiReact
+    "brand-semantic-web" -> PulsoIcons.BrandSemanticWeb
+    "brand-semaphore-ci" -> PulsoIcons.BrandSemaphoreCi
+    "brand-semrush" -> PulsoIcons.BrandSemrush
+    "brand-sencha" -> PulsoIcons.BrandSencha
+    "brand-sennheiser" -> PulsoIcons.BrandSennheiser
+    "brand-sensu" -> PulsoIcons.BrandSensu
+    "brand-sentry" -> PulsoIcons.BrandSentry
+    "brand-sepa" -> PulsoIcons.BrandSepa
+    "brand-sequelize" -> PulsoIcons.BrandSequelize
+    "brand-servbay" -> PulsoIcons.BrandServbay
+    "brand-server-fault" -> PulsoIcons.BrandServerFault
+    "brand-serverless" -> PulsoIcons.BrandServerless
+    "brand-sessionize" -> PulsoIcons.BrandSessionize
+    "brand-setapp" -> PulsoIcons.BrandSetapp
+    "brand-setuptools" -> PulsoIcons.BrandSetuptools
+    "brand-sfml" -> PulsoIcons.BrandSfml
+    "brand-shadcn-ui" -> PulsoIcons.BrandShadcnUi
+    "brand-shadow" -> PulsoIcons.BrandShadow
+    "brand-shanghai-metro" -> PulsoIcons.BrandShanghaiMetro
+    "brand-sharex" -> PulsoIcons.BrandSharex
+    "brand-sharik" -> PulsoIcons.BrandSharik
+    "brand-sharp" -> PulsoIcons.BrandSharp
+    "brand-shazam" -> PulsoIcons.BrandShazam
+    "brand-shell" -> PulsoIcons.BrandShell
+    "brand-shenzhen-metro" -> PulsoIcons.BrandShenzhenMetro
+    "brand-shopee" -> PulsoIcons.BrandShopee
+    "brand-shopify" -> PulsoIcons.BrandShopify
+    "brand-shopware" -> PulsoIcons.BrandShopware
+    "brand-shortcut" -> PulsoIcons.BrandShortcut
+    "brand-showpad" -> PulsoIcons.BrandShowpad
+    "brand-showtime" -> PulsoIcons.BrandShowtime
+    "brand-showwcase" -> PulsoIcons.BrandShowwcase
     "brand-sidequest" -> PulsoIcons.BrandSidequest
     "brand-signal-messenger" -> PulsoIcons.BrandSignalMessenger
     "brand-silver-airways" -> PulsoIcons.BrandSilverAirways
@@ -105,6 +149,7 @@ internal fun chunk8(key: String): PulsoIconSpec? = when (key) {
     "brand-srg-ssr" -> PulsoIcons.BrandSrgSsr
     "brand-ssrn" -> PulsoIcons.BrandSsrn
     "brand-sst" -> PulsoIcons.BrandSst
+    "brand-stability-ai" -> PulsoIcons.BrandStabilityAi
     "brand-stack-exchange" -> PulsoIcons.BrandStackExchange
     "brand-stackbit" -> PulsoIcons.BrandStackbit
     "brand-stackblitz" -> PulsoIcons.BrandStackblitz
@@ -197,6 +242,7 @@ internal fun chunk8(key: String): PulsoIconSpec? = when (key) {
     "brand-system76" -> PulsoIcons.BrandSystem76
     "brand-tabelog" -> PulsoIcons.BrandTabelog
     "brand-tablecheck" -> PulsoIcons.BrandTablecheck
+    "brand-tabler" -> PulsoIcons.BrandTabler
     "brand-tabnine" -> PulsoIcons.BrandTabnine
     "brand-taco-bell" -> PulsoIcons.BrandTacoBell
     "brand-tado" -> PulsoIcons.BrandTado
@@ -361,51 +407,5 @@ internal fun chunk8(key: String): PulsoIconSpec? = when (key) {
     "brand-tui" -> PulsoIcons.BrandTui
     "brand-tumblr" -> PulsoIcons.BrandTumblr
     "brand-turbo" -> PulsoIcons.BrandTurbo
-    "brand-turborepo" -> PulsoIcons.BrandTurborepo
-    "brand-turbosquid" -> PulsoIcons.BrandTurbosquid
-    "brand-turkish-airlines" -> PulsoIcons.BrandTurkishAirlines
-    "brand-turso" -> PulsoIcons.BrandTurso
-    "brand-tuta" -> PulsoIcons.BrandTuta
-    "brand-tuxedo-computers" -> PulsoIcons.BrandTuxedoComputers
-    "brand-tv4-play" -> PulsoIcons.BrandTv4Play
-    "brand-twenty" -> PulsoIcons.BrandTwenty
-    "brand-twilio" -> PulsoIcons.BrandTwilio
-    "brand-twinkly" -> PulsoIcons.BrandTwinkly
-    "brand-twinmotion" -> PulsoIcons.BrandTwinmotion
-    "brand-twitch" -> PulsoIcons.BrandTwitch
-    "brand-twitter" -> PulsoIcons.BrandTwitter
-    "brand-twitter-x" -> PulsoIcons.BrandTwitterX
-    "brand-typeform" -> PulsoIcons.BrandTypeform
-    "brand-typeorm" -> PulsoIcons.BrandTypeorm
-    "brand-typer" -> PulsoIcons.BrandTyper
-    "brand-typescript" -> PulsoIcons.BrandTypescript
-    "brand-typo3" -> PulsoIcons.BrandTypo3
-    "brand-u-s-news" -> PulsoIcons.BrandUSNews
-    "brand-uber" -> PulsoIcons.BrandUber
-    "brand-uber-eats" -> PulsoIcons.BrandUberEats
-    "brand-uber-text" -> PulsoIcons.BrandUberText
-    "brand-ubisoft" -> PulsoIcons.BrandUbisoft
-    "brand-ublock-origin" -> PulsoIcons.BrandUblockOrigin
-    "brand-ubuntu" -> PulsoIcons.BrandUbuntu
-    "brand-ubuntu-mate" -> PulsoIcons.BrandUbuntuMate
-    "brand-udemy" -> PulsoIcons.BrandUdemy
-    "brand-ufc" -> PulsoIcons.BrandUfc
-    "brand-uikit" -> PulsoIcons.BrandUikit
-    "brand-uipath" -> PulsoIcons.BrandUipath
-    "brand-ukca" -> PulsoIcons.BrandUkca
-    "brand-ultralytics" -> PulsoIcons.BrandUltralytics
-    "brand-ulule" -> PulsoIcons.BrandUlule
-    "brand-umami" -> PulsoIcons.BrandUmami
-    "brand-umbrel" -> PulsoIcons.BrandUmbrel
-    "brand-uml" -> PulsoIcons.BrandUml
-    "brand-unacademy" -> PulsoIcons.BrandUnacademy
-    "brand-under-armour" -> PulsoIcons.BrandUnderArmour
-    "brand-underscore-js" -> PulsoIcons.BrandUnderscoreJs
-    "brand-undertale" -> PulsoIcons.BrandUndertale
-    "brand-unicode" -> PulsoIcons.BrandUnicode
-    "brand-unilever" -> PulsoIcons.BrandUnilever
-    "brand-uniqlo" -> PulsoIcons.BrandUniqlo
-    "brand-united-airlines" -> PulsoIcons.BrandUnitedAirlines
-    "brand-united-nations" -> PulsoIcons.BrandUnitedNations
     else -> null
 }

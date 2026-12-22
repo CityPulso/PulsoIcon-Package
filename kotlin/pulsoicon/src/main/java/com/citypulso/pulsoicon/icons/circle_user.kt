@@ -20,5 +20,5 @@ val PulsoIcons.CircleUser: PulsoIconSpec
     }, solid = {
         circle(12f, 12f, 10f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         circle(12f, 10f, 3f, motion = IconMotion(Recipe.Float, a = 1.5f, ox = 12f, oy = 10f), role = SolidRole.Cut)
-        path("M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 1f, ox = 12f, oy = 18.831f), role = SolidRole.Cut)
+        path("M7 20.662V19a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v1.662", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 1f, ox = 12f, oy = 18.831f), role = SolidRole.Line)
     }).also { _circleUser = it }

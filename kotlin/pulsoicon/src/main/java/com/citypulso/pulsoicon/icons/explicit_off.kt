@@ -19,8 +19,9 @@ val PulsoIcons.ExplicitOff: PulsoIconSpec
         path("M12 12h-2", motion = IconMotion(Recipe.Draw))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M4 5a1 1 0 0 1 1 -1h14a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-14a1 1 0 0 1 -1 -1l0 -14")
-        path("M14 8h-4v8h4", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
-        path("M14 12h-4", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M14 8h -2", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M10 10v 6 h 4", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M8 4h 10 a 2 2 0 0 1 2 2 v 10L19.414 19.414a 2 2 0 0 1 -1.414 0.586 h -12 a 2 2 0 0 1 -2 -2 v -12 c 0 -0.547 0.22 -1.043 0.576 -1.405Z")
+        path("M12 12h-2", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _explicitOff = it }

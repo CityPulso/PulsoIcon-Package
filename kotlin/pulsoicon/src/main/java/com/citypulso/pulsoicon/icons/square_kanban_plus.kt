@@ -22,7 +22,7 @@ val PulsoIcons.SquareKanbanPlus: PulsoIconSpec
         path("M8 7v7", motion = IconMotion(Recipe.Grow, d = 0.05f, ox = 8f, oy = 10.5f))
     }, solid = {
         path("M12 7v4", motion = IconMotion(Recipe.Grow, d = 0.11f, ox = 12f, oy = 9f), role = SolidRole.Line)
-        path("M12.354 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v7.354", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M12.354 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v7.354L12.354 12.354Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M15 18h6", motion = IconMotion(Recipe.Spin, d = 0.2f, a = 90f, ox = 18f, oy = 18f), fill = false)
         path("M16 7v4.536", motion = IconMotion(Recipe.Grow, d = 0.17f, ox = 16f, oy = 9.268f), role = SolidRole.Line)
         path("M18 21v-6", motion = IconMotion(Recipe.Spin, d = 0.2f, a = 90f, ox = 18f, oy = 18f), fill = false)

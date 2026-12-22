@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _irregularPolyhedronPlus: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.IrregularPolyhedronPlus: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M18 12l1.752 -6.13a1 1 0 0 0 -.592 -1.205l-6.282 -2.503a2.46 2.46 0 0 0 -1.756 0l-6.282 2.503a1 1 0 0 0 -.592 1.204l1.752 6.131l-1.752 6.13a1 1 0 0 0 .592 1.205l6.282 2.503a2.46 2.46 0 0 0 1.756 0l.221 -.088", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
-        path("M4.5 5.5l6.622 2.33a2.35 2.35 0 0 0 1.756 0l6.622 -2.33", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
-        path("M6 12l5.21 1.862a2.34 2.34 0 0 0 1.58 0l5.21 -1.862", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
-        path("M12 22v-14", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
+        path("M18 12l1.752 -6.13a1 1 0 0 0 -.592 -1.205l-6.282 -2.503a2.46 2.46 0 0 0 -1.756 0l-6.282 2.503a1 1 0 0 0 -.592 1.204l1.752 6.131l-1.752 6.13a1 1 0 0 0 .592 1.205l6.282 2.503a2.46 2.46 0 0 0 1.756 0l.221 -.088L13.099 12Z", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f))
+        path("M4.5 5.5l6.622 2.33a2.35 2.35 0 0 0 1.756 0l6.622 -2.33", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M6 12l5.21 1.862a2.34 2.34 0 0 0 1.58 0l5.21 -1.862", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 22v-14", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f), fill = false)
     }).also { _irregularPolyhedronPlus = it }

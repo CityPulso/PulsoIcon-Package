@@ -21,6 +21,13 @@ val PulsoIcons.BrandMubi: PulsoIconSpec
         circle(12f, 19f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 19f))
         circle(19f, 12f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 19f, oy = 12f))
     }, solid = {
+        path("M5 4.25L5.38 4.38L5.75 5L5.63 5.38L5 5.75L4.63 5.63L4.25 5L4.38 4.63Z", motion = IconMotion(Recipe.Pop, ox = 5f, oy = 5f))
+        path("M12 4.25L12.38 4.38L12.75 5L12.63 5.38L12 5.75L11.63 5.63L11.25 5L11.38 4.63Z", motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 12f, oy = 5f))
+        path("M5 11.25L5.38 11.38L5.75 12L5.63 12.38L5 12.75L4.63 12.63L4.25 12L4.38 11.63Z", motion = IconMotion(Recipe.Pop, d = 0.04f, ox = 5f, oy = 12f))
+        path("M12 11.25L12.38 11.38L12.75 12L12.63 12.38L12 12.75L11.63 12.63L11.25 12L11.38 11.63Z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 12f, oy = 12f))
+        path("M19 11.25L19.38 11.38L19.75 12L19.63 12.38L19 12.75L18.63 12.63L18.25 12L18.38 11.63Z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 19f, oy = 12f))
+        path("M5 18.25L5.38 18.38L5.75 19L5.63 19.38L5 19.75L4.63 19.63L4.25 19L4.38 18.63Z", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 5f, oy = 19f))
+        path("M12 18.25L12.38 18.38L12.75 19L12.63 19.38L12 19.75L11.63 19.63L11.25 19L11.38 18.63Z", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 19f))
         circle(5f, 5f, 1.75f, motion = IconMotion(Recipe.Pop, ox = 5f, oy = 5f), fill = false)
         circle(5f, 12f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.04f, ox = 5f, oy = 12f), fill = false)
         circle(5f, 19f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 5f, oy = 19f), fill = false)

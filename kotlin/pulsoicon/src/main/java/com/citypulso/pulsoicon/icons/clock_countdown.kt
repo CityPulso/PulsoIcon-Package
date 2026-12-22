@@ -19,7 +19,7 @@ val PulsoIcons.ClockCountdown: PulsoIconSpec
         path("M18.5 5.5h.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 18.5f, oy = 5.5f))
         path("M21 8.5h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 21f, oy = 8.5f))
     }, solid = {
-        path("M12 2a10 10 0 1 0 10 10", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M12 2a10 10 0 1 0 10 10L12 12Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M12 6.5V12h5.5", motion = IconMotion(Recipe.Spin, a = -360f, ox = 12f, oy = 12f), fill = false)
         path("M15.5 3h.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 15.51f, oy = 3f), fill = false)
         path("M18.5 5.5h.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 18.5f, oy = 5.5f), fill = false)

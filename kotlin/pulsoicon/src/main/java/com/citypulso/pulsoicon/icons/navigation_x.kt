@@ -17,7 +17,7 @@ val PulsoIcons.NavigationX: PulsoIconSpec
         path("M22 22l-5 -5", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M17 22l5 -5", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M16.622 13.02l-4.622 -10.02l-7.97 17.275c-.07 .2 -.017 .424 .135 .572c.15 .148 .374 .193 .57 .116l7.265 -2.463l1.563 .53", fill = false)
+        path("M16.622 13.02l-4.622 -10.02l-7.97 17.275c-.07 .2 -.017 .424 .135 .572c.15 .148 .374 .193 .57 .116l7.265 -2.463l1.563 .53L13.563 13.02Z")
         path("M22 22l-5 -5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M17 22l5 -5", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _navigationX = it }

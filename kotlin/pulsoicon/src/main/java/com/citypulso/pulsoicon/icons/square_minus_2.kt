@@ -16,6 +16,6 @@ val PulsoIcons.SquareMinus2: PulsoIconSpec
         path("M12.5 21h-7.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10")
         path("M16 19h6", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12.5 21h-7.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10", fill = false)
+        path("M12.5 21h-7.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10L12.5 15Z")
         path("M16 19h6", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f), fill = false)
     }).also { _squareMinus2 = it }

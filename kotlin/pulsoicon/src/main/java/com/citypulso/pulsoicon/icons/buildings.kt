@@ -26,7 +26,7 @@ val PulsoIcons.Buildings: PulsoIconSpec
         path("M17 12v.01", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 17f, oy = 12f))
         path("M17 16v.01", motion = IconMotion(Recipe.Pop, d = 0.28f, ox = 17f, oy = 16f))
     }, solid = {
-        path("M4 21v-15c0 -1 1 -2 2 -2h5c1 0 2 1 2 2v15")
+        path("M4 21v-15c0 -1 1 -2 2 -2h5c1 0 2 1 2 2v15Z")
         path("M16 8h2c1 0 2 1 2 2v11", fill = false)
         path("M3 21h18", fill = false)
         path("M10 12v.01", motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 10f, oy = 12f), role = SolidRole.Line)

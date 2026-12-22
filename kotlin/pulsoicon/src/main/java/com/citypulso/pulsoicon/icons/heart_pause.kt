@@ -18,7 +18,7 @@ val PulsoIcons.HeartPause: PulsoIconSpec
         path("M21 17v5", motion = IconMotion(Recipe.Press, d = 0.15f, ox = 19f, oy = 19.5f))
     }, solid = {
         path("M19.5 12.572l -0.784 0.777", motion = IconMotion(Recipe.Beat, a = 0.06f, ox = 12f, oy = 12f), fill = false)
-        path("M12.991 19.019l -0.991 0.981 l -7.5 -7.428 a 5 5 0 1 1 7.5 -6.566 a 5 5 0 1 1 7.5 6.572", motion = IconMotion(Recipe.Beat, a = 0.06f, ox = 12f, oy = 12f), fill = false)
+        path("M12.991 19.019l -0.991 0.981 l -7.5 -7.428 a 5 5 0 1 1 7.5 -6.566 a 5 5 0 1 1 7.5 6.572L12.991 12.578Z", motion = IconMotion(Recipe.Beat, a = 0.06f, ox = 12f, oy = 12f))
         path("M17 17v5", motion = IconMotion(Recipe.Press, d = 0.1f, ox = 19f, oy = 19.5f), fill = false)
         path("M21 17v5", motion = IconMotion(Recipe.Press, d = 0.15f, ox = 19f, oy = 19.5f), fill = false)
     }).also { _heartPause = it }

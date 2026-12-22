@@ -16,7 +16,7 @@ val PulsoIcons.HomeSimpleDoor: PulsoIconSpec
     get() = _homeSimpleDoor ?: icon("HomeSimpleDoor", "home-simple-door", outline = {
         path("M9 21H7C4.79086 21 3 19.2091 3 17V10.7076C3 9.30887 3.73061 8.01175 4.92679 7.28679L9.92679 4.25649C11.2011 3.48421 12.7989 3.48421 14.0732 4.25649L19.0732 7.28679C20.2694 8.01175 21 9.30887 21 10.7076V17C21 19.2091 19.2091 21 17 21H15M9 21V17C9 15.3431 10.3431 14 12 14V14C13.6569 14 15 15.3431 15 17V21M9 21H15", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f))
     }, solid = {
-        path("M9 21H 7 C 4.79086 21 3 19.2091 3 17 V 10.7076 C 3 9.30887 3.73061 8.01175 4.92679 7.28679 L 9.92679 4.25649 C 11.2011 3.48421 12.7989 3.48421 14.0732 4.25649 L 19.0732 7.28679 C 20.2694 8.01175 21 9.30887 21 10.7076 V 17 C 21 19.2091 19.2091 21 17 21 H 15", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f))
-        path("M9 21V 17 C 9 15.3431 10.3431 14 12 14 V 14 C 13.6569 14 15 15.3431 15 17 V 21", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M9 21H 7 C 4.79086 21 3 19.2091 3 17 V 10.7076 C 3 9.30887 3.73061 8.01175 4.92679 7.28679 L 9.92679 4.25649 C 11.2011 3.48421 12.7989 3.48421 14.0732 4.25649 L 19.0732 7.28679 C 20.2694 8.01175 21 9.30887 21 10.7076 V 17 C 21 19.2091 19.2091 21 17 21 H 15Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f))
+        path("M9 21V 17 C 9 15.3431 10.3431 14 12 14 V 14 C 13.6569 14 15 15.3431 15 17 V 21", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M9 21H 15", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), fill = false)
     }).also { _homeSimpleDoor = it }

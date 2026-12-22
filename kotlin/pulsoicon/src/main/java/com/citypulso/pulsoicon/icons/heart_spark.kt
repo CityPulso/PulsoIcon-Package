@@ -16,6 +16,6 @@ val PulsoIcons.HeartSpark: PulsoIconSpec
         path("M11.537 19.542l-7.037 -6.97a5 5 0 1 1 7.5 -6.566a5 5 0 0 1 8.212 5.693", motion = IconMotion(Recipe.Beat, a = 0.06f, ox = 12f, oy = 12f))
         path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M11.537 19.542l-7.037 -6.97a5 5 0 1 1 7.5 -6.566a5 5 0 0 1 8.212 5.693", motion = IconMotion(Recipe.Beat, a = 0.06f, ox = 12f, oy = 12f), fill = false)
+        path("M11.537 19.542l-7.037 -6.97a5 5 0 1 1 7.5 -6.566a5 5 0 0 1 8.212 5.693L11.537 11.699Z", motion = IconMotion(Recipe.Beat, a = 0.06f, ox = 12f, oy = 12f))
         path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 19f))
     }).also { _heartSpark = it }

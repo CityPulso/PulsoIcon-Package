@@ -18,7 +18,7 @@ val PulsoIcons.DoorClosed: PulsoIconSpec
         path("M2 21h20", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 12f, oy = 21f))
         path("M9 12h.01", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 9.005f, oy = 12f))
     }, solid = {
-        path("M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16", motion = IconMotion(Recipe.Open, ox = 5f, oy = 12f))
+        path("M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16Z", motion = IconMotion(Recipe.Open, ox = 5f, oy = 12f))
         path("M2 21h20", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 12f, oy = 21f), fill = false)
         path("M9 12h.01", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 9.005f, oy = 12f), role = SolidRole.Line)
     }).also { _doorClosed = it }

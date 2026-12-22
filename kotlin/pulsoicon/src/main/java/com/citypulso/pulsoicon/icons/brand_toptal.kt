@@ -16,6 +16,7 @@ val PulsoIcons.BrandToptal: PulsoIconSpec
         path("M11 2.5L9 4.5l3.5 3.5L7 13.5l6 6 4.5-4.5-6-6", motion = IconMotion(Recipe.Draw))
         path("M12.5 21.5l1.5-1.5", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
+        path("M11.5 10.38L16.13 15L13 18.13L8.38 13.5Z", motion = IconMotion(Recipe.Draw))
         path("M11 2.5L9 4.5l3.5 3.5L7 13.5l6 6 4.5-4.5-6-6", motion = IconMotion(Recipe.Draw), fill = false)
         path("M12.5 21.5l1.5-1.5", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
     }).also { _brandToptal = it }

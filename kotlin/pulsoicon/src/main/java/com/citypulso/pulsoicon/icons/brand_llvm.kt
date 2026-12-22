@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandLlvm: PulsoIconSpec? = null
@@ -18,8 +19,10 @@ val PulsoIcons.BrandLlvm: PulsoIconSpec
         path("M12 12c-1 3-1 5 1 6.5s1 3.5-2 3.5", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 6f, ox = 12f, oy = 12f))
         circle(12f, 9f, 1.5f)
     }, solid = {
+        path("M12 8.5L12.5 9L12 9.5L11.5 9Z")
         path("M12 12C10 8 6 6.5 2.5 4c.5 4 3 7.5 6.5 9", motion = IconMotion(Recipe.Swing, a = -12f, ox = 12f, oy = 12f), fill = false)
         path("M12 12c2-4 6-5.5 9.5-8-.5 4-3 7.5-6.5 9", motion = IconMotion(Recipe.Swing, a = 12f, ox = 12f, oy = 12f), fill = false)
         path("M12 12c-1 3-1 5 1 6.5s1 3.5-2 3.5", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 6f, ox = 12f, oy = 12f), fill = false)
-        circle(12f, 9f, 1.5f)
+        circle(12f, 9f, 1.5f, fill = false)
+        path("M12.38 10.42L12 10.5L11.62 10.42", role = SolidRole.Cut)
     }).also { _brandLlvm = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _inboxArrowDown: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.InboxArrowDown: PulsoIconSpec
         path("M12 2v9", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 6.5f))
         path("m8.5 7.5 3.5 3.5 3.5-3.5", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 9f))
     }, solid = {
-        path("M9 4H7.24a2 2 0 0 0-1.79 1.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H15", motion = IconMotion(Recipe.Press, d = 0.2f, a = 0.05f, ox = 12f, oy = 20f), fill = false)
-        polyline(floatArrayOf(22f, 12f, 16f, 12f, 14f, 15f, 10f, 15f, 8f, 12f, 2f, 12f), motion = IconMotion(Recipe.Bounce, d = 0.25f, y = 1f, a = 1f, ox = 12f, oy = 13.5f), fill = false)
-        path("M12 2v9", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 6.5f), fill = false)
-        path("m8.5 7.5 3.5 3.5 3.5-3.5", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 9f), fill = false)
+        path("M9 4H7.24a2 2 0 0 0-1.79 1.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H15Z", motion = IconMotion(Recipe.Press, d = 0.2f, a = 0.05f, ox = 12f, oy = 20f))
+        polyline(floatArrayOf(22f, 12f, 16f, 12f, 14f, 15f, 10f, 15f, 8f, 12f, 2f, 12f), motion = IconMotion(Recipe.Bounce, d = 0.25f, y = 1f, a = 1f, ox = 12f, oy = 13.5f), role = SolidRole.Line)
+        path("M12 2v9", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 6.5f), role = SolidRole.Line)
+        path("m8.5 7.5 3.5 3.5 3.5-3.5", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 9f), role = SolidRole.Line)
     }).also { _inboxArrowDown = it }

@@ -19,7 +19,7 @@ val PulsoIcons.TipJarEuro: PulsoIconSpec
         path("M12 13h-3", motion = IconMotion(Recipe.Drop, y = -1f, a = 4f, ox = 12f, oy = 13f))
         path("M14 10.172a3 3 0 1 0 0 5.656", motion = IconMotion(Recipe.Drop, y = -1f, a = 4f, ox = 12f, oy = 13f))
     }, solid = {
-        path("M17 4v1.882c0 .685 .387 1.312 1 1.618s1 .933 1 1.618v8.882a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-8.882c0 -.685 .387 -1.312 1 -1.618s1 -.933 1 -1.618v-1.882", motion = IconMotion(Recipe.Press, d = 0.3f, a = 0.06f, ox = 12f, oy = 21f))
+        path("M17 4v1.882c0 .685 .387 1.312 1 1.618s1 .933 1 1.618v8.882a3 3 0 0 1 -3 3h-8a3 3 0 0 1 -3 -3v-8.882c0 -.685 .387 -1.312 1 -1.618s1 -.933 1 -1.618v-1.882Z", motion = IconMotion(Recipe.Press, d = 0.3f, a = 0.06f, ox = 12f, oy = 21f))
         path("M6 4h12l-12 0", motion = IconMotion(Recipe.Press, d = 0.3f, a = 0.06f, ox = 12f, oy = 21f), fill = false)
         path("M12 13h-3", motion = IconMotion(Recipe.Drop, y = -1f, a = 4f, ox = 12f, oy = 13f), role = SolidRole.Line)
         path("M14 10.172a3 3 0 1 0 0 5.656", motion = IconMotion(Recipe.Drop, y = -1f, a = 4f, ox = 12f, oy = 13f), role = SolidRole.Line)

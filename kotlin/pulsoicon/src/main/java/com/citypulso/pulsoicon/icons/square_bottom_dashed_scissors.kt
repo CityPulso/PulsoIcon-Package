@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _squareBottomDashedScissors: PulsoIconSpec? = null
@@ -23,11 +24,11 @@ val PulsoIcons.SquareBottomDashedScissors: PulsoIconSpec
         circle(8.5f, 8.5f, 1.5f, motion = IconMotion(Recipe.Turn, d = 0.05f, a = -12f, ox = 9f, oy = 12f))
     }, solid = {
         path("M14 21h1", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
-        path("m17 17-2.18-2.18", motion = IconMotion(Recipe.Turn, d = 0.05f, a = 12f, ox = 9f, oy = 12f), fill = false)
-        path("M5 21a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
+        path("m17 17-2.18-2.18", motion = IconMotion(Recipe.Turn, d = 0.05f, a = 12f, ox = 9f, oy = 12f), role = SolidRole.Line)
+        path("M5 21a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f))
         path("M9 21h1", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
-        path("M9.56 14.44 17 7", motion = IconMotion(Recipe.Turn, d = 0.05f, a = -12f, ox = 9f, oy = 12f), fill = false)
-        path("M9.56 9.56 12 12", motion = IconMotion(Recipe.Turn, d = 0.05f, a = -12f, ox = 9f, oy = 12f), fill = false)
-        circle(8.5f, 15.5f, 1.5f, motion = IconMotion(Recipe.Turn, d = 0.05f, a = 12f, ox = 9f, oy = 12f))
-        circle(8.5f, 8.5f, 1.5f, motion = IconMotion(Recipe.Turn, d = 0.05f, a = -12f, ox = 9f, oy = 12f))
+        path("M9.56 14.44 17 7", motion = IconMotion(Recipe.Turn, d = 0.05f, a = -12f, ox = 9f, oy = 12f), role = SolidRole.Line)
+        path("M9.56 9.56 12 12", motion = IconMotion(Recipe.Turn, d = 0.05f, a = -12f, ox = 9f, oy = 12f), role = SolidRole.Line)
+        circle(8.5f, 15.5f, 1.5f, motion = IconMotion(Recipe.Turn, d = 0.05f, a = 12f, ox = 9f, oy = 12f), role = SolidRole.Cut)
+        circle(8.5f, 8.5f, 1.5f, motion = IconMotion(Recipe.Turn, d = 0.05f, a = -12f, ox = 9f, oy = 12f), role = SolidRole.Cut)
     }).also { _squareBottomDashedScissors = it }

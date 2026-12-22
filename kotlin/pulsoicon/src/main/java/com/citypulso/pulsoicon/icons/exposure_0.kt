@@ -15,5 +15,5 @@ val PulsoIcons.Exposure0: PulsoIconSpec
     get() = _exposure0 ?: icon("Exposure0", "exposure-0", outline = {
         path("M12 19a4 4 0 0 0 4 -4v-6a4 4 0 1 0 -8 0v6a4 4 0 0 0 4 4", motion = IconMotion(Recipe.Draw))
     }, solid = {
-        path("M12 19a4 4 0 0 0 4 -4v-6a4 4 0 1 0 -8 0v6a4 4 0 0 0 4 4", motion = IconMotion(Recipe.Draw))
+        path("M12 19a4 4 0 0 0 4 -4v-6a4 4 0 1 0 -8 0v6a4 4 0 0 0 4 4", motion = IconMotion(Recipe.Draw), fill = false)
     }).also { _exposure0 = it }

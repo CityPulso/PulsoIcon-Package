@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _bucket: PulsoIconSpec? = null
@@ -16,6 +17,6 @@ val PulsoIcons.Bucket: PulsoIconSpec
         path("M4 7a8 4 0 1 0 16 0a8 4 0 1 0 -16 0", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 7f))
         path("M4 7c0 .664 .088 1.324 .263 1.965l2.737 10.035c.5 1.5 2.239 2 5 2s4.5 -.5 5 -2c.333 -1 1.246 -4.345 2.737 -10.035a7.45 7.45 0 0 0 .263 -1.965", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 7f))
     }, solid = {
-        path("M4 7a8 4 0 1 0 16 0a8 4 0 1 0 -16 0", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 7f))
-        path("M4 7c0 .664 .088 1.324 .263 1.965l2.737 10.035c.5 1.5 2.239 2 5 2s4.5 -.5 5 -2c.333 -1 1.246 -4.345 2.737 -10.035a7.45 7.45 0 0 0 .263 -1.965", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 7f), fill = false)
+        path("M4 7a8 4 0 1 0 16 0a8 4 0 1 0 -16 0", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 7f), role = SolidRole.Line)
+        path("M4 7c0 .664 .088 1.324 .263 1.965l2.737 10.035c.5 1.5 2.239 2 5 2s4.5 -.5 5 -2c.333 -1 1.246 -4.345 2.737 -10.035a7.45 7.45 0 0 0 .263 -1.965Z", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 7f))
     }).also { _bucket = it }

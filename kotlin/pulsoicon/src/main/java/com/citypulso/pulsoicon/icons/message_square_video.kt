@@ -20,5 +20,5 @@ val PulsoIcons.MessageSquareVideo: PulsoIconSpec
     }, solid = {
         path("M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12.5f))
         rect(6.5f, 8f, 7f, 6f, 1.5f, 1.5f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.08f, ox = 10f, oy = 11f), role = SolidRole.Cut)
-        path("m13.5 10.25 4-2.25v6l-4-2.25", motion = IconMotion(Recipe.Slide, d = 0.15f, x = 1f, a = 0.6f, ox = 15.5f, oy = 11f), role = SolidRole.Cut)
+        path("m13.5 10.25 4-2.25v6l-4-2.25", motion = IconMotion(Recipe.Slide, d = 0.15f, x = 1f, a = 0.6f, ox = 15.5f, oy = 11f), role = SolidRole.Line)
     }).also { _messageSquareVideo = it }

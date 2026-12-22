@@ -20,9 +20,8 @@ val PulsoIcons.FileReport: PulsoIconSpec
         path("M11.5 21h-6.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v2m0 3v4")
     }, solid = {
         path("M13 17a4 4 0 1 0 8 0a4 4 0 1 0 -8 0")
-        circle(17f, 17f, 6f, role = SolidRole.Cut)
         path("M17 13v4h4", motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 17f, oy = 17f), role = SolidRole.Line)
         path("M12 3v4a1 1 0 0 0 1 1h4", role = SolidRole.Line)
-        path("M11.5 21h -6.5 a 2 2 0 0 1 -2 -2 v -14 a 2 2 0 0 1 2 -2 h 7 l 5 5 v 2")
+        path("M11.5 21h -6.5 a 2 2 0 0 1 -2 -2 v -14 a 2 2 0 0 1 2 -2 h 7 l 5 5 v 2L11.5 10Z")
         path("M17 13v 4", role = SolidRole.Line)
     }).also { _fileReport = it }

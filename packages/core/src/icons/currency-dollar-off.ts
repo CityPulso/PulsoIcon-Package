@@ -8,9 +8,4 @@ export const CurrencyDollarOff = icon("CurrencyDollarOff", "currency-dollar-off"
     ["path", { d: "M12 3v3m0 12v3" }, { r: "flip", o: [12, 12] }],
     ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15 }],
   ],
-  solid: [
-    ["path", { d: "M12 3v18", fill: "none" }, { r: "flip", o: [12, 12] }],
-    ["path", { d: "M17 5H9.5a1 1 0 000 7h5a1 1 0 010 7H6", fill: "none" }, { r: "flip", o: [12, 12] }],
-    ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15 }, "line"],
-  ],
 });

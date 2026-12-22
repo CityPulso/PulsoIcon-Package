@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _unionAlt: PulsoIconSpec? = null
@@ -18,4 +19,5 @@ val PulsoIcons.UnionAlt: PulsoIconSpec
     }, solid = {
         path("M9 22C12.866 22 16 18.866 16 15C16 11.134 12.866 8 9 8C5.13401 8 2 11.134 2 15C2 18.866 5.13401 22 9 22Z", motion = IconMotion(Recipe.Slide, x = 0.6f, y = -0.6f, a = 1.5f))
         path("M15 16C18.866 16 22 12.866 22 9C22 5.13401 18.866 2 15 2C11.134 2 8 5.13401 8 9C8 12.866 11.134 16 15 16Z", motion = IconMotion(Recipe.Slide, x = -0.6f, y = 0.6f, a = 1.5f))
+        circle(15f, 9f, 9f, motion = IconMotion(Recipe.Slide, x = -0.6f, y = 0.6f, a = 1.5f), role = SolidRole.Cut)
     }).also { _unionAlt = it }

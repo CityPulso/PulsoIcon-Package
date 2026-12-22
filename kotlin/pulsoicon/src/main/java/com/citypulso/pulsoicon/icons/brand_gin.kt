@@ -21,7 +21,7 @@ val PulsoIcons.BrandGin: PulsoIconSpec
     }, solid = {
         path("M4.5 7h15L18 21H6z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
         path("M5 11h14", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 4f, ox = 12f, oy = 11f), role = SolidRole.Line)
-        path("M15 7a3.5 3.5 0 0 1 5.5-3.5L17 7", motion = IconMotion(Recipe.Swing, d = 0.15f, a = 10f, ox = 17f, oy = 7f))
+        path("M15 7a3.5 3.5 0 0 1 5.5-3.5L17 7", motion = IconMotion(Recipe.Swing, d = 0.15f, a = 10f, ox = 17f, oy = 7f), fill = false)
         path("M10 15h 0.01", motion = IconMotion(Recipe.Blink, d = 0.25f, ox = 12f, oy = 15f), role = SolidRole.Line)
         path("M14 15h 0.01", motion = IconMotion(Recipe.Blink, d = 0.25f, ox = 12f, oy = 15f), role = SolidRole.Line)
     }).also { _brandGin = it }

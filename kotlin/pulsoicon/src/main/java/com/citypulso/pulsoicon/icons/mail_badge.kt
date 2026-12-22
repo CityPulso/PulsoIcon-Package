@@ -19,9 +19,8 @@ val PulsoIcons.MailBadge: PulsoIconSpec
         path("m20.69 16.479 1.29 4.88a.5.5 0 0 1-.698.591l-1.843-.849a1 1 0 0 0-.879.001l-1.846.85a.5.5 0 0 1-.692-.593l1.29-4.88", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 19.001f, oy = 19.24f))
         circle(19f, 14f, 3f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 19f, oy = 14f))
     }, solid = {
-        path("M22 7.7V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8.25", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M12 12.996a1.94 1.94 0 0 1-1.03-.296L2 7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("m20.69 16.479 1.29 4.88a.5.5 0 0 1-.698.591l-1.843-.849a1 1 0 0 0-.879.001l-1.846.85a.5.5 0 0 1-.692-.593l1.29-4.88", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 19.001f, oy = 19.24f))
+        path("M22 7.7V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8.25L12.25 7.7Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M12 12.996a1.94 1.94 0 0 1-1.03-.296L2 7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("m20.69 16.479 1.29 4.88a.5.5 0 0 1-.698.591l-1.843-.849a1 1 0 0 0-.879.001l-1.846.85a.5.5 0 0 1-.692-.593l1.29-4.88", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 19.001f, oy = 19.24f), fill = false)
         circle(19f, 14f, 3f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 19f, oy = 14f))
-        circle(19f, 14f, 5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 19f, oy = 14f), role = SolidRole.Cut)
     }).also { _mailBadge = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _microphone2Ai: PulsoIconSpec? = null
@@ -19,7 +20,10 @@ val PulsoIcons.Microphone2Ai: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.45f, ox = 21f, oy = 18f))
     }, solid = {
+        path("M15 4L15.13 4.13L16.25 4.25L17.13 4.75L17.75 5.38L18.13 6L18.38 7.38L18.5 7.5L18.38 7.63L18.25 8.75L17.75 9.63L17.13 10.25L16.5 10.63L15.13 10.88L15 11L14.88 10.88L13.75 10.75L12.88 10.25L12.25 9.63L11.88 9L11.63 7.63L11.5 7.5L11.63 7.38L11.75 6.25L12.25 5.38L12.88 4.75L13.5 4.38L14.88 4.13Z", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 5f, oy = 19f))
+        path("M11.5 11.75L12.38 12.25L12.38 12.38L5.5 19.13L5.13 19.25L4.75 18.88L4.88 18.5Z", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 5f, oy = 19f))
         circle(15f, 7.5f, 4.5f, motion = IconMotion(Recipe.Tilt, a = 10f, ox = 5f, oy = 19f), fill = false)
+        path("M13.71 11.74L13.28 11.66L11.82 10.68L11.57 10.32", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 5f, oy = 19f), role = SolidRole.Cut)
         path("M11.5 10.3 3.9 18.1a1.5 1.5 0 0 0 2 2l7.8-7.6", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 5f, oy = 19f), fill = false)
         path("M14 21v-4a2 2 0 1 1 4 0v4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 19f), fill = false)
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f), fill = false)

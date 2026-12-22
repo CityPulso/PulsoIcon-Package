@@ -21,5 +21,5 @@ val PulsoIcons.Regex: PulsoIconSpec
         path("M17 3v10", motion = IconMotion(Recipe.Spin, a = 90f, ox = 17f, oy = 8f), fill = false)
         path("m12.67 5.5 8.66 5", motion = IconMotion(Recipe.Spin, a = 90f, ox = 17f, oy = 8f), fill = false)
         path("m12.67 10.5 8.66-5", motion = IconMotion(Recipe.Spin, a = 90f, ox = 17f, oy = 8f), fill = false)
-        path("M9 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 6f, oy = 18f), fill = false)
+        path("M9 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 6f, oy = 18f))
     }).also { _regex = it }

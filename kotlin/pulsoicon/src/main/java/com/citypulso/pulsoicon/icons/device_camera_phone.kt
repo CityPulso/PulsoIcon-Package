@@ -18,6 +18,6 @@ val PulsoIcons.DeviceCameraPhone: PulsoIconSpec
         path("M17 15v-1", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 17f, oy = 14.5f))
     }, solid = {
         path("M16 8.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Blink, d = 0.05f, ox = 18.5f, oy = 8.5f))
-        path("M13 7h-8a2 2 0 0 0 -2 2v7a2 2 0 0 0 2 2h13a2 2 0 0 0 2 -2v-2", fill = false)
+        path("M13 7h-8a2 2 0 0 0 -2 2v7a2 2 0 0 0 2 2h13a2 2 0 0 0 2 -2v-2L13 14Z")
         path("M17 15v-1", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 17f, oy = 14.5f), fill = false)
     }).also { _deviceCameraPhone = it }

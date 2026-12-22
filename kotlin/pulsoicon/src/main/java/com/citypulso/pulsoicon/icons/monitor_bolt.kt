@@ -18,7 +18,7 @@ val PulsoIcons.MonitorBolt: PulsoIconSpec
         path("M9 16v4")
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker, d = 0.1f))
     }, solid = {
-        path("M14.5 16h-10.5a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v7.5", fill = false)
+        path("M14.5 16h-10.5a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v7.5L14.5 12.5Z")
         path("M7 20h6", fill = false)
         path("M9 16v4", fill = false)
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker, d = 0.1f), fill = false)

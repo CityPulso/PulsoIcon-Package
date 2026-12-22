@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brickWallShield: PulsoIconSpec? = null
@@ -23,11 +24,11 @@ val PulsoIcons.BrickWallShield: PulsoIconSpec
         path("M8 3v6", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f))
     }, solid = {
         path("M12 9v1.258", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
-        path("M16 3v5.46", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
-        path("M21 9.118V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5.75", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
+        path("M16 3v5.46", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M21 9.118V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5.75L10.75 9.118Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f))
         path("M22 17.5c0 2.499-1.75 3.749-3.83 4.474a.5.5 0 0 1-.335-.005c-2.085-.72-3.835-1.97-3.835-4.47V14a.5.5 0 0 1 .5-.499c1 0 2.25-.6 3.12-1.36a.6.6 0 0 1 .76-.001c.875.765 2.12 1.36 3.12 1.36a.5.5 0 0 1 .5.5z", motion = IconMotion(Recipe.Stamp, d = 0.1f, a = 0.3f, ox = 18f, oy = 17.003f))
-        path("M3 15h7", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
-        path("M3 9h12.142", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
-        path("M8 15v6", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
-        path("M8 3v6", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
+        path("M3 15h7", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M3 9h12.142", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M8 15v6", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M8 3v6", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Line)
     }).also { _brickWallShield = it }

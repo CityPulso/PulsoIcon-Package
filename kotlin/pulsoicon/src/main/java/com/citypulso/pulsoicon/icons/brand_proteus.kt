@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandProteus: PulsoIconSpec? = null
@@ -17,7 +18,13 @@ val PulsoIcons.BrandProteus: PulsoIconSpec
         path("M6.5 12h11", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M21.4 8.58A10 3.5 -20 1 0 2.6 15.42A10 3.5 -20 1 0 21.4 8.58", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 12f))
     }, solid = {
-        circle(12f, 12f, 5.5f, motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 12f), fill = false)
-        path("M6.5 12h11", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
+        path("M17.63 8.25L19.75 8.5L20.25 8.88L20.13 9.75L18.5 11.38L18.38 11.38L18.13 9.63L17.25 8.38Z", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 12f))
+        path("M14.63 8.63L14.88 8.63L15.25 8.88L15.38 9.25L16.13 10.25L16.25 11L8.13 11L9.75 10.38L11.13 9.63L12.88 9.25Z", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 12f))
+        path("M5.5 12.63L5.63 12.63L5.88 14.38L6.75 15.63L6.13 15.75L6 15.63L4.25 15.5L3.75 15.13L3.88 14.25Z", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 12f))
+        path("M7.75 13L15.88 13L14.25 13.63L12.88 14.38L11.13 14.75L9.38 15.38L9.13 15.38L8.75 15.13L8.63 14.75L7.88 13.75Z", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 12f))
+        circle(12f, 12f, 5.5f, motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M6.5 12h11", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Cut)
         path("M21.4 8.58A10 3.5 -20 1 0 2.6 15.42A10 3.5 -20 1 0 21.4 8.58", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 12f), fill = false)
+        path("M14.26 7.72L10.81 8.71L7.3 10.27", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M9.74 16.28L13.19 15.29L16.7 13.73", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _brandProteus = it }

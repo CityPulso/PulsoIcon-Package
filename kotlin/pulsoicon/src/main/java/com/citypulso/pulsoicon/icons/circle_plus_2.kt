@@ -17,7 +17,7 @@ val PulsoIcons.CirclePlus2: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M20.985 12.522a9 9 0 1 0 -8.475 8.464", fill = false)
+        path("M20.985 12.522a9 9 0 1 0 -8.475 8.464L12.51 12.522Z")
         path("M16 19h6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f), fill = false)
     }).also { _circlePlus2 = it }

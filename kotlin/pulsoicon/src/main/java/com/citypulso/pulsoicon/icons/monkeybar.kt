@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _monkeybar: PulsoIconSpec? = null
@@ -19,9 +20,9 @@ val PulsoIcons.Monkeybar: PulsoIconSpec
         path("M6 10a2 2 0 1 1 4 0")
         path("M13 13c6 0 3 8 8 8", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M3 21v-15l5 -3l5 3v15", fill = false)
-        path("M8 21v-7", fill = false)
-        path("M3 14h10", fill = false)
-        path("M6 10a2 2 0 1 1 4 0", fill = false)
+        path("M3 21v-15l5 -3l5 3v15Z")
+        path("M8 21v-7", role = SolidRole.Line)
+        path("M3 14h10", role = SolidRole.Line)
+        path("M6 10a2 2 0 1 1 4 0", role = SolidRole.Line)
         path("M13 13c6 0 3 8 8 8", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
     }).also { _monkeybar = it }

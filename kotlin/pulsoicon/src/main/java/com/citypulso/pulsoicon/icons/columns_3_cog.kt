@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _columns3Cog: PulsoIconSpec? = null
@@ -26,9 +27,9 @@ val PulsoIcons.Columns3Cog: PulsoIconSpec
         path("M9 3v18", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f))
         circle(18f, 18f, 3f, motion = IconMotion(Recipe.Spin, a = 180f, ox = 18f, oy = 18f))
     }, solid = {
-        path("M10.6 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.6", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
+        path("M10.6 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.6L10.6 10.6Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f))
         path("m14.305 19.53.923-.382", motion = IconMotion(Recipe.Spin, a = 180f, ox = 18f, oy = 18f), fill = false)
-        path("M15 3v7.6", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
+        path("M15 3v7.6", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("m15.229 16.852-.924-.383", motion = IconMotion(Recipe.Spin, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m16.852 15.228-.383-.923", motion = IconMotion(Recipe.Spin, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m16.852 20.772-.383.924", motion = IconMotion(Recipe.Spin, a = 180f, ox = 18f, oy = 18f), fill = false)
@@ -36,6 +37,6 @@ val PulsoIcons.Columns3Cog: PulsoIconSpec
         path("m19.53 21.696-.382-.924", motion = IconMotion(Recipe.Spin, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m20.773 16.852.922-.383", motion = IconMotion(Recipe.Spin, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m20.773 19.148.922.383", motion = IconMotion(Recipe.Spin, a = 180f, ox = 18f, oy = 18f), fill = false)
-        path("M9 3v18", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
+        path("M9 3v18", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), role = SolidRole.Line)
         circle(18f, 18f, 3f, motion = IconMotion(Recipe.Spin, a = 180f, ox = 18f, oy = 18f))
     }).also { _columns3Cog = it }

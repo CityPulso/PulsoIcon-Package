@@ -17,7 +17,10 @@ val PulsoIcons.BrandMatterJs: PulsoIconSpec
         rect(14f, 13.5f, 7f, 7f, 1f, 1f, motion = IconMotion(Recipe.Wobble, a = 6f, ox = 17.5f, oy = 20.5f))
         circle(12f, 6f, 3f, motion = IconMotion(Recipe.Drop, y = -1f, a = 3f))
     }, solid = {
+        path("M12 4L13.13 4.38L13.63 4.88L14 6L13.63 7.13L13.13 7.63L12 8L10.88 7.63L10.38 7.13L10 6L10.38 4.88L10.88 4.38Z", motion = IconMotion(Recipe.Drop, y = -1f, a = 3f))
+        path("M7.5 14.5L10.25 19.5L4.75 19.5Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 7.5f, oy = 20.5f))
+        path("M15 14.5L20 14.5L20 19.5L15 19.5Z", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 17.5f, oy = 20.5f))
         path("M3 20.5l4.5-8 4.5 8z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 7.5f, oy = 20.5f), fill = false)
         rect(14f, 13.5f, 7f, 7f, 1f, 1f, motion = IconMotion(Recipe.Wobble, a = 6f, ox = 17.5f, oy = 20.5f), fill = false)
-        circle(12f, 6f, 3f, motion = IconMotion(Recipe.Drop, y = -1f, a = 3f))
+        circle(12f, 6f, 3f, motion = IconMotion(Recipe.Drop, y = -1f, a = 3f), fill = false)
     }).also { _brandMatterJs = it }

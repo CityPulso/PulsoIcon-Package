@@ -20,7 +20,7 @@ val PulsoIcons.MonitorCancel: PulsoIconSpec
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
-        path("M12.5 16h-8.5a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v7.5", fill = false)
+        path("M12.5 16h-8.5a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v7.5L12.5 12.5Z")
         path("M7 20h5", fill = false)
         path("M9 16v4", fill = false)
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 19f, oy = 19f))

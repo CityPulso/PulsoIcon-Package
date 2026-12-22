@@ -17,7 +17,7 @@ val PulsoIcons.LocationPlus: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12 18l-2 -4l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5l-3.361 9.308", fill = false)
+        path("M12 18l-2 -4l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5l-3.361 9.308L12 12.308Z")
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 19f, oy = 19f), fill = false)
     }).also { _locationPlus = it }

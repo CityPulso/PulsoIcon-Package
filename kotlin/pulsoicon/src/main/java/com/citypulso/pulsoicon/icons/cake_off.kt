@@ -19,14 +19,9 @@ val PulsoIcons.CakeOff: PulsoIconSpec
         path("M10.172 6.188c.07 -.158 .163 -.31 .278 -.451l1.55 -1.737l1.465 1.638a2 2 0 0 1 -.65 3.19", motion = IconMotion(Recipe.Flicker, ox = 12f, oy = 8f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8", motion = IconMotion(Recipe.Pulse, a = 0.03f, ox = 12f, oy = 20f))
-        path("M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1", role = SolidRole.Line)
-        path("M2 21h20", fill = false)
-        path("M7 8v3", motion = IconMotion(Recipe.Flicker, ox = 12f, oy = 8f), fill = false)
-        path("M12 8v3", motion = IconMotion(Recipe.Flicker, ox = 12f, oy = 8f), fill = false)
-        path("M17 8v3", motion = IconMotion(Recipe.Flicker, ox = 12f, oy = 8f), fill = false)
-        path("M7 4h.01", motion = IconMotion(Recipe.Flicker, ox = 12f, oy = 8f), fill = false)
-        path("M12 4h.01", motion = IconMotion(Recipe.Flicker, ox = 12f, oy = 8f), fill = false)
-        path("M17 4h.01", motion = IconMotion(Recipe.Flicker, ox = 12f, oy = 8f), fill = false)
+        path("M21 17v -5 a 3 3 0 0 0 -3 -3 h -5L9 9h -3 a 3 3 0 0 0 -3 3 v 8 h 17Z", motion = IconMotion(Recipe.Pulse, a = 0.03f, ox = 12f, oy = 20f))
+        path("M3 14.803c 0.312 0.135 0.654 0.204 1 0.197 a 2.4 2.4 0 0 0 2 -1 a 2.4 2.4 0 0 1 2 -1 a 2.4 2.4 0 0 1 2 1 a 2.4 2.4 0 0 0 2 1 a 2.4 2.4 0 0 0 2 -1", role = SolidRole.Line)
+        path("M18 14a 2.4 2.4 0 0 0 2 1 c 0.35 0.007 0.692 -0.062 1 -0.197", role = SolidRole.Line)
+        path("M10.172 6.188c.07 -.158 .163 -.31 .278 -.451l1.55 -1.737l1.465 1.638a2 2 0 0 1 -.65 3.19", motion = IconMotion(Recipe.Flicker, ox = 12f, oy = 8f), fill = false)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _cakeOff = it }

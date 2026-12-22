@@ -18,7 +18,8 @@ val PulsoIcons.MailOff: PulsoIconSpec
         path("M3 7l9 6l.565 -.377m2.435 -1.623l6 -4", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 10f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 10f), role = SolidRole.Line)
-        rect(2f, 4f, 20f, 16f, 2f, 2f)
+        path("M9 5h 10 a 2 2 0 0 1 2 2 v 10L19 19h -14 a 2 2 0 0 1 -2 -2 v -10 a 2 2 0 0 1 2 -2Z")
+        path("M3 7l 9 6 l 0.565 -0.377", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 10f), role = SolidRole.Line)
+        path("M15 11l 6 -4", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 10f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _mailOff = it }

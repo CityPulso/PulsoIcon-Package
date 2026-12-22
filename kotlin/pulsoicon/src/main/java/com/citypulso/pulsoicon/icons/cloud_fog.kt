@@ -17,7 +17,7 @@ val PulsoIcons.CloudFog: PulsoIconSpec
         path("M16 17H7", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 2f, ox = 11.5f, oy = 17f))
         path("M17 21H9", motion = IconMotion(Recipe.Slide, d = 0.12f, x = -1f, a = 2f, ox = 13f, oy = 21f))
     }, solid = {
-        path("M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242", motion = IconMotion(Recipe.Float, a = 1f, ox = 12.002f, oy = 9.622f), fill = false)
+        path("M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12.002f, oy = 9.622f))
         path("M16 17H7", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 2f, ox = 11.5f, oy = 17f), fill = false)
         path("M17 21H9", motion = IconMotion(Recipe.Slide, d = 0.12f, x = -1f, a = 2f, ox = 13f, oy = 21f), fill = false)
     }).also { _cloudFog = it }

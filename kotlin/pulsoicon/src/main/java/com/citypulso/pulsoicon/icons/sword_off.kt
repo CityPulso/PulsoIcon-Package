@@ -18,8 +18,9 @@ val PulsoIcons.SwordOff: PulsoIconSpec
         path("M6.5 11.5l6 6", motion = IconMotion(Recipe.Swing, a = 8f, ox = 5f, oy = 19f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M11.938 7.937l 3.062 -3.937 h 5 v 5 l -3.928 3.055", motion = IconMotion(Recipe.Swing, a = 8f, ox = 5f, oy = 19f), fill = false)
-        path("M13.813 13.812l -2.813 2.188 l -4 4 l -3 -3 l 4 -4 l 2.19 -2.815", motion = IconMotion(Recipe.Swing, a = 8f, ox = 5f, oy = 19f))
+        path("M10.25 11.75L12.25 13.63L12.13 13.88L11.13 14.63L9.38 13L9.5 12.63Z", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
+        path("M8 14.38L9.63 16L7 18.63L5.38 17Z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 5f, oy = 19f))
+        path("M11.938 7.937l3.062 -3.937h5v5l-3.928 3.055m-2.259 1.757l-2.813 2.188l-4 4l-3 -3l4 -4l2.19 -2.815", motion = IconMotion(Recipe.Swing, a = 8f, ox = 5f, oy = 19f), fill = false)
         path("M6.5 11.5l6 6", motion = IconMotion(Recipe.Swing, a = 8f, ox = 5f, oy = 19f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _swordOff = it }

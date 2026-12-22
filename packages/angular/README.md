@@ -7,7 +7,7 @@
 <p align="center"><a href="https://pulsoicon.com"><strong>pulsoicon.com</strong></a>: browse all icons, try them live and copy the code</p>
 
 <p align="center">
-  <strong>9955 animated icons. Every one has its own motion.</strong>
+  <strong>10380 animated icons. Every one has its own motion.</strong>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@ Angular icons that play their own motion when someone hovers or focuses the butt
 npm install pulsoicon-angular
 ```
 
-Works with Angular 19 or newer. The package is built with the Angular CLI library builder in the Angular Package Format (partial Ivy), so the Angular CLI links it like any other library. [Motion](https://motion.dev) (12 or newer) plays the icons; npm installs it for you.
+Works with Angular 19 or newer. The package is built with the Angular CLI library builder in the Angular Package Format (partial Ivy), so the Angular CLI links it like any other library. [Motion](https://motion.dev) (12.0.8 or newer) plays the icons; it is a peer dependency that npm, pnpm and Bun install for you (with Yarn, add `motion` yourself).
 
 ## Quick start
 
@@ -104,13 +104,13 @@ Icons render on the server (Angular SSR and prerendering) without touching `wind
 
 ## Solid icons
 
-`solid` draws the filled version of an icon, in `color`. About 1,700 icons have a filled drawing; the others fill their closed shapes and cut their inner lines out of the fill.
+`solid` draws the filled version of an icon, in `color`. About 1,550 icons have a filled drawing of their own; the others fill their closed shapes (and bodies opened for a badge) and cut their inner lines out of the fill.
 
 ## Finding icons
 
 Names follow lucide (`Calendar`, `Trash2`), every icon is also exported with an `Icon` suffix (`BellIcon`), and other icon sets' names work too (`Gear` is `Settings`, Tabler's `IconHome` is `Home`). Brand logos start with `Brand` (`BrandGithub`). Browse them all in the [repository README](https://github.com/CityPulso/PulsoIcon-Package#finding-icons).
 
-There is no global icon registry: import the icons you use and pass them to `[icon]`. For icon pickers, `pulsoicon-angular/all` exports `ICONS`, every icon by its kebab-case name (all 9955 of them, so only where you need the full set), and `pulsoicon-angular/names` lists the names without loading any icon:
+There is no global icon registry: import the icons you use and pass them to `[icon]`. For icon pickers, `pulsoicon-angular/all` exports `ICONS`, every icon by its kebab-case name (all 10380 of them, so only where you need the full set), and `pulsoicon-angular/names` lists the names without loading any icon:
 
 ```ts
 import { ICON_NAMES } from "pulsoicon-angular/names";

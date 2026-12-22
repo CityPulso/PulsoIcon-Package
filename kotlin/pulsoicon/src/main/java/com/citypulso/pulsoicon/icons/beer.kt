@@ -24,5 +24,5 @@ val PulsoIcons.Beer: PulsoIconSpec
         path("M9 12v6", role = SolidRole.Line)
         path("M13 12v6", role = SolidRole.Line)
         path("M14 7.5c-1 0-1.44.5-3 .5s-2-.5-3-.5-1.72.5-2.5.5a2.5 2.5 0 0 1 0-5c.78 0 1.57.5 2.5.5S9.44 2 11 2s2 1.5 3 1.5 1.72-.5 2.5-.5a2.5 2.5 0 0 1 0 5c-.78 0-1.5-.5-2.5-.5Z", motion = IconMotion(Recipe.Float, d = 0.15f, a = 1.5f, ox = 11f, oy = 5f))
-        path("M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8")
+        path("M5 8v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8Z")
     }).also { _beer = it }

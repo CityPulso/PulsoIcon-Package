@@ -23,7 +23,7 @@ val PulsoIcons.BrandCairoGraphics: PulsoIconSpec
         ellipse(12f, 14f, 4.5f, 6f, motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 14f))
         path("M12 10.5v 9.5", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 14f), role = SolidRole.Line)
         path("M7.5 12.5h 9", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 14f), role = SolidRole.Line)
-        path("M10 8.5V 6.5 a 2 2 0 0 1 4 0 v 2", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 14f))
+        path("M10 8.5V 6.5 a 2 2 0 0 1 4 0 v 2", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 14f), fill = false)
         path("M10 5L8.5 3", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 14f), fill = false)
         path("M14 5l 1.5 -2", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 14f), fill = false)
         path("M7.5 11L4 9", motion = IconMotion(Recipe.Sway, a = 8f, ox = 7.5f, oy = 14f), fill = false)

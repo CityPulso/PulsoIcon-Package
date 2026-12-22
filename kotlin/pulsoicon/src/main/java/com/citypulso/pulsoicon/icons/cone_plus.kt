@@ -17,7 +17,7 @@ val PulsoIcons.ConePlus: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M18.03 12.022l-5.16 -9.515a1 1 0 0 0 -1.74 0l-8.13 14.99v.5c0 1.66 4.03 3.003 9 3.003c.17 0 .34 -.002 .508 -.005", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 14f), fill = false)
+        path("M18.03 12.022l-5.16 -9.515a1 1 0 0 0 -1.74 0l-8.13 14.99v.5c0 1.66 4.03 3.003 9 3.003c.17 0 .34 -.002 .508 -.005L12.508 12.022Z", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 14f))
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f), fill = false)
     }).also { _conePlus = it }

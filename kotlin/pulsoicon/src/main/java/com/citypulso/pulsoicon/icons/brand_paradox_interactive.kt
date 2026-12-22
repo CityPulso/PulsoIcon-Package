@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandParadoxInteractive: PulsoIconSpec? = null
@@ -17,8 +18,8 @@ val PulsoIcons.BrandParadoxInteractive: PulsoIconSpec
         path("M15.5 3.5 18.5 2l.5 3 2.5 1-2.5 2 1 3", motion = IconMotion(Recipe.Wobble, d = 0.2f, a = 8f, ox = 18.5f, oy = 6f))
         path("M12 8.5c-2.5 0-4 1.5-4 3.5s1.5 3.5 4 3.5l2 2.5M14 12l2.5 1.5", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 6f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M10.25 4.13L12.75 4.25L12.88 4.38L14.38 4.38L14.5 4.5L15.88 4.5L18 8.13L19.13 11.5L19.75 12L20.25 12L20.38 12.25L19.75 13.13L19.63 13.63L17.88 17.25L13.63 19.63L13.25 19.5L12.25 19.5L12.13 19.38L11.13 19.38L11 19.25L10.13 19.25L10 19.13L9 19.13L8.25 18.63L6.75 17.13L5.63 16.25L5.13 15.63L4.88 13.88L4.25 11.5L4.25 10.88L6 7L6 6.75L6.63 6.25Z", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 12f))
         path("M15.5 3.5a9 9 0 1 0 5.5 9.5", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 12f), fill = false)
         path("M15.5 3.5 18.5 2l.5 3 2.5 1-2.5 2 1 3", motion = IconMotion(Recipe.Wobble, d = 0.2f, a = 8f, ox = 18.5f, oy = 6f), fill = false)
-        path("M12 8.5c -2.5 0 -4 1.5 -4 3.5 s 1.5 3.5 4 3.5 l 2 2.5", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 6f, ox = 12f, oy = 12f), fill = false)
-        path("M14 12l 2.5 1.5", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 6f, ox = 12f, oy = 12f), fill = false)
+        path("M12 8.5c-2.5 0-4 1.5-4 3.5s1.5 3.5 4 3.5l2 2.5M14 12l2.5 1.5", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 6f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _brandParadoxInteractive = it }

@@ -22,8 +22,9 @@ val PulsoIcons.PointerCog: PulsoIconSpec
         path("M15.97 17.25l1.3 .75", motion = IconMotion(Recipe.Spin, a = 180f, ox = 19f, oy = 19f))
         path("M20.733 20l1.3 .75", motion = IconMotion(Recipe.Spin, a = 180f, ox = 19f, oy = 19f))
     }, solid = {
+        path("M19 18L19.63 18.25L20 19L19.75 19.63L19 20L18.38 19.75L18 19L18.25 18.38Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 19f, oy = 19f))
         path("M15.774 13.218l-.996 -.996l3.113 -2.09a1.2 1.2 0 0 0 -.309 -2.228l-13.582 -3.904l3.904 13.563a1.2 1.2 0 0 0 2.228 .308l2.09 -3.093l.343 .343", fill = false)
-        path("M17.001 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, a = 180f, ox = 19f, oy = 19f))
+        path("M17.001 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, a = 180f, ox = 19f, oy = 19f), fill = false)
         path("M19.001 15.5v1.5", motion = IconMotion(Recipe.Spin, a = 180f, ox = 19f, oy = 19f), fill = false)
         path("M19.001 21v1.5", motion = IconMotion(Recipe.Spin, a = 180f, ox = 19f, oy = 19f), fill = false)
         path("M22.032 17.25l-1.299 .75", motion = IconMotion(Recipe.Spin, a = 180f, ox = 19f, oy = 19f), fill = false)

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _mapPinSearch: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.MapPinSearch: PulsoIconSpec
         circle(12f, 10f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f))
         circle(18f, 18f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 18f, oy = 18f))
     }, solid = {
-        path("M 12.248 21.969 a 1 1 0 0 1 -0.849 -0.17 C 9.539 20.193 4 14.993 4 10 a 8 8 0 0 1 16 0 C 20 10.42 19.961 10.841 19.888 11.262", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
+        path("M 12.248 21.969 a 1 1 0 0 1 -0.849 -0.17 C 9.539 20.193 4 14.993 4 10 a 8 8 0 0 1 16 0 C 20 10.42 19.961 10.841 19.888 11.262L12.248 11.262Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f))
         path("m22 22-1.88-1.88", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 18f, oy = 18f), fill = false)
-        circle(12f, 10f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f))
+        circle(12f, 10f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         circle(18f, 18f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 18f, oy = 18f))
     }).also { _mapPinSearch = it }

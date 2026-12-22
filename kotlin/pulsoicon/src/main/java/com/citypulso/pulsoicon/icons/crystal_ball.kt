@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _crystalBall: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.CrystalBall: PulsoIconSpec
         path("M5 19a2 2 0 0 0 2 2h10a2 2 0 1 0 0 -4h-10a2 2 0 0 0 -2 2")
         path("M11 7a3 3 0 0 0 -3 3", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 9.5f, oy = 8.5f))
     }, solid = {
-        path("M6.73 17.018a8 8 0 1 1 10.54 0", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11f), fill = false)
+        path("M6.73 17.018a8 8 0 1 1 10.54 0Z", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11f))
         path("M5 19a2 2 0 0 0 2 2h10a2 2 0 1 0 0 -4h-10a2 2 0 0 0 -2 2")
-        path("M11 7a3 3 0 0 0 -3 3", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 9.5f, oy = 8.5f), fill = false)
+        path("M11 7a3 3 0 0 0 -3 3", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 9.5f, oy = 8.5f), role = SolidRole.Line)
     }).also { _crystalBall = it }

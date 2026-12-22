@@ -16,6 +16,7 @@ val PulsoIcons.Shareplay: PulsoIconSpec
         path("M18 18a3 3 0 0 0 3 -3v-8a3 3 0 0 0 -3 -3h-12a3 3 0 0 0 -3 3v8a3 3 0 0 0 3 3")
         path("M9 20h6l-3 -5l-3 5", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 17.5f))
     }, solid = {
-        path("M18 18a3 3 0 0 0 3 -3v-8a3 3 0 0 0 -3 -3h-12a3 3 0 0 0 -3 3v8a3 3 0 0 0 3 3")
-        path("M9 20h6l-3 -5l-3 5", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 17.5f))
+        path("M12 16.88L13.25 19L10.75 19Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 17.5f))
+        path("M18 18a3 3 0 0 0 3 -3v-8a3 3 0 0 0 -3 -3h-12a3 3 0 0 0 -3 3v8a3 3 0 0 0 3 3", fill = false)
+        path("M9 20h6l-3 -5l-3 5", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 17.5f), fill = false)
     }).also { _shareplay = it }

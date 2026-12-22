@@ -20,7 +20,9 @@ val PulsoIcons.PaperBagOff: PulsoIconSpec
         path("M11 7h2", motion = IconMotion(Recipe.Jelly, ox = 12f, oy = 21f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M5.364 3.848C4 6 3 9.652 3 12.652V19a2 2 0 002 2h14a2 2 0 002-2v-5c0-2.334-1.816-4.668-2.622-7.002", motion = IconMotion(Recipe.Jelly, ox = 12f, oy = 21f))
-        path("M7 3h11.379a2 2 0 011.789 1.106l.723 1.447A1 1 0 0119.997 7h-8.525a2 2 0 01-1.789-1.106L8.79 4.105a2 2 0 10-3.579 1.789l2.261 4.522A5 5 0 018 12.652V21", motion = IconMotion(Recipe.Jelly, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M7.158 3.185c 0.256 -0.119 0.542 -0.185 0.842 -0.185 h 8 a 2 2 0 0 1 2 2 v 1.82 a 5 5 0 0 0 0.528 2.236 l 0.944 1.888 a 5 5 0 0 1 0.528 2.236 v 2.82L19.823 19.824a 2 2 0 0 1 -1.823 1.176 h -12 a 2 2 0 0 1 -2 -2 v -5.82 a 5 5 0 0 1 0.528 -2.236 l 1.472 -2.944 v -2Z", motion = IconMotion(Recipe.Jelly, ox = 12f, oy = 21f))
+        path("M13.185 13.173a2 2 0 1 0 2.64 2.647", motion = IconMotion(Recipe.Jelly, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M6 21a2 2 0 0 0 2 -2v-5.82a5 5 0 0 0 -.528 -2.236l-1.472 -2.944", motion = IconMotion(Recipe.Jelly, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M11 7h2", motion = IconMotion(Recipe.Jelly, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _paperBagOff = it }

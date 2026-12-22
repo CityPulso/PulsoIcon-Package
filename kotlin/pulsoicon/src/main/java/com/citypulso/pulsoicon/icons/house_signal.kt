@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _houseSignal: PulsoIconSpec? = null
@@ -22,6 +23,6 @@ val PulsoIcons.HouseSignal: PulsoIconSpec
         path("M15 22v-2", motion = IconMotion(Recipe.Grow, ox = 15f, oy = 22f), fill = false)
         path("M18 22v-4", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 18f, oy = 22f), fill = false)
         path("M21 22v-6", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 21f, oy = 22f), fill = false)
-        path("M19 12.494v-.494h2l-9 -9l-9 9h2v7a2 2 0 0 0 2 2h4", fill = false)
-        path("M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v.5", fill = false)
+        path("M19 12.494v-.494h2l-9 -9l-9 9h2v7a2 2 0 0 0 2 2h4L11 12.494Z")
+        path("M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v.5", role = SolidRole.Line)
     }).also { _houseSignal = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _hemispherePlus: PulsoIconSpec? = null
@@ -18,9 +19,11 @@ val PulsoIcons.HemispherePlus: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M3 9a9 3 0 1 0 18 0a9 3 0 1 0 -18 0", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f))
-        path("M3 9a 9 9 0 0 0 9 9", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
-        path("M20.396 12.248a 8.978 8.978 0 0 0 0.604 -3.248", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
+        path("M11.38 7L14.5 7.13L14.63 7.25L15.5 7.25L16.13 7.5L17.75 7.75L19.63 8.63L19.88 9L19.63 9.38L18.13 10.13L17.25 10.25L16.63 10.5L16.13 10.5L15.5 10.75L14.63 10.75L14.5 10.88L12.75 10.88L12.63 11L9.5 10.88L9.38 10.75L8.5 10.75L7.88 10.5L6.25 10.25L4.38 9.38L4.13 9L4.38 8.63L6.25 7.75L6.75 7.75L8.5 7.25L11.25 7.13Z", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f))
+        path("M3 9a9 3 0 1 0 18 0a9 3 0 1 0 -18 0", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
+        path("M3.69 10.15L4.55 10.58", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M19.45 10.58L20.31 10.15L20.43 9.96", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M3 9a9 9 0 0 0 9 9m8.396 -5.752a8.978 8.978 0 0 0 .604 -3.248", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f), fill = false)
     }).also { _hemispherePlus = it }

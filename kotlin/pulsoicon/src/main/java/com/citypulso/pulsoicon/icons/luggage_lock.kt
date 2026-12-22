@@ -20,9 +20,9 @@ val PulsoIcons.LuggageLock: PulsoIconSpec
         rect(14f, 17f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.15f, a = 0.8f, ox = 18f, oy = 19.5f))
         path("M20 17v-2a2 2 0 1 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 18f, oy = 15f))
     }, solid = {
-        path("M11 21H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
+        path("M11 21H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2L11 11Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
         path("M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 5f), fill = false)
         path("M8 11v6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), role = SolidRole.Line)
         rect(14f, 17f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.15f, a = 0.8f, ox = 18f, oy = 19.5f))
-        path("M20 17v-2a2 2 0 1 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 18f, oy = 15f))
+        path("M20 17v-2a2 2 0 1 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 18f, oy = 15f), fill = false)
     }).also { _luggageLock = it }

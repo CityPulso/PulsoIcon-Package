@@ -16,6 +16,6 @@ val PulsoIcons.Notification: PulsoIconSpec
         path("M10 6h-3a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-3")
         path("M14 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Beat, ox = 17f, oy = 7f))
     }, solid = {
-        path("M10 6h-3a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-3", fill = false)
+        path("M10 6h-3a2 2 0 0 0 -2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2 -2v-3L10 14Z")
         path("M14 7a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Beat, ox = 17f, oy = 7f))
     }).also { _notification = it }

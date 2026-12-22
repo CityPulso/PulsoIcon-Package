@@ -17,6 +17,9 @@ val PulsoIcons.BrandFiles: PulsoIconSpec
         path("M10.5 4H19a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M3 10.5 10.5 4c0 4-3 6.5-7.5 6.5", motion = IconMotion(Recipe.Lift, x = -0.3f, y = -0.3f, a = -10f, ox = 6.75f, oy = 7.25f))
     }, solid = {
-        path("M10.5 4H19a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
-        path("M3 10.5 10.5 4c0 4-3 6.5-7.5 6.5", motion = IconMotion(Recipe.Lift, x = -0.3f, y = -0.3f, a = -10f, ox = 6.75f, oy = 7.25f), role = SolidRole.Cut)
+        path("M11.38 5L19.13 5L19.5 5.13L19.88 5.5L20 5.88L20 18.13L19.88 18.5L19.5 18.88L19.13 19L4.88 19L4.5 18.88L4.13 18.5L4 18.13L4 11.5L6.25 11.13L8.88 9.75L10.25 8.38L10.38 7.88L10.88 7.25L11.38 5.75Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M10.5 4H19a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M3 10.5 10.5 4c0 4-3 6.5-7.5 6.5", motion = IconMotion(Recipe.Lift, x = -0.3f, y = -0.3f, a = -10f, ox = 6.75f, oy = 7.25f), fill = false)
+        path("M10.43 4.71L10.36 5.43L9.96 6.7L9.64 7.26", motion = IconMotion(Recipe.Lift, x = -0.3f, y = -0.3f, a = -10f, ox = 6.75f, oy = 7.25f), role = SolidRole.Cut)
+        path("M6.92 9.68L6.07 10.05L4.61 10.38L3.69 10.45", motion = IconMotion(Recipe.Lift, x = -0.3f, y = -0.3f, a = -10f, ox = 6.75f, oy = 7.25f), role = SolidRole.Cut)
     }).also { _brandFiles = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandElsevier: PulsoIconSpec? = null
@@ -19,7 +20,7 @@ val PulsoIcons.BrandElsevier: PulsoIconSpec
     }, solid = {
         path("M12 21v -7", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 21f), fill = false)
         path("M12 16.5l-3 -2.5", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 21f), fill = false)
-        path("M12 15l3 -3", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 21f), fill = false)
-        path("M8 14a4 4 0 0 1-2.5-7A4.5 4.5 0 0 1 12 3.5a4.5 4.5 0 0 1 6.5 3.5 4 4 0 0 1-2.5 7", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f), fill = false)
+        path("M12 15l3 -3", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M8 14a4 4 0 0 1-2.5-7A4.5 4.5 0 0 1 12 3.5a4.5 4.5 0 0 1 6.5 3.5 4 4 0 0 1-2.5 7Z", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f))
         path("M4 21h16", fill = false)
     }).also { _brandElsevier = it }

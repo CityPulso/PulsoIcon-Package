@@ -18,7 +18,7 @@ val PulsoIcons.BrandOneplus: PulsoIconSpec
         path("M8.5 10.5 11 9v8", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M18 2.5v7m-3.5-3.5h7", motion = IconMotion(Recipe.Spin, a = 90f, ox = 18f, oy = 6f))
     }, solid = {
-        path("M12.5 3.5H3.5v17h17v-8", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M12.5 3.5H3.5v17h17v-8L12.5 12.5Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M8.5 10.5 11 9v8", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
         path("M18 2.5v 7", motion = IconMotion(Recipe.Spin, a = 90f, ox = 18f, oy = 6f), fill = false)
         path("M14.5 6h 7", motion = IconMotion(Recipe.Spin, a = 90f, ox = 18f, oy = 6f), fill = false)

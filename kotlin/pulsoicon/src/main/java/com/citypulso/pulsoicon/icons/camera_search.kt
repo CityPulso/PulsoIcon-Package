@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cameraSearch: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.CameraSearch: PulsoIconSpec
         path("M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f))
         path("M20.2 20.2l1.8 1.8", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f))
     }, solid = {
-        path("M11.5 20h-6.5a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v2.5", fill = false)
-        path("M14.757 11.815a3 3 0 1 0 -3.431 4.109", fill = false)
+        path("M11.5 20h-6.5a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v2.5L11.5 11.5Z")
+        path("M14.757 11.815a3 3 0 1 0 -3.431 4.109", role = SolidRole.Line)
         path("M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f))
         path("M20.2 20.2l1.8 1.8", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f), fill = false)
     }).also { _cameraSearch = it }

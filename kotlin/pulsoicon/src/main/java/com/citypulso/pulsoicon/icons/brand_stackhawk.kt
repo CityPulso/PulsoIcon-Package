@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandStackhawk: PulsoIconSpec? = null
@@ -17,8 +18,8 @@ val PulsoIcons.BrandStackhawk: PulsoIconSpec
         path("M2.5 11c4 .5 7.5 2.5 9.5 6 2-3.5 5.5-5.5 9.5-6", motion = IconMotion(Recipe.Float, d = 0.15f, a = 1.5f))
         path("M12 17v4M12 9.5v.01", motion = IconMotion(Recipe.Float, d = 0.15f, a = 1.5f))
     }, solid = {
+        path("M12 4.63L17.88 8L18 8.13L18 9.75L18.5 10.38L19 10.5L16.75 11.25L14.5 12.63L12.63 14.38L12 15.25L11.38 14.38L9.5 12.63L7.25 11.25L5 10.5L5.5 10.38L6 9.75L6 8.13L6.13 8Z", motion = IconMotion(Recipe.Draw))
         path("M5 9.5v-2l7-4 7 4v2", motion = IconMotion(Recipe.Draw), fill = false)
         path("M2.5 11c4 .5 7.5 2.5 9.5 6 2-3.5 5.5-5.5 9.5-6", motion = IconMotion(Recipe.Float, d = 0.15f, a = 1.5f), fill = false)
-        path("M12 17v 4", motion = IconMotion(Recipe.Float, d = 0.15f, a = 1.5f), fill = false)
-        path("M12 9.5v 0.01", motion = IconMotion(Recipe.Float, d = 0.15f, a = 1.5f), fill = false)
+        path("M12 17v4M12 9.5v.01", motion = IconMotion(Recipe.Float, d = 0.15f, a = 1.5f), role = SolidRole.Line)
     }).also { _brandStackhawk = it }

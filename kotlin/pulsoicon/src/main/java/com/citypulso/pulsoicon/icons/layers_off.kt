@@ -18,8 +18,11 @@ val PulsoIcons.LayersOff: PulsoIconSpec
         path("M16 16v2a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h2", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1.2f, ox = 10f, oy = 14f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.2f, ox = 14f, oy = 10f))
-        path("M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1.2f, ox = 10f, oy = 14f), fill = false)
-        path("M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1.2f, ox = 10f, oy = 14f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M5.88 9L7 9L7 14.63L7.63 15.88L8.5 16.63L9.38 17L15 17L15 18.13L14.88 18.5L14.5 18.88L14.13 19L5.88 19L5.5 18.88L5.13 18.5L5 18.13L5 9.88L5.13 9.5L5.5 9.13Z", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1.2f, ox = 10f, oy = 14f))
+        path("M9 10.38L13.63 15L9.88 15L9.5 14.88L9.13 14.5L9 14.13Z", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.2f, ox = 14f, oy = 10f))
+        path("M8.59 4.581c.362 -.359 .86 -.581 1.41 -.581h8a2 2 0 0 1 2 2v8c0 .556 -.227 1.06 -.594 1.422m-3.406 .578h-6a2 2 0 0 1 -2 -2v-6", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.2f, ox = 14f, oy = 10f), role = SolidRole.Line)
+        path("M16 16v2a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h2", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1.2f, ox = 10f, oy = 14f), fill = false)
+        path("M16 16.75L16 17.75", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1.2f, ox = 10f, oy = 14f), role = SolidRole.Cut)
+        path("M6.25 8L7.25 8", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1.2f, ox = 10f, oy = 14f), role = SolidRole.Cut)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _layersOff = it }

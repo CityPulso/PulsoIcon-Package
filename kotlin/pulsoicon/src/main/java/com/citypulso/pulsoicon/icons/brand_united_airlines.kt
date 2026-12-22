@@ -19,7 +19,7 @@ val PulsoIcons.BrandUnitedAirlines: PulsoIconSpec
         path("M2.5 9h19M2.5 15h19", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 12f))
     }, solid = {
         circle(12f, 12f, 10f, motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f))
-        path("M12 2a5 10 0 0 0 0 20a5 10 0 0 0 0-20", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M12 2a5 10 0 0 0 0 20a5 10 0 0 0 0-20", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M2.5 9h 19", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M2.5 15h 19", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _brandUnitedAirlines = it }

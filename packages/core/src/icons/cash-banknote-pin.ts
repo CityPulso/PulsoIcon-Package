@@ -1,0 +1,12 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "cash-banknote-pin" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const CashBanknotePin = icon("CashBanknotePin", "cash-banknote-pin", {
+  nodes: [
+    ["path", { d: "M14.989 12.262c.007 -.086 .011 -.174 .011 -.262c0 -1.657 -1.343 -3 -3 -3c-1.657 0 -3 1.343 -3 3c0 1.657 1.343 3 3 3c.246 0 .486 -.03 .715 -.086" }],
+    ["path", { d: "M12 18h-7c-1.105 0 -2 -.895 -2 -2v-8c0 -1.105 .895 -2 2 -2h14c1.105 0 2 .895 2 2v3.291" }],
+    ["path", { d: "M6 12h.01" }],
+    ["path", { d: "M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879" }, { r: "bounce", y: -1, a: 2 }],
+    ["path", { d: "M19 18v.01" }, { r: "bounce", y: -1, a: 2 }],
+  ],
+});

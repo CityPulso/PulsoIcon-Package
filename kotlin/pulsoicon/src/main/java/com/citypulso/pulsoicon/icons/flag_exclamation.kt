@@ -18,7 +18,7 @@ val PulsoIcons.FlagExclamation: PulsoIconSpec
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f))
     }, solid = {
-        path("M15.035 15.408a4.98 4.98 0 0 1 -3.035 -1.408a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v7", motion = IconMotion(Recipe.Swing, a = 4f, ox = 5f, oy = 9.5f), fill = false)
+        path("M15.035 15.408a4.98 4.98 0 0 1 -3.035 -1.408a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v7L15.035 12Z", motion = IconMotion(Recipe.Swing, a = 4f, ox = 5f, oy = 9.5f))
         path("M5 21v-7", fill = false)
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f), fill = false)

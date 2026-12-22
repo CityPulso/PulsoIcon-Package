@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _graphHub: PulsoIconSpec? = null
@@ -21,11 +22,15 @@ val PulsoIcons.GraphHub: PulsoIconSpec
         path("M12 11v6", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
         path("M16 7a4 4 0 0 1 4 4v6", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M12 4L12.13 4.13L13.13 4.25L14.13 4.88L14.75 5.88L14.88 6.88L15 7L14.88 7.13L14.75 8.13L14.13 9.13L13.13 9.75L12.13 9.88L12 10L11.88 9.88L10.88 9.75L9.88 9.13L9.25 8.13L9.13 7.13L9 7L9.13 6.88L9.25 5.88L9.88 4.88L10.88 4.25L11.88 4.13Z", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 7f))
         circle(12f, 7f, 4f, motion = IconMotion(Recipe.Pop, ox = 12f, oy = 7f), fill = false)
+        path("M16 7L15.91 7.44", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 7f), role = SolidRole.Cut)
+        path("M12.22 10.96L11.78 10.96", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 7f), role = SolidRole.Cut)
+        path("M8.09 7.44L8 7", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 7f), role = SolidRole.Cut)
         circle(4f, 19f, 2f, motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 4f, oy = 19f), fill = false)
         circle(12f, 19f, 2f, motion = IconMotion(Recipe.Pop, d = 0.31f, ox = 12f, oy = 19f), fill = false)
         circle(20f, 19f, 2f, motion = IconMotion(Recipe.Pop, d = 0.37f, ox = 20f, oy = 19f), fill = false)
-        path("M8 7a4 4 0 0 0-4 4v6", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), fill = false)
-        path("M12 11v6", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
-        path("M16 7a4 4 0 0 1 4 4v6", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), fill = false)
+        path("M8 7a4 4 0 0 0-4 4v6", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 11v6", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M16 7a4 4 0 0 1 4 4v6", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _graphHub = it }

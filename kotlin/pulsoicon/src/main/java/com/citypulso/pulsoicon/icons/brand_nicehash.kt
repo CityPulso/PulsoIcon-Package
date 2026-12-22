@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandNicehash: PulsoIconSpec? = null
@@ -21,6 +20,6 @@ val PulsoIcons.BrandNicehash: PulsoIconSpec
     }, solid = {
         circle(6f, 6f, 2f, motion = IconMotion(Recipe.Pop, ox = 6f, oy = 6f), fill = false)
         path("M13 4h7v8", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 0.5f, y = -0.5f), fill = false)
-        path("M4 12a8 8 0 0 0 16 0", motion = IconMotion(Recipe.Draw, d = 0.15f))
-        path("M4 12h5a3 3 0 0 0 6 0", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Line)
+        path("M4 12a8 8 0 0 0 16 0", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
+        path("M4 12h5a3 3 0 0 0 6 0", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
     }).also { _brandNicehash = it }

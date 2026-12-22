@@ -21,10 +21,10 @@ val PulsoIcons.IconsOff: PulsoIconSpec
         path("M18 14h3v3m0 4h-7v-7", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 17.5f, oy = 17.5f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M3 6.5a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0 -7 0", motion = IconMotion(Recipe.Pop, ox = 6.5f, oy = 6.5f))
+        path("M4.01 4.041a 3.5 3.5 0 0 0 2.49 5.959 c 0.975 0 1.865 -0.357 2.5 -1L9.958 5.956a 3.503 3.503 0 0 0 -2.905 -2.912Z", motion = IconMotion(Recipe.Pop, ox = 6.5f, oy = 6.5f))
         path("M2.5 21h8l-4 -7l-4 7", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 6.5f, oy = 18f))
         path("M14 3l7 7", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 90f, ox = 17.5f, oy = 6.5f), fill = false)
         path("M14 10l7 -7", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 90f, ox = 17.5f, oy = 6.5f), fill = false)
-        path("M14 14h7v7h-7l0 -7", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 17.5f, oy = 17.5f))
+        path("M18 14h 3 v 3L21 21h -7 v -7Z", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 17.5f, oy = 17.5f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _iconsOff = it }

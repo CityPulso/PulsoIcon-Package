@@ -1,0 +1,11 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "table-check" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const TableCheck = icon("TableCheck", "table-check", {
+  nodes: [
+    ["path", { d: "M11.537 21h-6.537c-1.105 0 -2 -.895 -2 -2v-14c0 -1.105 .895 -2 2 -2h14c1.105 0 2 .895 2 2v8.001" }],
+    ["path", { d: "M3 10h18" }],
+    ["path", { d: "M10 3v18" }],
+    ["path", { d: "M15 19l2 2l4 -4" }, { r: "draw" }],
+  ],
+});

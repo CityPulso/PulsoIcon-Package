@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandIcq: PulsoIconSpec? = null
@@ -15,9 +16,16 @@ val PulsoIcons.BrandIcq: PulsoIconSpec
     get() = _brandIcq ?: icon("BrandIcq", "brand-icq", outline = {
         path("M12 3.1A3.4 2.5 -90 0 1 12 9.9A3.4 2.5 -90 0 1 12 3.1zM20.94 9.6A3.4 2.5 -18 0 1 14.47 11.7A3.4 2.5 -18 0 1 20.94 9.6zM17.53 20.1A3.4 2.5 54 0 1 13.53 14.6A3.4 2.5 54 0 1 17.53 20.1zM6.47 20.1A3.4 2.5 126 0 1 10.47 14.6A3.4 2.5 126 0 1 6.47 20.1zM3.06 9.6A3.4 2.5 198 0 1 9.53 11.7A3.4 2.5 198 0 1 3.06 9.6z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f))
     }, solid = {
-        path("M12 3.1A 3.4 2.5 -90 0 1 12 9.9 A 3.4 2.5 -90 0 1 12 3.1 z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f))
-        path("M20.94 9.6A 3.4 2.5 -18 0 1 14.47 11.7 A 3.4 2.5 -18 0 1 20.94 9.6 z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f), fill = false)
-        path("M17.53 20.1A 3.4 2.5 54 0 1 13.53 14.6 A 3.4 2.5 54 0 1 17.53 20.1 z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f), fill = false)
-        path("M6.47 20.1A 3.4 2.5 126 0 1 10.47 14.6 A 3.4 2.5 126 0 1 6.47 20.1 z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f), fill = false)
-        path("M3.06 9.6A 3.4 2.5 198 0 1 9.53 11.7 A 3.4 2.5 198 0 1 3.06 9.6 z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f), fill = false)
+        path("M12 4.13L12.63 4.38L13 4.75L13.38 5.63L13.38 6.25L13.5 6.38L13.38 7.38L13 8.25L12.63 8.63L12 8.88L11.38 8.63L11 8.25L10.63 7.38L10.63 6.75L10.5 6.63L10.63 5.63L11 4.75L11.38 4.38Z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f))
+        path("M5.13 9.13L6.25 9.13L7.13 9.38L7.75 9.75L8.25 10.25L8.5 10.75L8.5 11.5L7.75 12.13L7 12.13L6.88 12.25L6 12.13L4.88 11.63L4.25 11L4.25 10.75L4 10.38L4 10L4.5 9.38Z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f))
+        path("M17.75 9.13L18.88 9.13L19.5 9.38L20 10L20 10.38L19.75 10.75L19.75 11L19.13 11.63L18 12.13L17.13 12.25L17 12.13L16.25 12.13L16 12L15.5 11.5L15.5 10.75L15.75 10.25L16.88 9.38Z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f))
+        path("M10.63 10.5L11.5 10.88L12.5 10.88L13.38 10.5L13.5 12L13.88 12.75L14.38 13.25L13.13 13.63L12.38 14.38L12 15L11.63 14.38L10.88 13.63L9.63 13.25L10.13 12.75L10.5 12Z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f))
+        path("M9.25 15.25L9.75 15.38L10.13 15.75L10.25 16.13L10.13 17.38L9.75 18.13L8.88 19L8.13 19.38L7.25 19.38L6.75 18.88L6.75 18.38L6.63 18.25L7 16.88L8 15.75L8.63 15.38L9.13 15.38Z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f))
+        path("M14.63 15.25L15.38 15.38L16 15.75L17 16.88L17.38 18.25L17.25 18.38L17.25 18.88L16.75 19.38L15.88 19.38L15.13 19L14.25 18.13L13.88 17.38L13.75 16.13L13.88 15.75L14.25 15.38Z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f))
+        path("M12 3.1A3.4 2.5 -90 0 1 12 9.9A3.4 2.5 -90 0 1 12 3.1zM20.94 9.6A3.4 2.5 -18 0 1 14.47 11.7A3.4 2.5 -18 0 1 20.94 9.6zM17.53 20.1A3.4 2.5 54 0 1 13.53 14.6A3.4 2.5 54 0 1 17.53 20.1zM6.47 20.1A3.4 2.5 126 0 1 10.47 14.6A3.4 2.5 126 0 1 6.47 20.1zM3.06 9.6A3.4 2.5 198 0 1 9.53 11.7A3.4 2.5 198 0 1 3.06 9.6z", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f), fill = false)
+        path("M14.09 8.24L13.77 8.9L12.96 9.64L12 9.9L11.04 9.64L10.23 8.9L9.91 8.24", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f), role = SolidRole.Cut)
+        path("M16.69 13.18L15.96 13.07L15.01 12.53L14.47 11.7L14.42 10.71L14.87 9.71L15.05 9.54", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f), role = SolidRole.Cut)
+        path("M12.77 16.93L12.69 16.45L12.91 15.37L13.53 14.6L14.46 14.25L15.55 14.37L16.41 14.82", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f), role = SolidRole.Cut)
+        path("M7.59 14.82L8.45 14.37L9.54 14.25L10.47 14.6L11.09 15.37L11.31 16.45L11.23 16.93", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f), role = SolidRole.Cut)
+        path("M8.95 9.54L9.13 9.71L9.58 10.71L9.53 11.7L8.99 12.53L8.04 13.07L7.31 13.18", motion = IconMotion(Recipe.Spin, a = 72f, ox = 12f, oy = 12.5f), role = SolidRole.Cut)
     }).also { _brandIcq = it }

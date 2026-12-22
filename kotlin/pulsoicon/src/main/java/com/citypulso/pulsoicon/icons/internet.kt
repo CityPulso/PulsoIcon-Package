@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _internet: PulsoIconSpec? = null
@@ -20,10 +21,19 @@ val PulsoIcons.Internet: PulsoIconSpec
         path("M2.62964 8.5H21.3704")
         path("M21.8789 17.9174C22.3727 18.2211 22.3423 18.9604 21.8337 19.0181L19.2671 19.309L18.1159 21.6213C17.8878 22.0795 17.1827 21.8552 17.0661 21.2873L15.8108 15.1713C15.7123 14.6913 16.1437 14.3892 16.561 14.646L21.8789 17.9174Z", motion = IconMotion(Recipe.Bounce, x = -0.6f, y = -0.8f, a = 2f, ox = 19f, oy = 18f))
     }, solid = {
+        path("M11.63 3L12.38 3L12.63 3.25L13.63 5.25L14.38 7.5L9.63 7.5L10.38 5.25L11 4.13L11 3.88Z")
+        path("M8.75 3.63L8.88 3.75L8.13 5.38L7.5 7.5L4.25 7.5L4.5 7L5.63 5.63L7 4.5Z")
+        path("M15.13 3.63L15.63 3.75L15.88 4L17 4.5L18.38 5.63L19.5 7L19.75 7.5L16.5 7.5L15.88 5.38Z")
+        path("M3.38 9.5L7.13 9.5L7.13 10.63L7 10.75L7.13 14.5L3.38 14.5L3.25 13.63L3.13 13.5L3.13 12.5L3 12.38L3.13 10.5L3.25 10.38Z")
+        path("M17 16.13L17.38 16.25L17.75 16.63L20.25 18.13L18.75 18.38L18.38 18.75L17.88 19.88L17.75 19.75L17.38 17.38Z", motion = IconMotion(Recipe.Bounce, x = -0.6f, y = -0.8f, a = 2f, ox = 19f, oy = 18f))
+        path("M4.25 16.5L7.5 16.5L8.13 18.63L8.88 20.38L8.38 20.25L8.13 20L7 19.5L5.63 18.38L4.5 17Z")
         path("M22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22", fill = false)
         path("M13 2.04932C13 2.04932 16 5.99994 16 11.9999", fill = false)
+        path("M13.47 2.76L14.5 4.77L15.05 6.21L15.62 8.4", role = SolidRole.Cut)
         path("M11 21.9506C11 21.9506 8 17.9999 8 11.9999C8 5.99994 11 2.04932 11 2.04932", fill = false)
-        path("M2.62964 15.5H12", fill = false)
+        path("M8.38 8.4L8.95 6.21L9.5 4.77L10.53 2.76", role = SolidRole.Cut)
+        path("M2.62964 15.5H12", role = SolidRole.Line)
         path("M2.62964 8.5H21.3704", fill = false)
-        path("M21.8789 17.9174C22.3727 18.2211 22.3423 18.9604 21.8337 19.0181L19.2671 19.309L18.1159 21.6213C17.8878 22.0795 17.1827 21.8552 17.0661 21.2873L15.8108 15.1713C15.7123 14.6913 16.1437 14.3892 16.561 14.646L21.8789 17.9174Z", motion = IconMotion(Recipe.Bounce, x = -0.6f, y = -0.8f, a = 2f, ox = 19f, oy = 18f))
+        path("M3.38 8.5L8.38 8.5", role = SolidRole.Cut)
+        path("M21.8789 17.9174C22.3727 18.2211 22.3423 18.9604 21.8337 19.0181L19.2671 19.309L18.1159 21.6213C17.8878 22.0795 17.1827 21.8552 17.0661 21.2873L15.8108 15.1713C15.7123 14.6913 16.1437 14.3892 16.561 14.646L21.8789 17.9174Z", motion = IconMotion(Recipe.Bounce, x = -0.6f, y = -0.8f, a = 2f, ox = 19f, oy = 18f), fill = false)
     }).also { _internet = it }

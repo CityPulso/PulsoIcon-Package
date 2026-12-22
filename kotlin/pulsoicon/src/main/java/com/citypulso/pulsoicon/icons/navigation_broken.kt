@@ -17,7 +17,7 @@ val PulsoIcons.NavigationBroken: PulsoIconSpec
         path("M21.5 21.5l-5 -5", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M16.5 21.5l5 -5", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M12.896 19.792l-2.896 -5.792l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5l-3.487 9.657", fill = false)
+        path("M12.896 19.792l-2.896 -5.792l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5l-3.487 9.657L12.896 12.657Z")
         path("M21.5 21.5l-5 -5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M16.5 21.5l5 -5", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _navigationBroken = it }

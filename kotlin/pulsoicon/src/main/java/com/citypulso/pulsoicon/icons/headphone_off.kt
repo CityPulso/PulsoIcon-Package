@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _headphoneOff: PulsoIconSpec? = null
@@ -20,6 +19,10 @@ val PulsoIcons.HeadphoneOff: PulsoIconSpec
         path("M20.414 20.414A2 2 0 0 1 19 21h-1a2 2 0 0 1-2-2v-3", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f))
         path("M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 2.636-6.364", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M21 18a3 3 0 0 1 -2.824 2.995l-.176 .005h-1a3 3 0 0 1 -2.995 -2.824l-.005 -.176v-3a3 3 0 0 1 2.824 -2.995l.176 -.005h1c.351 0 .688 .06 1 .171v-.171a7 7 0 0 0 -13.996 -.24l-.004 .24v.17c.25 -.088 .516 -.144 .791 -.163l.209 -.007h1a3 3 0 0 1 2.995 2.824l.005 .176v3a3 3 0 0 1 -2.824 2.995l-.176 .005h-1a3 3 0 0 1 -2.995 -2.824l-.005 -.176v-6a9 9 0 0 1 17.996 -.265l.004 .265v6z", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f), stroke = false)
-        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M4 15L6.13 15L6.5 15.13L6.88 15.5L7 15.88L7 19.13L6.88 19.5L6.5 19.88L6.13 20L4.88 20L4.5 19.88L4.13 19.5L4 19.13Z", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f))
+        path("M21 14h-1.343", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f), fill = false)
+        path("M9.128 3.47A9 9 0 0 1 21 12v3.343", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f), fill = false)
+        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
+        path("M20.414 20.414A2 2 0 0 1 19 21h-1a2 2 0 0 1-2-2v-3", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f), fill = false)
+        path("M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 2.636-6.364", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f), fill = false)
     }).also { _headphoneOff = it }

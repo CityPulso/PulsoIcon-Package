@@ -7,6 +7,47 @@ import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 
 internal fun chunk3(key: String): PulsoIconSpec? = when (key) {
+    "brand-bookbub" -> PulsoIcons.BrandBookbub
+    "brand-booking" -> PulsoIcons.BrandBooking
+    "brand-bookmeter" -> PulsoIcons.BrandBookmeter
+    "brand-bookmyshow" -> PulsoIcons.BrandBookmyshow
+    "brand-bookstack" -> PulsoIcons.BrandBookstack
+    "brand-boost" -> PulsoIcons.BrandBoost
+    "brand-boosty" -> PulsoIcons.BrandBoosty
+    "brand-bootstrap" -> PulsoIcons.BrandBootstrap
+    "brand-borgbackup" -> PulsoIcons.BrandBorgbackup
+    "brand-bosch" -> PulsoIcons.BrandBosch
+    "brand-bose" -> PulsoIcons.BrandBose
+    "brand-botble-cms" -> PulsoIcons.BrandBotbleCms
+    "brand-bower" -> PulsoIcons.BrandBower
+    "brand-box" -> PulsoIcons.BrandBox
+    "brand-boxy-svg" -> PulsoIcons.BrandBoxySvg
+    "brand-braintrust" -> PulsoIcons.BrandBraintrust
+    "brand-brandfolder" -> PulsoIcons.BrandBrandfolder
+    "brand-brave" -> PulsoIcons.BrandBrave
+    "brand-breaker" -> PulsoIcons.BrandBreaker
+    "brand-brex" -> PulsoIcons.BrandBrex
+    "brand-british-airways" -> PulsoIcons.BrandBritishAirways
+    "brand-bruno" -> PulsoIcons.BrandBruno
+    "brand-bsd" -> PulsoIcons.BrandBsd
+    "brand-bspwm" -> PulsoIcons.BrandBspwm
+    "brand-bt" -> PulsoIcons.BrandBt
+    "brand-buddy" -> PulsoIcons.BrandBuddy
+    "brand-budibase" -> PulsoIcons.BrandBudibase
+    "brand-buffer" -> PulsoIcons.BrandBuffer
+    "brand-bugatti" -> PulsoIcons.BrandBugatti
+    "brand-buhl" -> PulsoIcons.BrandBuhl
+    "brand-buildkite" -> PulsoIcons.BrandBuildkite
+    "brand-builtbybit" -> PulsoIcons.BrandBuiltbybit
+    "brand-bukalapak" -> PulsoIcons.BrandBukalapak
+    "brand-bulma" -> PulsoIcons.BrandBulma
+    "brand-bumble" -> PulsoIcons.BrandBumble
+    "brand-bun" -> PulsoIcons.BrandBun
+    "brand-bungie" -> PulsoIcons.BrandBungie
+    "brand-bunny-net" -> PulsoIcons.BrandBunnyNet
+    "brand-bunpo" -> PulsoIcons.BrandBunpo
+    "brand-bunq" -> PulsoIcons.BrandBunq
+    "brand-burger-king" -> PulsoIcons.BrandBurgerKing
     "brand-burp-suite" -> PulsoIcons.BrandBurpSuite
     "brand-burton" -> PulsoIcons.BrandBurton
     "brand-buy-me-a-coffee" -> PulsoIcons.BrandBuyMeACoffee
@@ -167,6 +208,7 @@ internal fun chunk3(key: String): PulsoIconSpec? = when (key) {
     "brand-coding-ninjas" -> PulsoIcons.BrandCodingNinjas
     "brand-codingame" -> PulsoIcons.BrandCodingame
     "brand-coffeescript" -> PulsoIcons.BrandCoffeescript
+    "brand-cohere" -> PulsoIcons.BrandCohere
     "brand-cohost" -> PulsoIcons.BrandCohost
     "brand-coinbase" -> PulsoIcons.BrandCoinbase
     "brand-collabora-online" -> PulsoIcons.BrandCollaboraOnline
@@ -365,47 +407,5 @@ internal fun chunk3(key: String): PulsoIconSpec? = when (key) {
     "brand-drone" -> PulsoIcons.BrandDrone
     "brand-dropbox" -> PulsoIcons.BrandDropbox
     "brand-drops" -> PulsoIcons.BrandDrops
-    "brand-drupal" -> PulsoIcons.BrandDrupal
-    "brand-ds-automobiles" -> PulsoIcons.BrandDsAutomobiles
-    "brand-dts" -> PulsoIcons.BrandDts
-    "brand-dtube" -> PulsoIcons.BrandDtube
-    "brand-ducati" -> PulsoIcons.BrandDucati
-    "brand-duckdb" -> PulsoIcons.BrandDuckdb
-    "brand-duckduckgo" -> PulsoIcons.BrandDuckduckgo
-    "brand-dungeons-and-dragons" -> PulsoIcons.BrandDungeonsAndDragons
-    "brand-dunked" -> PulsoIcons.BrandDunked
-    "brand-duolingo" -> PulsoIcons.BrandDuolingo
-    "brand-duplicati" -> PulsoIcons.BrandDuplicati
-    "brand-dvc" -> PulsoIcons.BrandDvc
-    "brand-dwm" -> PulsoIcons.BrandDwm
-    "brand-dynatrace" -> PulsoIcons.BrandDynatrace
-    "brand-e3" -> PulsoIcons.BrandE3
-    "brand-eac" -> PulsoIcons.BrandEac
-    "brand-eagle" -> PulsoIcons.BrandEagle
-    "brand-easyeda" -> PulsoIcons.BrandEasyeda
-    "brand-easyjet" -> PulsoIcons.BrandEasyjet
-    "brand-ebay" -> PulsoIcons.BrandEbay
-    "brand-ebox" -> PulsoIcons.BrandEbox
-    "brand-eclipse-adoptium" -> PulsoIcons.BrandEclipseAdoptium
-    "brand-eclipse-che" -> PulsoIcons.BrandEclipseChe
-    "brand-eclipse-ide" -> PulsoIcons.BrandEclipseIde
-    "brand-eclipse-jetty" -> PulsoIcons.BrandEclipseJetty
-    "brand-eclipse-mosquitto" -> PulsoIcons.BrandEclipseMosquitto
-    "brand-eclipse-vert-x" -> PulsoIcons.BrandEclipseVertX
-    "brand-ecosia" -> PulsoIcons.BrandEcosia
-    "brand-edge" -> PulsoIcons.BrandEdge
-    "brand-edge-impulse" -> PulsoIcons.BrandEdgeImpulse
-    "brand-editorconfig" -> PulsoIcons.BrandEditorconfig
-    "brand-educative" -> PulsoIcons.BrandEducative
-    "brand-edx" -> PulsoIcons.BrandEdx
-    "brand-egghead" -> PulsoIcons.BrandEgghead
-    "brand-egnyte" -> PulsoIcons.BrandEgnyte
-    "brand-eight" -> PulsoIcons.BrandEight
-    "brand-ejs" -> PulsoIcons.BrandEjs
-    "brand-elastic" -> PulsoIcons.BrandElastic
-    "brand-elastic-stack" -> PulsoIcons.BrandElasticStack
-    "brand-elasticsearch" -> PulsoIcons.BrandElasticsearch
-    "brand-elavon" -> PulsoIcons.BrandElavon
-    "brand-electron" -> PulsoIcons.BrandElectron
     else -> null
 }

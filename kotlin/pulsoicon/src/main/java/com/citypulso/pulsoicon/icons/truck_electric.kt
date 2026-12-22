@@ -21,11 +21,12 @@ val PulsoIcons.TruckElectric: PulsoIconSpec
         circle(17f, 19f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 17f, oy = 19f))
         circle(7f, 19f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 7f, oy = 19f))
     }, solid = {
+        path("M15 10L17.5 10L19.88 12.88L21 14.38L21 18L19.88 18L19.38 17.13L18.88 16.63L18 16.13L17.63 16.13L17.5 16L16 16.13L15 16.75Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 11.995f, oy = 11f))
         path("M14 19V7a2 2 0 0 0-2-2H9", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 11.995f, oy = 11f), fill = false)
         path("M15 19H9", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 11.995f, oy = 11f), fill = false)
         path("M19 19h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62L18.3 9.38a1 1 0 0 0-.78-.38H14", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 11.995f, oy = 11f), fill = false)
         path("M2 13v5a1 1 0 0 0 1 1h2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 11.995f, oy = 11f), fill = false)
         path("M4 3 2.15 5.15a.495.495 0 0 0 .35.86h2.15a.47.47 0 0 1 .35.86L3 9.02", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 11.995f, oy = 11f), fill = false)
-        circle(17f, 19f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 17f, oy = 19f))
-        circle(7f, 19f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 7f, oy = 19f))
+        circle(17f, 19f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 17f, oy = 19f), fill = false)
+        circle(7f, 19f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 7f, oy = 19f), fill = false)
     }).also { _truckElectric = it }

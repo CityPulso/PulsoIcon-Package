@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _carton: PulsoIconSpec? = null
@@ -16,6 +17,12 @@ val PulsoIcons.Carton: PulsoIconSpec
         path("M13 22V10a2 2 0 01.539-1.367L16 6H8L5.539 8.633A2 2 0 005 10v10a2 2 0 002 2h10a2 2 0 002-2V10a2 2 0 00-.539-1.367L16 6V3a1 1 0 00-1-1H9a1 1 0 00-1 1v3", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f))
         path("M5 10h8", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 5f, oy = 10f))
     }, solid = {
+        path("M9 3L15 3L15 5L9 5Z", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f))
+        path("M8.5 7L13.63 7L13.63 7.13L12.38 8.38L12.13 9L6.63 9Z", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f))
+        path("M16 7.5L17.38 8.88L17.88 9.5L18 9.88L18 20.13L17.88 20.5L17.5 20.88L17.13 21L14 21L14 9.88L14.13 9.5L14.63 8.88Z", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f))
+        path("M6 11L12 11L12 21L6.88 21L6.5 20.88L6.13 20.5L6 20.13Z", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f))
         path("M13 22V10a2 2 0 01.539-1.367L16 6H8L5.539 8.633A2 2 0 005 10v10a2 2 0 002 2h10a2 2 0 002-2V10a2 2 0 00-.539-1.367L16 6V3a1 1 0 00-1-1H9a1 1 0 00-1 1v3", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f), fill = false)
-        path("M5 10h8", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 5f, oy = 10f), fill = false)
+        path("M13 21.5L13.04 9.63L13.22 9.09L13.42 8.78L15.51 6.53", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M15.5 6L8.5 6", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M5 10h8", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 5f, oy = 10f), role = SolidRole.Cut)
     }).also { _carton = it }

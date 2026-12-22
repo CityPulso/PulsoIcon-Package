@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _broccoli: PulsoIconSpec? = null
@@ -18,8 +19,13 @@ val PulsoIcons.Broccoli: PulsoIconSpec
         path("M16.573 14.737A4 4 0 0114 11")
         path("M7.14 10.907a4 4 0 112.756-7.43A4 4 0 0116.7 4.48a2 2 0 012.82 2.82 4 4 0 011.002 6.805 4 4 0 11-7.51 1.59", motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.08f, ox = 13.002f, oy = 11.001f))
     }, solid = {
+        path("M12.75 3L13.38 3L14.88 3.63L15.38 4.13L15.75 4.88L16.5 5.5L17 5.5L17.5 5.13L17.88 5.13L18 5L18.5 5.13L18.88 5.5L19 6L18.88 6.13L18.88 6.5L18.5 7L18.5 7.5L19.13 8.25L19.88 8.63L20.38 9.13L21 10.63L21 11.25L20.75 12.13L20.38 12.88L19.5 13.88L19.5 14.5L19.88 15.5L19.75 17.13L18.75 18.38L17.63 18.88L16.13 18.88L14.75 17.88L14.25 17.13L14.13 16.13L15.5 15.38L16.38 15.75L16.88 15.75L17.5 15.25L17.63 14.5L17 13.75L16.5 13.63L15.63 12.88L15.13 11.88L14.88 10.5L14.25 10L13.75 10L13 10.75L13 11.88L13.13 12L13.13 12.5L13.88 13.75L13.88 14L13.5 14.13L11.25 15.75L6 21L5 20.75L4 20.13L3.5 19.5L3 18L7.75 13.25L8.75 13.88L9.25 13.88L9.38 14L10.25 14L11 13.25L11 12.75L10.5 12.13L9.88 11.88L9.38 11.88L8.88 11.63L8.38 11.13L8.13 10.63L8 9.63L8.88 8.25L8.75 7.38L8.13 6.88L7.38 7L6.5 8L6 9.13L5.5 8.63L5.13 7.63L5.25 5.88L5.75 5.25L5.88 4.88L6.88 4.25L8.63 4.13L9.5 4.5L10.13 4.5L11.13 3.63Z", motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.08f, ox = 13.002f, oy = 11.001f))
         path("M10 13a3 3 0 01-2.121-5.121", fill = false)
+        path("M10 13L9.13 12.87L8.33 12.49L7.84 12.05", role = SolidRole.Cut)
+        path("M7.02 10.29L7.06 9.41L7.35 8.59L7.88 7.88", role = SolidRole.Cut)
         path("M15.606 14.204c-3.5 1.5-5.899 4.503-8.899 7.503A1 1 0 016 22c-2 0-4-2-4-4a1 1 0 01.293-.707c1.911-1.911 3.823-3.578 5.347-5.441", fill = false)
-        path("M16.573 14.737A4 4 0 0114 11", fill = false)
+        path("M15.61 14.2L14.34 14.83L12.42 16.16", role = SolidRole.Cut)
+        path("M16.573 14.737A4 4 0 0114 11", role = SolidRole.Cut)
         path("M7.14 10.907a4 4 0 112.756-7.43A4 4 0 0116.7 4.48a2 2 0 012.82 2.82 4 4 0 011.002 6.805 4 4 0 11-7.51 1.59", motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.08f, ox = 13.002f, oy = 11.001f), fill = false)
+        path("M13.19 16.83L13.01 15.7", motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.08f, ox = 13.002f, oy = 11.001f), role = SolidRole.Cut)
     }).also { _broccoli = it }

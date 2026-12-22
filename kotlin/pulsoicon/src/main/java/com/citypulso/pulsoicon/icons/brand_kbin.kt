@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandKbin: PulsoIconSpec? = null
@@ -16,6 +17,9 @@ val PulsoIcons.BrandKbin: PulsoIconSpec
         path("M10.586 9.506h-2.43c-.434 -.932 -.7 -1.506 -1.596 -1.506l-2.404 .019c-.662 0 -1.353 .592 -1.103 1.487l2.216 9.436c.486 1.743 .811 2.058 1.145 2.058h.64", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f))
         path("M14.275 3h5.645c.84 0 1.24 .714 1.02 1.287l-4.687 15.109c-.42 1.133 -1.159 1.603 -2.354 1.603h-7.485c.39 0 .76 -.618 1.296 -2.061l4.457 -14.49c.326 -.83 .76 -1.448 2.108 -1.448", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 16f, oy = 12f))
     }, solid = {
+        path("M14 4L20 4L18.38 8.88L18 10.5L17.75 10.88L17.75 11.25L17.38 12.13L17.38 12.5L16.75 14.13L16.75 14.5L16.38 15.38L16.38 15.75L16.13 16.13L16.13 16.5L15.75 17.38L15.75 17.75L15.25 19.25L14.88 19.75L14.25 20L8.38 20L8.88 18.88L9.25 17.25L9.5 16.88L10 14.75L10.25 14.38L10.63 12.75L11 12L11 11.63L11.25 11.13L11.5 9.88L11.88 9.13L12.13 7.88L12.75 6.25L13 5L13.25 4.5L13.63 4.13Z", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 16f, oy = 12f))
+        path("M4.25 9L6.63 9L6.88 9.13L7.25 10L7.63 10.38L7.88 10.5L9.25 10.5L8.63 12.25L8.38 13.5L8 14.25L7.75 15.5L7.13 17.13L6.88 18.38L6.5 19.25L6.13 18.38L6.13 17.88L5.5 15.63L5.5 15.13L5.25 14.63L5.25 14.13L4.88 13L4.63 11.38L4.38 10.88L4.25 9.88L4 9.25Z", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f))
         path("M10.586 9.506h-2.43c-.434 -.932 -.7 -1.506 -1.596 -1.506l-2.404 .019c-.662 0 -1.353 .592 -1.103 1.487l2.216 9.436c.486 1.743 .811 2.058 1.145 2.058h.64", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f), fill = false)
-        path("M14.275 3h5.645c.84 0 1.24 .714 1.02 1.287l-4.687 15.109c-.42 1.133 -1.159 1.603 -2.354 1.603h-7.485c.39 0 .76 -.618 1.296 -2.061l4.457 -14.49c.326 -.83 .76 -1.448 2.108 -1.448", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 16f, oy = 12f))
+        path("M14.275 3h5.645c.84 0 1.24 .714 1.02 1.287l-4.687 15.109c-.42 1.133 -1.159 1.603 -2.354 1.603h-7.485c.39 0 .76 -.618 1.296 -2.061l4.457 -14.49c.326 -.83 .76 -1.448 2.108 -1.448", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 16f, oy = 12f), fill = false)
+        path("M7.09 20.37L7.71 18.94L10.49 9.91", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 16f, oy = 12f), role = SolidRole.Cut)
     }).also { _brandKbin = it }

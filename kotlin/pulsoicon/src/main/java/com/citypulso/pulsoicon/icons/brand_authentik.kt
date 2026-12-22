@@ -18,8 +18,10 @@ val PulsoIcons.BrandAuthentik: PulsoIconSpec
         path("M6 12h6", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4.5f, oy = 12f))
         circle(4.5f, 12f, 1.5f, motion = IconMotion(Recipe.Turn, a = 12f, ox = 4.5f, oy = 12f))
     }, solid = {
+        path("M14 5.5L14.5 5.5L14.5 7.5L14 7.5Z", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4.5f, oy = 12f))
+        path("M4.5 11.5L5 12L4.5 12.5L4 12Z", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4.5f, oy = 12f))
         path("M9 9V7.5a3 3 0 0 1 3-3h6.5a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H12a3 3 0 0 1-3-3V15", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4.5f, oy = 12f), fill = false)
-        path("M13 4.5v4h2.5v-4", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4.5f, oy = 12f))
+        path("M13 4.5v4h2.5v-4", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4.5f, oy = 12f), fill = false)
         path("M6 12h6", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4.5f, oy = 12f), fill = false)
-        circle(4.5f, 12f, 1.5f, motion = IconMotion(Recipe.Turn, a = 12f, ox = 4.5f, oy = 12f))
+        circle(4.5f, 12f, 1.5f, motion = IconMotion(Recipe.Turn, a = 12f, ox = 4.5f, oy = 12f), fill = false)
     }).also { _brandAuthentik = it }

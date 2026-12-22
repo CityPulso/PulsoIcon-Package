@@ -18,6 +18,9 @@ val PulsoIcons.BrandLastpass: PulsoIconSpec
         circle(15f, 12f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 15f, oy = 12f))
         path("M20.5 7v10", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 20.5f, oy = 12f))
     }, solid = {
+        path("M4 11.5L4.5 12L4 12.5L3.5 12Z", motion = IconMotion(Recipe.Pop, ox = 4f, oy = 12f))
+        path("M9.5 11.5L10 12L9.5 12.5L9 12Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 9.5f, oy = 12f))
+        path("M15 11.5L15.5 12L15 12.5L14.5 12Z", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 15f, oy = 12f))
         circle(4f, 12f, 1.5f, motion = IconMotion(Recipe.Pop, ox = 4f, oy = 12f), fill = false)
         circle(9.5f, 12f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 9.5f, oy = 12f), fill = false)
         circle(15f, 12f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 15f, oy = 12f), fill = false)

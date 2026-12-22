@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _baggageClaim: PulsoIconSpec? = null
@@ -20,7 +21,7 @@ val PulsoIcons.BaggageClaim: PulsoIconSpec
         circle(9f, 20f, 2f, motion = IconMotion(Recipe.Roll, d = 0.05f, x = -1f, a = 1f, ox = 9f, oy = 20f))
     }, solid = {
         path("M22 18H6a2 2 0 0 1-2-2V7a2 2 0 0 0-2-2", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 10f), fill = false)
-        path("M17 14V4a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v10", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 10f))
+        path("M17 14V4a2 2 0 0 0-2-2h-1a2 2 0 0 0-2 2v10", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 10f), role = SolidRole.Line)
         rect(8f, 6f, 13f, 8f, 1f, 1f, motion = IconMotion(Recipe.Slide, x = -1f, a = 3f, ox = 14.5f, oy = 10f))
         circle(18f, 20f, 2f, motion = IconMotion(Recipe.Roll, x = -1f, a = 1f, ox = 18f, oy = 20f))
         circle(9f, 20f, 2f, motion = IconMotion(Recipe.Roll, d = 0.05f, x = -1f, a = 1f, ox = 9f, oy = 20f))

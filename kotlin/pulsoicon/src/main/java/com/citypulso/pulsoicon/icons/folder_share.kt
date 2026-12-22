@@ -17,7 +17,7 @@ val PulsoIcons.FolderShare: PulsoIconSpec
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f))
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f))
     }, solid = {
-        path("M13 19h-8a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v4", fill = false)
+        path("M13 19h-8a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v4L13 13Z")
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)
     }).also { _folderShare = it }

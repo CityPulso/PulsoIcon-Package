@@ -23,7 +23,7 @@ val PulsoIcons.DeviceTabletCog: PulsoIconSpec
         path("M15.97 17.25l1.3 .75", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 19f, oy = 19f))
         path("M20.733 20l1.3 .75", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12 21h-6a1 1 0 0 1 -1 -1v-16a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v7.5", fill = false)
+        path("M12 21h-6a1 1 0 0 1 -1 -1v-16a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v7.5L12 11.5Z")
         path("M12 16a1 1 0 0 0 0 2", fill = false)
         path("M17.001 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 19f, oy = 19f))
         path("M19.001 15.5v1.5", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 19f, oy = 19f), fill = false)

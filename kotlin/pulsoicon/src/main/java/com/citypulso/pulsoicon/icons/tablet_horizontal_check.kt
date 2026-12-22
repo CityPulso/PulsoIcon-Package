@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _tabletHorizontalCheck: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.TabletHorizontalCheck: PulsoIconSpec
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M9 17h2.5")
     }, solid = {
-        path("M11 20h-6a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v7", fill = false)
+        path("M11 20h-6a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v7L11 13Z")
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M9 17h2.5", fill = false)
+        path("M9 17h2.5", role = SolidRole.Line)
     }).also { _tabletHorizontalCheck = it }

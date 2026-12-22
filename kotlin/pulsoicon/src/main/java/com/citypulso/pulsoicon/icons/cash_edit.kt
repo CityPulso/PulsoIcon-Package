@@ -17,7 +17,7 @@ val PulsoIcons.CashEdit: PulsoIconSpec
         path("M11 19h-3a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v1.25")
         path("M18.42 15.61a2.1 2.1 0 1 1 2.97 2.97l-3.39 3.42h-3v-3l3.42 -3.39", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 15f, oy = 21f))
     }, solid = {
-        path("M7 15h-3a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v3", fill = false)
-        path("M11 19h-3a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v1.25", fill = false)
+        path("M7 15h-3a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v3L7 9Z")
+        path("M11 19h-3a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v1.25L11 11.25Z")
         path("M18.42 15.61a2.1 2.1 0 1 1 2.97 2.97l-3.39 3.42h-3v-3l3.42 -3.39", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 15f, oy = 21f))
     }).also { _cashEdit = it }

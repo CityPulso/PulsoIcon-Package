@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _calendarShare: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.CalendarShare: PulsoIconSpec
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f))
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f))
     }, solid = {
-        path("M12 21h-6a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v6", fill = false)
-        path("M16 3v4", fill = false)
-        path("M8 3v4", fill = false)
-        path("M4 11h16", fill = false)
+        path("M12 21h-6a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v6L12 13Z")
+        path("M16 3v4", role = SolidRole.Line)
+        path("M8 3v4", role = SolidRole.Line)
+        path("M4 11h16", role = SolidRole.Line)
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)
     }).also { _calendarShare = it }

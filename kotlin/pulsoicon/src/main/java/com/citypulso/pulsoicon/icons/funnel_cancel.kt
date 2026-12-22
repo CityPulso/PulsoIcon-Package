@@ -18,7 +18,7 @@ val PulsoIcons.FunnelCancel: PulsoIconSpec
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
-        path("M12 20l-3 1v-8.5l-4.48 -4.928a2 2 0 0 1 -.52 -1.345v-2.227h16v2.172a2 2 0 0 1 -.586 1.414l-4.414 4.414v1.5", fill = false)
+        path("M12 20l-3 1v-8.5l-4.48 -4.928a2 2 0 0 1 -.52 -1.345v-2.227h16v2.172a2 2 0 0 1 -.586 1.414l-4.414 4.414v1.5L12 13.5Z")
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Line)
     }).also { _funnelCancel = it }

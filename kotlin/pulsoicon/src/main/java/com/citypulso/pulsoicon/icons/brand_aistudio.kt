@@ -16,6 +16,6 @@ val PulsoIcons.BrandAistudio: PulsoIconSpec
         path("M20 13v5a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h5", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 11f, oy = 13f))
         path("M18 2c.3 2 1.5 3.3 4 3.5-2.5.3-3.7 1.5-4 3.5-.3-2-1.5-3.2-4-3.5 2.5-.2 3.7-1.5 4-3.5z", motion = IconMotion(Recipe.Twinkle, d = 0.08f, a = 25f, ox = 18f, oy = 5.5f))
     }, solid = {
-        path("M20 13v5a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h5", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 11f, oy = 13f), fill = false)
+        path("M20 13v5a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h5L11 13Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 11f, oy = 13f))
         path("M18 2c.3 2 1.5 3.3 4 3.5-2.5.3-3.7 1.5-4 3.5-.3-2-1.5-3.2-4-3.5 2.5-.2 3.7-1.5 4-3.5z", motion = IconMotion(Recipe.Twinkle, d = 0.08f, a = 25f, ox = 18f, oy = 5.5f))
     }).also { _brandAistudio = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandGitea: PulsoIconSpec? = null
@@ -17,8 +18,9 @@ val PulsoIcons.BrandGitea: PulsoIconSpec
         path("M7 8H5a2.5 2.5 0 0 0 0 5h2.4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 14f, oy = 18f))
         path("M14 6v3.5M12 11.5l2-2 2 2v2.5h-4z", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 14f, ox = 14f, oy = 6f))
     }, solid = {
+        path("M8 7L13 7L13 9.13L11 11.25L11 14.25L11.75 15L16.25 15L17 14.25L17 11.25L15 9.13L15 7L20 7L20 12.38L19.88 12.5L19.88 13.13L19.63 13.88L19 15L17.63 16.25L16.88 16.63L16.13 16.88L15.5 16.88L15.38 17L12.63 17L12.5 16.88L11.88 16.88L11.13 16.63L10 16L9 15L8.25 13.5L8.38 12.75L8 12.25Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 14f, oy = 18f))
+        path("M14 10.88L15 11.88L15 13L13 13L13 11.88Z", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 14f, ox = 14f, oy = 6f))
         path("M7 6h14v6a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 14f, oy = 18f), fill = false)
-        path("M7 8H5a2.5 2.5 0 0 0 0 5h2.4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 14f, oy = 18f), fill = false)
-        path("M14 6v 3.5", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 14f, ox = 14f, oy = 6f), fill = false)
-        path("M12 11.5l 2 -2 2 2 v 2.5 h -4 z", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 14f, ox = 14f, oy = 6f), fill = false)
+        path("M7 8H5a2.5 2.5 0 0 0 0 5h2.4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 14f, oy = 18f), role = SolidRole.Line)
+        path("M14 6v3.5M12 11.5l2-2 2 2v2.5h-4z", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 14f, ox = 14f, oy = 6f), role = SolidRole.Cut)
     }).also { _brandGitea = it }

@@ -19,8 +19,8 @@ val PulsoIcons.ClosedCaptionAi: PulsoIconSpec
         path("M15 9.17a3 3 0 1 0 0 5.66", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 13f, oy = 12f))
         path("M19 21.5a4 4 0 0 1 3-3 4 4 0 0 1-3-3 4 4 0 0 1-3 3 4 4 0 0 1 3 3", motion = IconMotion(Recipe.Twinkle, d = 0.3f, ox = 19f, oy = 18.5f))
     }, solid = {
-        path("M22 13V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M22 13V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10.5L14.5 13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M9 9.17a3 3 0 1 0 0 5.66", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 7f, oy = 12f), role = SolidRole.Line)
         path("M15 9.17a3 3 0 1 0 0 5.66", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 13f, oy = 12f), role = SolidRole.Line)
-        path("M19 21.5a4 4 0 0 1 3-3 4 4 0 0 1-3-3 4 4 0 0 1-3 3 4 4 0 0 1 3 3", motion = IconMotion(Recipe.Twinkle, d = 0.3f, ox = 19f, oy = 18.5f), fill = false)
+        path("M19 21.5a4 4 0 0 1 3-3 4 4 0 0 1-3-3 4 4 0 0 1-3 3 4 4 0 0 1 3 3", motion = IconMotion(Recipe.Twinkle, d = 0.3f, ox = 19f, oy = 18.5f))
     }).also { _closedCaptionAi = it }

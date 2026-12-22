@@ -16,9 +16,10 @@ val PulsoIcons.BrandIgn: PulsoIconSpec
         path("M6.7 3.52A10 10 0 0 1 17.3 3.52L12.94 7.6L11.06 7.6zM20.48 6.7A10 10 0 0 1 20.48 17.3L16.4 12.94L16.4 11.06zM17.3 20.48A10 10 0 0 1 6.7 20.48L11.06 16.4L12.94 16.4zM3.52 17.3A10 10 0 0 1 3.52 6.7L7.6 11.06L7.6 12.94z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
         path("M12 10l2 2-2 2-2-2z", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M6.7 3.52A 10 10 0 0 1 17.3 3.52 L 12.94 7.6 L 11.06 7.6 z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
-        path("M20.48 6.7A 10 10 0 0 1 20.48 17.3 L 16.4 12.94 L 16.4 11.06 z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
-        path("M17.3 20.48A 10 10 0 0 1 6.7 20.48 L 11.06 16.4 L 12.94 16.4 z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
-        path("M3.52 17.3A 10 10 0 0 1 3.52 6.7 L 7.6 11.06 L 7.6 12.94 z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("M11.5 3L13.5 3.13L15.63 3.75L12.5 6.63L11.5 6.63L8.38 3.75L9 3.63L9.38 3.38L9.88 3.38L10.5 3.13L11.38 3.13Z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
+        path("M3.75 8.38L6.63 11.5L6.63 12.5L3.75 15.63L3.63 15L3.38 14.63L3.38 14.13L3.13 13.5L3.13 12.63L3 12.5L3.13 10.5Z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
+        path("M20.25 8.38L20.38 9L20.63 9.38L20.63 9.88L20.88 10.5L20.88 11.38L21 11.5L20.88 13.5L20.25 15.63L17.38 12.5L17.38 11.5Z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
+        path("M11.5 17.38L12.5 17.38L15.63 20.25L15 20.38L14.63 20.63L14.13 20.63L13.5 20.88L12.63 20.88L12.5 21L10.5 20.88L8.38 20.25Z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
+        path("M6.7 3.52A10 10 0 0 1 17.3 3.52L12.94 7.6L11.06 7.6zM20.48 6.7A10 10 0 0 1 20.48 17.3L16.4 12.94L16.4 11.06zM17.3 20.48A10 10 0 0 1 6.7 20.48L11.06 16.4L12.94 16.4zM3.52 17.3A10 10 0 0 1 3.52 6.7L7.6 11.06L7.6 12.94z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
         path("M12 10l2 2-2 2-2-2z", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 12f), fill = false)
     }).also { _brandIgn = it }

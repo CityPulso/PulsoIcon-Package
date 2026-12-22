@@ -21,10 +21,10 @@ val PulsoIcons.CalendarCancel: PulsoIconSpec
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
-        path("M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5", fill = false)
-        path("M16 3v4", fill = false)
-        path("M8 3v4", fill = false)
-        path("M4 11h16", fill = false)
+        path("M12.5 21h-6.5a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v5L12.5 12Z")
+        path("M16 3v4", role = SolidRole.Line)
+        path("M8 3v4", role = SolidRole.Line)
+        path("M4 11h16", role = SolidRole.Line)
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Line)
     }).also { _calendarCancel = it }

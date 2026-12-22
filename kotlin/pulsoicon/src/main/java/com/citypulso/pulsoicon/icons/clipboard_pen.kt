@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _clipboardPen: PulsoIconSpec? = null
@@ -18,8 +19,10 @@ val PulsoIcons.ClipboardPen: PulsoIconSpec
         path("M8 22H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f))
         rect(8f, 2f, 8f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f))
     }, solid = {
-        path("M16 4h2a2 2 0 0 1 2 2v2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f), fill = false)
-        path("M21.34 15.664a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 14f, oy = 20f))
-        path("M8 22H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f), fill = false)
-        rect(8f, 2f, 8f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f))
+        path("M9 3L15 3L15 5L9 5Z", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f))
+        path("M19.5 13.13L20.25 13.13L20.88 13.75L20.88 14.5L20.63 15L15.75 19.88L15.13 20.25L13.25 20.75L13.63 19.63L13.63 19.25L14 18.38L19 13.38Z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 14f, oy = 20f))
+        path("M16 4h2a2 2 0 0 1 2 2v2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f), role = SolidRole.Line)
+        path("M21.34 15.664a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 14f, oy = 20f), fill = false)
+        path("M8 22H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f), role = SolidRole.Line)
+        rect(8f, 2f, 8f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f), fill = false)
     }).also { _clipboardPen = it }

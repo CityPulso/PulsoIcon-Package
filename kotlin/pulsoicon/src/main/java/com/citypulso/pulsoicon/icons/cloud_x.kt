@@ -17,7 +17,7 @@ val PulsoIcons.CloudX: PulsoIconSpec
         path("M22 22l-5 -5", motion = IconMotion(Recipe.Draw))
         path("M17 22l5 -5", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M13 18.004h-6.343c-2.572 -.004 -4.657 -2.011 -4.657 -4.487c0 -2.475 2.085 -4.482 4.657 -4.482c.393 -1.762 1.794 -3.2 3.675 -3.773c1.88 -.572 3.956 -.193 5.444 1c1.488 1.19 2.162 3.007 1.77 4.769h.99c1.37 0 2.556 .8 3.117 1.964", fill = false)
+        path("M13 18.004h-6.343c-2.572 -.004 -4.657 -2.011 -4.657 -4.487c0 -2.475 2.085 -4.482 4.657 -4.482c.393 -1.762 1.794 -3.2 3.675 -3.773c1.88 -.572 3.956 -.193 5.444 1c1.488 1.19 2.162 3.007 1.77 4.769h.99c1.37 0 2.556 .8 3.117 1.964L13 12.995Z")
         path("M22 22l-5 -5", motion = IconMotion(Recipe.Draw), fill = false)
         path("M17 22l5 -5", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _cloudX = it }

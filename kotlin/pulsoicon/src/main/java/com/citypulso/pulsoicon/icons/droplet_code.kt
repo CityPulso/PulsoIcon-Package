@@ -17,7 +17,7 @@ val PulsoIcons.DropletCode: PulsoIconSpec
         path("M20 21l2 -2l-2 -2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1f))
         path("M17 17l-2 2l2 2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1f))
     }, solid = {
-        path("M18.907 13.147a6.586 6.586 0 0 0 -.843 -2.27l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546a7.123 7.123 0 0 0 3.99 1.561", fill = false)
+        path("M18.907 13.147a6.586 6.586 0 0 0 -.843 -2.27l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546a7.123 7.123 0 0 0 3.99 1.561L11.492 13.147Z")
         path("M20 21l2 -2l-2 -2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1f), fill = false)
         path("M17 17l-2 2l2 2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1f), fill = false)
     }).also { _dropletCode = it }

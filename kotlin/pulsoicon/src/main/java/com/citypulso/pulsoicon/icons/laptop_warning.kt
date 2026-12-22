@@ -19,7 +19,7 @@ val PulsoIcons.LaptopWarning: PulsoIconSpec
         path("M12 11.01L12.01 10.9989", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 12f, oy = 11f))
         path("M11 19L13 19")
     }, solid = {
-        path("M3.2 14.222V 4 C 3.2 2.89543 4.09543 2 5.2 2 H 18.8 C 19.9046 2 20.8 2.89543 20.8 4 V 14.2222")
+        path("M3.2 14.222V 4 C 3.2 2.89543 4.09543 2 5.2 2 H 18.8 C 19.9046 2 20.8 2.89543 20.8 4 V 14.2222Z")
         path("M3.2 14.222H 20.8", fill = false)
         path("M3.2 14.222L 1.71969 19.4556 C 1.35863 20.7321 2.31762 22 3.64418 22 H 20.3558 C 21.6824 22 22.6414 20.7321 22.2803 19.4556 L 20.8 14.2222", fill = false)
         path("M12 5V8", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)

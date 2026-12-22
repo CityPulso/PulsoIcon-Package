@@ -18,8 +18,8 @@ val PulsoIcons.BookSearch: PulsoIconSpec
         path("M3 19.5v-15A2.5 2.5 0 0 1 5.5 2H18a1 1 0 0 1 1 1v8", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 11f, oy = 10.75f))
         circle(17f, 18f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 15f, oy = 16f))
     }, solid = {
-        path("M11 22H5.5a1 1 0 0 1 0-5h4.501", fill = false)
+        path("M11 22H5.5a1 1 0 0 1 0-5h4.501")
         path("m21 22-1.879-1.878", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 15f, oy = 16f), fill = false)
-        path("M3 19.5v-15A2.5 2.5 0 0 1 5.5 2H18a1 1 0 0 1 1 1v8", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 11f, oy = 10.75f), fill = false)
+        path("M3 19.5v-15A2.5 2.5 0 0 1 5.5 2H18a1 1 0 0 1 1 1v8L19 12L11 12L11 19.5Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 11f, oy = 10.75f))
         circle(17f, 18f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 15f, oy = 16f))
     }).also { _bookSearch = it }

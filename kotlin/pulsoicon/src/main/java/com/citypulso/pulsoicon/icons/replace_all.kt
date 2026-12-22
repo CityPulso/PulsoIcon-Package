@@ -23,6 +23,7 @@ val PulsoIcons.ReplaceAll: PulsoIconSpec
         path("M6 10V5a2 2 0 0 1 2-2h2", motion = IconMotion(Recipe.Spin, a = -180f, ox = 8f, oy = 6.5f))
         rect(3f, 14f, 7f, 7f, 1f, 1f, motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 6.5f, oy = 17.5f))
     }, solid = {
+        path("M4 15L9 15L9 20L4 20Z", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 6.5f, oy = 17.5f))
         path("M14 14a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1", motion = IconMotion(Recipe.Stamp, d = 0.1f, ox = 14.5f, oy = 17.5f), fill = false)
         path("M14 4a1 1 0 0 1 1-1", motion = IconMotion(Recipe.Fade, d = 0.15f, ox = 17.5f, oy = 6.5f), fill = false)
         path("M15 10a1 1 0 0 1-1-1", motion = IconMotion(Recipe.Fade, d = 0.18f, ox = 17.5f, oy = 6.5f), fill = false)

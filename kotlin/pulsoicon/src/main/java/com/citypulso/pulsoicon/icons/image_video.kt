@@ -20,9 +20,9 @@ val PulsoIcons.ImageVideo: PulsoIconSpec
         path("M14 13.5v3l2.5 -1.5l-2.5 -1.5", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 15.2f, oy = 15f))
         path("M7 6v.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 7f, oy = 6f))
     }, solid = {
-        path("M9 15h-3a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v3", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f), fill = false)
+        path("M9 15h-3a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v3L9 9Z", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f))
         path("M9 12a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v6a3 3 0 0 1 -3 3h-6a3 3 0 0 1 -3 -3l0 -6", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.08f, ox = 15f, oy = 15f))
-        path("M3 12l2.296 -2.296a2.41 2.41 0 0 1 3.408 0l.296 .296", motion = IconMotion(Recipe.Draw, d = 0.05f), fill = false)
+        path("M3 12l2.296 -2.296a2.41 2.41 0 0 1 3.408 0l.296 .296", motion = IconMotion(Recipe.Draw, d = 0.05f), role = SolidRole.Line)
         path("M14 13.5v3l2.5 -1.5l-2.5 -1.5", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 15.2f, oy = 15f), role = SolidRole.Line)
-        path("M7 6v.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 7f, oy = 6f), fill = false)
+        path("M7 6v.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 7f, oy = 6f), role = SolidRole.Line)
     }).also { _imageVideo = it }

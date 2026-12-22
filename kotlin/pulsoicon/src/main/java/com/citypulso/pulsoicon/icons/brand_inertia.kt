@@ -16,6 +16,8 @@ val PulsoIcons.BrandInertia: PulsoIconSpec
         path("M12.5 8l4 4l-4 4h4.5l4 -4l-4 -4l-4.5 0", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 2f))
         path("M3.5 8l4 4l-4 4h4.5l4 -4l-4 -4l-4.5 0", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f))
     }, solid = {
+        path("M5.88 9L7.63 9L10.63 12L7.63 15L5.88 15L8.38 12.5L8.5 11.75Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f))
+        path("M14.88 9L16.63 9L19.63 12L16.63 15L14.88 15L17.38 12.5L17.5 11.75Z", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 2f))
         path("M12.5 8l4 4l-4 4h4.5l4 -4l-4 -4l-4.5 0", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 2f), fill = false)
         path("M3.5 8l4 4l-4 4h4.5l4 -4l-4 -4l-4.5 0", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f), fill = false)
     }).also { _brandInertia = it }

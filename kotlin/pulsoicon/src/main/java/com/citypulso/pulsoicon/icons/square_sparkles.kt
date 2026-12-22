@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _squareSparkles: PulsoIconSpec? = null
@@ -18,8 +19,9 @@ val PulsoIcons.SquareSparkles: PulsoIconSpec
         path("M21 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M9 13v4", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 9f, oy = 15f))
     }, solid = {
-        path("M11 15H7", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 9f, oy = 15f), fill = false)
-        path("M15.41 2.49a.6.6 0 011.18 0l.63 3.334a1.2 1.2 0 00.956.955l3.334.631a.6.6 0 010 1.18l-3.334.63a1.2 1.2 0 00-.955.956l-.631 3.334a.6.6 0 01-1.18 0l-.63-3.334a1.2 1.2 0 00-.956-.955L10.49 8.59a.6.6 0 010-1.18l3.334-.63a1.2 1.2 0 00.955-.956z", motion = IconMotion(Recipe.Twinkle, d = 0.05f, ox = 16f, oy = 8f))
+        path("M4.88 4L6.88 4L6.88 14L6.5 14.13L6.13 14.5L6 14.75L6.13 15.5L6.75 16L7.25 16L8 16.75L8.13 17.5L8.75 18L9.5 17.88L9.88 17.5L10 17.13L20 17.13L20 19.13L19.88 19.5L19.5 19.88L19.13 20L4.88 20L4.5 19.88L4.13 19.5L4 19.13L4 4.88L4.13 4.5L4.5 4.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M11 15H7", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 9f, oy = 15f), role = SolidRole.Cut)
         path("M21 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M9 13v4", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 9f, oy = 15f), fill = false)
+        path("M9 13v4", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 9f, oy = 15f), role = SolidRole.Cut)
+        path("M15.41 2.49a.6.6 0 011.18 0l.63 3.334a1.2 1.2 0 00.956.955l3.334.631a.6.6 0 010 1.18l-3.334.63a1.2 1.2 0 00-.955.956l-.631 3.334a.6.6 0 01-1.18 0l-.63-3.334a1.2 1.2 0 00-.956-.955L10.49 8.59a.6.6 0 010-1.18l3.334-.63a1.2 1.2 0 00.955-.956z", motion = IconMotion(Recipe.Twinkle, d = 0.05f, ox = 16f, oy = 8f))
     }).also { _squareSparkles = it }

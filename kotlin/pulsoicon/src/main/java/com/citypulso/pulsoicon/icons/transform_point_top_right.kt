@@ -22,10 +22,10 @@ val PulsoIcons.TransformPointTopRight: PulsoIconSpec
         path("M19 11v2", motion = IconMotion(Recipe.Fade, d = 0.15f))
         path("M11 19h2", motion = IconMotion(Recipe.Fade, d = 0.15f))
     }, solid = {
-        path("M3 4a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -2")
-        path("M3 18a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -2")
+        path("M3 4a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -2", fill = false)
+        path("M3 18a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -2", fill = false)
         path("M17 4a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -2", motion = IconMotion(Recipe.Pulse, a = 0.3f, ox = 19f, oy = 5f), fill = true)
-        path("M17 18a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -2")
+        path("M17 18a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -2", fill = false)
         path("M11 5h2", motion = IconMotion(Recipe.Fade, d = 0.15f), fill = false)
         path("M5 11v2", motion = IconMotion(Recipe.Fade, d = 0.15f), fill = false)
         path("M19 11v2", motion = IconMotion(Recipe.Fade, d = 0.15f), fill = false)

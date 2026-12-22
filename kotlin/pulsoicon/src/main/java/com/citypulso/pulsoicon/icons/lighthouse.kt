@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _lighthouse: PulsoIconSpec? = null
@@ -26,8 +27,14 @@ val PulsoIcons.Lighthouse: PulsoIconSpec
         path("M8 11h8", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f))
         path("M8 7h8", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f))
     }, solid = {
+        path("M12 4L13.13 4.38L13.63 4.88L14 6L10 6L10.38 4.88L10.88 4.38Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f))
+        path("M10 8L14 8L14 10L10 10Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f))
+        path("M9.88 12L14.13 12L14.13 12.25L13.25 12.63L13 12.88L9.38 14.88Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f))
+        path("M14.5 14.25L14.75 15L14.88 16.38L9.25 19.5L8.38 20.13L8.88 17.5Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f))
+        path("M15.13 18.5L15.38 18.63L15.75 21L10.75 21L12 20.25L12.5 20.13Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f))
         path("M12 3V2", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 2.5f), fill = false)
         path("M16.066 16.865 7 22l2-11V6a3 3 0 016 0v5l2 11", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), fill = false)
+        path("M15.63 17.11L8.51 21.14", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), role = SolidRole.Cut)
         path("m19.792 4.5.866-.5", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 9f), fill = false)
         path("m19.797 13.5.866.5", motion = IconMotion(Recipe.Flicker, d = 0.2f, ox = 12f, oy = 9f), fill = false)
         path("M21 9h1", motion = IconMotion(Recipe.Flicker, d = 0.05f, ox = 12f, oy = 9f), fill = false)
@@ -36,6 +43,7 @@ val PulsoIcons.Lighthouse: PulsoIconSpec
         path("M4.208 4.5 3.342 4", motion = IconMotion(Recipe.Flicker, d = 0.15f, ox = 12f, oy = 9f), fill = false)
         path("M5.5 22h13", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), fill = false)
         path("m7.932 16.875 7.377-4.178", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), fill = false)
-        path("M8 11h8", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), fill = false)
-        path("M8 7h8", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), fill = false)
+        path("M8.58 16.51L14.88 12.94", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), role = SolidRole.Cut)
+        path("M8 11h8", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), role = SolidRole.Line)
+        path("M8 7h8", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), role = SolidRole.Line)
     }).also { _lighthouse = it }

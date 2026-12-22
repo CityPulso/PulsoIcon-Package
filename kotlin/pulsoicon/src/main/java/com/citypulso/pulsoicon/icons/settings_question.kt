@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _settingsQuestion: PulsoIconSpec? = null
@@ -18,8 +19,10 @@ val PulsoIcons.SettingsQuestion: PulsoIconSpec
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f))
         path("M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483", motion = IconMotion(Recipe.Draw, d = 0.05f))
     }, solid = {
+        path("M12 4L12.63 4.38L13 5.38L13.88 6.25L14.38 6.5L14.75 6.63L16 6.63L17.13 6.13L17.5 6.25L17.88 6.75L17.38 8L17.38 9.25L17.5 9.63L17.75 10.13L18.63 11L19.63 11.38L20.25 12L15.88 12L15.75 10.75L15.5 10L13.5 8.25L10.88 8.13L9.25 9.25L8.63 9.88L8.38 10.38L8.38 10.88L8 12L8 12.63L9 14.63L9.5 15.13L10.25 15.38L11.38 16L12.13 16L13.63 15.5L14 15.5L14.38 15.25L14.38 17.5L13.88 17.75L13 18.63L12.63 19.63L12 20L11.38 19.63L11 18.63L10.13 17.75L9.63 17.5L9.25 17.38L8 17.38L6.88 17.88L6.5 17.75L6.13 17.25L6.63 16L6.63 14.75L6.5 14.38L6.25 13.88L5.38 13L4.38 12.63L4 12L4.38 11.38L5.38 11L6.25 10.13L6.5 9.63L6.63 9.25L6.63 8L6.13 6.88L6.25 6.5L6.75 6.13L7.63 6.38L8 6.63L9.25 6.63L9.63 6.5L10.13 6.25L10.88 5.5L11.38 4.63L11.38 4.38Z")
+        path("M11.38 10.13L12.75 10.25L13.63 11L13.75 11.88L13.88 12L13.88 12.63L14.5 13.38L14.5 13.88L14 13.5L13.13 13.5L12.13 13.88L11.75 13.88L10.63 13.38L10.13 12.38L10.13 11.88L10.38 11.38L10.38 11Z")
         path("M14.69 18.498c-.508 .21 -.885 .65 -1.015 1.185c-.426 1.756 -2.924 1.756 -3.35 0a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572a1.67 1.67 0 0 1 1.179 .982", fill = false)
-        path("M14.95 12.553a3 3 0 1 0 -1.211 1.892", fill = false)
+        path("M14.95 12.553a3 3 0 1 0 -1.211 1.892", role = SolidRole.Cut)
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f), fill = false)
         path("M19 19a2.003 2.003 0 0 0 .914 -3.782a1.98 1.98 0 0 0 -2.414 .483", motion = IconMotion(Recipe.Draw, d = 0.05f), fill = false)
     }).also { _settingsQuestion = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _virtualSpace: PulsoIconSpec? = null
@@ -18,8 +19,13 @@ val PulsoIcons.VirtualSpace: PulsoIconSpec
         path("M3 6.936v10.439")
         path("M21 6.936v10.439")
     }, solid = {
+        path("M10.5 5L13.5 5L13.63 5.13L14.75 5.13L14.88 5.25L17 5.5L18.88 6.13L19.88 6.75L19.88 7.13L19.5 7.5L18.13 8.13L15.75 8.63L15.13 9.13L15 9.38L15 13.63L14.13 13.63L14 13.5L10 13.5L9.88 13.63L9 13.63L9 9.25L8.88 9L8.25 8.5L7.63 8.5L5.38 7.88L4.13 7.13L4.13 6.75L4.38 6.5L5.75 5.88L6.5 5.75L7 5.5L7.63 5.5L7.75 5.38L9.13 5.25L9.25 5.13L10.38 5.13Z", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.04f, ox = 12f, oy = 12f))
+        path("M4 9.5L5.63 10.13L7 10.38L7 18.75L5.25 18.25L4.5 17.88L4 17.38Z", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.04f, ox = 12f, oy = 12f))
+        path("M19.88 9.5L20 9.5L20 17.38L19.63 17.88L18.63 18.38L17 18.75L17 10.5L18.63 10.13Z", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.04f, ox = 12f, oy = 12f))
         path("M16 14.808a25 25 0 0 0 -4 -.312c-1.439 0 -2.796 .113 -4 .312", motion = IconMotion(Recipe.Float, ox = 12f, oy = 14f), fill = false)
         path("M21 17.439c0 1.148 -2.034 2.142 -4.997 2.625l-.003 -10.439c2.965 -.482 5 -1.477 5 -2.625v-.064c0 -1.622 -4.03 -2.936 -9 -2.936s-9 1.314 -9 2.936c0 1.148 2.035 2.142 5 2.624l-.003 10.44c-2.963 -.483 -4.997 -1.477 -4.997 -2.625", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M16 14.84L16 9.63L17.07 9.42L18.89 8.89L19.61 8.56L20.49 7.95", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.04f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M3.51 7.89L4.39 8.5L5.11 8.82L6.93 9.36L8 9.56L8 14.78", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.04f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M3 6.936v10.439", fill = false)
         path("M21 6.936v10.439", fill = false)
     }).also { _virtualSpace = it }

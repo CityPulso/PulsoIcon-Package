@@ -19,9 +19,9 @@ val PulsoIcons.DevicesCode: PulsoIconSpec
         path("M17 17l-2 2l2 2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1f, ox = 16f, oy = 19f))
         path("M16 9h2")
     }, solid = {
-        path("M13 15.5v -6.5 a 1 1 0 0 1 1 -1 h 6 a 1 1 0 0 1 1 1 v 4", fill = false)
+        path("M13 15.5v -6.5 a 1 1 0 0 1 1 -1 h 6 a 1 1 0 0 1 1 1 v 4Z")
         path("M21 19a 1 1 0 0 1 -1 1", fill = false)
-        path("M18 8v-3a1 1 0 0 0 -1 -1h-13a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h7", fill = false)
+        path("M18 8v-3a1 1 0 0 0 -1 -1h-13a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h7L11 8Z")
         path("M20 21l2 -2l-2 -2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1f, ox = 21f, oy = 19f), fill = false)
         path("M17 17l-2 2l2 2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1f, ox = 16f, oy = 19f), fill = false)
         path("M16 9h2", fill = false)

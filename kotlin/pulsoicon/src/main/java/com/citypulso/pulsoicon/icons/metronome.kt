@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _metronome: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.Metronome: PulsoIconSpec
         path("m15.05 5.7-.218-.691a3 3 0 0 0-5.663 0L4.418 19.695A1 1 0 0 0 5.37 21h13.253a1 1 0 0 0 .951-1.31L18.45 16.2", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 11.997f, oy = 12f))
         circle(20f, 9f, 2f, motion = IconMotion(Recipe.Ring, a = 20f, ox = 12f, oy = 17f))
     }, solid = {
-        path("M12 11.4V9.1", motion = IconMotion(Recipe.Ring, a = 20f, ox = 12f, oy = 17f), fill = false)
-        path("m12 17 6.59-6.59", motion = IconMotion(Recipe.Ring, a = 20f, ox = 12f, oy = 17f), fill = false)
-        path("m15.05 5.7-.218-.691a3 3 0 0 0-5.663 0L4.418 19.695A1 1 0 0 0 5.37 21h13.253a1 1 0 0 0 .951-1.31L18.45 16.2", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 11.997f, oy = 12f), fill = false)
+        path("M12 11.4V9.1", motion = IconMotion(Recipe.Ring, a = 20f, ox = 12f, oy = 17f), role = SolidRole.Line)
+        path("m12 17 6.59-6.59", motion = IconMotion(Recipe.Ring, a = 20f, ox = 12f, oy = 17f), role = SolidRole.Line)
+        path("m15.05 5.7-.218-.691a3 3 0 0 0-5.663 0L4.418 19.695A1 1 0 0 0 5.37 21h13.253a1 1 0 0 0 .951-1.31L18.45 16.2L15.05 16.2Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 11.997f, oy = 12f))
         circle(20f, 9f, 2f, motion = IconMotion(Recipe.Ring, a = 20f, ox = 12f, oy = 17f))
     }).also { _metronome = it }

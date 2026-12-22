@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandRubySinatra: PulsoIconSpec? = null
@@ -17,7 +18,9 @@ val PulsoIcons.BrandRubySinatra: PulsoIconSpec
         path("M6 11.5c3.5 1 8.5 1 12 0", motion = IconMotion(Recipe.Lift, y = -1f, a = -8f, ox = 12f, oy = 14f))
         path("M6 13c-2 .4-3.5 1-3.5 2 0 1.6 4 3 9.5 3s9.5-1.4 9.5-3c0-1-1.5-1.6-3.5-2", motion = IconMotion(Recipe.Lift, y = -1f, a = -8f, ox = 12f, oy = 14f))
     }, solid = {
+        path("M9.63 7L10.63 7.13L10.88 7.38L11.75 7.75L12.63 7.63L13.88 7L15.25 7.25L16.13 7.75L16.75 8.5L17 9.25L17 10.63L16.38 10.88L15.75 10.88L14.88 11.13L13.63 11.13L13.5 11.25L10.5 11.25L10.38 11.13L9.13 11.13L9 11L7.13 10.75L7 10.63L7 9.25L7.25 8.5L8.25 7.5Z", motion = IconMotion(Recipe.Lift, y = -1f, a = -8f, ox = 12f, oy = 14f))
+        path("M7 12.75L7.13 12.88L7.75 12.88L8.63 13.13L9.88 13.13L10 13.25L14 13.25L14.13 13.13L15.38 13.13L15.5 13L16.13 13L17 12.75L17 13.75L17.5 14.38L18.25 14.5L18.63 14.25L19 14.25L20.25 14.75L20.38 15.13L20 15.5L18.25 16.25L16.75 16.5L16.63 16.63L16 16.63L15.88 16.75L15.13 16.75L15 16.88L10.38 17L10.25 16.88L9 16.88L8.88 16.75L7.38 16.63L4.75 15.88L4 15.5L3.63 15.13L3.75 14.75L5 14.25L5.38 14.25L5.75 14.5L6.5 14.38L7 13.75Z", motion = IconMotion(Recipe.Lift, y = -1f, a = -8f, ox = 12f, oy = 14f))
         path("M6 13.5V9.5C6 7.5 8 6 10 6c1 0 1.5.7 2 .7s1-.7 2-.7c2 0 4 1.5 4 3.5v4", motion = IconMotion(Recipe.Lift, y = -1f, a = -8f, ox = 12f, oy = 14f), fill = false)
-        path("M6 11.5c3.5 1 8.5 1 12 0", motion = IconMotion(Recipe.Lift, y = -1f, a = -8f, ox = 12f, oy = 14f), fill = false)
+        path("M6 11.5c3.5 1 8.5 1 12 0", motion = IconMotion(Recipe.Lift, y = -1f, a = -8f, ox = 12f, oy = 14f), role = SolidRole.Line)
         path("M6 13c-2 .4-3.5 1-3.5 2 0 1.6 4 3 9.5 3s9.5-1.4 9.5-3c0-1-1.5-1.6-3.5-2", motion = IconMotion(Recipe.Lift, y = -1f, a = -8f, ox = 12f, oy = 14f), fill = false)
     }).also { _brandRubySinatra = it }

@@ -18,7 +18,7 @@ val PulsoIcons.CrownCross: PulsoIconSpec
         path("M12 2v5", motion = IconMotion(Recipe.Twinkle, d = 0.15f, ox = 12f, oy = 4f))
         path("M10 3.5h4", motion = IconMotion(Recipe.Twinkle, d = 0.15f, ox = 12f, oy = 4f))
     }, solid = {
-        path("M6 17c-2.5-2-4-4-4-6.5a3.5 3.5 0 0 1 6.5-1.8A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 3.5 1.7 3.5 3.5 0 0 1 6.5 1.8c0 2.5-1.5 4.5-4 6.5", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 14f), fill = false)
+        path("M6 17c-2.5-2-4-4-4-6.5a3.5 3.5 0 0 1 6.5-1.8A3.5 3.5 0 0 1 12 7a3.5 3.5 0 0 1 3.5 1.7 3.5 3.5 0 0 1 6.5 1.8c0 2.5-1.5 4.5-4 6.5Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 14f))
         rect(6f, 17f, 12f, 4f, 1f, 1f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 14f))
         path("M12 2v5", motion = IconMotion(Recipe.Twinkle, d = 0.15f, ox = 12f, oy = 4f), fill = false)
         path("M10 3.5h4", motion = IconMotion(Recipe.Twinkle, d = 0.15f, ox = 12f, oy = 4f), fill = false)

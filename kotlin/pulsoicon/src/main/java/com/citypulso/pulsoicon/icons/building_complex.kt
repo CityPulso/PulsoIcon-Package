@@ -21,8 +21,8 @@ val PulsoIcons.BuildingComplex: PulsoIconSpec
         path("M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
     }, solid = {
         path("M10 12h4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M10 8h4", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 12f, oy = 8f), role = SolidRole.Line)
-        path("M14 21v-3a2 2 0 0 0-4 0v3", motion = IconMotion(Recipe.Pop, d = 0.22f, ox = 12f, oy = 18.5f), role = SolidRole.Cut)
-        path("M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
-        path("M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
+        path("M10 8h4", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 12f, oy = 8f), fill = false)
+        path("M14 21v-3a2 2 0 0 0-4 0v3", motion = IconMotion(Recipe.Pop, d = 0.22f, ox = 12f, oy = 18.5f), role = SolidRole.Line)
+        path("M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2L18 10Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
+        path("M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), role = SolidRole.Line)
     }).also { _buildingComplex = it }

@@ -19,6 +19,6 @@ val PulsoIcons.InkBottle: PulsoIconSpec
         path("M5 15.5c2.333-1 4.667 1 7 0s4.667-1 7 0", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 4f, ox = 12f, oy = 18f))
     }, solid = {
         rect(8f, 2f, 8f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, y = -1f, a = -8f, ox = 12f, oy = 4f))
-        path("M10 6v3l-4.106 2.053A1.6 1.6 0 0 0 5 12.5V19a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6.5a1.6 1.6 0 0 0-.894-1.447L14 9V6")
+        path("M10 6v3l-4.106 2.053A1.6 1.6 0 0 0 5 12.5V19a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6.5a1.6 1.6 0 0 0-.894-1.447L14 9V6Z")
         path("M5 15.5c2.333-1 4.667 1 7 0s4.667-1 7 0", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 4f, ox = 12f, oy = 18f), role = SolidRole.Line)
     }).also { _inkBottle = it }

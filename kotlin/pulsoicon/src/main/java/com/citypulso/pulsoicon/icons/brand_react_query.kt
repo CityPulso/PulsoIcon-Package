@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandReactQuery: PulsoIconSpec? = null
@@ -19,8 +18,8 @@ val PulsoIcons.BrandReactQuery: PulsoIconSpec
         path("M7 20.66A10 4 120 1 0 17 3.34A10 4 120 1 0 7 20.66", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
         path("M12 10l1.73 1v2L12 14l-1.73-1v-2z", motion = IconMotion(Recipe.Turn, a = -60f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M22 12A10 4 0 1 0 2 12A10 4 0 1 0 22 12", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
-        path("M17 20.66A10 4 60 1 0 7 3.34A10 4 60 1 0 17 20.66", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M7 20.66A10 4 120 1 0 17 3.34A10 4 120 1 0 7 20.66", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M12 10l1.73 1v2L12 14l-1.73-1v-2z", motion = IconMotion(Recipe.Turn, a = -60f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M22 12A10 4 0 1 0 2 12A10 4 0 1 0 22 12", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("M17 20.66A10 4 60 1 0 7 3.34A10 4 60 1 0 17 20.66", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("M7 20.66A10 4 120 1 0 17 3.34A10 4 120 1 0 7 20.66", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("M12 10l1.73 1v2L12 14l-1.73-1v-2z", motion = IconMotion(Recipe.Turn, a = -60f, ox = 12f, oy = 12f), fill = false)
     }).also { _brandReactQuery = it }

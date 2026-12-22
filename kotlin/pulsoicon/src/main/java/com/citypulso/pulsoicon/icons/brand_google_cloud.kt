@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandGoogleCloud: PulsoIconSpec? = null
@@ -16,6 +17,6 @@ val PulsoIcons.BrandGoogleCloud: PulsoIconSpec
         path("M10 19H7a5 5 0 0 1-.9-9.9A6 6 0 0 1 17.6 8 5.5 5.5 0 0 1 17.5 19H14", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 12f))
         path("M9.5 15.5a3 3 0 0 1 5 0", motion = IconMotion(Recipe.Float, d = 0.08f, a = 1f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M10 19H7a5 5 0 0 1-.9-9.9A6 6 0 0 1 17.6 8 5.5 5.5 0 0 1 17.5 19H14", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 12f), fill = false)
-        path("M9.5 15.5a3 3 0 0 1 5 0", motion = IconMotion(Recipe.Float, d = 0.08f, a = 1f, ox = 12f, oy = 12f), fill = false)
+        path("M10 19H7a5 5 0 0 1-.9-9.9A6 6 0 0 1 17.6 8 5.5 5.5 0 0 1 17.5 19H14Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 12f))
+        path("M9.5 15.5a3 3 0 0 1 5 0", motion = IconMotion(Recipe.Float, d = 0.08f, a = 1f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _brandGoogleCloud = it }

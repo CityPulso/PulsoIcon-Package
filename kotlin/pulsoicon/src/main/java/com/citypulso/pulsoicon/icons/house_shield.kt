@@ -18,8 +18,9 @@ val PulsoIcons.HouseShield: PulsoIconSpec
         path("M9 21v-6a2 2 0 0 1 2 -2h1.5")
         path("M22 16c0 4 -2.5 6 -3.5 6s-3.5 -2 -3.5 -6c1 0 2.5 -.5 3.5 -1.5c1 1 2.5 1.5 3.5 1.5", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.15f, ox = 18.5f, oy = 18f))
     }, solid = {
+        path("M18.5 15.75L18.88 16.13L19.88 16.63L20.88 16.88L20.63 18.38L20.13 19.5L19 20.75L18.5 21L18 20.75L16.88 19.5L16.5 18.75L16.13 17.38L16.13 16.88L17.13 16.63L18.13 16.13Z", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.15f, ox = 18.5f, oy = 18f))
         path("M5 12h-2l9 -9l7.636 7.636", fill = false)
         path("M5 12v7a2 2 0 0 0 2 2h5", fill = false)
         path("M9 21v-6a2 2 0 0 1 2 -2h1.5", fill = false)
-        path("M22 16c0 4 -2.5 6 -3.5 6s-3.5 -2 -3.5 -6c1 0 2.5 -.5 3.5 -1.5c1 1 2.5 1.5 3.5 1.5", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.15f, ox = 18.5f, oy = 18f))
+        path("M22 16c0 4 -2.5 6 -3.5 6s-3.5 -2 -3.5 -6c1 0 2.5 -.5 3.5 -1.5c1 1 2.5 1.5 3.5 1.5", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.15f, ox = 18.5f, oy = 18f), fill = false)
     }).also { _houseShield = it }

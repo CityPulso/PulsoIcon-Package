@@ -30,6 +30,8 @@ import AddressBook from "./icons/address-book.svelte";
 import AddressBookOff from "./icons/address-book-off.svelte";
 import AddressBookTabs from "./icons/address-book-tabs.svelte";
 import AddressBookUp from "./icons/address-book-up.svelte";
+import AdjustmentsFlame from "./icons/adjustments-flame.svelte";
+import AdjustmentsKey from "./icons/adjustments-key.svelte";
 import AerialLift from "./icons/aerial-lift.svelte";
 import Affiliate from "./icons/affiliate.svelte";
 import AfricanTree from "./icons/african-tree.svelte";
@@ -90,6 +92,7 @@ import AlignBoxTopCenter from "./icons/align-box-top-center.svelte";
 import AlignBoxTopLeft from "./icons/align-box-top-left.svelte";
 import AlignBoxTopRight from "./icons/align-box-top-right.svelte";
 import AlignCenterHorizontal from "./icons/align-center-horizontal.svelte";
+import AlignCenterJustified from "./icons/align-center-justified.svelte";
 import AlignCenterVertical from "./icons/align-center-vertical.svelte";
 import AlignEndHorizontal from "./icons/align-end-horizontal.svelte";
 import AlignEndVertical from "./icons/align-end-vertical.svelte";
@@ -102,7 +105,9 @@ import AlignHorizontalJustifyStart from "./icons/align-horizontal-justify-start.
 import AlignHorizontalSpaceAround from "./icons/align-horizontal-space-around.svelte";
 import AlignHorizontalSpaceBetween from "./icons/align-horizontal-space-between.svelte";
 import AlignLeft2 from "./icons/align-left-2.svelte";
+import AlignLeftJustified from "./icons/align-left-justified.svelte";
 import AlignRight2 from "./icons/align-right-2.svelte";
+import AlignRightJustified from "./icons/align-right-justified.svelte";
 import AlignStartHorizontal from "./icons/align-start-horizontal.svelte";
 import AlignStartVertical from "./icons/align-start-vertical.svelte";
 import AlignTopSimple from "./icons/align-top-simple.svelte";
@@ -288,9 +293,13 @@ import ArrowMergeBoth from "./icons/arrow-merge-both.svelte";
 import ArrowMergeLeft from "./icons/arrow-merge-left.svelte";
 import ArrowMergeRight from "./icons/arrow-merge-right.svelte";
 import ArrowMoveDown from "./icons/arrow-move-down.svelte";
+import ArrowMoveDownX from "./icons/arrow-move-down-x.svelte";
 import ArrowMoveLeft from "./icons/arrow-move-left.svelte";
+import ArrowMoveLeftX from "./icons/arrow-move-left-x.svelte";
 import ArrowMoveRight from "./icons/arrow-move-right.svelte";
+import ArrowMoveRightX from "./icons/arrow-move-right-x.svelte";
 import ArrowMoveUp from "./icons/arrow-move-up.svelte";
+import ArrowMoveUpX from "./icons/arrow-move-up-x.svelte";
 import ArrowRampLeft from "./icons/arrow-ramp-left.svelte";
 import ArrowRampLeft2 from "./icons/arrow-ramp-left-2.svelte";
 import ArrowRampLeft3 from "./icons/arrow-ramp-left-3.svelte";
@@ -506,6 +515,7 @@ import BanknoteX from "./icons/banknote-x.svelte";
 import Barbell from "./icons/barbell.svelte";
 import BarbellOff from "./icons/barbell-off.svelte";
 import Barcode from "./icons/barcode.svelte";
+import BarcodeBars from "./icons/barcode-bars.svelte";
 import BarcodeOff from "./icons/barcode-off.svelte";
 import Barrel from "./icons/barrel.svelte";
 import BarrelOff from "./icons/barrel-off.svelte";
@@ -517,6 +527,9 @@ import Baseline from "./icons/baseline.svelte";
 import BaselineDensityLarge from "./icons/baseline-density-large.svelte";
 import BaselineDensityMedium from "./icons/baseline-density-medium.svelte";
 import BaselineDensitySmall from "./icons/baseline-density-small.svelte";
+import BasketFlame from "./icons/basket-flame.svelte";
+import BasketKey from "./icons/basket-key.svelte";
+import BasketSpark from "./icons/basket-spark.svelte";
 import Basketball from "./icons/basketball.svelte";
 import BasketballCourt from "./icons/basketball-court.svelte";
 import Bat from "./icons/bat.svelte";
@@ -567,6 +580,7 @@ import Bed from "./icons/bed.svelte";
 import BedDouble from "./icons/bed-double.svelte";
 import BedFlat from "./icons/bed-flat.svelte";
 import BedOff from "./icons/bed-off.svelte";
+import BedPin from "./icons/bed-pin.svelte";
 import BedReady from "./icons/bed-ready.svelte";
 import BedSingle from "./icons/bed-single.svelte";
 import Bee from "./icons/bee.svelte";
@@ -588,7 +602,9 @@ import BellDown from "./icons/bell-down.svelte";
 import BellElectric from "./icons/bell-electric.svelte";
 import BellExclamation from "./icons/bell-exclamation.svelte";
 import BellFilled from "./icons/bell-filled.svelte";
+import BellFlame from "./icons/bell-flame.svelte";
 import BellHeart from "./icons/bell-heart.svelte";
+import BellKey from "./icons/bell-key.svelte";
 import BellMinus from "./icons/bell-minus.svelte";
 import BellOff from "./icons/bell-off.svelte";
 import BellPause from "./icons/bell-pause.svelte";
@@ -601,6 +617,7 @@ import BellSchool from "./icons/bell-school.svelte";
 import BellSearch from "./icons/bell-search.svelte";
 import BellShare from "./icons/bell-share.svelte";
 import BellSnooze from "./icons/bell-snooze.svelte";
+import BellSpark from "./icons/bell-spark.svelte";
 import BellStar from "./icons/bell-star.svelte";
 import BellUp from "./icons/bell-up.svelte";
 import BellX from "./icons/bell-x.svelte";
@@ -615,6 +632,7 @@ import BicepsFlexed from "./icons/biceps-flexed.svelte";
 import Bike from "./icons/bike.svelte";
 import BikeElectric from "./icons/bike-electric.svelte";
 import BikeOff from "./icons/bike-off.svelte";
+import BikePin from "./icons/bike-pin.svelte";
 import BinFull from "./icons/bin-full.svelte";
 import BinHalf from "./icons/bin-half.svelte";
 import BinMinusIn from "./icons/bin-minus-in.svelte";
@@ -700,13 +718,27 @@ import BookX from "./icons/book-x.svelte";
 import Booklet from "./icons/booklet.svelte";
 import Bookmark from "./icons/bookmark.svelte";
 import BookmarkAi from "./icons/bookmark-ai.svelte";
+import BookmarkBolt from "./icons/bookmark-bolt.svelte";
+import BookmarkCancel from "./icons/bookmark-cancel.svelte";
 import BookmarkCheck from "./icons/bookmark-check.svelte";
 import BookmarkCircle from "./icons/bookmark-circle.svelte";
+import BookmarkCode from "./icons/bookmark-code.svelte";
+import BookmarkCog from "./icons/bookmark-cog.svelte";
+import BookmarkDollar from "./icons/bookmark-dollar.svelte";
+import BookmarkDown from "./icons/bookmark-down.svelte";
 import BookmarkEdit from "./icons/bookmark-edit.svelte";
+import BookmarkExclamation from "./icons/bookmark-exclamation.svelte";
+import BookmarkHeart from "./icons/bookmark-heart.svelte";
 import BookmarkMinus from "./icons/bookmark-minus.svelte";
 import BookmarkOff from "./icons/bookmark-off.svelte";
+import BookmarkPause from "./icons/bookmark-pause.svelte";
+import BookmarkPin from "./icons/bookmark-pin.svelte";
 import BookmarkPlus from "./icons/bookmark-plus.svelte";
 import BookmarkQuestion from "./icons/bookmark-question.svelte";
+import BookmarkSearch from "./icons/bookmark-search.svelte";
+import BookmarkShare from "./icons/bookmark-share.svelte";
+import BookmarkStar from "./icons/bookmark-star.svelte";
+import BookmarkUp from "./icons/bookmark-up.svelte";
 import BookmarkX from "./icons/bookmark-x.svelte";
 import Bookmarks from "./icons/bookmarks.svelte";
 import BookmarksOff from "./icons/bookmarks-off.svelte";
@@ -716,6 +748,12 @@ import Bookshelf from "./icons/bookshelf.svelte";
 import Boom from "./icons/boom.svelte";
 import BoomBox from "./icons/boom-box.svelte";
 import Boot from "./icons/boot.svelte";
+import BorderAllOpenBottom from "./icons/border-all-open-bottom.svelte";
+import BorderAllOpenLeft from "./icons/border-all-open-left.svelte";
+import BorderAllOpenRight from "./icons/border-all-open-right.svelte";
+import BorderAllOpenTop from "./icons/border-all-open-top.svelte";
+import BorderAllSplitHorizontal from "./icons/border-all-split-horizontal.svelte";
+import BorderAllSplitVertical from "./icons/border-all-split-vertical.svelte";
 import BorderBl from "./icons/border-bl.svelte";
 import BorderBottom from "./icons/border-bottom.svelte";
 import BorderBottomPlus from "./icons/border-bottom-plus.svelte";
@@ -793,10 +831,12 @@ import BoxMultiple8 from "./icons/box-multiple-8.svelte";
 import BoxMultiple9 from "./icons/box-multiple-9.svelte";
 import BoxOff from "./icons/box-off.svelte";
 import BoxPadding from "./icons/box-padding.svelte";
+import BoxShapes from "./icons/box-shapes.svelte";
 import Boxes from "./icons/boxes.svelte";
 import BoxesLinked from "./icons/boxes-linked.svelte";
 import BoxingGlove from "./icons/boxing-glove.svelte";
 import Braces from "./icons/braces.svelte";
+import BracesIf from "./icons/braces-if.svelte";
 import BracesOff from "./icons/braces-off.svelte";
 import Brackets from "./icons/brackets.svelte";
 import BracketsAngle from "./icons/brackets-angle.svelte";
@@ -807,6 +847,7 @@ import BracketsContainStart from "./icons/brackets-contain-start.svelte";
 import BracketsOff from "./icons/brackets-off.svelte";
 import Braille from "./icons/braille.svelte";
 import Brain from "./icons/brain.svelte";
+import BrainAi from "./icons/brain-ai.svelte";
 import BrainCircuit from "./icons/brain-circuit.svelte";
 import BrainCog from "./icons/brain-cog.svelte";
 import BrainElectricity from "./icons/brain-electricity.svelte";
@@ -1361,6 +1402,7 @@ import BrandCodewars from "./icons/brand-codewars.svelte";
 import BrandCodingNinjas from "./icons/brand-coding-ninjas.svelte";
 import BrandCodingame from "./icons/brand-codingame.svelte";
 import BrandCoffeescript from "./icons/brand-coffeescript.svelte";
+import BrandCohere from "./icons/brand-cohere.svelte";
 import BrandCohost from "./icons/brand-cohost.svelte";
 import BrandCoinbase from "./icons/brand-coinbase.svelte";
 import BrandCollaboraOnline from "./icons/brand-collabora-online.svelte";
@@ -1686,6 +1728,7 @@ import BrandFavro from "./icons/brand-favro.svelte";
 import BrandFawry from "./icons/brand-fawry.svelte";
 import BrandFedex from "./icons/brand-fedex.svelte";
 import BrandFediverse from "./icons/brand-fediverse.svelte";
+import BrandFedora from "./icons/brand-fedora.svelte";
 import BrandFeedly from "./icons/brand-feedly.svelte";
 import BrandFerrari from "./icons/brand-ferrari.svelte";
 import BrandFerrariNV from "./icons/brand-ferrari-n-v.svelte";
@@ -2584,6 +2627,7 @@ import BrandNextflow from "./icons/brand-nextflow.svelte";
 import BrandNextjs from "./icons/brand-nextjs.svelte";
 import BrandNextra from "./icons/brand-nextra.svelte";
 import BrandNfCore from "./icons/brand-nf-core.svelte";
+import BrandNginx from "./icons/brand-nginx.svelte";
 import BrandNginxProxyManager from "./icons/brand-nginx-proxy-manager.svelte";
 import BrandNgrok from "./icons/brand-ngrok.svelte";
 import BrandNhl from "./icons/brand-nhl.svelte";
@@ -3299,6 +3343,7 @@ import BrandSquarespace from "./icons/brand-squarespace.svelte";
 import BrandSrgSsr from "./icons/brand-srg-ssr.svelte";
 import BrandSsrn from "./icons/brand-ssrn.svelte";
 import BrandSst from "./icons/brand-sst.svelte";
+import BrandStabilityAi from "./icons/brand-stability-ai.svelte";
 import BrandStackExchange from "./icons/brand-stack-exchange.svelte";
 import BrandStackbit from "./icons/brand-stackbit.svelte";
 import BrandStackblitz from "./icons/brand-stackblitz.svelte";
@@ -3391,6 +3436,7 @@ import BrandSynology from "./icons/brand-synology.svelte";
 import BrandSystem76 from "./icons/brand-system76.svelte";
 import BrandTabelog from "./icons/brand-tabelog.svelte";
 import BrandTablecheck from "./icons/brand-tablecheck.svelte";
+import BrandTabler from "./icons/brand-tabler.svelte";
 import BrandTabnine from "./icons/brand-tabnine.svelte";
 import BrandTacoBell from "./icons/brand-taco-bell.svelte";
 import BrandTado from "./icons/brand-tado.svelte";
@@ -3873,6 +3919,7 @@ import BriefcaseConveyorBelt from "./icons/briefcase-conveyor-belt.svelte";
 import BriefcaseMedical from "./icons/briefcase-medical.svelte";
 import BriefcaseMetal from "./icons/briefcase-metal.svelte";
 import BriefcaseOff from "./icons/briefcase-off.svelte";
+import BriefcasePin from "./icons/briefcase-pin.svelte";
 import BriefcasePlus from "./icons/briefcase-plus.svelte";
 import BrightCrown from "./icons/bright-crown.svelte";
 import BrightStar from "./icons/bright-star.svelte";
@@ -3901,6 +3948,7 @@ import Browsers from "./icons/browsers.svelte";
 import Brush from "./icons/brush.svelte";
 import BrushCleaning from "./icons/brush-cleaning.svelte";
 import BrushOff from "./icons/brush-off.svelte";
+import BrushPaint from "./icons/brush-paint.svelte";
 import BrushSparkle from "./icons/brush-sparkle.svelte";
 import Bubble from "./icons/bubble.svelte";
 import BubbleIncome from "./icons/bubble-income.svelte";
@@ -3923,36 +3971,56 @@ import Building from "./icons/building.svelte";
 import BuildingAirport from "./icons/building-airport.svelte";
 import BuildingApartment from "./icons/building-apartment.svelte";
 import BuildingArch from "./icons/building-arch.svelte";
+import BuildingBolt from "./icons/building-bolt.svelte";
 import BuildingBridge2 from "./icons/building-bridge-2.svelte";
 import BuildingBurjAlArab from "./icons/building-burj-al-arab.svelte";
+import BuildingCancel from "./icons/building-cancel.svelte";
 import BuildingCapitol from "./icons/building-capitol.svelte";
 import BuildingCarousel from "./icons/building-carousel.svelte";
+import BuildingCheck from "./icons/building-check.svelte";
 import BuildingCircus from "./icons/building-circus.svelte";
+import BuildingCode from "./icons/building-code.svelte";
 import BuildingCog from "./icons/building-cog.svelte";
 import BuildingCommunity from "./icons/building-community.svelte";
 import BuildingComplex from "./icons/building-complex.svelte";
 import BuildingComplexPlus from "./icons/building-complex-plus.svelte";
 import BuildingCottage from "./icons/building-cottage.svelte";
+import BuildingDollar from "./icons/building-dollar.svelte";
+import BuildingDown from "./icons/building-down.svelte";
 import BuildingEiffelTower from "./icons/building-eiffel-tower.svelte";
 import BuildingEstate from "./icons/building-estate.svelte";
+import BuildingExclamation from "./icons/building-exclamation.svelte";
 import BuildingFactory2 from "./icons/building-factory-2.svelte";
 import BuildingFortress from "./icons/building-fortress.svelte";
+import BuildingGarage from "./icons/building-garage.svelte";
+import BuildingHeart from "./icons/building-heart.svelte";
+import BuildingHospitalPin from "./icons/building-hospital-pin.svelte";
 import BuildingMinus from "./icons/building-minus.svelte";
 import BuildingMonument from "./icons/building-monument.svelte";
 import BuildingOff from "./icons/building-off.svelte";
 import BuildingOffice from "./icons/building-office.svelte";
+import BuildingPause from "./icons/building-pause.svelte";
 import BuildingPavilion from "./icons/building-pavilion.svelte";
+import BuildingPin from "./icons/building-pin.svelte";
 import BuildingPlus from "./icons/building-plus.svelte";
+import BuildingQuestion from "./icons/building-question.svelte";
+import BuildingSearch from "./icons/building-search.svelte";
+import BuildingShare from "./icons/building-share.svelte";
 import BuildingSkyscraper from "./icons/building-skyscraper.svelte";
 import BuildingStadium from "./icons/building-stadium.svelte";
+import BuildingStar from "./icons/building-star.svelte";
+import BuildingStorePin from "./icons/building-store-pin.svelte";
 import BuildingTunnel from "./icons/building-tunnel.svelte";
+import BuildingUp from "./icons/building-up.svelte";
 import BuildingWindTurbine from "./icons/building-wind-turbine.svelte";
+import BuildingX from "./icons/building-x.svelte";
 import Buildings from "./icons/buildings.svelte";
 import Bulldozer from "./icons/bulldozer.svelte";
 import Bus from "./icons/bus.svelte";
 import BusFront from "./icons/bus-front.svelte";
 import BusGreen from "./icons/bus-green.svelte";
 import BusOff from "./icons/bus-off.svelte";
+import BusPin from "./icons/bus-pin.svelte";
 import BusStop from "./icons/bus-stop.svelte";
 import BusWifi from "./icons/bus-wifi.svelte";
 import Businessplan from "./icons/businessplan.svelte";
@@ -3971,6 +4039,7 @@ import Calculator from "./icons/calculator.svelte";
 import CalculatorOff from "./icons/calculator-off.svelte";
 import Calendar from "./icons/calendar.svelte";
 import Calendar1 from "./icons/calendar-1.svelte";
+import CalendarAi from "./icons/calendar-ai.svelte";
 import CalendarArrowDown from "./icons/calendar-arrow-down.svelte";
 import CalendarArrowLeft from "./icons/calendar-arrow-left.svelte";
 import CalendarArrowRight from "./icons/calendar-arrow-right.svelte";
@@ -3991,8 +4060,10 @@ import CalendarDown from "./icons/calendar-down.svelte";
 import CalendarDue from "./icons/calendar-due.svelte";
 import CalendarEvent from "./icons/calendar-event.svelte";
 import CalendarExclamation from "./icons/calendar-exclamation.svelte";
+import CalendarFlame from "./icons/calendar-flame.svelte";
 import CalendarFold from "./icons/calendar-fold.svelte";
 import CalendarHeart from "./icons/calendar-heart.svelte";
+import CalendarKey from "./icons/calendar-key.svelte";
 import CalendarMinus from "./icons/calendar-minus.svelte";
 import CalendarMinus2 from "./icons/calendar-minus-2.svelte";
 import CalendarMonth from "./icons/calendar-month.svelte";
@@ -4007,6 +4078,7 @@ import CalendarSad from "./icons/calendar-sad.svelte";
 import CalendarSearch from "./icons/calendar-search.svelte";
 import CalendarShare from "./icons/calendar-share.svelte";
 import CalendarSmile from "./icons/calendar-smile.svelte";
+import CalendarSpark from "./icons/calendar-spark.svelte";
 import CalendarStar from "./icons/calendar-star.svelte";
 import CalendarStats from "./icons/calendar-stats.svelte";
 import CalendarSync from "./icons/calendar-sync.svelte";
@@ -4029,7 +4101,9 @@ import CameraCog from "./icons/camera-cog.svelte";
 import CameraDollar from "./icons/camera-dollar.svelte";
 import CameraDown from "./icons/camera-down.svelte";
 import CameraExclamation from "./icons/camera-exclamation.svelte";
+import CameraFlame from "./icons/camera-flame.svelte";
 import CameraHeart from "./icons/camera-heart.svelte";
+import CameraKey from "./icons/camera-key.svelte";
 import CameraMinus from "./icons/camera-minus.svelte";
 import CameraMoon from "./icons/camera-moon.svelte";
 import CameraOff from "./icons/camera-off.svelte";
@@ -4082,6 +4156,7 @@ import CarGarage from "./icons/car-garage.svelte";
 import CarLifter from "./icons/car-lifter.svelte";
 import CarOff from "./icons/car-off.svelte";
 import CarOffRoad from "./icons/car-off-road.svelte";
+import CarPin from "./icons/car-pin.svelte";
 import CarProfile from "./icons/car-profile.svelte";
 import CarSuspension from "./icons/car-suspension.svelte";
 import CarSuv from "./icons/car-suv.svelte";
@@ -4119,22 +4194,54 @@ import CartonOff from "./icons/carton-off.svelte";
 import CaseLower from "./icons/case-lower.svelte";
 import CaseSensitive from "./icons/case-sensitive.svelte";
 import CaseUpper from "./icons/case-upper.svelte";
+import CashBanknoteBolt from "./icons/cash-banknote-bolt.svelte";
+import CashBanknoteCancel from "./icons/cash-banknote-cancel.svelte";
+import CashBanknoteCheck from "./icons/cash-banknote-check.svelte";
+import CashBanknoteCode from "./icons/cash-banknote-code.svelte";
+import CashBanknoteCog from "./icons/cash-banknote-cog.svelte";
+import CashBanknoteDollar from "./icons/cash-banknote-dollar.svelte";
+import CashBanknoteDown from "./icons/cash-banknote-down.svelte";
 import CashBanknoteEdit from "./icons/cash-banknote-edit.svelte";
+import CashBanknoteExclamation from "./icons/cash-banknote-exclamation.svelte";
 import CashBanknoteHeart from "./icons/cash-banknote-heart.svelte";
 import CashBanknoteMinus from "./icons/cash-banknote-minus.svelte";
 import CashBanknoteMove from "./icons/cash-banknote-move.svelte";
 import CashBanknoteMoveBack from "./icons/cash-banknote-move-back.svelte";
 import CashBanknoteOff from "./icons/cash-banknote-off.svelte";
+import CashBanknotePause from "./icons/cash-banknote-pause.svelte";
+import CashBanknotePin from "./icons/cash-banknote-pin.svelte";
 import CashBanknotePlus from "./icons/cash-banknote-plus.svelte";
+import CashBanknoteQuestion from "./icons/cash-banknote-question.svelte";
+import CashBanknoteSearch from "./icons/cash-banknote-search.svelte";
+import CashBanknoteShare from "./icons/cash-banknote-share.svelte";
+import CashBanknoteStar from "./icons/cash-banknote-star.svelte";
+import CashBanknoteUp from "./icons/cash-banknote-up.svelte";
+import CashBanknoteX from "./icons/cash-banknote-x.svelte";
+import CashBolt from "./icons/cash-bolt.svelte";
+import CashCancel from "./icons/cash-cancel.svelte";
+import CashCheck from "./icons/cash-check.svelte";
+import CashCode from "./icons/cash-code.svelte";
+import CashCog from "./icons/cash-cog.svelte";
 import CashCoin from "./icons/cash-coin.svelte";
+import CashDollar from "./icons/cash-dollar.svelte";
+import CashDown from "./icons/cash-down.svelte";
 import CashEdit from "./icons/cash-edit.svelte";
+import CashExclamation from "./icons/cash-exclamation.svelte";
 import CashHeart from "./icons/cash-heart.svelte";
 import CashMinus from "./icons/cash-minus.svelte";
 import CashMove from "./icons/cash-move.svelte";
 import CashMoveBack from "./icons/cash-move-back.svelte";
 import CashOff from "./icons/cash-off.svelte";
+import CashPause from "./icons/cash-pause.svelte";
+import CashPin from "./icons/cash-pin.svelte";
 import CashPlus from "./icons/cash-plus.svelte";
+import CashQuestion from "./icons/cash-question.svelte";
 import CashRegister from "./icons/cash-register.svelte";
+import CashSearch from "./icons/cash-search.svelte";
+import CashShare from "./icons/cash-share.svelte";
+import CashStar from "./icons/cash-star.svelte";
+import CashUp from "./icons/cash-up.svelte";
+import CashX from "./icons/cash-x.svelte";
 import CassetteTape from "./icons/cassette-tape.svelte";
 import Cast from "./icons/cast.svelte";
 import CastOff from "./icons/cast-off.svelte";
@@ -4486,28 +4593,70 @@ import CircleUser from "./icons/circle-user.svelte";
 import CircleUserRound from "./icons/circle-user-round.svelte";
 import CircleX from "./icons/circle-x.svelte";
 import Circles from "./icons/circles.svelte";
+import CirclesDots from "./icons/circles-dots.svelte";
 import CirclesRelation from "./icons/circles-relation.svelte";
 import CirclesThreePlus from "./icons/circles-three-plus.svelte";
 import CircuitAmmeter from "./icons/circuit-ammeter.svelte";
+import CircuitAntenna from "./icons/circuit-antenna.svelte";
 import CircuitBattery from "./icons/circuit-battery.svelte";
 import CircuitBoard from "./icons/circuit-board.svelte";
+import CircuitBreaker from "./icons/circuit-breaker.svelte";
 import CircuitBulb from "./icons/circuit-bulb.svelte";
+import CircuitBuzzer from "./icons/circuit-buzzer.svelte";
 import CircuitCapacitor from "./icons/circuit-capacitor.svelte";
 import CircuitCapacitorPolarized from "./icons/circuit-capacitor-polarized.svelte";
+import CircuitCapacitorVariable from "./icons/circuit-capacitor-variable.svelte";
 import CircuitCell from "./icons/circuit-cell.svelte";
 import CircuitCellPlus from "./icons/circuit-cell-plus.svelte";
 import CircuitChangeover from "./icons/circuit-changeover.svelte";
+import CircuitCrystal from "./icons/circuit-crystal.svelte";
 import CircuitDiode from "./icons/circuit-diode.svelte";
+import CircuitDiodeSchottky from "./icons/circuit-diode-schottky.svelte";
 import CircuitDiodeZener from "./icons/circuit-diode-zener.svelte";
+import CircuitFuse from "./icons/circuit-fuse.svelte";
+import CircuitGalvanometer from "./icons/circuit-galvanometer.svelte";
+import CircuitGenerator from "./icons/circuit-generator.svelte";
 import CircuitGround from "./icons/circuit-ground.svelte";
+import CircuitGroundChassis from "./icons/circuit-ground-chassis.svelte";
 import CircuitGroundDigital from "./icons/circuit-ground-digital.svelte";
+import CircuitHeater from "./icons/circuit-heater.svelte";
 import CircuitInductor from "./icons/circuit-inductor.svelte";
+import CircuitInductorCore from "./icons/circuit-inductor-core.svelte";
+import CircuitJunction from "./icons/circuit-junction.svelte";
+import CircuitLed from "./icons/circuit-led.svelte";
+import CircuitMicrophone from "./icons/circuit-microphone.svelte";
+import CircuitMosfetN from "./icons/circuit-mosfet-n.svelte";
+import CircuitMosfetP from "./icons/circuit-mosfet-p.svelte";
 import CircuitMotor from "./icons/circuit-motor.svelte";
+import CircuitOhmmeter from "./icons/circuit-ohmmeter.svelte";
+import CircuitOpamp from "./icons/circuit-opamp.svelte";
+import CircuitOscilloscope from "./icons/circuit-oscilloscope.svelte";
+import CircuitPhotodiode from "./icons/circuit-photodiode.svelte";
+import CircuitPhotoresistor from "./icons/circuit-photoresistor.svelte";
+import CircuitPotentiometer from "./icons/circuit-potentiometer.svelte";
 import CircuitPushbutton from "./icons/circuit-pushbutton.svelte";
+import CircuitPushbuttonNc from "./icons/circuit-pushbutton-nc.svelte";
+import CircuitRelay from "./icons/circuit-relay.svelte";
 import CircuitResistor from "./icons/circuit-resistor.svelte";
+import CircuitResistorIec from "./icons/circuit-resistor-iec.svelte";
+import CircuitResistorVariable from "./icons/circuit-resistor-variable.svelte";
+import CircuitSourceAc from "./icons/circuit-source-ac.svelte";
+import CircuitSourceCurrent from "./icons/circuit-source-current.svelte";
+import CircuitSourceDc from "./icons/circuit-source-dc.svelte";
+import CircuitSpeaker from "./icons/circuit-speaker.svelte";
 import CircuitSwitchClosed from "./icons/circuit-switch-closed.svelte";
+import CircuitSwitchDpst from "./icons/circuit-switch-dpst.svelte";
 import CircuitSwitchOpen from "./icons/circuit-switch-open.svelte";
+import CircuitTerminal from "./icons/circuit-terminal.svelte";
+import CircuitThermistor from "./icons/circuit-thermistor.svelte";
+import CircuitThyristor from "./icons/circuit-thyristor.svelte";
+import CircuitTransformer from "./icons/circuit-transformer.svelte";
+import CircuitTransistorNpn from "./icons/circuit-transistor-npn.svelte";
+import CircuitTransistorPnp from "./icons/circuit-transistor-pnp.svelte";
+import CircuitTriac from "./icons/circuit-triac.svelte";
 import CircuitVoltmeter from "./icons/circuit-voltmeter.svelte";
+import CircuitWattmeter from "./icons/circuit-wattmeter.svelte";
+import CircuitWireCrossing from "./icons/circuit-wire-crossing.svelte";
 import Citrus from "./icons/citrus.svelte";
 import City from "./icons/city.svelte";
 import Clap from "./icons/clap.svelte";
@@ -4569,7 +4718,9 @@ import ClockCountdown from "./icons/clock-countdown.svelte";
 import ClockDollar from "./icons/clock-dollar.svelte";
 import ClockEdit from "./icons/clock-edit.svelte";
 import ClockFading from "./icons/clock-fading.svelte";
+import ClockFlame from "./icons/clock-flame.svelte";
 import ClockHeart from "./icons/clock-heart.svelte";
+import ClockKey from "./icons/clock-key.svelte";
 import ClockMinus from "./icons/clock-minus.svelte";
 import ClockOff from "./icons/clock-off.svelte";
 import ClockPause from "./icons/clock-pause.svelte";
@@ -4583,6 +4734,7 @@ import ClockSearch from "./icons/clock-search.svelte";
 import ClockShare from "./icons/clock-share.svelte";
 import ClockShield from "./icons/clock-shield.svelte";
 import ClockSleep from "./icons/clock-sleep.svelte";
+import ClockSpark from "./icons/clock-spark.svelte";
 import ClockStar from "./icons/clock-star.svelte";
 import ClockStop from "./icons/clock-stop.svelte";
 import ClockUser from "./icons/clock-user.svelte";
@@ -4610,9 +4762,11 @@ import CloudDown from "./icons/cloud-down.svelte";
 import CloudDownload from "./icons/cloud-download.svelte";
 import CloudDrizzle from "./icons/cloud-drizzle.svelte";
 import CloudExclamation from "./icons/cloud-exclamation.svelte";
+import CloudFlame from "./icons/cloud-flame.svelte";
 import CloudFog from "./icons/cloud-fog.svelte";
 import CloudHail from "./icons/cloud-hail.svelte";
 import CloudHeart from "./icons/cloud-heart.svelte";
+import CloudKey from "./icons/cloud-key.svelte";
 import CloudLightning from "./icons/cloud-lightning.svelte";
 import CloudLock from "./icons/cloud-lock.svelte";
 import CloudLockOpen from "./icons/cloud-lock-open.svelte";
@@ -4630,6 +4784,7 @@ import CloudRainWind from "./icons/cloud-rain-wind.svelte";
 import CloudSearch from "./icons/cloud-search.svelte";
 import CloudShare from "./icons/cloud-share.svelte";
 import CloudSnow from "./icons/cloud-snow.svelte";
+import CloudSpark from "./icons/cloud-spark.svelte";
 import CloudSquare from "./icons/cloud-square.svelte";
 import CloudStar from "./icons/cloud-star.svelte";
 import CloudSun from "./icons/cloud-sun.svelte";
@@ -4662,6 +4817,7 @@ import Codeblock from "./icons/codeblock.svelte";
 import Coffee from "./icons/coffee.svelte";
 import CoffeeBean from "./icons/coffee-bean.svelte";
 import CoffeeOff from "./icons/coffee-off.svelte";
+import CoffeePin from "./icons/coffee-pin.svelte";
 import Coffin from "./icons/coffin.svelte";
 import Cog from "./icons/cog.svelte";
 import CoinBitcoin from "./icons/coin-bitcoin.svelte";
@@ -4689,9 +4845,11 @@ import Columns2 from "./icons/columns-2.svelte";
 import Columns3 from "./icons/columns-3.svelte";
 import Columns3Cog from "./icons/columns-3-cog.svelte";
 import Columns4 from "./icons/columns-4.svelte";
+import ColumnsBalanced from "./icons/columns-balanced.svelte";
 import ColumnsOff from "./icons/columns-off.svelte";
 import ColumnsPlusLeft from "./icons/columns-plus-left.svelte";
 import ColumnsPlusRight from "./icons/columns-plus-right.svelte";
+import ColumnsUnbalanced from "./icons/columns-unbalanced.svelte";
 import Combine from "./icons/combine.svelte";
 import Comet from "./icons/comet.svelte";
 import Command from "./icons/command.svelte";
@@ -4714,6 +4872,7 @@ import Confetti from "./icons/confetti.svelte";
 import ConfettiOff from "./icons/confetti-off.svelte";
 import Confucius from "./icons/confucius.svelte";
 import CongruentTo from "./icons/congruent-to.svelte";
+import Conjunction from "./icons/conjunction.svelte";
 import Connect from "./icons/connect.svelte";
 import Connection from "./icons/connection.svelte";
 import ConstrainedSurface from "./icons/constrained-surface.svelte";
@@ -4795,6 +4954,7 @@ import CreditCardReader from "./icons/credit-card-reader.svelte";
 import CreditCardRefund from "./icons/credit-card-refund.svelte";
 import CreditCardX from "./icons/credit-card-x.svelte";
 import CreditCards from "./icons/credit-cards.svelte";
+import CreditcardNumbers from "./icons/creditcard-numbers.svelte";
 import Credits from "./icons/credits.svelte";
 import Crib from "./icons/crib.svelte";
 import Cricket from "./icons/cricket.svelte";
@@ -4922,12 +5082,17 @@ import DataTransferDown from "./icons/data-transfer-down.svelte";
 import DataTransferUp from "./icons/data-transfer-up.svelte";
 import DataTransferWarning from "./icons/data-transfer-warning.svelte";
 import Database from "./icons/database.svelte";
+import DatabaseAi from "./icons/database-ai.svelte";
 import DatabaseArrowDown from "./icons/database-arrow-down.svelte";
 import DatabaseArrowUp from "./icons/database-arrow-up.svelte";
 import DatabaseBackup from "./icons/database-backup.svelte";
+import DatabaseBolt from "./icons/database-bolt.svelte";
+import DatabaseCancel from "./icons/database-cancel.svelte";
 import DatabaseCheck from "./icons/database-check.svelte";
+import DatabaseCode from "./icons/database-code.svelte";
 import DatabaseCog from "./icons/database-cog.svelte";
 import DatabaseDollar from "./icons/database-dollar.svelte";
+import DatabaseDown from "./icons/database-down.svelte";
 import DatabaseEdit from "./icons/database-edit.svelte";
 import DatabaseExclamation from "./icons/database-exclamation.svelte";
 import DatabaseExport from "./icons/database-export.svelte";
@@ -4937,7 +5102,10 @@ import DatabaseLeak from "./icons/database-leak.svelte";
 import DatabaseMinus from "./icons/database-minus.svelte";
 import DatabaseMonitor from "./icons/database-monitor.svelte";
 import DatabaseOff from "./icons/database-off.svelte";
+import DatabasePause from "./icons/database-pause.svelte";
+import DatabasePin from "./icons/database-pin.svelte";
 import DatabasePlus from "./icons/database-plus.svelte";
+import DatabaseQuestion from "./icons/database-question.svelte";
 import DatabaseRestore from "./icons/database-restore.svelte";
 import DatabaseScript from "./icons/database-script.svelte";
 import DatabaseScriptMinus from "./icons/database-script-minus.svelte";
@@ -4949,6 +5117,7 @@ import DatabaseSmile from "./icons/database-smile.svelte";
 import DatabaseStar from "./icons/database-star.svelte";
 import DatabaseStats from "./icons/database-stats.svelte";
 import DatabaseTag from "./icons/database-tag.svelte";
+import DatabaseUp from "./icons/database-up.svelte";
 import DatabaseWarning from "./icons/database-warning.svelte";
 import DatabaseX from "./icons/database-x.svelte";
 import DatabaseZap from "./icons/database-zap.svelte";
@@ -4982,6 +5151,9 @@ import DeviceAirtag from "./icons/device-airtag.svelte";
 import DeviceAnalytics from "./icons/device-analytics.svelte";
 import DeviceCameraPhone from "./icons/device-camera-phone.svelte";
 import DeviceComputerCamera2 from "./icons/device-computer-camera-2.svelte";
+import DeviceDesktopFlame from "./icons/device-desktop-flame.svelte";
+import DeviceDesktopKey from "./icons/device-desktop-key.svelte";
+import DeviceDesktopSpark from "./icons/device-desktop-spark.svelte";
 import DeviceHeartMonitor from "./icons/device-heart-monitor.svelte";
 import DeviceImac from "./icons/device-imac.svelte";
 import DeviceImacBolt from "./icons/device-imac-bolt.svelte";
@@ -4992,7 +5164,9 @@ import DeviceImacCog from "./icons/device-imac-cog.svelte";
 import DeviceImacDollar from "./icons/device-imac-dollar.svelte";
 import DeviceImacDown from "./icons/device-imac-down.svelte";
 import DeviceImacExclamation from "./icons/device-imac-exclamation.svelte";
+import DeviceImacFlame from "./icons/device-imac-flame.svelte";
 import DeviceImacHeart from "./icons/device-imac-heart.svelte";
+import DeviceImacKey from "./icons/device-imac-key.svelte";
 import DeviceImacMinus from "./icons/device-imac-minus.svelte";
 import DeviceImacOff from "./icons/device-imac-off.svelte";
 import DeviceImacPause from "./icons/device-imac-pause.svelte";
@@ -5001,6 +5175,7 @@ import DeviceImacPlus from "./icons/device-imac-plus.svelte";
 import DeviceImacQuestion from "./icons/device-imac-question.svelte";
 import DeviceImacSearch from "./icons/device-imac-search.svelte";
 import DeviceImacShare from "./icons/device-imac-share.svelte";
+import DeviceImacSpark from "./icons/device-imac-spark.svelte";
 import DeviceImacStar from "./icons/device-imac-star.svelte";
 import DeviceImacUp from "./icons/device-imac-up.svelte";
 import DeviceImacX from "./icons/device-imac-x.svelte";
@@ -5012,7 +5187,12 @@ import DeviceIpadCog from "./icons/device-ipad-cog.svelte";
 import DeviceIpadDollar from "./icons/device-ipad-dollar.svelte";
 import DeviceIpadDown from "./icons/device-ipad-down.svelte";
 import DeviceIpadExclamation from "./icons/device-ipad-exclamation.svelte";
+import DeviceIpadFlame from "./icons/device-ipad-flame.svelte";
 import DeviceIpadHeart from "./icons/device-ipad-heart.svelte";
+import DeviceIpadHorizontalFlame from "./icons/device-ipad-horizontal-flame.svelte";
+import DeviceIpadHorizontalKey from "./icons/device-ipad-horizontal-key.svelte";
+import DeviceIpadHorizontalSpark from "./icons/device-ipad-horizontal-spark.svelte";
+import DeviceIpadKey from "./icons/device-ipad-key.svelte";
 import DeviceIpadMinus from "./icons/device-ipad-minus.svelte";
 import DeviceIpadOff from "./icons/device-ipad-off.svelte";
 import DeviceIpadPause from "./icons/device-ipad-pause.svelte";
@@ -5021,10 +5201,14 @@ import DeviceIpadPlus from "./icons/device-ipad-plus.svelte";
 import DeviceIpadQuestion from "./icons/device-ipad-question.svelte";
 import DeviceIpadSearch from "./icons/device-ipad-search.svelte";
 import DeviceIpadShare from "./icons/device-ipad-share.svelte";
+import DeviceIpadSpark from "./icons/device-ipad-spark.svelte";
 import DeviceIpadStar from "./icons/device-ipad-star.svelte";
 import DeviceIpadUp from "./icons/device-ipad-up.svelte";
 import DeviceIpadX from "./icons/device-ipad-x.svelte";
 import DeviceLandlinePhone from "./icons/device-landline-phone.svelte";
+import DeviceMobileFlame from "./icons/device-mobile-flame.svelte";
+import DeviceMobileKey from "./icons/device-mobile-key.svelte";
+import DeviceMobileSpark from "./icons/device-mobile-spark.svelte";
 import DeviceNintendo from "./icons/device-nintendo.svelte";
 import DeviceNintendoOff from "./icons/device-nintendo-off.svelte";
 import DeviceRemote from "./icons/device-remote.svelte";
@@ -5045,7 +5229,9 @@ import DeviceTabletCog from "./icons/device-tablet-cog.svelte";
 import DeviceTabletDollar from "./icons/device-tablet-dollar.svelte";
 import DeviceTabletDown from "./icons/device-tablet-down.svelte";
 import DeviceTabletExclamation from "./icons/device-tablet-exclamation.svelte";
+import DeviceTabletFlame from "./icons/device-tablet-flame.svelte";
 import DeviceTabletHeart from "./icons/device-tablet-heart.svelte";
+import DeviceTabletKey from "./icons/device-tablet-key.svelte";
 import DeviceTabletMinus from "./icons/device-tablet-minus.svelte";
 import DeviceTabletOff from "./icons/device-tablet-off.svelte";
 import DeviceTabletPause from "./icons/device-tablet-pause.svelte";
@@ -5054,6 +5240,7 @@ import DeviceTabletPlus from "./icons/device-tablet-plus.svelte";
 import DeviceTabletQuestion from "./icons/device-tablet-question.svelte";
 import DeviceTabletSearch from "./icons/device-tablet-search.svelte";
 import DeviceTabletShare from "./icons/device-tablet-share.svelte";
+import DeviceTabletSpark from "./icons/device-tablet-spark.svelte";
 import DeviceTabletSpeaker from "./icons/device-tablet-speaker.svelte";
 import DeviceTabletStar from "./icons/device-tablet-star.svelte";
 import DeviceTabletUp from "./icons/device-tablet-up.svelte";
@@ -5062,6 +5249,9 @@ import DeviceUnknown from "./icons/device-unknown.svelte";
 import DeviceUsb from "./icons/device-usb.svelte";
 import DeviceVisionPro from "./icons/device-vision-pro.svelte";
 import DeviceVisionProWifi from "./icons/device-vision-pro-wifi.svelte";
+import DeviceWatchFlame from "./icons/device-watch-flame.svelte";
+import DeviceWatchKey from "./icons/device-watch-key.svelte";
+import DeviceWatchSpark from "./icons/device-watch-spark.svelte";
 import DeviceWorkstation from "./icons/device-workstation.svelte";
 import Devices from "./icons/devices.svelte";
 import Devices2 from "./icons/devices-2.svelte";
@@ -5073,7 +5263,9 @@ import DevicesCog from "./icons/devices-cog.svelte";
 import DevicesDollar from "./icons/devices-dollar.svelte";
 import DevicesDown from "./icons/devices-down.svelte";
 import DevicesExclamation from "./icons/devices-exclamation.svelte";
+import DevicesFlame from "./icons/devices-flame.svelte";
 import DevicesHeart from "./icons/devices-heart.svelte";
+import DevicesKey from "./icons/devices-key.svelte";
 import DevicesMinus from "./icons/devices-minus.svelte";
 import DevicesOff from "./icons/devices-off.svelte";
 import DevicesPause from "./icons/devices-pause.svelte";
@@ -5084,6 +5276,7 @@ import DevicesPlus from "./icons/devices-plus.svelte";
 import DevicesQuestion from "./icons/devices-question.svelte";
 import DevicesSearch from "./icons/devices-search.svelte";
 import DevicesShare from "./icons/devices-share.svelte";
+import DevicesSpark from "./icons/devices-spark.svelte";
 import DevicesStar from "./icons/devices-star.svelte";
 import DevicesUp from "./icons/devices-up.svelte";
 import DevicesX from "./icons/devices-x.svelte";
@@ -5191,6 +5384,7 @@ import DragDrop2 from "./icons/drag-drop-2.svelte";
 import DragHandGesture from "./icons/drag-hand-gesture.svelte";
 import Dragon from "./icons/dragon.svelte";
 import Drama from "./icons/drama.svelte";
+import DrawbarTrailer from "./icons/drawbar-trailer.svelte";
 import Drawer from "./icons/drawer.svelte";
 import Dress from "./icons/dress.svelte";
 import Dresser from "./icons/dresser.svelte";
@@ -5215,9 +5409,11 @@ import DropletCog from "./icons/droplet-cog.svelte";
 import DropletDollar from "./icons/droplet-dollar.svelte";
 import DropletDown from "./icons/droplet-down.svelte";
 import DropletExclamation from "./icons/droplet-exclamation.svelte";
+import DropletFlame from "./icons/droplet-flame.svelte";
 import DropletHalf from "./icons/droplet-half.svelte";
 import DropletHalf2 from "./icons/droplet-half-2.svelte";
 import DropletHeart from "./icons/droplet-heart.svelte";
+import DropletKey from "./icons/droplet-key.svelte";
 import DropletMinus from "./icons/droplet-minus.svelte";
 import DropletOff from "./icons/droplet-off.svelte";
 import DropletPause from "./icons/droplet-pause.svelte";
@@ -5228,6 +5424,7 @@ import DropletQuestion from "./icons/droplet-question.svelte";
 import DropletSearch from "./icons/droplet-search.svelte";
 import DropletShare from "./icons/droplet-share.svelte";
 import DropletSnowFlakeIn from "./icons/droplet-snow-flake-in.svelte";
+import DropletSpark from "./icons/droplet-spark.svelte";
 import DropletStar from "./icons/droplet-star.svelte";
 import DropletUp from "./icons/droplet-up.svelte";
 import DropletX from "./icons/droplet-x.svelte";
@@ -5355,7 +5552,10 @@ import EyeDotted from "./icons/eye-dotted.svelte";
 import EyeDown from "./icons/eye-down.svelte";
 import EyeEdit from "./icons/eye-edit.svelte";
 import EyeExclamation from "./icons/eye-exclamation.svelte";
+import EyeFile from "./icons/eye-file.svelte";
+import EyeFlame from "./icons/eye-flame.svelte";
 import EyeHeart from "./icons/eye-heart.svelte";
+import EyeKey from "./icons/eye-key.svelte";
 import EyeMinus from "./icons/eye-minus.svelte";
 import EyeOff from "./icons/eye-off.svelte";
 import EyePause from "./icons/eye-pause.svelte";
@@ -5500,6 +5700,7 @@ import FileDots from "./icons/file-dots.svelte";
 import FileDown from "./icons/file-down.svelte";
 import FileExcel from "./icons/file-excel.svelte";
 import FileExclamationPoint from "./icons/file-exclamation-point.svelte";
+import FileEye from "./icons/file-eye.svelte";
 import FileFunction from "./icons/file-function.svelte";
 import FileGif from "./icons/file-gif.svelte";
 import FileHeadphone from "./icons/file-headphone.svelte";
@@ -5558,8 +5759,27 @@ import FileSymlink from "./icons/file-symlink.svelte";
 import FileTerminal from "./icons/file-terminal.svelte";
 import FileText from "./icons/file-text.svelte";
 import FileTextAi from "./icons/file-text-ai.svelte";
+import FileTextBolt from "./icons/file-text-bolt.svelte";
+import FileTextCancel from "./icons/file-text-cancel.svelte";
+import FileTextCheck from "./icons/file-text-check.svelte";
+import FileTextCode from "./icons/file-text-code.svelte";
+import FileTextCog from "./icons/file-text-cog.svelte";
+import FileTextDollar from "./icons/file-text-dollar.svelte";
+import FileTextDown from "./icons/file-text-down.svelte";
+import FileTextExclamation from "./icons/file-text-exclamation.svelte";
+import FileTextHeart from "./icons/file-text-heart.svelte";
+import FileTextMinus from "./icons/file-text-minus.svelte";
+import FileTextPause from "./icons/file-text-pause.svelte";
+import FileTextPin from "./icons/file-text-pin.svelte";
+import FileTextPlus from "./icons/file-text-plus.svelte";
+import FileTextQuestion from "./icons/file-text-question.svelte";
+import FileTextSearch from "./icons/file-text-search.svelte";
+import FileTextShare from "./icons/file-text-share.svelte";
 import FileTextShield from "./icons/file-text-shield.svelte";
 import FileTextSpark from "./icons/file-text-spark.svelte";
+import FileTextStar from "./icons/file-text-star.svelte";
+import FileTextUp from "./icons/file-text-up.svelte";
+import FileTextX from "./icons/file-text-x.svelte";
 import FileTiff from "./icons/file-tiff.svelte";
 import FileTransfer from "./icons/file-transfer.svelte";
 import FileType from "./icons/file-type.svelte";
@@ -5607,6 +5827,10 @@ import Film from "./icons/film.svelte";
 import FilmAi from "./icons/film-ai.svelte";
 import FilmReel from "./icons/film-reel.svelte";
 import FilmScript from "./icons/film-script.svelte";
+import Filter2Flame from "./icons/filter-2-flame.svelte";
+import Filter2Key from "./icons/filter-2-key.svelte";
+import FilterFlame from "./icons/filter-flame.svelte";
+import FilterKey from "./icons/filter-key.svelte";
 import FilterListCircle from "./icons/filter-list-circle.svelte";
 import Filters from "./icons/filters.svelte";
 import FingerprintCheck from "./icons/fingerprint-check.svelte";
@@ -5652,7 +5876,9 @@ import FlagDiscount from "./icons/flag-discount.svelte";
 import FlagDollar from "./icons/flag-dollar.svelte";
 import FlagDown from "./icons/flag-down.svelte";
 import FlagExclamation from "./icons/flag-exclamation.svelte";
+import FlagFlame from "./icons/flag-flame.svelte";
 import FlagHeart from "./icons/flag-heart.svelte";
+import FlagKey from "./icons/flag-key.svelte";
 import FlagMinus from "./icons/flag-minus.svelte";
 import FlagOff from "./icons/flag-off.svelte";
 import FlagPause from "./icons/flag-pause.svelte";
@@ -5704,6 +5930,7 @@ import FoldVertical from "./icons/fold-vertical.svelte";
 import Folder from "./icons/folder.svelte";
 import FolderAi from "./icons/folder-ai.svelte";
 import FolderArchive from "./icons/folder-archive.svelte";
+import FolderArrowRight from "./icons/folder-arrow-right.svelte";
 import FolderBolt from "./icons/folder-bolt.svelte";
 import FolderBookmark from "./icons/folder-bookmark.svelte";
 import FolderCancel from "./icons/folder-cancel.svelte";
@@ -5718,6 +5945,7 @@ import FolderDollar from "./icons/folder-dollar.svelte";
 import FolderDot from "./icons/folder-dot.svelte";
 import FolderDown from "./icons/folder-down.svelte";
 import FolderExclamation from "./icons/folder-exclamation.svelte";
+import FolderFlame from "./icons/folder-flame.svelte";
 import FolderGit from "./icons/folder-git.svelte";
 import FolderGit2 from "./icons/folder-git-2.svelte";
 import FolderHeart from "./icons/folder-heart.svelte";
@@ -5745,6 +5973,7 @@ import FolderSearch from "./icons/folder-search.svelte";
 import FolderSearch2 from "./icons/folder-search-2.svelte";
 import FolderShare from "./icons/folder-share.svelte";
 import FolderShield from "./icons/folder-shield.svelte";
+import FolderSpark from "./icons/folder-spark.svelte";
 import FolderSparkle from "./icons/folder-sparkle.svelte";
 import FolderStar from "./icons/folder-star.svelte";
 import FolderStats from "./icons/folder-stats.svelte";
@@ -5863,6 +6092,7 @@ import GardenCartOff from "./icons/garden-cart-off.svelte";
 import GardenHose from "./icons/garden-hose.svelte";
 import Gas from "./icons/gas.svelte";
 import GasStationOff from "./icons/gas-station-off.svelte";
+import GasStationPin from "./icons/gas-station-pin.svelte";
 import GasTank from "./icons/gas-tank.svelte";
 import GasTankDroplet from "./icons/gas-tank-droplet.svelte";
 import Gate from "./icons/gate.svelte";
@@ -5870,6 +6100,7 @@ import Gauge from "./icons/gauge.svelte";
 import GaugeHigh from "./icons/gauge-high.svelte";
 import GaugeLow from "./icons/gauge-low.svelte";
 import GaugeOff from "./icons/gauge-off.svelte";
+import GaussianDistribution from "./icons/gaussian-distribution.svelte";
 import Gavel from "./icons/gavel.svelte";
 import Gem from "./icons/gem.svelte";
 import GenderAgender from "./icons/gender-agender.svelte";
@@ -5904,6 +6135,7 @@ import Gif from "./icons/gif.svelte";
 import Gift from "./icons/gift.svelte";
 import GiftCard from "./icons/gift-card.svelte";
 import GiftOff from "./icons/gift-off.svelte";
+import GiftOpen from "./icons/gift-open.svelte";
 import GitBranch from "./icons/git-branch.svelte";
 import GitBranchCheck from "./icons/git-branch-check.svelte";
 import GitBranchDeleted from "./icons/git-branch-deleted.svelte";
@@ -6127,8 +6359,10 @@ import HeartDiscount from "./icons/heart-discount.svelte";
 import HeartDollar from "./icons/heart-dollar.svelte";
 import HeartDown from "./icons/heart-down.svelte";
 import HeartExclamation from "./icons/heart-exclamation.svelte";
+import HeartFlame from "./icons/heart-flame.svelte";
 import HeartHalf from "./icons/heart-half.svelte";
 import HeartHandshake from "./icons/heart-handshake.svelte";
+import HeartKey from "./icons/heart-key.svelte";
 import HeartMinus from "./icons/heart-minus.svelte";
 import HeartOff from "./icons/heart-off.svelte";
 import HeartPause from "./icons/heart-pause.svelte";
@@ -6235,7 +6469,10 @@ import Hockey from "./icons/hockey.svelte";
 import HockeyStick from "./icons/hockey-stick.svelte";
 import HomeAltSlim from "./icons/home-alt-slim.svelte";
 import HomeAltSlimHoriz from "./icons/home-alt-slim-horiz.svelte";
+import HomeFlame from "./icons/home-flame.svelte";
 import HomeHospital from "./icons/home-hospital.svelte";
+import HomeKey from "./icons/home-key.svelte";
+import HomePin from "./icons/home-pin.svelte";
 import HomeSimpleDoor from "./icons/home-simple-door.svelte";
 import HomeTable from "./icons/home-table.svelte";
 import HomeTemperatureIn from "./icons/home-temperature-in.svelte";
@@ -6474,6 +6711,7 @@ import JpegFormat from "./icons/jpeg-format.svelte";
 import Jpg from "./icons/jpg.svelte";
 import Json from "./icons/json.svelte";
 import JumpRope from "./icons/jump-rope.svelte";
+import Jupiter from "./icons/jupiter.svelte";
 import Kanban from "./icons/kanban.svelte";
 import Karate from "./icons/karate.svelte";
 import Kayak from "./icons/kayak.svelte";
@@ -6734,12 +6972,30 @@ import Linear from "./icons/linear.svelte";
 import Link from "./icons/link.svelte";
 import Link2 from "./icons/link-2.svelte";
 import Link2Off from "./icons/link-2-off.svelte";
+import LinkBolt from "./icons/link-bolt.svelte";
+import LinkCancel from "./icons/link-cancel.svelte";
+import LinkCheck from "./icons/link-check.svelte";
+import LinkCode from "./icons/link-code.svelte";
+import LinkCog from "./icons/link-cog.svelte";
+import LinkDollar from "./icons/link-dollar.svelte";
+import LinkDown from "./icons/link-down.svelte";
+import LinkExclamation from "./icons/link-exclamation.svelte";
+import LinkHeart from "./icons/link-heart.svelte";
 import LinkMinus from "./icons/link-minus.svelte";
+import LinkPause from "./icons/link-pause.svelte";
+import LinkPin from "./icons/link-pin.svelte";
 import LinkPlus from "./icons/link-plus.svelte";
+import LinkQuestion from "./icons/link-question.svelte";
+import LinkSearch from "./icons/link-search.svelte";
+import LinkShare from "./icons/link-share.svelte";
 import LinkSimpleHorizontalBreak from "./icons/link-simple-horizontal-break.svelte";
+import LinkStar from "./icons/link-star.svelte";
+import LinkUp from "./icons/link-up.svelte";
+import LinkX from "./icons/link-x.svelte";
 import LinkXmark from "./icons/link-xmark.svelte";
 import Lion from "./icons/lion.svelte";
 import List from "./icons/list.svelte";
+import ListAi from "./icons/list-ai.svelte";
 import ListCheck from "./icons/list-check.svelte";
 import ListChecks from "./icons/list-checks.svelte";
 import ListChevronsDownUp from "./icons/list-chevrons-down-up.svelte";
@@ -6779,8 +7035,10 @@ import Loader from "./icons/loader.svelte";
 import Loader3 from "./icons/loader-3.svelte";
 import Loader4 from "./icons/loader-4.svelte";
 import LoaderCircle from "./icons/loader-circle.svelte";
+import LoaderDense from "./icons/loader-dense.svelte";
 import LoaderPinwheel from "./icons/loader-pinwheel.svelte";
 import LoaderQuarter from "./icons/loader-quarter.svelte";
+import LoaderSlow from "./icons/loader-slow.svelte";
 import Locate from "./icons/locate.svelte";
 import LocateFixed from "./icons/locate-fixed.svelte";
 import LocateOff from "./icons/locate-off.svelte";
@@ -6793,7 +7051,9 @@ import LocationDiscount from "./icons/location-discount.svelte";
 import LocationDollar from "./icons/location-dollar.svelte";
 import LocationDown from "./icons/location-down.svelte";
 import LocationExclamation from "./icons/location-exclamation.svelte";
+import LocationFlame from "./icons/location-flame.svelte";
 import LocationHeart from "./icons/location-heart.svelte";
+import LocationKey from "./icons/location-key.svelte";
 import LocationMinus from "./icons/location-minus.svelte";
 import LocationPause from "./icons/location-pause.svelte";
 import LocationPin from "./icons/location-pin.svelte";
@@ -6801,6 +7061,7 @@ import LocationPlus from "./icons/location-plus.svelte";
 import LocationQuestion from "./icons/location-question.svelte";
 import LocationSearch from "./icons/location-search.svelte";
 import LocationShare from "./icons/location-share.svelte";
+import LocationSpark from "./icons/location-spark.svelte";
 import LocationStar from "./icons/location-star.svelte";
 import LocationUp from "./icons/location-up.svelte";
 import LocationX from "./icons/location-x.svelte";
@@ -6816,6 +7077,7 @@ import LockCog from "./icons/lock-cog.svelte";
 import LockDollar from "./icons/lock-dollar.svelte";
 import LockDown from "./icons/lock-down.svelte";
 import LockExclamation from "./icons/lock-exclamation.svelte";
+import LockFlame from "./icons/lock-flame.svelte";
 import LockHeart from "./icons/lock-heart.svelte";
 import LockKeyhole from "./icons/lock-keyhole.svelte";
 import LockKeyholeOpen from "./icons/lock-keyhole-open.svelte";
@@ -6833,6 +7095,7 @@ import LockPlus from "./icons/lock-plus.svelte";
 import LockQuestion from "./icons/lock-question.svelte";
 import LockSearch from "./icons/lock-search.svelte";
 import LockShare from "./icons/lock-share.svelte";
+import LockSpark from "./icons/lock-spark.svelte";
 import LockSquare from "./icons/lock-square.svelte";
 import LockSquareRounded from "./icons/lock-square-rounded.svelte";
 import LockStar from "./icons/lock-star.svelte";
@@ -6864,6 +7127,7 @@ import LuggageCart from "./icons/luggage-cart.svelte";
 import LuggageLock from "./icons/luggage-lock.svelte";
 import LuggageOff from "./icons/luggage-off.svelte";
 import Lullaby from "./icons/lullaby.svelte";
+import LunarNode from "./icons/lunar-node.svelte";
 import Lungs from "./icons/lungs.svelte";
 import LungsOff from "./icons/lungs-off.svelte";
 import MacControlKey from "./icons/mac-control-key.svelte";
@@ -6893,9 +7157,11 @@ import MailDown from "./icons/mail-down.svelte";
 import MailExclamation from "./icons/mail-exclamation.svelte";
 import MailFast from "./icons/mail-fast.svelte";
 import MailFilled from "./icons/mail-filled.svelte";
+import MailFlame from "./icons/mail-flame.svelte";
 import MailForward from "./icons/mail-forward.svelte";
 import MailHeart from "./icons/mail-heart.svelte";
 import MailIn from "./icons/mail-in.svelte";
+import MailKey from "./icons/mail-key.svelte";
 import MailLock from "./icons/mail-lock.svelte";
 import MailMinus from "./icons/mail-minus.svelte";
 import MailOff from "./icons/mail-off.svelte";
@@ -6933,7 +7199,9 @@ import MapDollar from "./icons/map-dollar.svelte";
 import MapDown from "./icons/map-down.svelte";
 import MapEast from "./icons/map-east.svelte";
 import MapExclamation from "./icons/map-exclamation.svelte";
+import MapFlame from "./icons/map-flame.svelte";
 import MapHeart from "./icons/map-heart.svelte";
+import MapKey from "./icons/map-key.svelte";
 import MapLock from "./icons/map-lock.svelte";
 import MapMinus from "./icons/map-minus.svelte";
 import MapNorth from "./icons/map-north.svelte";
@@ -6953,8 +7221,10 @@ import MapPinDistance from "./icons/map-pin-distance.svelte";
 import MapPinDollar from "./icons/map-pin-dollar.svelte";
 import MapPinDown from "./icons/map-pin-down.svelte";
 import MapPinExclamation from "./icons/map-pin-exclamation.svelte";
+import MapPinFlame from "./icons/map-pin-flame.svelte";
 import MapPinHeart from "./icons/map-pin-heart.svelte";
 import MapPinHouse from "./icons/map-pin-house.svelte";
+import MapPinKey from "./icons/map-pin-key.svelte";
 import MapPinMinus from "./icons/map-pin-minus.svelte";
 import MapPinMinusInside from "./icons/map-pin-minus-inside.svelte";
 import MapPinOff from "./icons/map-pin-off.svelte";
@@ -6966,6 +7236,7 @@ import MapPinPlusInside from "./icons/map-pin-plus-inside.svelte";
 import MapPinQuestion from "./icons/map-pin-question.svelte";
 import MapPinSearch from "./icons/map-pin-search.svelte";
 import MapPinShare from "./icons/map-pin-share.svelte";
+import MapPinSpark from "./icons/map-pin-spark.svelte";
 import MapPinSquareUser from "./icons/map-pin-square-user.svelte";
 import MapPinStar from "./icons/map-pin-star.svelte";
 import MapPinUp from "./icons/map-pin-up.svelte";
@@ -6982,6 +7253,7 @@ import MapSearch from "./icons/map-search.svelte";
 import MapShare from "./icons/map-share.svelte";
 import MapShield from "./icons/map-shield.svelte";
 import MapSouth from "./icons/map-south.svelte";
+import MapSpark from "./icons/map-spark.svelte";
 import MapStar from "./icons/map-star.svelte";
 import MapUp from "./icons/map-up.svelte";
 import MapWest from "./icons/map-west.svelte";
@@ -7089,6 +7361,7 @@ import Menu4 from "./icons/menu-4.svelte";
 import MenuDeep from "./icons/menu-deep.svelte";
 import MenuOrder from "./icons/menu-order.svelte";
 import MenuScale from "./icons/menu-scale.svelte";
+import Mercury from "./icons/mercury.svelte";
 import Merge from "./icons/merge.svelte";
 import Mesh from "./icons/mesh.svelte";
 import Message2 from "./icons/message-2.svelte";
@@ -7101,7 +7374,9 @@ import Message2Cog from "./icons/message-2-cog.svelte";
 import Message2Dollar from "./icons/message-2-dollar.svelte";
 import Message2Down from "./icons/message-2-down.svelte";
 import Message2Exclamation from "./icons/message-2-exclamation.svelte";
+import Message2Flame from "./icons/message-2-flame.svelte";
 import Message2Heart from "./icons/message-2-heart.svelte";
+import Message2Key from "./icons/message-2-key.svelte";
 import Message2Minus from "./icons/message-2-minus.svelte";
 import Message2Off from "./icons/message-2-off.svelte";
 import Message2Pause from "./icons/message-2-pause.svelte";
@@ -7110,6 +7385,7 @@ import Message2Plus from "./icons/message-2-plus.svelte";
 import Message2Question from "./icons/message-2-question.svelte";
 import Message2Search from "./icons/message-2-search.svelte";
 import Message2Share from "./icons/message-2-share.svelte";
+import Message2Spark from "./icons/message-2-spark.svelte";
 import Message2Sparkle from "./icons/message-2-sparkle.svelte";
 import Message2Star from "./icons/message-2-star.svelte";
 import Message2Up from "./icons/message-2-up.svelte";
@@ -7129,7 +7405,9 @@ import MessageCircleDashedCheck from "./icons/message-circle-dashed-check.svelte
 import MessageCircleDollar from "./icons/message-circle-dollar.svelte";
 import MessageCircleDown from "./icons/message-circle-down.svelte";
 import MessageCircleExclamation from "./icons/message-circle-exclamation.svelte";
+import MessageCircleFlame from "./icons/message-circle-flame.svelte";
 import MessageCircleHeart from "./icons/message-circle-heart.svelte";
+import MessageCircleKey from "./icons/message-circle-key.svelte";
 import MessageCircleMinus from "./icons/message-circle-minus.svelte";
 import MessageCircleMore from "./icons/message-circle-more.svelte";
 import MessageCircleOff from "./icons/message-circle-off.svelte";
@@ -7140,6 +7418,7 @@ import MessageCircleQuestionMark from "./icons/message-circle-question-mark.svel
 import MessageCircleReply from "./icons/message-circle-reply.svelte";
 import MessageCircleSearch from "./icons/message-circle-search.svelte";
 import MessageCircleShare from "./icons/message-circle-share.svelte";
+import MessageCircleSpark from "./icons/message-circle-spark.svelte";
 import MessageCircleStar from "./icons/message-circle-star.svelte";
 import MessageCircleText from "./icons/message-circle-text.svelte";
 import MessageCircleUp from "./icons/message-circle-up.svelte";
@@ -7151,8 +7430,10 @@ import MessageCog from "./icons/message-cog.svelte";
 import MessageDollar from "./icons/message-dollar.svelte";
 import MessageDown from "./icons/message-down.svelte";
 import MessageExclamation from "./icons/message-exclamation.svelte";
+import MessageFlame from "./icons/message-flame.svelte";
 import MessageForward from "./icons/message-forward.svelte";
 import MessageHeart from "./icons/message-heart.svelte";
+import MessageKey from "./icons/message-key.svelte";
 import MessageLanguage from "./icons/message-language.svelte";
 import MessageMinus from "./icons/message-minus.svelte";
 import MessagePause from "./icons/message-pause.svelte";
@@ -7161,6 +7442,7 @@ import MessagePlus from "./icons/message-plus.svelte";
 import MessageQuestion from "./icons/message-question.svelte";
 import MessageSearch from "./icons/message-search.svelte";
 import MessageShare from "./icons/message-share.svelte";
+import MessageSpark from "./icons/message-spark.svelte";
 import MessageSparkle from "./icons/message-sparkle.svelte";
 import MessageSquare from "./icons/message-square.svelte";
 import MessageSquareChart from "./icons/message-square-chart.svelte";
@@ -7296,9 +7578,17 @@ import MonitorX from "./icons/monitor-x.svelte";
 import Monkeybar from "./icons/monkeybar.svelte";
 import Moon from "./icons/moon.svelte";
 import Moon2 from "./icons/moon-2.svelte";
+import MoonFirstQuarter from "./icons/moon-first-quarter.svelte";
+import MoonFull from "./icons/moon-full.svelte";
+import MoonLastQuarter from "./icons/moon-last-quarter.svelte";
+import MoonNew from "./icons/moon-new.svelte";
 import MoonOff from "./icons/moon-off.svelte";
 import MoonSat from "./icons/moon-sat.svelte";
 import MoonStar from "./icons/moon-star.svelte";
+import MoonWaningCrescent from "./icons/moon-waning-crescent.svelte";
+import MoonWaningGibbous from "./icons/moon-waning-gibbous.svelte";
+import MoonWaxingCrescent from "./icons/moon-waxing-crescent.svelte";
+import MoonWaxingGibbous from "./icons/moon-waxing-gibbous.svelte";
 import Mop from "./icons/mop.svelte";
 import MopSparkles from "./icons/mop-sparkles.svelte";
 import Moped from "./icons/moped.svelte";
@@ -7369,7 +7659,9 @@ import MusicDollar from "./icons/music-dollar.svelte";
 import MusicDoubleNote from "./icons/music-double-note.svelte";
 import MusicDown from "./icons/music-down.svelte";
 import MusicExclamation from "./icons/music-exclamation.svelte";
+import MusicFlame from "./icons/music-flame.svelte";
 import MusicHeart from "./icons/music-heart.svelte";
+import MusicKey from "./icons/music-key.svelte";
 import MusicMinus from "./icons/music-minus.svelte";
 import MusicNote from "./icons/music-note.svelte";
 import MusicNotePlus from "./icons/music-note-plus.svelte";
@@ -7382,6 +7674,7 @@ import MusicPlus from "./icons/music-plus.svelte";
 import MusicQuestion from "./icons/music-question.svelte";
 import MusicSearch from "./icons/music-search.svelte";
 import MusicShare from "./icons/music-share.svelte";
+import MusicSpark from "./icons/music-spark.svelte";
 import MusicStar from "./icons/music-star.svelte";
 import MusicUp from "./icons/music-up.svelte";
 import MusicVideo from "./icons/music-video.svelte";
@@ -7401,7 +7694,9 @@ import NavigationDollar from "./icons/navigation-dollar.svelte";
 import NavigationDown from "./icons/navigation-down.svelte";
 import NavigationEast from "./icons/navigation-east.svelte";
 import NavigationExclamation from "./icons/navigation-exclamation.svelte";
+import NavigationFlame from "./icons/navigation-flame.svelte";
 import NavigationHeart from "./icons/navigation-heart.svelte";
+import NavigationKey from "./icons/navigation-key.svelte";
 import NavigationMinus from "./icons/navigation-minus.svelte";
 import NavigationNorth from "./icons/navigation-north.svelte";
 import NavigationOff from "./icons/navigation-off.svelte";
@@ -7412,6 +7707,7 @@ import NavigationQuestion from "./icons/navigation-question.svelte";
 import NavigationSearch from "./icons/navigation-search.svelte";
 import NavigationShare from "./icons/navigation-share.svelte";
 import NavigationSouth from "./icons/navigation-south.svelte";
+import NavigationSpark from "./icons/navigation-spark.svelte";
 import NavigationStar from "./icons/navigation-star.svelte";
 import NavigationTop from "./icons/navigation-top.svelte";
 import NavigationUp from "./icons/navigation-up.svelte";
@@ -7423,6 +7719,7 @@ import Needle from "./icons/needle.svelte";
 import NeedleThread from "./icons/needle-thread.svelte";
 import Neighbourhood from "./icons/neighbourhood.svelte";
 import NepaliRupee from "./icons/nepali-rupee.svelte";
+import Neptune from "./icons/neptune.svelte";
 import Network from "./icons/network.svelte";
 import NetworkAlert from "./icons/network-alert.svelte";
 import NetworkLeft from "./icons/network-left.svelte";
@@ -7457,6 +7754,7 @@ import NotebookText from "./icons/notebook-text.svelte";
 import NotepadText from "./icons/notepad-text.svelte";
 import NotepadTextDashed from "./icons/notepad-text-dashed.svelte";
 import Notes from "./icons/notes.svelte";
+import NotesAi from "./icons/notes-ai.svelte";
 import NotesOff from "./icons/notes-off.svelte";
 import Notification from "./icons/notification.svelte";
 import NotificationOff from "./icons/notification-off.svelte";
@@ -7468,6 +7766,7 @@ import Number1 from "./icons/number-1.svelte";
 import Number1Small from "./icons/number-1-small.svelte";
 import Number10 from "./icons/number-10.svelte";
 import Number10Small from "./icons/number-10-small.svelte";
+import Number100Dots from "./icons/number-100-dots.svelte";
 import Number100Small from "./icons/number-100-small.svelte";
 import Number11 from "./icons/number-11.svelte";
 import Number11Small from "./icons/number-11-small.svelte";
@@ -7615,6 +7914,7 @@ import OpenInBrowser from "./icons/open-in-browser.svelte";
 import OpenInWindow from "./icons/open-in-window.svelte";
 import OpenSelect from "./icons/open-select.svelte";
 import OpenSelectHandGesture from "./icons/open-select-hand-gesture.svelte";
+import Opposition from "./icons/opposition.svelte";
 import Option from "./icons/option.svelte";
 import Orange from "./icons/orange.svelte";
 import OrangeHalf from "./icons/orange-half.svelte";
@@ -7640,6 +7940,7 @@ import PackageLock from "./icons/package-lock.svelte";
 import PackageMinus from "./icons/package-minus.svelte";
 import PackageOff from "./icons/package-off.svelte";
 import PackageOpen from "./icons/package-open.svelte";
+import PackagePin from "./icons/package-pin.svelte";
 import PackagePlus from "./icons/package-plus.svelte";
 import PackageSearch from "./icons/package-search.svelte";
 import PackageX from "./icons/package-x.svelte";
@@ -7707,6 +8008,7 @@ import Park from "./icons/park.svelte";
 import Parking from "./icons/parking.svelte";
 import ParkingMeter from "./icons/parking-meter.svelte";
 import ParkingOff from "./icons/parking-off.svelte";
+import ParkingPin from "./icons/parking-pin.svelte";
 import PartyPopper from "./icons/party-popper.svelte";
 import Passport from "./icons/passport.svelte";
 import Password from "./icons/password.svelte";
@@ -7752,7 +8054,9 @@ import PencilDiscount from "./icons/pencil-discount.svelte";
 import PencilDollar from "./icons/pencil-dollar.svelte";
 import PencilDown from "./icons/pencil-down.svelte";
 import PencilExclamation from "./icons/pencil-exclamation.svelte";
+import PencilFlame from "./icons/pencil-flame.svelte";
 import PencilHeart from "./icons/pencil-heart.svelte";
+import PencilKey from "./icons/pencil-key.svelte";
 import PencilLine from "./icons/pencil-line.svelte";
 import PencilMinus from "./icons/pencil-minus.svelte";
 import PencilOff from "./icons/pencil-off.svelte";
@@ -7764,6 +8068,7 @@ import PencilRuler from "./icons/pencil-ruler.svelte";
 import PencilScribble from "./icons/pencil-scribble.svelte";
 import PencilSearch from "./icons/pencil-search.svelte";
 import PencilShare from "./icons/pencil-share.svelte";
+import PencilSpark from "./icons/pencil-spark.svelte";
 import PencilSparkles from "./icons/pencil-sparkles.svelte";
 import PencilStar from "./icons/pencil-star.svelte";
 import PencilUp from "./icons/pencil-up.svelte";
@@ -7810,6 +8115,7 @@ import Percentage80 from "./icons/percentage-80.svelte";
 import Percentage90 from "./icons/percentage-90.svelte";
 import PerfumeBottle from "./icons/perfume-bottle.svelte";
 import PersonArmsSpread from "./icons/person-arms-spread.svelte";
+import PersonMindBody from "./icons/person-mind-body.svelte";
 import PersonSimpleCircle from "./icons/person-simple-circle.svelte";
 import PersonSimpleTaiChi from "./icons/person-simple-tai-chi.svelte";
 import PersonSimpleThrow from "./icons/person-simple-throw.svelte";
@@ -7837,9 +8143,13 @@ import PhoneMissed from "./icons/phone-missed.svelte";
 import PhoneOff from "./icons/phone-off.svelte";
 import PhoneOutgoing from "./icons/phone-outgoing.svelte";
 import PhonePause from "./icons/phone-pause.svelte";
+import PhonePin from "./icons/phone-pin.svelte";
 import PhonePlus from "./icons/phone-plus.svelte";
 import PhoneSpark from "./icons/phone-spark.svelte";
 import PhoneX from "./icons/phone-x.svelte";
+import PhotoCompare from "./icons/photo-compare.svelte";
+import PhotoFlame from "./icons/photo-flame.svelte";
+import PhotoKey from "./icons/photo-key.svelte";
 import Physiotherapist from "./icons/physiotherapist.svelte";
 import Pi from "./icons/pi.svelte";
 import Piano from "./icons/piano.svelte";
@@ -7882,6 +8192,7 @@ import Plane from "./icons/plane.svelte";
 import PlaneInflight from "./icons/plane-inflight.svelte";
 import PlaneLanding from "./icons/plane-landing.svelte";
 import PlaneOff from "./icons/plane-off.svelte";
+import PlanePin from "./icons/plane-pin.svelte";
 import PlaneTakeoff from "./icons/plane-takeoff.svelte";
 import Planet from "./icons/planet.svelte";
 import PlanetOff from "./icons/planet-off.svelte";
@@ -7949,6 +8260,7 @@ import Plunger from "./icons/plunger.svelte";
 import Plus from "./icons/plus.svelte";
 import PlusEqual from "./icons/plus-equal.svelte";
 import PlusMinus from "./icons/plus-minus.svelte";
+import Pluto from "./icons/pluto.svelte";
 import Png from "./icons/png.svelte";
 import PocketKnife from "./icons/pocket-knife.svelte";
 import Podium from "./icons/podium.svelte";
@@ -7970,7 +8282,9 @@ import PointerCollaboration2 from "./icons/pointer-collaboration-2.svelte";
 import PointerDollar from "./icons/pointer-dollar.svelte";
 import PointerDown from "./icons/pointer-down.svelte";
 import PointerExclamation from "./icons/pointer-exclamation.svelte";
+import PointerFlame from "./icons/pointer-flame.svelte";
 import PointerHeart from "./icons/pointer-heart.svelte";
+import PointerKey from "./icons/pointer-key.svelte";
 import PointerMinus from "./icons/pointer-minus.svelte";
 import PointerOff from "./icons/pointer-off.svelte";
 import PointerPause from "./icons/pointer-pause.svelte";
@@ -7979,6 +8293,7 @@ import PointerPlus from "./icons/pointer-plus.svelte";
 import PointerQuestion from "./icons/pointer-question.svelte";
 import PointerSearch from "./icons/pointer-search.svelte";
 import PointerShare from "./icons/pointer-share.svelte";
+import PointerSpark from "./icons/pointer-spark.svelte";
 import PointerStar from "./icons/pointer-star.svelte";
 import PointerUp from "./icons/pointer-up.svelte";
 import PointerX from "./icons/pointer-x.svelte";
@@ -8054,6 +8369,7 @@ import Pyramid from "./icons/pyramid.svelte";
 import PyramidOff from "./icons/pyramid-off.svelte";
 import PyramidPlus from "./icons/pyramid-plus.svelte";
 import QrCode from "./icons/qr-code.svelte";
+import QrCodeFrame from "./icons/qr-code-frame.svelte";
 import QrcodeOff from "./icons/qrcode-off.svelte";
 import QuestionMark from "./icons/question-mark.svelte";
 import QueuePopIn from "./icons/queue-pop-in.svelte";
@@ -8224,8 +8540,10 @@ import RoadHorizon from "./icons/road-horizon.svelte";
 import RoadOff from "./icons/road-off.svelte";
 import RoadSign from "./icons/road-sign.svelte";
 import Robot from "./icons/robot.svelte";
+import RobotAi from "./icons/robot-ai.svelte";
 import RobotArm from "./icons/robot-arm.svelte";
 import RobotFace from "./icons/robot-face.svelte";
+import RobotUser from "./icons/robot-user.svelte";
 import RobotVacuum from "./icons/robot-vacuum.svelte";
 import Rocket from "./icons/rocket.svelte";
 import RocketOff from "./icons/rocket-off.svelte";
@@ -8264,6 +8582,7 @@ import RotateCwFadingClock from "./icons/rotate-cw-fading-clock.svelte";
 import RotateCwSparkle from "./icons/rotate-cw-sparkle.svelte";
 import RotateCwSquare from "./icons/rotate-cw-square.svelte";
 import RotateDot from "./icons/rotate-dot.svelte";
+import RotateKey from "./icons/rotate-key.svelte";
 import RotateLock from "./icons/rotate-lock.svelte";
 import RotateRectangle from "./icons/rotate-rectangle.svelte";
 import Roulette from "./icons/roulette.svelte";
@@ -8276,6 +8595,7 @@ import RouteOff from "./icons/route-off.svelte";
 import RouteScan from "./icons/route-scan.svelte";
 import RouteSquare from "./icons/route-square.svelte";
 import RouteSquare2 from "./icons/route-square-2.svelte";
+import RouteText from "./icons/route-text.svelte";
 import RouteX from "./icons/route-x.svelte";
 import RouteX2 from "./icons/route-x-2.svelte";
 import Router from "./icons/router.svelte";
@@ -8328,6 +8648,7 @@ import Sandwich from "./icons/sandwich.svelte";
 import Satellite from "./icons/satellite.svelte";
 import SatelliteDish from "./icons/satellite-dish.svelte";
 import SatelliteOff from "./icons/satellite-off.svelte";
+import Saturn from "./icons/saturn.svelte";
 import SaudiRiyal from "./icons/saudi-riyal.svelte";
 import Sausage from "./icons/sausage.svelte";
 import Save from "./icons/save.svelte";
@@ -8368,6 +8689,7 @@ import SchemaOff from "./icons/schema-off.svelte";
 import School from "./icons/school.svelte";
 import SchoolBell from "./icons/school-bell.svelte";
 import SchoolOff from "./icons/school-off.svelte";
+import SchoolPin from "./icons/school-pin.svelte";
 import Scissors from "./icons/scissors.svelte";
 import ScissorsLineDashed from "./icons/scissors-line-dashed.svelte";
 import ScissorsOff from "./icons/scissors-off.svelte";
@@ -8425,6 +8747,9 @@ import SelectionInverse from "./icons/selection-inverse.svelte";
 import SelectionOff from "./icons/selection-off.svelte";
 import SelectionPlus from "./icons/selection-plus.svelte";
 import SelectiveTool from "./icons/selective-tool.svelte";
+import SelectorOff from "./icons/selector-off.svelte";
+import SelfHosting from "./icons/self-hosting.svelte";
+import SemiTrailer from "./icons/semi-trailer.svelte";
 import Send from "./icons/send.svelte";
 import Send2 from "./icons/send-2.svelte";
 import SendDollars from "./icons/send-dollars.svelte";
@@ -8465,7 +8790,9 @@ import SettingsCog from "./icons/settings-cog.svelte";
 import SettingsDollar from "./icons/settings-dollar.svelte";
 import SettingsDown from "./icons/settings-down.svelte";
 import SettingsExclamation from "./icons/settings-exclamation.svelte";
+import SettingsFlame from "./icons/settings-flame.svelte";
 import SettingsHeart from "./icons/settings-heart.svelte";
+import SettingsKey from "./icons/settings-key.svelte";
 import SettingsMinus from "./icons/settings-minus.svelte";
 import SettingsOff from "./icons/settings-off.svelte";
 import SettingsPause from "./icons/settings-pause.svelte";
@@ -8510,9 +8837,11 @@ import ShieldDown from "./icons/shield-down.svelte";
 import ShieldDownload from "./icons/shield-download.svelte";
 import ShieldEllipsis from "./icons/shield-ellipsis.svelte";
 import ShieldEye from "./icons/shield-eye.svelte";
+import ShieldFlame from "./icons/shield-flame.svelte";
 import ShieldHalf from "./icons/shield-half.svelte";
 import ShieldHeart from "./icons/shield-heart.svelte";
 import ShieldHouse from "./icons/shield-house.svelte";
+import ShieldKey from "./icons/shield-key.svelte";
 import ShieldKeyhole from "./icons/shield-keyhole.svelte";
 import ShieldLoading from "./icons/shield-loading.svelte";
 import ShieldLock from "./icons/shield-lock.svelte";
@@ -8524,6 +8853,7 @@ import ShieldPlus from "./icons/shield-plus.svelte";
 import ShieldQuestionMark from "./icons/shield-question-mark.svelte";
 import ShieldSearch from "./icons/shield-search.svelte";
 import ShieldShare from "./icons/shield-share.svelte";
+import ShieldSpark from "./icons/shield-spark.svelte";
 import ShieldStar from "./icons/shield-star.svelte";
 import ShieldUp from "./icons/shield-up.svelte";
 import ShieldUpload from "./icons/shield-upload.svelte";
@@ -8548,16 +8878,28 @@ import ShopWindow from "./icons/shop-window.svelte";
 import ShoppingBag from "./icons/shopping-bag.svelte";
 import ShoppingBagArrowDown from "./icons/shopping-bag-arrow-down.svelte";
 import ShoppingBagArrowUp from "./icons/shopping-bag-arrow-up.svelte";
+import ShoppingBagBolt from "./icons/shopping-bag-bolt.svelte";
+import ShoppingBagCancel from "./icons/shopping-bag-cancel.svelte";
 import ShoppingBagCheck from "./icons/shopping-bag-check.svelte";
+import ShoppingBagCode from "./icons/shopping-bag-code.svelte";
+import ShoppingBagCog from "./icons/shopping-bag-cog.svelte";
 import ShoppingBagDiscount from "./icons/shopping-bag-discount.svelte";
+import ShoppingBagDollar from "./icons/shopping-bag-dollar.svelte";
+import ShoppingBagDown from "./icons/shopping-bag-down.svelte";
 import ShoppingBagEdit from "./icons/shopping-bag-edit.svelte";
 import ShoppingBagExclamation from "./icons/shopping-bag-exclamation.svelte";
 import ShoppingBagHeart from "./icons/shopping-bag-heart.svelte";
 import ShoppingBagMinus from "./icons/shopping-bag-minus.svelte";
 import ShoppingBagOpen from "./icons/shopping-bag-open.svelte";
+import ShoppingBagPause from "./icons/shopping-bag-pause.svelte";
+import ShoppingBagPin from "./icons/shopping-bag-pin.svelte";
 import ShoppingBagPlus from "./icons/shopping-bag-plus.svelte";
 import ShoppingBagPocket from "./icons/shopping-bag-pocket.svelte";
+import ShoppingBagQuestion from "./icons/shopping-bag-question.svelte";
 import ShoppingBagSearch from "./icons/shopping-bag-search.svelte";
+import ShoppingBagShare from "./icons/shopping-bag-share.svelte";
+import ShoppingBagStar from "./icons/shopping-bag-star.svelte";
+import ShoppingBagUp from "./icons/shopping-bag-up.svelte";
 import ShoppingBagWarning from "./icons/shopping-bag-warning.svelte";
 import ShoppingBagX from "./icons/shopping-bag-x.svelte";
 import ShoppingBasket from "./icons/shopping-basket.svelte";
@@ -8593,7 +8935,9 @@ import ShoppingCartDiscount from "./icons/shopping-cart-discount.svelte";
 import ShoppingCartDollar from "./icons/shopping-cart-dollar.svelte";
 import ShoppingCartDown from "./icons/shopping-cart-down.svelte";
 import ShoppingCartExclamation from "./icons/shopping-cart-exclamation.svelte";
+import ShoppingCartFlame from "./icons/shopping-cart-flame.svelte";
 import ShoppingCartHeart from "./icons/shopping-cart-heart.svelte";
+import ShoppingCartKey from "./icons/shopping-cart-key.svelte";
 import ShoppingCartMinus from "./icons/shopping-cart-minus.svelte";
 import ShoppingCartOff from "./icons/shopping-cart-off.svelte";
 import ShoppingCartPause from "./icons/shopping-cart-pause.svelte";
@@ -8602,6 +8946,7 @@ import ShoppingCartPlus from "./icons/shopping-cart-plus.svelte";
 import ShoppingCartQuestion from "./icons/shopping-cart-question.svelte";
 import ShoppingCartSearch from "./icons/shopping-cart-search.svelte";
 import ShoppingCartShare from "./icons/shopping-cart-share.svelte";
+import ShoppingCartSpark from "./icons/shopping-cart-spark.svelte";
 import ShoppingCartStar from "./icons/shopping-cart-star.svelte";
 import ShoppingCartUp from "./icons/shopping-cart-up.svelte";
 import ShoppingCartX from "./icons/shopping-cart-x.svelte";
@@ -8651,7 +8996,9 @@ import Sink from "./icons/sink.svelte";
 import Siren from "./icons/siren.svelte";
 import SirenOff from "./icons/siren-off.svelte";
 import Sitemap from "./icons/sitemap.svelte";
+import SitemapMinus from "./icons/sitemap-minus.svelte";
 import SitemapOff from "./icons/sitemap-off.svelte";
+import SitemapPlus from "./icons/sitemap-plus.svelte";
 import SixteenthNotes from "./icons/sixteenth-notes.svelte";
 import Skateboard from "./icons/skateboard.svelte";
 import SkateboardOff from "./icons/skateboard-off.svelte";
@@ -8737,6 +9084,7 @@ import Snail from "./icons/snail.svelte";
 import Snowboarding from "./icons/snowboarding.svelte";
 import Snowflake from "./icons/snowflake.svelte";
 import SnowflakeOff from "./icons/snowflake-off.svelte";
+import SnowflakeSun from "./icons/snowflake-sun.svelte";
 import Snowman from "./icons/snowman.svelte";
 import Soap from "./icons/soap.svelte";
 import SoapDispenserDroplet from "./icons/soap-dispenser-droplet.svelte";
@@ -8757,11 +9105,14 @@ import Sort09 from "./icons/sort-0-9.svelte";
 import Sort90 from "./icons/sort-9-0.svelte";
 import SortAZ from "./icons/sort-a-z.svelte";
 import SortAscending2 from "./icons/sort-ascending-2.svelte";
+import SortAscendingOff from "./icons/sort-ascending-off.svelte";
 import SortAscendingShapes from "./icons/sort-ascending-shapes.svelte";
 import SortAscendingSmallBig from "./icons/sort-ascending-small-big.svelte";
 import SortDescending2 from "./icons/sort-descending-2.svelte";
+import SortDescendingOff from "./icons/sort-descending-off.svelte";
 import SortDescendingShapes from "./icons/sort-descending-shapes.svelte";
 import SortDescendingSmallBig from "./icons/sort-descending-small-big.svelte";
+import SortOff from "./icons/sort-off.svelte";
 import SortZA from "./icons/sort-z-a.svelte";
 import Sos from "./icons/sos.svelte";
 import SoundMin from "./icons/sound-min.svelte";
@@ -8854,6 +9205,10 @@ import SquareChevronsLeft from "./icons/square-chevrons-left.svelte";
 import SquareChevronsRight from "./icons/square-chevrons-right.svelte";
 import SquareChevronsUp from "./icons/square-chevrons-up.svelte";
 import SquareCode from "./icons/square-code.svelte";
+import SquareCornerBottomLeft from "./icons/square-corner-bottom-left.svelte";
+import SquareCornerBottomRight from "./icons/square-corner-bottom-right.svelte";
+import SquareCornerTopLeft from "./icons/square-corner-top-left.svelte";
+import SquareCornerTopRight from "./icons/square-corner-top-right.svelte";
 import SquareDashed from "./icons/square-dashed.svelte";
 import SquareDashedBottom from "./icons/square-dashed-bottom.svelte";
 import SquareDashedBottomCode from "./icons/square-dashed-bottom-code.svelte";
@@ -9076,6 +9431,7 @@ import StarOff from "./icons/star-off.svelte";
 import StarPlus from "./icons/star-plus.svelte";
 import StarSmile from "./icons/star-smile.svelte";
 import StarX from "./icons/star-x.svelte";
+import Starburst from "./icons/starburst.svelte";
 import Starfish from "./icons/starfish.svelte";
 import StarsOff from "./icons/stars-off.svelte";
 import StatDown from "./icons/stat-down.svelte";
@@ -9136,6 +9492,7 @@ import Suggestion from "./icons/suggestion.svelte";
 import SumOff from "./icons/sum-off.svelte";
 import Summary from "./icons/summary.svelte";
 import Sun from "./icons/sun.svelte";
+import SunArrowUp from "./icons/sun-arrow-up.svelte";
 import SunDim from "./icons/sun-dim.svelte";
 import SunElectricity from "./icons/sun-electricity.svelte";
 import SunHigh from "./icons/sun-high.svelte";
@@ -9193,13 +9550,21 @@ import TabClose from "./icons/tab-close.svelte";
 import Table from "./icons/table.svelte";
 import Table2 from "./icons/table-2.svelte";
 import Table2Columns from "./icons/table-2-columns.svelte";
+import TableAi from "./icons/table-ai.svelte";
 import TableAlias from "./icons/table-alias.svelte";
+import TableBolt from "./icons/table-bolt.svelte";
+import TableCancel from "./icons/table-cancel.svelte";
 import TableCellsMerge from "./icons/table-cells-merge.svelte";
 import TableCellsSplit from "./icons/table-cells-split.svelte";
+import TableCheck from "./icons/table-check.svelte";
+import TableCode from "./icons/table-code.svelte";
+import TableCog from "./icons/table-cog.svelte";
 import TableColumn from "./icons/table-column.svelte";
 import TableColumnsSplit from "./icons/table-columns-split.svelte";
 import TableDashed from "./icons/table-dashed.svelte";
+import TableDollar from "./icons/table-dollar.svelte";
 import TableDown from "./icons/table-down.svelte";
+import TableExclamation from "./icons/table-exclamation.svelte";
 import TableExport from "./icons/table-export.svelte";
 import TableHeart from "./icons/table-heart.svelte";
 import TableImport from "./icons/table-import.svelte";
@@ -9207,14 +9572,21 @@ import TableMinus from "./icons/table-minus.svelte";
 import TableOfContents from "./icons/table-of-contents.svelte";
 import TableOff from "./icons/table-off.svelte";
 import TableOptions from "./icons/table-options.svelte";
+import TablePause from "./icons/table-pause.svelte";
+import TablePin from "./icons/table-pin.svelte";
 import TablePlus from "./icons/table-plus.svelte";
 import TableProperties from "./icons/table-properties.svelte";
+import TableQuestion from "./icons/table-question.svelte";
 import TableRow from "./icons/table-row.svelte";
 import TableRows from "./icons/table-rows.svelte";
 import TableRowsSplit from "./icons/table-rows-split.svelte";
+import TableSearch from "./icons/table-search.svelte";
 import TableShare from "./icons/table-share.svelte";
 import TableShortcut from "./icons/table-shortcut.svelte";
 import TableSpark from "./icons/table-spark.svelte";
+import TableStar from "./icons/table-star.svelte";
+import TableUp from "./icons/table-up.svelte";
+import TableX from "./icons/table-x.svelte";
 import Tablet from "./icons/tablet.svelte";
 import TabletHorizontal from "./icons/tablet-horizontal.svelte";
 import TabletHorizontalBolt from "./icons/tablet-horizontal-bolt.svelte";
@@ -9242,11 +9614,27 @@ import Tablets from "./icons/tablets.svelte";
 import Tabs from "./icons/tabs.svelte";
 import Taco from "./icons/taco.svelte";
 import Tag from "./icons/tag.svelte";
+import TagBolt from "./icons/tag-bolt.svelte";
+import TagCancel from "./icons/tag-cancel.svelte";
+import TagCheck from "./icons/tag-check.svelte";
 import TagChevron from "./icons/tag-chevron.svelte";
+import TagCode from "./icons/tag-code.svelte";
+import TagCog from "./icons/tag-cog.svelte";
+import TagDollar from "./icons/tag-dollar.svelte";
+import TagDown from "./icons/tag-down.svelte";
+import TagExclamation from "./icons/tag-exclamation.svelte";
+import TagHeart from "./icons/tag-heart.svelte";
 import TagMinus from "./icons/tag-minus.svelte";
 import TagOff from "./icons/tag-off.svelte";
+import TagPause from "./icons/tag-pause.svelte";
+import TagPin from "./icons/tag-pin.svelte";
 import TagPlus from "./icons/tag-plus.svelte";
+import TagQuestion from "./icons/tag-question.svelte";
+import TagSearch from "./icons/tag-search.svelte";
+import TagShare from "./icons/tag-share.svelte";
+import TagStar from "./icons/tag-star.svelte";
 import TagStarred from "./icons/tag-starred.svelte";
+import TagUp from "./icons/tag-up.svelte";
 import TagX from "./icons/tag-x.svelte";
 import Tags from "./icons/tags.svelte";
 import TagsChevronDown from "./icons/tags-chevron-down.svelte";
@@ -9285,9 +9673,11 @@ import TemplateOff from "./icons/template-off.svelte";
 import TennisBall from "./icons/tennis-ball.svelte";
 import Tent from "./icons/tent.svelte";
 import TentOff from "./icons/tent-off.svelte";
+import TentPin from "./icons/tent-pin.svelte";
 import TentTree from "./icons/tent-tree.svelte";
 import Terminal from "./icons/terminal.svelte";
 import Terminal2 from "./icons/terminal-2.svelte";
+import TerminalAi from "./icons/terminal-ai.svelte";
 import TestPipe2 from "./icons/test-pipe-2.svelte";
 import TestPipeOff from "./icons/test-pipe-off.svelte";
 import TestTube from "./icons/test-tube.svelte";
@@ -9309,6 +9699,7 @@ import TextColumns from "./icons/text-columns.svelte";
 import TextCursor from "./icons/text-cursor.svelte";
 import TextCursorInput from "./icons/text-cursor-input.svelte";
 import TextGrammar from "./icons/text-grammar.svelte";
+import TextHeight from "./icons/text-height.svelte";
 import TextInitial from "./icons/text-initial.svelte";
 import TextOrientation from "./icons/text-orientation.svelte";
 import TextOutline from "./icons/text-outline.svelte";
@@ -9327,6 +9718,7 @@ import TextSize from "./icons/text-size.svelte";
 import TextSquare from "./icons/text-square.svelte";
 import TextTOff from "./icons/text-t-off.svelte";
 import TextToSpeech from "./icons/text-to-speech.svelte";
+import TextWidth from "./icons/text-width.svelte";
 import TextWrap from "./icons/text-wrap.svelte";
 import TextWrapColumn from "./icons/text-wrap-column.svelte";
 import TextWrapDisabled from "./icons/text-wrap-disabled.svelte";
@@ -9412,6 +9804,7 @@ import Tools from "./icons/tools.svelte";
 import ToolsKitchen from "./icons/tools-kitchen.svelte";
 import ToolsKitchen2 from "./icons/tools-kitchen-2.svelte";
 import ToolsKitchen2Off from "./icons/tools-kitchen-2-off.svelte";
+import ToolsKitchen2Pin from "./icons/tools-kitchen-2-pin.svelte";
 import ToolsKitchen3 from "./icons/tools-kitchen-3.svelte";
 import ToolsKitchenOff from "./icons/tools-kitchen-off.svelte";
 import ToolsOff from "./icons/tools-off.svelte";
@@ -9489,6 +9882,8 @@ import Trapezoid from "./icons/trapezoid.svelte";
 import Trash from "./icons/trash.svelte";
 import TrashOff from "./icons/trash-off.svelte";
 import TrashX from "./icons/trash-x.svelte";
+import TrayEmpty from "./icons/tray-empty.svelte";
+import TrayFilled from "./icons/tray-filled.svelte";
 import Treadmill from "./icons/treadmill.svelte";
 import TreasureChest from "./icons/treasure-chest.svelte";
 import TreasureMap from "./icons/treasure-map.svelte";
@@ -9521,6 +9916,7 @@ import TriangleRight from "./icons/triangle-right.svelte";
 import Triangles from "./icons/triangles.svelte";
 import TrianglesCenterlineDashedHorizontal from "./icons/triangles-centerline-dashed-horizontal.svelte";
 import TrianglesCenterlineDashedVertical from "./icons/triangles-centerline-dashed-vertical.svelte";
+import TriangularDistribution from "./icons/triangular-distribution.svelte";
 import Trident from "./icons/trident.svelte";
 import Trolley from "./icons/trolley.svelte";
 import TrolleySuitcase from "./icons/trolley-suitcase.svelte";
@@ -9529,6 +9925,7 @@ import TrophyOff from "./icons/trophy-off.svelte";
 import Trowel from "./icons/trowel.svelte";
 import Truck from "./icons/truck.svelte";
 import TruckDelivery from "./icons/truck-delivery.svelte";
+import TruckDeliveryPin from "./icons/truck-delivery-pin.svelte";
 import TruckElectric from "./icons/truck-electric.svelte";
 import TruckGreen from "./icons/truck-green.svelte";
 import TruckLength from "./icons/truck-length.svelte";
@@ -9580,6 +9977,7 @@ import UnfoldHorizontal from "./icons/unfold-horizontal.svelte";
 import UnfoldVertical from "./icons/unfold-vertical.svelte";
 import Ungroup from "./icons/ungroup.svelte";
 import Unicycle from "./icons/unicycle.svelte";
+import UniformDistribution from "./icons/uniform-distribution.svelte";
 import Uninstall from "./icons/uninstall.svelte";
 import UnionAlt from "./icons/union-alt.svelte";
 import UnionHorizAlt from "./icons/union-horiz-alt.svelte";
@@ -9594,10 +9992,12 @@ import Upload from "./icons/upload.svelte";
 import UploadDataWindow from "./icons/upload-data-window.svelte";
 import UploadSquare from "./icons/upload-square.svelte";
 import Upvote from "./icons/upvote.svelte";
+import Uranus from "./icons/uranus.svelte";
 import Usb from "./icons/usb.svelte";
 import UsbCPort from "./icons/usb-c-port.svelte";
 import UsbDrive from "./icons/usb-drive.svelte";
 import User from "./icons/user.svelte";
+import UserAi from "./icons/user-ai.svelte";
 import UserArrowDownLeft from "./icons/user-arrow-down-left.svelte";
 import UserArrowRight from "./icons/user-arrow-right.svelte";
 import UserBadgeCheck from "./icons/user-badge-check.svelte";
@@ -9619,6 +10019,7 @@ import UserCrown from "./icons/user-crown.svelte";
 import UserDollar from "./icons/user-dollar.svelte";
 import UserDown from "./icons/user-down.svelte";
 import UserExclamation from "./icons/user-exclamation.svelte";
+import UserFlame from "./icons/user-flame.svelte";
 import UserGroup from "./icons/user-group.svelte";
 import UserHeart from "./icons/user-heart.svelte";
 import UserHexagon from "./icons/user-hexagon.svelte";
@@ -9653,21 +10054,41 @@ import UserShare from "./icons/user-share.svelte";
 import UserShield from "./icons/user-shield.svelte";
 import UserSmile from "./icons/user-smile.svelte";
 import UserSound from "./icons/user-sound.svelte";
+import UserSpark from "./icons/user-spark.svelte";
 import UserStar from "./icons/user-star.svelte";
 import UserSwitch from "./icons/user-switch.svelte";
 import UserUp from "./icons/user-up.svelte";
 import UserX from "./icons/user-x.svelte";
 import Users from "./icons/users.svelte";
+import UsersAi from "./icons/users-ai.svelte";
+import UsersBolt from "./icons/users-bolt.svelte";
+import UsersCancel from "./icons/users-cancel.svelte";
+import UsersCheck from "./icons/users-check.svelte";
+import UsersCode from "./icons/users-code.svelte";
+import UsersCog from "./icons/users-cog.svelte";
 import UsersCollaboration from "./icons/users-collaboration.svelte";
+import UsersDollar from "./icons/users-dollar.svelte";
+import UsersDown from "./icons/users-down.svelte";
+import UsersExclamation from "./icons/users-exclamation.svelte";
 import UsersFour from "./icons/users-four.svelte";
+import UsersHeart from "./icons/users-heart.svelte";
 import UsersMinus from "./icons/users-minus.svelte";
+import UsersPause from "./icons/users-pause.svelte";
+import UsersPin from "./icons/users-pin.svelte";
 import UsersPlus from "./icons/users-plus.svelte";
+import UsersQuestion from "./icons/users-question.svelte";
 import UsersRound from "./icons/users-round.svelte";
 import UsersRoundCollaboration from "./icons/users-round-collaboration.svelte";
+import UsersSearch from "./icons/users-search.svelte";
+import UsersShare from "./icons/users-share.svelte";
+import UsersStar from "./icons/users-star.svelte";
 import UsersThree from "./icons/users-three.svelte";
+import UsersUp from "./icons/users-up.svelte";
+import UsersX from "./icons/users-x.svelte";
 import Utensils from "./icons/utensils.svelte";
 import UtensilsCrossed from "./icons/utensils-crossed.svelte";
 import UtilityPole from "./icons/utility-pole.svelte";
+import UtilityTrailer from "./icons/utility-trailer.svelte";
 import UvIndex from "./icons/uv-index.svelte";
 import UxCircle from "./icons/ux-circle.svelte";
 import VaccineBottle from "./icons/vaccine-bottle.svelte";
@@ -9904,6 +10325,10 @@ import Wolf from "./icons/wolf.svelte";
 import Woman from "./icons/woman.svelte";
 import Wood from "./icons/wood.svelte";
 import Workflow from "./icons/workflow.svelte";
+import WorldAi from "./icons/world-ai.svelte";
+import WorldFlame from "./icons/world-flame.svelte";
+import WorldKey from "./icons/world-key.svelte";
+import WorldSpark from "./icons/world-spark.svelte";
 import Worm from "./icons/worm.svelte";
 import WreckingBall from "./icons/wrecking-ball.svelte";
 import Wrench from "./icons/wrench.svelte";
@@ -9988,6 +10413,8 @@ export const ICONS: Record<string, PulsoIcon> = {
   "address-book-off": AddressBookOff,
   "address-book-tabs": AddressBookTabs,
   "address-book-up": AddressBookUp,
+  "adjustments-flame": AdjustmentsFlame,
+  "adjustments-key": AdjustmentsKey,
   "aerial-lift": AerialLift,
   affiliate: Affiliate,
   "african-tree": AfricanTree,
@@ -10048,6 +10475,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "align-box-top-left": AlignBoxTopLeft,
   "align-box-top-right": AlignBoxTopRight,
   "align-center-horizontal": AlignCenterHorizontal,
+  "align-center-justified": AlignCenterJustified,
   "align-center-vertical": AlignCenterVertical,
   "align-end-horizontal": AlignEndHorizontal,
   "align-end-vertical": AlignEndVertical,
@@ -10060,7 +10488,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "align-horizontal-space-around": AlignHorizontalSpaceAround,
   "align-horizontal-space-between": AlignHorizontalSpaceBetween,
   "align-left-2": AlignLeft2,
+  "align-left-justified": AlignLeftJustified,
   "align-right-2": AlignRight2,
+  "align-right-justified": AlignRightJustified,
   "align-start-horizontal": AlignStartHorizontal,
   "align-start-vertical": AlignStartVertical,
   "align-top-simple": AlignTopSimple,
@@ -10246,9 +10676,13 @@ export const ICONS: Record<string, PulsoIcon> = {
   "arrow-merge-left": ArrowMergeLeft,
   "arrow-merge-right": ArrowMergeRight,
   "arrow-move-down": ArrowMoveDown,
+  "arrow-move-down-x": ArrowMoveDownX,
   "arrow-move-left": ArrowMoveLeft,
+  "arrow-move-left-x": ArrowMoveLeftX,
   "arrow-move-right": ArrowMoveRight,
+  "arrow-move-right-x": ArrowMoveRightX,
   "arrow-move-up": ArrowMoveUp,
+  "arrow-move-up-x": ArrowMoveUpX,
   "arrow-ramp-left": ArrowRampLeft,
   "arrow-ramp-left-2": ArrowRampLeft2,
   "arrow-ramp-left-3": ArrowRampLeft3,
@@ -10464,6 +10898,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   barbell: Barbell,
   "barbell-off": BarbellOff,
   barcode: Barcode,
+  "barcode-bars": BarcodeBars,
   "barcode-off": BarcodeOff,
   barrel: Barrel,
   "barrel-off": BarrelOff,
@@ -10475,6 +10910,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "baseline-density-large": BaselineDensityLarge,
   "baseline-density-medium": BaselineDensityMedium,
   "baseline-density-small": BaselineDensitySmall,
+  "basket-flame": BasketFlame,
+  "basket-key": BasketKey,
+  "basket-spark": BasketSpark,
   basketball: Basketball,
   "basketball-court": BasketballCourt,
   bat: Bat,
@@ -10525,6 +10963,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "bed-double": BedDouble,
   "bed-flat": BedFlat,
   "bed-off": BedOff,
+  "bed-pin": BedPin,
   "bed-ready": BedReady,
   "bed-single": BedSingle,
   bee: Bee,
@@ -10546,7 +10985,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "bell-electric": BellElectric,
   "bell-exclamation": BellExclamation,
   "bell-filled": BellFilled,
+  "bell-flame": BellFlame,
   "bell-heart": BellHeart,
+  "bell-key": BellKey,
   "bell-minus": BellMinus,
   "bell-off": BellOff,
   "bell-pause": BellPause,
@@ -10559,6 +11000,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "bell-search": BellSearch,
   "bell-share": BellShare,
   "bell-snooze": BellSnooze,
+  "bell-spark": BellSpark,
   "bell-star": BellStar,
   "bell-up": BellUp,
   "bell-x": BellX,
@@ -10573,6 +11015,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   bike: Bike,
   "bike-electric": BikeElectric,
   "bike-off": BikeOff,
+  "bike-pin": BikePin,
   "bin-full": BinFull,
   "bin-half": BinHalf,
   "bin-minus-in": BinMinusIn,
@@ -10658,13 +11101,27 @@ export const ICONS: Record<string, PulsoIcon> = {
   booklet: Booklet,
   bookmark: Bookmark,
   "bookmark-ai": BookmarkAi,
+  "bookmark-bolt": BookmarkBolt,
+  "bookmark-cancel": BookmarkCancel,
   "bookmark-check": BookmarkCheck,
   "bookmark-circle": BookmarkCircle,
+  "bookmark-code": BookmarkCode,
+  "bookmark-cog": BookmarkCog,
+  "bookmark-dollar": BookmarkDollar,
+  "bookmark-down": BookmarkDown,
   "bookmark-edit": BookmarkEdit,
+  "bookmark-exclamation": BookmarkExclamation,
+  "bookmark-heart": BookmarkHeart,
   "bookmark-minus": BookmarkMinus,
   "bookmark-off": BookmarkOff,
+  "bookmark-pause": BookmarkPause,
+  "bookmark-pin": BookmarkPin,
   "bookmark-plus": BookmarkPlus,
   "bookmark-question": BookmarkQuestion,
+  "bookmark-search": BookmarkSearch,
+  "bookmark-share": BookmarkShare,
+  "bookmark-star": BookmarkStar,
+  "bookmark-up": BookmarkUp,
   "bookmark-x": BookmarkX,
   bookmarks: Bookmarks,
   "bookmarks-off": BookmarksOff,
@@ -10674,6 +11131,12 @@ export const ICONS: Record<string, PulsoIcon> = {
   boom: Boom,
   "boom-box": BoomBox,
   boot: Boot,
+  "border-all-open-bottom": BorderAllOpenBottom,
+  "border-all-open-left": BorderAllOpenLeft,
+  "border-all-open-right": BorderAllOpenRight,
+  "border-all-open-top": BorderAllOpenTop,
+  "border-all-split-horizontal": BorderAllSplitHorizontal,
+  "border-all-split-vertical": BorderAllSplitVertical,
   "border-bl": BorderBl,
   "border-bottom": BorderBottom,
   "border-bottom-plus": BorderBottomPlus,
@@ -10751,10 +11214,12 @@ export const ICONS: Record<string, PulsoIcon> = {
   "box-multiple-9": BoxMultiple9,
   "box-off": BoxOff,
   "box-padding": BoxPadding,
+  "box-shapes": BoxShapes,
   boxes: Boxes,
   "boxes-linked": BoxesLinked,
   "boxing-glove": BoxingGlove,
   braces: Braces,
+  "braces-if": BracesIf,
   "braces-off": BracesOff,
   brackets: Brackets,
   "brackets-angle": BracketsAngle,
@@ -10765,6 +11230,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "brackets-off": BracketsOff,
   braille: Braille,
   brain: Brain,
+  "brain-ai": BrainAi,
   "brain-circuit": BrainCircuit,
   "brain-cog": BrainCog,
   "brain-electricity": BrainElectricity,
@@ -11319,6 +11785,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "brand-coding-ninjas": BrandCodingNinjas,
   "brand-codingame": BrandCodingame,
   "brand-coffeescript": BrandCoffeescript,
+  "brand-cohere": BrandCohere,
   "brand-cohost": BrandCohost,
   "brand-coinbase": BrandCoinbase,
   "brand-collabora-online": BrandCollaboraOnline,
@@ -11644,6 +12111,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "brand-fawry": BrandFawry,
   "brand-fedex": BrandFedex,
   "brand-fediverse": BrandFediverse,
+  "brand-fedora": BrandFedora,
   "brand-feedly": BrandFeedly,
   "brand-ferrari": BrandFerrari,
   "brand-ferrari-n-v": BrandFerrariNV,
@@ -12542,6 +13010,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "brand-nextjs": BrandNextjs,
   "brand-nextra": BrandNextra,
   "brand-nf-core": BrandNfCore,
+  "brand-nginx": BrandNginx,
   "brand-nginx-proxy-manager": BrandNginxProxyManager,
   "brand-ngrok": BrandNgrok,
   "brand-nhl": BrandNhl,
@@ -13257,6 +13726,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "brand-srg-ssr": BrandSrgSsr,
   "brand-ssrn": BrandSsrn,
   "brand-sst": BrandSst,
+  "brand-stability-ai": BrandStabilityAi,
   "brand-stack-exchange": BrandStackExchange,
   "brand-stackbit": BrandStackbit,
   "brand-stackblitz": BrandStackblitz,
@@ -13349,6 +13819,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "brand-system76": BrandSystem76,
   "brand-tabelog": BrandTabelog,
   "brand-tablecheck": BrandTablecheck,
+  "brand-tabler": BrandTabler,
   "brand-tabnine": BrandTabnine,
   "brand-taco-bell": BrandTacoBell,
   "brand-tado": BrandTado,
@@ -13831,6 +14302,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "briefcase-medical": BriefcaseMedical,
   "briefcase-metal": BriefcaseMetal,
   "briefcase-off": BriefcaseOff,
+  "briefcase-pin": BriefcasePin,
   "briefcase-plus": BriefcasePlus,
   "bright-crown": BrightCrown,
   "bright-star": BrightStar,
@@ -13859,6 +14331,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   brush: Brush,
   "brush-cleaning": BrushCleaning,
   "brush-off": BrushOff,
+  "brush-paint": BrushPaint,
   "brush-sparkle": BrushSparkle,
   bubble: Bubble,
   "bubble-income": BubbleIncome,
@@ -13881,36 +14354,56 @@ export const ICONS: Record<string, PulsoIcon> = {
   "building-airport": BuildingAirport,
   "building-apartment": BuildingApartment,
   "building-arch": BuildingArch,
+  "building-bolt": BuildingBolt,
   "building-bridge-2": BuildingBridge2,
   "building-burj-al-arab": BuildingBurjAlArab,
+  "building-cancel": BuildingCancel,
   "building-capitol": BuildingCapitol,
   "building-carousel": BuildingCarousel,
+  "building-check": BuildingCheck,
   "building-circus": BuildingCircus,
+  "building-code": BuildingCode,
   "building-cog": BuildingCog,
   "building-community": BuildingCommunity,
   "building-complex": BuildingComplex,
   "building-complex-plus": BuildingComplexPlus,
   "building-cottage": BuildingCottage,
+  "building-dollar": BuildingDollar,
+  "building-down": BuildingDown,
   "building-eiffel-tower": BuildingEiffelTower,
   "building-estate": BuildingEstate,
+  "building-exclamation": BuildingExclamation,
   "building-factory-2": BuildingFactory2,
   "building-fortress": BuildingFortress,
+  "building-garage": BuildingGarage,
+  "building-heart": BuildingHeart,
+  "building-hospital-pin": BuildingHospitalPin,
   "building-minus": BuildingMinus,
   "building-monument": BuildingMonument,
   "building-off": BuildingOff,
   "building-office": BuildingOffice,
+  "building-pause": BuildingPause,
   "building-pavilion": BuildingPavilion,
+  "building-pin": BuildingPin,
   "building-plus": BuildingPlus,
+  "building-question": BuildingQuestion,
+  "building-search": BuildingSearch,
+  "building-share": BuildingShare,
   "building-skyscraper": BuildingSkyscraper,
   "building-stadium": BuildingStadium,
+  "building-star": BuildingStar,
+  "building-store-pin": BuildingStorePin,
   "building-tunnel": BuildingTunnel,
+  "building-up": BuildingUp,
   "building-wind-turbine": BuildingWindTurbine,
+  "building-x": BuildingX,
   buildings: Buildings,
   bulldozer: Bulldozer,
   bus: Bus,
   "bus-front": BusFront,
   "bus-green": BusGreen,
   "bus-off": BusOff,
+  "bus-pin": BusPin,
   "bus-stop": BusStop,
   "bus-wifi": BusWifi,
   businessplan: Businessplan,
@@ -13929,6 +14422,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "calculator-off": CalculatorOff,
   calendar: Calendar,
   "calendar-1": Calendar1,
+  "calendar-ai": CalendarAi,
   "calendar-arrow-down": CalendarArrowDown,
   "calendar-arrow-left": CalendarArrowLeft,
   "calendar-arrow-right": CalendarArrowRight,
@@ -13949,8 +14443,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   "calendar-due": CalendarDue,
   "calendar-event": CalendarEvent,
   "calendar-exclamation": CalendarExclamation,
+  "calendar-flame": CalendarFlame,
   "calendar-fold": CalendarFold,
   "calendar-heart": CalendarHeart,
+  "calendar-key": CalendarKey,
   "calendar-minus": CalendarMinus,
   "calendar-minus-2": CalendarMinus2,
   "calendar-month": CalendarMonth,
@@ -13965,6 +14461,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "calendar-search": CalendarSearch,
   "calendar-share": CalendarShare,
   "calendar-smile": CalendarSmile,
+  "calendar-spark": CalendarSpark,
   "calendar-star": CalendarStar,
   "calendar-stats": CalendarStats,
   "calendar-sync": CalendarSync,
@@ -13987,7 +14484,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "camera-dollar": CameraDollar,
   "camera-down": CameraDown,
   "camera-exclamation": CameraExclamation,
+  "camera-flame": CameraFlame,
   "camera-heart": CameraHeart,
+  "camera-key": CameraKey,
   "camera-minus": CameraMinus,
   "camera-moon": CameraMoon,
   "camera-off": CameraOff,
@@ -14040,6 +14539,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "car-lifter": CarLifter,
   "car-off": CarOff,
   "car-off-road": CarOffRoad,
+  "car-pin": CarPin,
   "car-profile": CarProfile,
   "car-suspension": CarSuspension,
   "car-suv": CarSuv,
@@ -14077,22 +14577,54 @@ export const ICONS: Record<string, PulsoIcon> = {
   "case-lower": CaseLower,
   "case-sensitive": CaseSensitive,
   "case-upper": CaseUpper,
+  "cash-banknote-bolt": CashBanknoteBolt,
+  "cash-banknote-cancel": CashBanknoteCancel,
+  "cash-banknote-check": CashBanknoteCheck,
+  "cash-banknote-code": CashBanknoteCode,
+  "cash-banknote-cog": CashBanknoteCog,
+  "cash-banknote-dollar": CashBanknoteDollar,
+  "cash-banknote-down": CashBanknoteDown,
   "cash-banknote-edit": CashBanknoteEdit,
+  "cash-banknote-exclamation": CashBanknoteExclamation,
   "cash-banknote-heart": CashBanknoteHeart,
   "cash-banknote-minus": CashBanknoteMinus,
   "cash-banknote-move": CashBanknoteMove,
   "cash-banknote-move-back": CashBanknoteMoveBack,
   "cash-banknote-off": CashBanknoteOff,
+  "cash-banknote-pause": CashBanknotePause,
+  "cash-banknote-pin": CashBanknotePin,
   "cash-banknote-plus": CashBanknotePlus,
+  "cash-banknote-question": CashBanknoteQuestion,
+  "cash-banknote-search": CashBanknoteSearch,
+  "cash-banknote-share": CashBanknoteShare,
+  "cash-banknote-star": CashBanknoteStar,
+  "cash-banknote-up": CashBanknoteUp,
+  "cash-banknote-x": CashBanknoteX,
+  "cash-bolt": CashBolt,
+  "cash-cancel": CashCancel,
+  "cash-check": CashCheck,
+  "cash-code": CashCode,
+  "cash-cog": CashCog,
   "cash-coin": CashCoin,
+  "cash-dollar": CashDollar,
+  "cash-down": CashDown,
   "cash-edit": CashEdit,
+  "cash-exclamation": CashExclamation,
   "cash-heart": CashHeart,
   "cash-minus": CashMinus,
   "cash-move": CashMove,
   "cash-move-back": CashMoveBack,
   "cash-off": CashOff,
+  "cash-pause": CashPause,
+  "cash-pin": CashPin,
   "cash-plus": CashPlus,
+  "cash-question": CashQuestion,
   "cash-register": CashRegister,
+  "cash-search": CashSearch,
+  "cash-share": CashShare,
+  "cash-star": CashStar,
+  "cash-up": CashUp,
+  "cash-x": CashX,
   "cassette-tape": CassetteTape,
   cast: Cast,
   "cast-off": CastOff,
@@ -14444,28 +14976,70 @@ export const ICONS: Record<string, PulsoIcon> = {
   "circle-user-round": CircleUserRound,
   "circle-x": CircleX,
   circles: Circles,
+  "circles-dots": CirclesDots,
   "circles-relation": CirclesRelation,
   "circles-three-plus": CirclesThreePlus,
   "circuit-ammeter": CircuitAmmeter,
+  "circuit-antenna": CircuitAntenna,
   "circuit-battery": CircuitBattery,
   "circuit-board": CircuitBoard,
+  "circuit-breaker": CircuitBreaker,
   "circuit-bulb": CircuitBulb,
+  "circuit-buzzer": CircuitBuzzer,
   "circuit-capacitor": CircuitCapacitor,
   "circuit-capacitor-polarized": CircuitCapacitorPolarized,
+  "circuit-capacitor-variable": CircuitCapacitorVariable,
   "circuit-cell": CircuitCell,
   "circuit-cell-plus": CircuitCellPlus,
   "circuit-changeover": CircuitChangeover,
+  "circuit-crystal": CircuitCrystal,
   "circuit-diode": CircuitDiode,
+  "circuit-diode-schottky": CircuitDiodeSchottky,
   "circuit-diode-zener": CircuitDiodeZener,
+  "circuit-fuse": CircuitFuse,
+  "circuit-galvanometer": CircuitGalvanometer,
+  "circuit-generator": CircuitGenerator,
   "circuit-ground": CircuitGround,
+  "circuit-ground-chassis": CircuitGroundChassis,
   "circuit-ground-digital": CircuitGroundDigital,
+  "circuit-heater": CircuitHeater,
   "circuit-inductor": CircuitInductor,
+  "circuit-inductor-core": CircuitInductorCore,
+  "circuit-junction": CircuitJunction,
+  "circuit-led": CircuitLed,
+  "circuit-microphone": CircuitMicrophone,
+  "circuit-mosfet-n": CircuitMosfetN,
+  "circuit-mosfet-p": CircuitMosfetP,
   "circuit-motor": CircuitMotor,
+  "circuit-ohmmeter": CircuitOhmmeter,
+  "circuit-opamp": CircuitOpamp,
+  "circuit-oscilloscope": CircuitOscilloscope,
+  "circuit-photodiode": CircuitPhotodiode,
+  "circuit-photoresistor": CircuitPhotoresistor,
+  "circuit-potentiometer": CircuitPotentiometer,
   "circuit-pushbutton": CircuitPushbutton,
+  "circuit-pushbutton-nc": CircuitPushbuttonNc,
+  "circuit-relay": CircuitRelay,
   "circuit-resistor": CircuitResistor,
+  "circuit-resistor-iec": CircuitResistorIec,
+  "circuit-resistor-variable": CircuitResistorVariable,
+  "circuit-source-ac": CircuitSourceAc,
+  "circuit-source-current": CircuitSourceCurrent,
+  "circuit-source-dc": CircuitSourceDc,
+  "circuit-speaker": CircuitSpeaker,
   "circuit-switch-closed": CircuitSwitchClosed,
+  "circuit-switch-dpst": CircuitSwitchDpst,
   "circuit-switch-open": CircuitSwitchOpen,
+  "circuit-terminal": CircuitTerminal,
+  "circuit-thermistor": CircuitThermistor,
+  "circuit-thyristor": CircuitThyristor,
+  "circuit-transformer": CircuitTransformer,
+  "circuit-transistor-npn": CircuitTransistorNpn,
+  "circuit-transistor-pnp": CircuitTransistorPnp,
+  "circuit-triac": CircuitTriac,
   "circuit-voltmeter": CircuitVoltmeter,
+  "circuit-wattmeter": CircuitWattmeter,
+  "circuit-wire-crossing": CircuitWireCrossing,
   citrus: Citrus,
   city: City,
   clap: Clap,
@@ -14527,7 +15101,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "clock-dollar": ClockDollar,
   "clock-edit": ClockEdit,
   "clock-fading": ClockFading,
+  "clock-flame": ClockFlame,
   "clock-heart": ClockHeart,
+  "clock-key": ClockKey,
   "clock-minus": ClockMinus,
   "clock-off": ClockOff,
   "clock-pause": ClockPause,
@@ -14541,6 +15117,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "clock-share": ClockShare,
   "clock-shield": ClockShield,
   "clock-sleep": ClockSleep,
+  "clock-spark": ClockSpark,
   "clock-star": ClockStar,
   "clock-stop": ClockStop,
   "clock-user": ClockUser,
@@ -14568,9 +15145,11 @@ export const ICONS: Record<string, PulsoIcon> = {
   "cloud-download": CloudDownload,
   "cloud-drizzle": CloudDrizzle,
   "cloud-exclamation": CloudExclamation,
+  "cloud-flame": CloudFlame,
   "cloud-fog": CloudFog,
   "cloud-hail": CloudHail,
   "cloud-heart": CloudHeart,
+  "cloud-key": CloudKey,
   "cloud-lightning": CloudLightning,
   "cloud-lock": CloudLock,
   "cloud-lock-open": CloudLockOpen,
@@ -14588,6 +15167,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "cloud-search": CloudSearch,
   "cloud-share": CloudShare,
   "cloud-snow": CloudSnow,
+  "cloud-spark": CloudSpark,
   "cloud-square": CloudSquare,
   "cloud-star": CloudStar,
   "cloud-sun": CloudSun,
@@ -14620,6 +15200,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   coffee: Coffee,
   "coffee-bean": CoffeeBean,
   "coffee-off": CoffeeOff,
+  "coffee-pin": CoffeePin,
   coffin: Coffin,
   cog: Cog,
   "coin-bitcoin": CoinBitcoin,
@@ -14647,9 +15228,11 @@ export const ICONS: Record<string, PulsoIcon> = {
   "columns-3": Columns3,
   "columns-3-cog": Columns3Cog,
   "columns-4": Columns4,
+  "columns-balanced": ColumnsBalanced,
   "columns-off": ColumnsOff,
   "columns-plus-left": ColumnsPlusLeft,
   "columns-plus-right": ColumnsPlusRight,
+  "columns-unbalanced": ColumnsUnbalanced,
   combine: Combine,
   comet: Comet,
   command: Command,
@@ -14672,6 +15255,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "confetti-off": ConfettiOff,
   confucius: Confucius,
   "congruent-to": CongruentTo,
+  conjunction: Conjunction,
   connect: Connect,
   connection: Connection,
   "constrained-surface": ConstrainedSurface,
@@ -14753,6 +15337,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "credit-card-refund": CreditCardRefund,
   "credit-card-x": CreditCardX,
   "credit-cards": CreditCards,
+  "creditcard-numbers": CreditcardNumbers,
   credits: Credits,
   crib: Crib,
   cricket: Cricket,
@@ -14880,12 +15465,17 @@ export const ICONS: Record<string, PulsoIcon> = {
   "data-transfer-up": DataTransferUp,
   "data-transfer-warning": DataTransferWarning,
   database: Database,
+  "database-ai": DatabaseAi,
   "database-arrow-down": DatabaseArrowDown,
   "database-arrow-up": DatabaseArrowUp,
   "database-backup": DatabaseBackup,
+  "database-bolt": DatabaseBolt,
+  "database-cancel": DatabaseCancel,
   "database-check": DatabaseCheck,
+  "database-code": DatabaseCode,
   "database-cog": DatabaseCog,
   "database-dollar": DatabaseDollar,
+  "database-down": DatabaseDown,
   "database-edit": DatabaseEdit,
   "database-exclamation": DatabaseExclamation,
   "database-export": DatabaseExport,
@@ -14895,7 +15485,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   "database-minus": DatabaseMinus,
   "database-monitor": DatabaseMonitor,
   "database-off": DatabaseOff,
+  "database-pause": DatabasePause,
+  "database-pin": DatabasePin,
   "database-plus": DatabasePlus,
+  "database-question": DatabaseQuestion,
   "database-restore": DatabaseRestore,
   "database-script": DatabaseScript,
   "database-script-minus": DatabaseScriptMinus,
@@ -14907,6 +15500,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "database-star": DatabaseStar,
   "database-stats": DatabaseStats,
   "database-tag": DatabaseTag,
+  "database-up": DatabaseUp,
   "database-warning": DatabaseWarning,
   "database-x": DatabaseX,
   "database-zap": DatabaseZap,
@@ -14940,6 +15534,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "device-analytics": DeviceAnalytics,
   "device-camera-phone": DeviceCameraPhone,
   "device-computer-camera-2": DeviceComputerCamera2,
+  "device-desktop-flame": DeviceDesktopFlame,
+  "device-desktop-key": DeviceDesktopKey,
+  "device-desktop-spark": DeviceDesktopSpark,
   "device-heart-monitor": DeviceHeartMonitor,
   "device-imac": DeviceImac,
   "device-imac-bolt": DeviceImacBolt,
@@ -14950,7 +15547,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "device-imac-dollar": DeviceImacDollar,
   "device-imac-down": DeviceImacDown,
   "device-imac-exclamation": DeviceImacExclamation,
+  "device-imac-flame": DeviceImacFlame,
   "device-imac-heart": DeviceImacHeart,
+  "device-imac-key": DeviceImacKey,
   "device-imac-minus": DeviceImacMinus,
   "device-imac-off": DeviceImacOff,
   "device-imac-pause": DeviceImacPause,
@@ -14959,6 +15558,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "device-imac-question": DeviceImacQuestion,
   "device-imac-search": DeviceImacSearch,
   "device-imac-share": DeviceImacShare,
+  "device-imac-spark": DeviceImacSpark,
   "device-imac-star": DeviceImacStar,
   "device-imac-up": DeviceImacUp,
   "device-imac-x": DeviceImacX,
@@ -14970,7 +15570,12 @@ export const ICONS: Record<string, PulsoIcon> = {
   "device-ipad-dollar": DeviceIpadDollar,
   "device-ipad-down": DeviceIpadDown,
   "device-ipad-exclamation": DeviceIpadExclamation,
+  "device-ipad-flame": DeviceIpadFlame,
   "device-ipad-heart": DeviceIpadHeart,
+  "device-ipad-horizontal-flame": DeviceIpadHorizontalFlame,
+  "device-ipad-horizontal-key": DeviceIpadHorizontalKey,
+  "device-ipad-horizontal-spark": DeviceIpadHorizontalSpark,
+  "device-ipad-key": DeviceIpadKey,
   "device-ipad-minus": DeviceIpadMinus,
   "device-ipad-off": DeviceIpadOff,
   "device-ipad-pause": DeviceIpadPause,
@@ -14979,10 +15584,14 @@ export const ICONS: Record<string, PulsoIcon> = {
   "device-ipad-question": DeviceIpadQuestion,
   "device-ipad-search": DeviceIpadSearch,
   "device-ipad-share": DeviceIpadShare,
+  "device-ipad-spark": DeviceIpadSpark,
   "device-ipad-star": DeviceIpadStar,
   "device-ipad-up": DeviceIpadUp,
   "device-ipad-x": DeviceIpadX,
   "device-landline-phone": DeviceLandlinePhone,
+  "device-mobile-flame": DeviceMobileFlame,
+  "device-mobile-key": DeviceMobileKey,
+  "device-mobile-spark": DeviceMobileSpark,
   "device-nintendo": DeviceNintendo,
   "device-nintendo-off": DeviceNintendoOff,
   "device-remote": DeviceRemote,
@@ -15003,7 +15612,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "device-tablet-dollar": DeviceTabletDollar,
   "device-tablet-down": DeviceTabletDown,
   "device-tablet-exclamation": DeviceTabletExclamation,
+  "device-tablet-flame": DeviceTabletFlame,
   "device-tablet-heart": DeviceTabletHeart,
+  "device-tablet-key": DeviceTabletKey,
   "device-tablet-minus": DeviceTabletMinus,
   "device-tablet-off": DeviceTabletOff,
   "device-tablet-pause": DeviceTabletPause,
@@ -15012,6 +15623,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "device-tablet-question": DeviceTabletQuestion,
   "device-tablet-search": DeviceTabletSearch,
   "device-tablet-share": DeviceTabletShare,
+  "device-tablet-spark": DeviceTabletSpark,
   "device-tablet-speaker": DeviceTabletSpeaker,
   "device-tablet-star": DeviceTabletStar,
   "device-tablet-up": DeviceTabletUp,
@@ -15020,6 +15632,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "device-usb": DeviceUsb,
   "device-vision-pro": DeviceVisionPro,
   "device-vision-pro-wifi": DeviceVisionProWifi,
+  "device-watch-flame": DeviceWatchFlame,
+  "device-watch-key": DeviceWatchKey,
+  "device-watch-spark": DeviceWatchSpark,
   "device-workstation": DeviceWorkstation,
   devices: Devices,
   "devices-2": Devices2,
@@ -15031,7 +15646,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "devices-dollar": DevicesDollar,
   "devices-down": DevicesDown,
   "devices-exclamation": DevicesExclamation,
+  "devices-flame": DevicesFlame,
   "devices-heart": DevicesHeart,
+  "devices-key": DevicesKey,
   "devices-minus": DevicesMinus,
   "devices-off": DevicesOff,
   "devices-pause": DevicesPause,
@@ -15042,6 +15659,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "devices-question": DevicesQuestion,
   "devices-search": DevicesSearch,
   "devices-share": DevicesShare,
+  "devices-spark": DevicesSpark,
   "devices-star": DevicesStar,
   "devices-up": DevicesUp,
   "devices-x": DevicesX,
@@ -15149,6 +15767,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "drag-hand-gesture": DragHandGesture,
   dragon: Dragon,
   drama: Drama,
+  "drawbar-trailer": DrawbarTrailer,
   drawer: Drawer,
   dress: Dress,
   dresser: Dresser,
@@ -15173,9 +15792,11 @@ export const ICONS: Record<string, PulsoIcon> = {
   "droplet-dollar": DropletDollar,
   "droplet-down": DropletDown,
   "droplet-exclamation": DropletExclamation,
+  "droplet-flame": DropletFlame,
   "droplet-half": DropletHalf,
   "droplet-half-2": DropletHalf2,
   "droplet-heart": DropletHeart,
+  "droplet-key": DropletKey,
   "droplet-minus": DropletMinus,
   "droplet-off": DropletOff,
   "droplet-pause": DropletPause,
@@ -15186,6 +15807,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "droplet-search": DropletSearch,
   "droplet-share": DropletShare,
   "droplet-snow-flake-in": DropletSnowFlakeIn,
+  "droplet-spark": DropletSpark,
   "droplet-star": DropletStar,
   "droplet-up": DropletUp,
   "droplet-x": DropletX,
@@ -15313,7 +15935,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   "eye-down": EyeDown,
   "eye-edit": EyeEdit,
   "eye-exclamation": EyeExclamation,
+  "eye-file": EyeFile,
+  "eye-flame": EyeFlame,
   "eye-heart": EyeHeart,
+  "eye-key": EyeKey,
   "eye-minus": EyeMinus,
   "eye-off": EyeOff,
   "eye-pause": EyePause,
@@ -15458,6 +16083,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "file-down": FileDown,
   "file-excel": FileExcel,
   "file-exclamation-point": FileExclamationPoint,
+  "file-eye": FileEye,
   "file-function": FileFunction,
   "file-gif": FileGif,
   "file-headphone": FileHeadphone,
@@ -15516,8 +16142,27 @@ export const ICONS: Record<string, PulsoIcon> = {
   "file-terminal": FileTerminal,
   "file-text": FileText,
   "file-text-ai": FileTextAi,
+  "file-text-bolt": FileTextBolt,
+  "file-text-cancel": FileTextCancel,
+  "file-text-check": FileTextCheck,
+  "file-text-code": FileTextCode,
+  "file-text-cog": FileTextCog,
+  "file-text-dollar": FileTextDollar,
+  "file-text-down": FileTextDown,
+  "file-text-exclamation": FileTextExclamation,
+  "file-text-heart": FileTextHeart,
+  "file-text-minus": FileTextMinus,
+  "file-text-pause": FileTextPause,
+  "file-text-pin": FileTextPin,
+  "file-text-plus": FileTextPlus,
+  "file-text-question": FileTextQuestion,
+  "file-text-search": FileTextSearch,
+  "file-text-share": FileTextShare,
   "file-text-shield": FileTextShield,
   "file-text-spark": FileTextSpark,
+  "file-text-star": FileTextStar,
+  "file-text-up": FileTextUp,
+  "file-text-x": FileTextX,
   "file-tiff": FileTiff,
   "file-transfer": FileTransfer,
   "file-type": FileType,
@@ -15565,6 +16210,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   "film-ai": FilmAi,
   "film-reel": FilmReel,
   "film-script": FilmScript,
+  "filter-2-flame": Filter2Flame,
+  "filter-2-key": Filter2Key,
+  "filter-flame": FilterFlame,
+  "filter-key": FilterKey,
   "filter-list-circle": FilterListCircle,
   filters: Filters,
   "fingerprint-check": FingerprintCheck,
@@ -15610,7 +16259,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "flag-dollar": FlagDollar,
   "flag-down": FlagDown,
   "flag-exclamation": FlagExclamation,
+  "flag-flame": FlagFlame,
   "flag-heart": FlagHeart,
+  "flag-key": FlagKey,
   "flag-minus": FlagMinus,
   "flag-off": FlagOff,
   "flag-pause": FlagPause,
@@ -15662,6 +16313,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   folder: Folder,
   "folder-ai": FolderAi,
   "folder-archive": FolderArchive,
+  "folder-arrow-right": FolderArrowRight,
   "folder-bolt": FolderBolt,
   "folder-bookmark": FolderBookmark,
   "folder-cancel": FolderCancel,
@@ -15676,6 +16328,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "folder-dot": FolderDot,
   "folder-down": FolderDown,
   "folder-exclamation": FolderExclamation,
+  "folder-flame": FolderFlame,
   "folder-git": FolderGit,
   "folder-git-2": FolderGit2,
   "folder-heart": FolderHeart,
@@ -15703,6 +16356,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "folder-search-2": FolderSearch2,
   "folder-share": FolderShare,
   "folder-shield": FolderShield,
+  "folder-spark": FolderSpark,
   "folder-sparkle": FolderSparkle,
   "folder-star": FolderStar,
   "folder-stats": FolderStats,
@@ -15821,6 +16475,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "garden-hose": GardenHose,
   gas: Gas,
   "gas-station-off": GasStationOff,
+  "gas-station-pin": GasStationPin,
   "gas-tank": GasTank,
   "gas-tank-droplet": GasTankDroplet,
   gate: Gate,
@@ -15828,6 +16483,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "gauge-high": GaugeHigh,
   "gauge-low": GaugeLow,
   "gauge-off": GaugeOff,
+  "gaussian-distribution": GaussianDistribution,
   gavel: Gavel,
   gem: Gem,
   "gender-agender": GenderAgender,
@@ -15862,6 +16518,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   gift: Gift,
   "gift-card": GiftCard,
   "gift-off": GiftOff,
+  "gift-open": GiftOpen,
   "git-branch": GitBranch,
   "git-branch-check": GitBranchCheck,
   "git-branch-deleted": GitBranchDeleted,
@@ -16085,8 +16742,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   "heart-dollar": HeartDollar,
   "heart-down": HeartDown,
   "heart-exclamation": HeartExclamation,
+  "heart-flame": HeartFlame,
   "heart-half": HeartHalf,
   "heart-handshake": HeartHandshake,
+  "heart-key": HeartKey,
   "heart-minus": HeartMinus,
   "heart-off": HeartOff,
   "heart-pause": HeartPause,
@@ -16193,7 +16852,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   "hockey-stick": HockeyStick,
   "home-alt-slim": HomeAltSlim,
   "home-alt-slim-horiz": HomeAltSlimHoriz,
+  "home-flame": HomeFlame,
   "home-hospital": HomeHospital,
+  "home-key": HomeKey,
+  "home-pin": HomePin,
   "home-simple-door": HomeSimpleDoor,
   "home-table": HomeTable,
   "home-temperature-in": HomeTemperatureIn,
@@ -16432,6 +17094,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   jpg: Jpg,
   json: Json,
   "jump-rope": JumpRope,
+  jupiter: Jupiter,
   kanban: Kanban,
   karate: Karate,
   kayak: Kayak,
@@ -16692,12 +17355,30 @@ export const ICONS: Record<string, PulsoIcon> = {
   link: Link,
   "link-2": Link2,
   "link-2-off": Link2Off,
+  "link-bolt": LinkBolt,
+  "link-cancel": LinkCancel,
+  "link-check": LinkCheck,
+  "link-code": LinkCode,
+  "link-cog": LinkCog,
+  "link-dollar": LinkDollar,
+  "link-down": LinkDown,
+  "link-exclamation": LinkExclamation,
+  "link-heart": LinkHeart,
   "link-minus": LinkMinus,
+  "link-pause": LinkPause,
+  "link-pin": LinkPin,
   "link-plus": LinkPlus,
+  "link-question": LinkQuestion,
+  "link-search": LinkSearch,
+  "link-share": LinkShare,
   "link-simple-horizontal-break": LinkSimpleHorizontalBreak,
+  "link-star": LinkStar,
+  "link-up": LinkUp,
+  "link-x": LinkX,
   "link-xmark": LinkXmark,
   lion: Lion,
   list: List,
+  "list-ai": ListAi,
   "list-check": ListCheck,
   "list-checks": ListChecks,
   "list-chevrons-down-up": ListChevronsDownUp,
@@ -16737,8 +17418,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   "loader-3": Loader3,
   "loader-4": Loader4,
   "loader-circle": LoaderCircle,
+  "loader-dense": LoaderDense,
   "loader-pinwheel": LoaderPinwheel,
   "loader-quarter": LoaderQuarter,
+  "loader-slow": LoaderSlow,
   locate: Locate,
   "locate-fixed": LocateFixed,
   "locate-off": LocateOff,
@@ -16751,7 +17434,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "location-dollar": LocationDollar,
   "location-down": LocationDown,
   "location-exclamation": LocationExclamation,
+  "location-flame": LocationFlame,
   "location-heart": LocationHeart,
+  "location-key": LocationKey,
   "location-minus": LocationMinus,
   "location-pause": LocationPause,
   "location-pin": LocationPin,
@@ -16759,6 +17444,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "location-question": LocationQuestion,
   "location-search": LocationSearch,
   "location-share": LocationShare,
+  "location-spark": LocationSpark,
   "location-star": LocationStar,
   "location-up": LocationUp,
   "location-x": LocationX,
@@ -16774,6 +17460,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "lock-dollar": LockDollar,
   "lock-down": LockDown,
   "lock-exclamation": LockExclamation,
+  "lock-flame": LockFlame,
   "lock-heart": LockHeart,
   "lock-keyhole": LockKeyhole,
   "lock-keyhole-open": LockKeyholeOpen,
@@ -16791,6 +17478,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "lock-question": LockQuestion,
   "lock-search": LockSearch,
   "lock-share": LockShare,
+  "lock-spark": LockSpark,
   "lock-square": LockSquare,
   "lock-square-rounded": LockSquareRounded,
   "lock-star": LockStar,
@@ -16822,6 +17510,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "luggage-lock": LuggageLock,
   "luggage-off": LuggageOff,
   lullaby: Lullaby,
+  "lunar-node": LunarNode,
   lungs: Lungs,
   "lungs-off": LungsOff,
   "mac-control-key": MacControlKey,
@@ -16851,9 +17540,11 @@ export const ICONS: Record<string, PulsoIcon> = {
   "mail-exclamation": MailExclamation,
   "mail-fast": MailFast,
   "mail-filled": MailFilled,
+  "mail-flame": MailFlame,
   "mail-forward": MailForward,
   "mail-heart": MailHeart,
   "mail-in": MailIn,
+  "mail-key": MailKey,
   "mail-lock": MailLock,
   "mail-minus": MailMinus,
   "mail-off": MailOff,
@@ -16891,7 +17582,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "map-down": MapDown,
   "map-east": MapEast,
   "map-exclamation": MapExclamation,
+  "map-flame": MapFlame,
   "map-heart": MapHeart,
+  "map-key": MapKey,
   "map-lock": MapLock,
   "map-minus": MapMinus,
   "map-north": MapNorth,
@@ -16911,8 +17604,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   "map-pin-dollar": MapPinDollar,
   "map-pin-down": MapPinDown,
   "map-pin-exclamation": MapPinExclamation,
+  "map-pin-flame": MapPinFlame,
   "map-pin-heart": MapPinHeart,
   "map-pin-house": MapPinHouse,
+  "map-pin-key": MapPinKey,
   "map-pin-minus": MapPinMinus,
   "map-pin-minus-inside": MapPinMinusInside,
   "map-pin-off": MapPinOff,
@@ -16924,6 +17619,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "map-pin-question": MapPinQuestion,
   "map-pin-search": MapPinSearch,
   "map-pin-share": MapPinShare,
+  "map-pin-spark": MapPinSpark,
   "map-pin-square-user": MapPinSquareUser,
   "map-pin-star": MapPinStar,
   "map-pin-up": MapPinUp,
@@ -16940,6 +17636,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "map-share": MapShare,
   "map-shield": MapShield,
   "map-south": MapSouth,
+  "map-spark": MapSpark,
   "map-star": MapStar,
   "map-up": MapUp,
   "map-west": MapWest,
@@ -17047,6 +17744,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "menu-deep": MenuDeep,
   "menu-order": MenuOrder,
   "menu-scale": MenuScale,
+  mercury: Mercury,
   merge: Merge,
   mesh: Mesh,
   "message-2": Message2,
@@ -17059,7 +17757,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "message-2-dollar": Message2Dollar,
   "message-2-down": Message2Down,
   "message-2-exclamation": Message2Exclamation,
+  "message-2-flame": Message2Flame,
   "message-2-heart": Message2Heart,
+  "message-2-key": Message2Key,
   "message-2-minus": Message2Minus,
   "message-2-off": Message2Off,
   "message-2-pause": Message2Pause,
@@ -17068,6 +17768,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "message-2-question": Message2Question,
   "message-2-search": Message2Search,
   "message-2-share": Message2Share,
+  "message-2-spark": Message2Spark,
   "message-2-sparkle": Message2Sparkle,
   "message-2-star": Message2Star,
   "message-2-up": Message2Up,
@@ -17087,7 +17788,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "message-circle-dollar": MessageCircleDollar,
   "message-circle-down": MessageCircleDown,
   "message-circle-exclamation": MessageCircleExclamation,
+  "message-circle-flame": MessageCircleFlame,
   "message-circle-heart": MessageCircleHeart,
+  "message-circle-key": MessageCircleKey,
   "message-circle-minus": MessageCircleMinus,
   "message-circle-more": MessageCircleMore,
   "message-circle-off": MessageCircleOff,
@@ -17098,6 +17801,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "message-circle-reply": MessageCircleReply,
   "message-circle-search": MessageCircleSearch,
   "message-circle-share": MessageCircleShare,
+  "message-circle-spark": MessageCircleSpark,
   "message-circle-star": MessageCircleStar,
   "message-circle-text": MessageCircleText,
   "message-circle-up": MessageCircleUp,
@@ -17109,8 +17813,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   "message-dollar": MessageDollar,
   "message-down": MessageDown,
   "message-exclamation": MessageExclamation,
+  "message-flame": MessageFlame,
   "message-forward": MessageForward,
   "message-heart": MessageHeart,
+  "message-key": MessageKey,
   "message-language": MessageLanguage,
   "message-minus": MessageMinus,
   "message-pause": MessagePause,
@@ -17119,6 +17825,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "message-question": MessageQuestion,
   "message-search": MessageSearch,
   "message-share": MessageShare,
+  "message-spark": MessageSpark,
   "message-sparkle": MessageSparkle,
   "message-square": MessageSquare,
   "message-square-chart": MessageSquareChart,
@@ -17254,9 +17961,17 @@ export const ICONS: Record<string, PulsoIcon> = {
   monkeybar: Monkeybar,
   moon: Moon,
   "moon-2": Moon2,
+  "moon-first-quarter": MoonFirstQuarter,
+  "moon-full": MoonFull,
+  "moon-last-quarter": MoonLastQuarter,
+  "moon-new": MoonNew,
   "moon-off": MoonOff,
   "moon-sat": MoonSat,
   "moon-star": MoonStar,
+  "moon-waning-crescent": MoonWaningCrescent,
+  "moon-waning-gibbous": MoonWaningGibbous,
+  "moon-waxing-crescent": MoonWaxingCrescent,
+  "moon-waxing-gibbous": MoonWaxingGibbous,
   mop: Mop,
   "mop-sparkles": MopSparkles,
   moped: Moped,
@@ -17327,7 +18042,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "music-double-note": MusicDoubleNote,
   "music-down": MusicDown,
   "music-exclamation": MusicExclamation,
+  "music-flame": MusicFlame,
   "music-heart": MusicHeart,
+  "music-key": MusicKey,
   "music-minus": MusicMinus,
   "music-note": MusicNote,
   "music-note-plus": MusicNotePlus,
@@ -17340,6 +18057,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "music-question": MusicQuestion,
   "music-search": MusicSearch,
   "music-share": MusicShare,
+  "music-spark": MusicSpark,
   "music-star": MusicStar,
   "music-up": MusicUp,
   "music-video": MusicVideo,
@@ -17359,7 +18077,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "navigation-down": NavigationDown,
   "navigation-east": NavigationEast,
   "navigation-exclamation": NavigationExclamation,
+  "navigation-flame": NavigationFlame,
   "navigation-heart": NavigationHeart,
+  "navigation-key": NavigationKey,
   "navigation-minus": NavigationMinus,
   "navigation-north": NavigationNorth,
   "navigation-off": NavigationOff,
@@ -17370,6 +18090,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "navigation-search": NavigationSearch,
   "navigation-share": NavigationShare,
   "navigation-south": NavigationSouth,
+  "navigation-spark": NavigationSpark,
   "navigation-star": NavigationStar,
   "navigation-top": NavigationTop,
   "navigation-up": NavigationUp,
@@ -17381,6 +18102,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "needle-thread": NeedleThread,
   neighbourhood: Neighbourhood,
   "nepali-rupee": NepaliRupee,
+  neptune: Neptune,
   network: Network,
   "network-alert": NetworkAlert,
   "network-left": NetworkLeft,
@@ -17415,6 +18137,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "notepad-text": NotepadText,
   "notepad-text-dashed": NotepadTextDashed,
   notes: Notes,
+  "notes-ai": NotesAi,
   "notes-off": NotesOff,
   notification: Notification,
   "notification-off": NotificationOff,
@@ -17426,6 +18149,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "number-1-small": Number1Small,
   "number-10": Number10,
   "number-10-small": Number10Small,
+  "number-100-dots": Number100Dots,
   "number-100-small": Number100Small,
   "number-11": Number11,
   "number-11-small": Number11Small,
@@ -17573,6 +18297,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "open-in-window": OpenInWindow,
   "open-select": OpenSelect,
   "open-select-hand-gesture": OpenSelectHandGesture,
+  opposition: Opposition,
   option: Option,
   orange: Orange,
   "orange-half": OrangeHalf,
@@ -17598,6 +18323,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "package-minus": PackageMinus,
   "package-off": PackageOff,
   "package-open": PackageOpen,
+  "package-pin": PackagePin,
   "package-plus": PackagePlus,
   "package-search": PackageSearch,
   "package-x": PackageX,
@@ -17665,6 +18391,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   parking: Parking,
   "parking-meter": ParkingMeter,
   "parking-off": ParkingOff,
+  "parking-pin": ParkingPin,
   "party-popper": PartyPopper,
   passport: Passport,
   password: Password,
@@ -17710,7 +18437,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "pencil-dollar": PencilDollar,
   "pencil-down": PencilDown,
   "pencil-exclamation": PencilExclamation,
+  "pencil-flame": PencilFlame,
   "pencil-heart": PencilHeart,
+  "pencil-key": PencilKey,
   "pencil-line": PencilLine,
   "pencil-minus": PencilMinus,
   "pencil-off": PencilOff,
@@ -17722,6 +18451,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "pencil-scribble": PencilScribble,
   "pencil-search": PencilSearch,
   "pencil-share": PencilShare,
+  "pencil-spark": PencilSpark,
   "pencil-sparkles": PencilSparkles,
   "pencil-star": PencilStar,
   "pencil-up": PencilUp,
@@ -17768,6 +18498,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "percentage-90": Percentage90,
   "perfume-bottle": PerfumeBottle,
   "person-arms-spread": PersonArmsSpread,
+  "person-mind-body": PersonMindBody,
   "person-simple-circle": PersonSimpleCircle,
   "person-simple-tai-chi": PersonSimpleTaiChi,
   "person-simple-throw": PersonSimpleThrow,
@@ -17795,9 +18526,13 @@ export const ICONS: Record<string, PulsoIcon> = {
   "phone-off": PhoneOff,
   "phone-outgoing": PhoneOutgoing,
   "phone-pause": PhonePause,
+  "phone-pin": PhonePin,
   "phone-plus": PhonePlus,
   "phone-spark": PhoneSpark,
   "phone-x": PhoneX,
+  "photo-compare": PhotoCompare,
+  "photo-flame": PhotoFlame,
+  "photo-key": PhotoKey,
   physiotherapist: Physiotherapist,
   pi: Pi,
   piano: Piano,
@@ -17840,6 +18575,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "plane-inflight": PlaneInflight,
   "plane-landing": PlaneLanding,
   "plane-off": PlaneOff,
+  "plane-pin": PlanePin,
   "plane-takeoff": PlaneTakeoff,
   planet: Planet,
   "planet-off": PlanetOff,
@@ -17907,6 +18643,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   plus: Plus,
   "plus-equal": PlusEqual,
   "plus-minus": PlusMinus,
+  pluto: Pluto,
   png: Png,
   "pocket-knife": PocketKnife,
   podium: Podium,
@@ -17928,7 +18665,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "pointer-dollar": PointerDollar,
   "pointer-down": PointerDown,
   "pointer-exclamation": PointerExclamation,
+  "pointer-flame": PointerFlame,
   "pointer-heart": PointerHeart,
+  "pointer-key": PointerKey,
   "pointer-minus": PointerMinus,
   "pointer-off": PointerOff,
   "pointer-pause": PointerPause,
@@ -17937,6 +18676,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "pointer-question": PointerQuestion,
   "pointer-search": PointerSearch,
   "pointer-share": PointerShare,
+  "pointer-spark": PointerSpark,
   "pointer-star": PointerStar,
   "pointer-up": PointerUp,
   "pointer-x": PointerX,
@@ -18012,6 +18752,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "pyramid-off": PyramidOff,
   "pyramid-plus": PyramidPlus,
   "qr-code": QrCode,
+  "qr-code-frame": QrCodeFrame,
   "qrcode-off": QrcodeOff,
   "question-mark": QuestionMark,
   "queue-pop-in": QueuePopIn,
@@ -18182,8 +18923,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   "road-off": RoadOff,
   "road-sign": RoadSign,
   robot: Robot,
+  "robot-ai": RobotAi,
   "robot-arm": RobotArm,
   "robot-face": RobotFace,
+  "robot-user": RobotUser,
   "robot-vacuum": RobotVacuum,
   rocket: Rocket,
   "rocket-off": RocketOff,
@@ -18222,6 +18965,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "rotate-cw-sparkle": RotateCwSparkle,
   "rotate-cw-square": RotateCwSquare,
   "rotate-dot": RotateDot,
+  "rotate-key": RotateKey,
   "rotate-lock": RotateLock,
   "rotate-rectangle": RotateRectangle,
   roulette: Roulette,
@@ -18234,6 +18978,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "route-scan": RouteScan,
   "route-square": RouteSquare,
   "route-square-2": RouteSquare2,
+  "route-text": RouteText,
   "route-x": RouteX,
   "route-x-2": RouteX2,
   router: Router,
@@ -18286,6 +19031,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   satellite: Satellite,
   "satellite-dish": SatelliteDish,
   "satellite-off": SatelliteOff,
+  saturn: Saturn,
   "saudi-riyal": SaudiRiyal,
   sausage: Sausage,
   save: Save,
@@ -18326,6 +19072,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   school: School,
   "school-bell": SchoolBell,
   "school-off": SchoolOff,
+  "school-pin": SchoolPin,
   scissors: Scissors,
   "scissors-line-dashed": ScissorsLineDashed,
   "scissors-off": ScissorsOff,
@@ -18383,6 +19130,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "selection-off": SelectionOff,
   "selection-plus": SelectionPlus,
   "selective-tool": SelectiveTool,
+  "selector-off": SelectorOff,
+  "self-hosting": SelfHosting,
+  "semi-trailer": SemiTrailer,
   send: Send,
   "send-2": Send2,
   "send-dollars": SendDollars,
@@ -18423,7 +19173,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "settings-dollar": SettingsDollar,
   "settings-down": SettingsDown,
   "settings-exclamation": SettingsExclamation,
+  "settings-flame": SettingsFlame,
   "settings-heart": SettingsHeart,
+  "settings-key": SettingsKey,
   "settings-minus": SettingsMinus,
   "settings-off": SettingsOff,
   "settings-pause": SettingsPause,
@@ -18468,9 +19220,11 @@ export const ICONS: Record<string, PulsoIcon> = {
   "shield-download": ShieldDownload,
   "shield-ellipsis": ShieldEllipsis,
   "shield-eye": ShieldEye,
+  "shield-flame": ShieldFlame,
   "shield-half": ShieldHalf,
   "shield-heart": ShieldHeart,
   "shield-house": ShieldHouse,
+  "shield-key": ShieldKey,
   "shield-keyhole": ShieldKeyhole,
   "shield-loading": ShieldLoading,
   "shield-lock": ShieldLock,
@@ -18482,6 +19236,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "shield-question-mark": ShieldQuestionMark,
   "shield-search": ShieldSearch,
   "shield-share": ShieldShare,
+  "shield-spark": ShieldSpark,
   "shield-star": ShieldStar,
   "shield-up": ShieldUp,
   "shield-upload": ShieldUpload,
@@ -18506,16 +19261,28 @@ export const ICONS: Record<string, PulsoIcon> = {
   "shopping-bag": ShoppingBag,
   "shopping-bag-arrow-down": ShoppingBagArrowDown,
   "shopping-bag-arrow-up": ShoppingBagArrowUp,
+  "shopping-bag-bolt": ShoppingBagBolt,
+  "shopping-bag-cancel": ShoppingBagCancel,
   "shopping-bag-check": ShoppingBagCheck,
+  "shopping-bag-code": ShoppingBagCode,
+  "shopping-bag-cog": ShoppingBagCog,
   "shopping-bag-discount": ShoppingBagDiscount,
+  "shopping-bag-dollar": ShoppingBagDollar,
+  "shopping-bag-down": ShoppingBagDown,
   "shopping-bag-edit": ShoppingBagEdit,
   "shopping-bag-exclamation": ShoppingBagExclamation,
   "shopping-bag-heart": ShoppingBagHeart,
   "shopping-bag-minus": ShoppingBagMinus,
   "shopping-bag-open": ShoppingBagOpen,
+  "shopping-bag-pause": ShoppingBagPause,
+  "shopping-bag-pin": ShoppingBagPin,
   "shopping-bag-plus": ShoppingBagPlus,
   "shopping-bag-pocket": ShoppingBagPocket,
+  "shopping-bag-question": ShoppingBagQuestion,
   "shopping-bag-search": ShoppingBagSearch,
+  "shopping-bag-share": ShoppingBagShare,
+  "shopping-bag-star": ShoppingBagStar,
+  "shopping-bag-up": ShoppingBagUp,
   "shopping-bag-warning": ShoppingBagWarning,
   "shopping-bag-x": ShoppingBagX,
   "shopping-basket": ShoppingBasket,
@@ -18551,7 +19318,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   "shopping-cart-dollar": ShoppingCartDollar,
   "shopping-cart-down": ShoppingCartDown,
   "shopping-cart-exclamation": ShoppingCartExclamation,
+  "shopping-cart-flame": ShoppingCartFlame,
   "shopping-cart-heart": ShoppingCartHeart,
+  "shopping-cart-key": ShoppingCartKey,
   "shopping-cart-minus": ShoppingCartMinus,
   "shopping-cart-off": ShoppingCartOff,
   "shopping-cart-pause": ShoppingCartPause,
@@ -18560,6 +19329,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "shopping-cart-question": ShoppingCartQuestion,
   "shopping-cart-search": ShoppingCartSearch,
   "shopping-cart-share": ShoppingCartShare,
+  "shopping-cart-spark": ShoppingCartSpark,
   "shopping-cart-star": ShoppingCartStar,
   "shopping-cart-up": ShoppingCartUp,
   "shopping-cart-x": ShoppingCartX,
@@ -18609,7 +19379,9 @@ export const ICONS: Record<string, PulsoIcon> = {
   siren: Siren,
   "siren-off": SirenOff,
   sitemap: Sitemap,
+  "sitemap-minus": SitemapMinus,
   "sitemap-off": SitemapOff,
+  "sitemap-plus": SitemapPlus,
   "sixteenth-notes": SixteenthNotes,
   skateboard: Skateboard,
   "skateboard-off": SkateboardOff,
@@ -18695,6 +19467,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   snowboarding: Snowboarding,
   snowflake: Snowflake,
   "snowflake-off": SnowflakeOff,
+  "snowflake-sun": SnowflakeSun,
   snowman: Snowman,
   soap: Soap,
   "soap-dispenser-droplet": SoapDispenserDroplet,
@@ -18715,11 +19488,14 @@ export const ICONS: Record<string, PulsoIcon> = {
   "sort-9-0": Sort90,
   "sort-a-z": SortAZ,
   "sort-ascending-2": SortAscending2,
+  "sort-ascending-off": SortAscendingOff,
   "sort-ascending-shapes": SortAscendingShapes,
   "sort-ascending-small-big": SortAscendingSmallBig,
   "sort-descending-2": SortDescending2,
+  "sort-descending-off": SortDescendingOff,
   "sort-descending-shapes": SortDescendingShapes,
   "sort-descending-small-big": SortDescendingSmallBig,
+  "sort-off": SortOff,
   "sort-z-a": SortZA,
   sos: Sos,
   "sound-min": SoundMin,
@@ -18812,6 +19588,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   "square-chevrons-right": SquareChevronsRight,
   "square-chevrons-up": SquareChevronsUp,
   "square-code": SquareCode,
+  "square-corner-bottom-left": SquareCornerBottomLeft,
+  "square-corner-bottom-right": SquareCornerBottomRight,
+  "square-corner-top-left": SquareCornerTopLeft,
+  "square-corner-top-right": SquareCornerTopRight,
   "square-dashed": SquareDashed,
   "square-dashed-bottom": SquareDashedBottom,
   "square-dashed-bottom-code": SquareDashedBottomCode,
@@ -19034,6 +19814,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "star-plus": StarPlus,
   "star-smile": StarSmile,
   "star-x": StarX,
+  starburst: Starburst,
   starfish: Starfish,
   "stars-off": StarsOff,
   "stat-down": StatDown,
@@ -19094,6 +19875,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "sum-off": SumOff,
   summary: Summary,
   sun: Sun,
+  "sun-arrow-up": SunArrowUp,
   "sun-dim": SunDim,
   "sun-electricity": SunElectricity,
   "sun-high": SunHigh,
@@ -19151,13 +19933,21 @@ export const ICONS: Record<string, PulsoIcon> = {
   table: Table,
   "table-2": Table2,
   "table-2-columns": Table2Columns,
+  "table-ai": TableAi,
   "table-alias": TableAlias,
+  "table-bolt": TableBolt,
+  "table-cancel": TableCancel,
   "table-cells-merge": TableCellsMerge,
   "table-cells-split": TableCellsSplit,
+  "table-check": TableCheck,
+  "table-code": TableCode,
+  "table-cog": TableCog,
   "table-column": TableColumn,
   "table-columns-split": TableColumnsSplit,
   "table-dashed": TableDashed,
+  "table-dollar": TableDollar,
   "table-down": TableDown,
+  "table-exclamation": TableExclamation,
   "table-export": TableExport,
   "table-heart": TableHeart,
   "table-import": TableImport,
@@ -19165,14 +19955,21 @@ export const ICONS: Record<string, PulsoIcon> = {
   "table-of-contents": TableOfContents,
   "table-off": TableOff,
   "table-options": TableOptions,
+  "table-pause": TablePause,
+  "table-pin": TablePin,
   "table-plus": TablePlus,
   "table-properties": TableProperties,
+  "table-question": TableQuestion,
   "table-row": TableRow,
   "table-rows": TableRows,
   "table-rows-split": TableRowsSplit,
+  "table-search": TableSearch,
   "table-share": TableShare,
   "table-shortcut": TableShortcut,
   "table-spark": TableSpark,
+  "table-star": TableStar,
+  "table-up": TableUp,
+  "table-x": TableX,
   tablet: Tablet,
   "tablet-horizontal": TabletHorizontal,
   "tablet-horizontal-bolt": TabletHorizontalBolt,
@@ -19200,11 +19997,27 @@ export const ICONS: Record<string, PulsoIcon> = {
   tabs: Tabs,
   taco: Taco,
   tag: Tag,
+  "tag-bolt": TagBolt,
+  "tag-cancel": TagCancel,
+  "tag-check": TagCheck,
   "tag-chevron": TagChevron,
+  "tag-code": TagCode,
+  "tag-cog": TagCog,
+  "tag-dollar": TagDollar,
+  "tag-down": TagDown,
+  "tag-exclamation": TagExclamation,
+  "tag-heart": TagHeart,
   "tag-minus": TagMinus,
   "tag-off": TagOff,
+  "tag-pause": TagPause,
+  "tag-pin": TagPin,
   "tag-plus": TagPlus,
+  "tag-question": TagQuestion,
+  "tag-search": TagSearch,
+  "tag-share": TagShare,
+  "tag-star": TagStar,
   "tag-starred": TagStarred,
+  "tag-up": TagUp,
   "tag-x": TagX,
   tags: Tags,
   "tags-chevron-down": TagsChevronDown,
@@ -19243,9 +20056,11 @@ export const ICONS: Record<string, PulsoIcon> = {
   "tennis-ball": TennisBall,
   tent: Tent,
   "tent-off": TentOff,
+  "tent-pin": TentPin,
   "tent-tree": TentTree,
   terminal: Terminal,
   "terminal-2": Terminal2,
+  "terminal-ai": TerminalAi,
   "test-pipe-2": TestPipe2,
   "test-pipe-off": TestPipeOff,
   "test-tube": TestTube,
@@ -19267,6 +20082,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "text-cursor": TextCursor,
   "text-cursor-input": TextCursorInput,
   "text-grammar": TextGrammar,
+  "text-height": TextHeight,
   "text-initial": TextInitial,
   "text-orientation": TextOrientation,
   "text-outline": TextOutline,
@@ -19285,6 +20101,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "text-square": TextSquare,
   "text-t-off": TextTOff,
   "text-to-speech": TextToSpeech,
+  "text-width": TextWidth,
   "text-wrap": TextWrap,
   "text-wrap-column": TextWrapColumn,
   "text-wrap-disabled": TextWrapDisabled,
@@ -19370,6 +20187,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "tools-kitchen": ToolsKitchen,
   "tools-kitchen-2": ToolsKitchen2,
   "tools-kitchen-2-off": ToolsKitchen2Off,
+  "tools-kitchen-2-pin": ToolsKitchen2Pin,
   "tools-kitchen-3": ToolsKitchen3,
   "tools-kitchen-off": ToolsKitchenOff,
   "tools-off": ToolsOff,
@@ -19447,6 +20265,8 @@ export const ICONS: Record<string, PulsoIcon> = {
   trash: Trash,
   "trash-off": TrashOff,
   "trash-x": TrashX,
+  "tray-empty": TrayEmpty,
+  "tray-filled": TrayFilled,
   treadmill: Treadmill,
   "treasure-chest": TreasureChest,
   "treasure-map": TreasureMap,
@@ -19479,6 +20299,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   triangles: Triangles,
   "triangles-centerline-dashed-horizontal": TrianglesCenterlineDashedHorizontal,
   "triangles-centerline-dashed-vertical": TrianglesCenterlineDashedVertical,
+  "triangular-distribution": TriangularDistribution,
   trident: Trident,
   trolley: Trolley,
   "trolley-suitcase": TrolleySuitcase,
@@ -19487,6 +20308,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   trowel: Trowel,
   truck: Truck,
   "truck-delivery": TruckDelivery,
+  "truck-delivery-pin": TruckDeliveryPin,
   "truck-electric": TruckElectric,
   "truck-green": TruckGreen,
   "truck-length": TruckLength,
@@ -19538,6 +20360,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "unfold-vertical": UnfoldVertical,
   ungroup: Ungroup,
   unicycle: Unicycle,
+  "uniform-distribution": UniformDistribution,
   uninstall: Uninstall,
   "union-alt": UnionAlt,
   "union-horiz-alt": UnionHorizAlt,
@@ -19552,10 +20375,12 @@ export const ICONS: Record<string, PulsoIcon> = {
   "upload-data-window": UploadDataWindow,
   "upload-square": UploadSquare,
   upvote: Upvote,
+  uranus: Uranus,
   usb: Usb,
   "usb-c-port": UsbCPort,
   "usb-drive": UsbDrive,
   user: User,
+  "user-ai": UserAi,
   "user-arrow-down-left": UserArrowDownLeft,
   "user-arrow-right": UserArrowRight,
   "user-badge-check": UserBadgeCheck,
@@ -19577,6 +20402,7 @@ export const ICONS: Record<string, PulsoIcon> = {
   "user-dollar": UserDollar,
   "user-down": UserDown,
   "user-exclamation": UserExclamation,
+  "user-flame": UserFlame,
   "user-group": UserGroup,
   "user-heart": UserHeart,
   "user-hexagon": UserHexagon,
@@ -19611,21 +20437,41 @@ export const ICONS: Record<string, PulsoIcon> = {
   "user-shield": UserShield,
   "user-smile": UserSmile,
   "user-sound": UserSound,
+  "user-spark": UserSpark,
   "user-star": UserStar,
   "user-switch": UserSwitch,
   "user-up": UserUp,
   "user-x": UserX,
   users: Users,
+  "users-ai": UsersAi,
+  "users-bolt": UsersBolt,
+  "users-cancel": UsersCancel,
+  "users-check": UsersCheck,
+  "users-code": UsersCode,
+  "users-cog": UsersCog,
   "users-collaboration": UsersCollaboration,
+  "users-dollar": UsersDollar,
+  "users-down": UsersDown,
+  "users-exclamation": UsersExclamation,
   "users-four": UsersFour,
+  "users-heart": UsersHeart,
   "users-minus": UsersMinus,
+  "users-pause": UsersPause,
+  "users-pin": UsersPin,
   "users-plus": UsersPlus,
+  "users-question": UsersQuestion,
   "users-round": UsersRound,
   "users-round-collaboration": UsersRoundCollaboration,
+  "users-search": UsersSearch,
+  "users-share": UsersShare,
+  "users-star": UsersStar,
   "users-three": UsersThree,
+  "users-up": UsersUp,
+  "users-x": UsersX,
   utensils: Utensils,
   "utensils-crossed": UtensilsCrossed,
   "utility-pole": UtilityPole,
+  "utility-trailer": UtilityTrailer,
   "uv-index": UvIndex,
   "ux-circle": UxCircle,
   "vaccine-bottle": VaccineBottle,
@@ -19862,6 +20708,10 @@ export const ICONS: Record<string, PulsoIcon> = {
   woman: Woman,
   wood: Wood,
   workflow: Workflow,
+  "world-ai": WorldAi,
+  "world-flame": WorldFlame,
+  "world-key": WorldKey,
+  "world-spark": WorldSpark,
   worm: Worm,
   "wrecking-ball": WreckingBall,
   wrench: Wrench,

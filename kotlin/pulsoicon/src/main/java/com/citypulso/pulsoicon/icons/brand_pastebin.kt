@@ -18,8 +18,8 @@ val PulsoIcons.BrandPastebin: PulsoIconSpec
         path("M20 15c-2.5 0-4 1.5-4 4 0 1 .5 1.5-2 2", motion = IconMotion(Recipe.Fold, d = 0.1f, ox = 17f, oy = 18f))
         path("M8 7v3M11.5 7v3M15 7.5h1M8 13h1M11.5 12.5v3", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 11f))
     }, solid = {
-        path("M14 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10")
-        path("M20 15c-2.5 0-4 1.5-4 4 0 1 .5 1.5-2 2", motion = IconMotion(Recipe.Fold, d = 0.1f, ox = 17f, oy = 18f), role = SolidRole.Line)
+        path("M14 21H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10L14 15Z")
+        path("M20 15c-2.5 0-4 1.5-4 4 0 1 .5 1.5-2 2", motion = IconMotion(Recipe.Fold, d = 0.1f, ox = 17f, oy = 18f), fill = false)
         path("M8 7v 3", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 11f), role = SolidRole.Line)
         path("M11.5 7v 3", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 11f), role = SolidRole.Line)
         path("M15 7.5h 1", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 11f), role = SolidRole.Line)

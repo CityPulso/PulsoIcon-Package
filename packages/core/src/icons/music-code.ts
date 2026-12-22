@@ -9,4 +9,15 @@ export const MusicCode = icon("MusicCode", "music-code", {
     ["path", { d: "M20 21l2 -2l-2 -2" }, { r: "slide", x: 1, y: 0, a: 1, o: [21, 19] }],
     ["path", { d: "M17 17l-2 2l2 2" }, { r: "slide", x: -1, y: 0, a: 1, o: [16, 19] }],
   ],
+  // Solid drawn from the regions the outline encloses (scripts/solid-regions.ts): fills first, then the strokes.
+  solid: [
+    ["path", { d: "M10 5L18 5L18 7L10 7Z" }],
+    ["path", { d: "M6 15L7.13 15.38L7.63 15.88L8 17L7.63 18.13L7.13 18.63L6 19L4.88 18.63L4.38 18.13L4 17L4.38 15.88L4.88 15.38Z" }],
+    ["path", { d: "M3 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0", fill: "none" }],
+    ["path", { d: "M8.51 15.46L8.12 14.88" }, undefined, "cut"],
+    ["path", { d: "M9 17v-13h10v9", fill: "none" }],
+    ["path", { d: "M9 8h10", fill: "none" }],
+    ["path", { d: "M20 21l2 -2l-2 -2", fill: "none" }, { r: "slide", x: 1, y: 0, a: 1, o: [21, 19] }],
+    ["path", { d: "M17 17l-2 2l2 2", fill: "none" }, { r: "slide", x: -1, y: 0, a: 1, o: [16, 19] }],
+  ],
 });

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandEvernote: PulsoIconSpec? = null
@@ -17,7 +18,10 @@ val PulsoIcons.BrandEvernote: PulsoIconSpec
         path("M17.9 19c.6 -2.5 1.1 -5.471 1.1 -9c0 -4.5 -2 -5 -3 -5c-1.906 0 -3 -.5 -3.5 -1c-.354 -.354 -.5 -1 -1.5 -1h-2l-5 5c0 6 2.5 8 5 8c1 0 1.5 -.5 2 -1.5s1.414 -.326 2.5 0c1.044 .313 2.01 .255 2.5 .5c1 .5 2 1.5 2 3c0 .5 0 3 -3 3s-3 -3 -1 -3", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f))
         path("M15 10h1", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 15.5f, oy = 10f))
     }, solid = {
+        path("M10 4L11.13 4L11.38 4.13L12.25 5.13L13.13 5.63L13.88 5.88L14.63 5.88L14.75 6L16.25 6L16.88 6.25L17.38 6.75L17.75 7.75L17.88 9.13L18 9.25L18 11.75L17.88 11.88L17.88 13.38L17.75 13.5L17.75 14.5L17.63 14.88L16.38 14L15.5 13.88L15.38 13.75L14.63 13.75L12.38 13L11.25 13L10.75 13.25L10.25 13.75L9.75 14.63L9.13 15L7.75 14.75L7.13 14.38L6.38 13.63L5.88 12.88L5.38 11.5L5.38 10.88L5.13 10.13L5.13 9L9.25 9L9.88 8.5L10 8.25Z", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f))
         path("M4 8h5v-5", motion = IconMotion(Recipe.Fold, ox = 6.5f, oy = 5.5f), fill = false)
+        path("M4.75 8L5.75 8", motion = IconMotion(Recipe.Fold, ox = 6.5f, oy = 5.5f), role = SolidRole.Cut)
+        path("M9 4.75L9 3.75", motion = IconMotion(Recipe.Fold, ox = 6.5f, oy = 5.5f), role = SolidRole.Cut)
         path("M17.9 19c.6 -2.5 1.1 -5.471 1.1 -9c0 -4.5 -2 -5 -3 -5c-1.906 0 -3 -.5 -3.5 -1c-.354 -.354 -.5 -1 -1.5 -1h-2l-5 5c0 6 2.5 8 5 8c1 0 1.5 -.5 2 -1.5s1.414 -.326 2.5 0c1.044 .313 2.01 .255 2.5 .5c1 .5 2 1.5 2 3c0 .5 0 3 -3 3s-3 -3 -1 -3", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f), fill = false)
-        path("M15 10h1", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 15.5f, oy = 10f), fill = false)
+        path("M15 10h1", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 15.5f, oy = 10f), role = SolidRole.Cut)
     }).also { _brandEvernote = it }

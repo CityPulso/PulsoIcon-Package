@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _mapPinPause: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.MapPinPause: PulsoIconSpec
         path("M17 17v5", motion = IconMotion(Recipe.Press, a = 0.25f, ox = 19f, oy = 19.5f))
         path("M21 17v5", motion = IconMotion(Recipe.Press, a = 0.25f, ox = 19f, oy = 19.5f))
     }, solid = {
-        path("M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0")
-        path("M13.414 20.9a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 13.337 -3.413", fill = false)
+        path("M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0", role = SolidRole.Cut)
+        path("M13.414 20.9a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 13.337 -3.413L13.414 13.244Z")
         path("M17 17v5", motion = IconMotion(Recipe.Press, a = 0.25f, ox = 19f, oy = 19.5f), fill = false)
         path("M21 17v5", motion = IconMotion(Recipe.Press, a = 0.25f, ox = 19f, oy = 19.5f), fill = false)
     }).also { _mapPinPause = it }

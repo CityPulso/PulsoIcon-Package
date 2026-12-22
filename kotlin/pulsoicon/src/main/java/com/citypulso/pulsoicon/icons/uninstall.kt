@@ -19,7 +19,7 @@ val PulsoIcons.Uninstall: PulsoIconSpec
         path("m8 6 4-4 4 4", motion = IconMotion(Recipe.Shoot, y = -1f, a = 3f, ox = 12f, oy = 8f))
         path("M8 17h8", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 12f, oy = 17f))
     }, solid = {
-        path("M8 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
+        path("M8 5H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
         path("M12 13V2", motion = IconMotion(Recipe.Shoot, y = -1f, a = 3f, ox = 12f, oy = 8f), role = SolidRole.Line)
         path("m8 6 4-4 4 4", motion = IconMotion(Recipe.Shoot, y = -1f, a = 3f, ox = 12f, oy = 8f), fill = false)
         path("M8 17h8", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 12f, oy = 17f), role = SolidRole.Line)

@@ -16,6 +16,6 @@ val PulsoIcons.BatterySpark: PulsoIconSpec
         path("M12 17h-6a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2h11a2 2 0 0 1 2 2v.5a.5 .5 0 0 0 .5 .5a.5 .5 0 0 1 .5 .5v1", motion = IconMotion(Recipe.Draw))
         path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12 17h-6a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2h11a2 2 0 0 1 2 2v.5a.5 .5 0 0 0 .5 .5a.5 .5 0 0 1 .5 .5v1", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M12 17h-6a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2h11a2 2 0 0 1 2 2v.5a.5 .5 0 0 0 .5 .5a.5 .5 0 0 1 .5 .5v1L12 11.5Z", motion = IconMotion(Recipe.Draw))
         path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 19f))
     }).also { _batterySpark = it }

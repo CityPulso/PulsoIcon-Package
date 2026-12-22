@@ -23,7 +23,7 @@ val PulsoIcons.SelectionForeground: PulsoIconSpec
         path("M5 21a2 2 0 0 1-2-2", motion = IconMotion(Recipe.Fade, d = 0.34f, ox = 9.5f, oy = 14.5f))
         path("M3 14v1", motion = IconMotion(Recipe.Fade, d = 0.38f, ox = 9.5f, oy = 14.5f))
     }, solid = {
-        path("M8 8V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-3", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 14.5f, oy = 9.5f), fill = false)
+        path("M8 8V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-3L16 8Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 14.5f, oy = 9.5f))
         path("M3 10a2 2 0 0 1 2-2", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 9.5f, oy = 14.5f), fill = false)
         path("M9 8h1", motion = IconMotion(Recipe.Fade, d = 0.14f, ox = 9.5f, oy = 14.5f), fill = false)
         path("M14 8a2 2 0 0 1 2 2", motion = IconMotion(Recipe.Fade, d = 0.18f, ox = 9.5f, oy = 14.5f), fill = false)

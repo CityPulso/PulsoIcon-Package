@@ -17,7 +17,7 @@ val PulsoIcons.SquareRoundedPlus2: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12.54 20.996c-.176 .004 -.356 .004 -.54 .004c-7.2 0 -9 -1.8 -9 -9s1.8 -9 9 -9s9 1.8 9 9c0 .185 -.001 .366 -.004 .544", fill = false)
+        path("M12.54 20.996c-.176 .004 -.356 .004 -.54 .004c-7.2 0 -9 -1.8 -9 -9s1.8 -9 9 -9s9 1.8 9 9c0 .185 -.001 .366 -.004 .544L12.54 12.544Z")
         path("M16 19h6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f), fill = false)
     }).also { _squareRoundedPlus2 = it }

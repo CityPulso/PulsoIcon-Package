@@ -20,6 +20,6 @@ val PulsoIcons.BrandGdal: PulsoIconSpec
     }, solid = {
         circle(14f, 14f, 7f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 14f, oy = 14f))
         path("M7 14h 14", motion = IconMotion(Recipe.Turn, a = 15f, ox = 14f, oy = 14f), role = SolidRole.Line)
-        path("M14 7c -2 2 -3 4.5 -3 7 s 1 5 3 7 c 2 -2 3 -4.5 3 -7 s -1 -5 -3 -7", motion = IconMotion(Recipe.Turn, a = 15f, ox = 14f, oy = 14f), role = SolidRole.Cut)
+        path("M14 7c -2 2 -3 4.5 -3 7 s 1 5 3 7 c 2 -2 3 -4.5 3 -7 s -1 -5 -3 -7", motion = IconMotion(Recipe.Turn, a = 15f, ox = 14f, oy = 14f), role = SolidRole.Line)
         path("M5.5 2.5 8.5 5.5 5.5 8.5 2.5 5.5z", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1f, ox = 5.5f, oy = 5.5f))
     }).also { _brandGdal = it }

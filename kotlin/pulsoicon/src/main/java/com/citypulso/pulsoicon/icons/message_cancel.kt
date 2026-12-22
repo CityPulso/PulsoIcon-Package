@@ -20,9 +20,9 @@ val PulsoIcons.MessageCancel: PulsoIconSpec
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
-        path("M8 9h8", fill = false)
-        path("M8 13h6", fill = false)
-        path("M11.995 18.603l-3.995 2.397v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v5.5", fill = false)
+        path("M8 9h8", role = SolidRole.Line)
+        path("M8 13h6", role = SolidRole.Line)
+        path("M11.995 18.603l-3.995 2.397v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v5.5L11.995 12.5Z")
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Line)
     }).also { _messageCancel = it }

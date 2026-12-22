@@ -19,7 +19,7 @@ val PulsoIcons.FilePlusCorner: PulsoIconSpec
         path("M14 19h6", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 17f, oy = 19f))
         path("M17 16v6", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 17f, oy = 19f))
     }, solid = {
-        path("M11.35 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v5.35", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M11.35 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v5.35L11.35 13.35Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
         path("M14 19h6", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 17f, oy = 19f), fill = false)
         path("M17 16v6", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 17f, oy = 19f), fill = false)

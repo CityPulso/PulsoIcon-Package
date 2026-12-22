@@ -19,9 +19,14 @@ val PulsoIcons.BrandKando: PulsoIconSpec
         circle(12.5f, 19f, 2.5f, motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 12.5f, oy = 19f))
         circle(18f, 15f, 2.5f, motion = IconMotion(Recipe.Pop, d = 0.32f, ox = 18f, oy = 15f))
     }, solid = {
+        path("M16.63 3.63L17.38 3.63L18 4.25L18.38 5L18.38 5.75L18.5 5.88L18.38 7L18 7.75L17.38 8.38L16.63 8.38L16 7.75L15.63 7L15.63 6.25L15.5 6.13L15.63 5L16 4.25Z", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 17f, oy = 6f))
+        path("M7 5.5L8.13 5.88L8.63 6.38L9 7.5L8.63 8.63L8.13 9.13L7 9.5L5.88 9.13L5.38 8.63L5 7.5L5.38 6.38L5.88 5.88Z", motion = IconMotion(Recipe.Pop, ox = 7f, oy = 7.5f))
+        path("M18 13.5L19 13.88L19.5 15L19.13 16L18 16.5L17 16.13L16.5 15L16.88 14Z", motion = IconMotion(Recipe.Pop, d = 0.32f, ox = 18f, oy = 15f))
+        path("M6 14L6.13 14.13L6.5 14.13L7 14.5L7.25 14.88L7.38 15.75L7.5 15.88L7.38 16.75L7 17.5L6.5 17.88L6.13 17.88L6 18L5.88 17.88L5.5 17.88L5 17.5L4.75 17.13L4.63 16.25L4.5 16.13L4.63 15.25L5 14.5L5.5 14.13L5.88 14.13Z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 6f, oy = 16f))
+        path("M12.5 17.5L13.5 17.88L14 19L13.63 20L12.5 20.5L11.5 20.13L11 19L11.38 18Z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 12.5f, oy = 19f))
         circle(7f, 7.5f, 3f, motion = IconMotion(Recipe.Pop, ox = 7f, oy = 7.5f), fill = false)
         ellipse(17f, 6f, 2.5f, 3.5f, motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 17f, oy = 6f), fill = false)
         ellipse(6f, 16f, 2.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 6f, oy = 16f), fill = false)
         circle(12.5f, 19f, 2.5f, motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 12.5f, oy = 19f), fill = false)
-        circle(18f, 15f, 2.5f, motion = IconMotion(Recipe.Pop, d = 0.32f, ox = 18f, oy = 15f))
+        circle(18f, 15f, 2.5f, motion = IconMotion(Recipe.Pop, d = 0.32f, ox = 18f, oy = 15f), fill = false)
     }).also { _brandKando = it }

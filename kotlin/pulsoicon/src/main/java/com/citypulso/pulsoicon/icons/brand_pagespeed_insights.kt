@@ -23,6 +23,6 @@ val PulsoIcons.BrandPagespeedInsights: PulsoIconSpec
         path("M2 7.5h 20", role = SolidRole.Line)
         path("M5 5.25h 0.01", role = SolidRole.Line)
         path("M7.5 5.25h 0.01", role = SolidRole.Line)
-        path("M7 17.5a5 5 0 0 1 10 0", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 17.5f), role = SolidRole.Cut)
+        path("M7 17.5a5 5 0 0 1 10 0", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 17.5f), role = SolidRole.Line)
         path("M12 17.5l3-3.5", motion = IconMotion(Recipe.Turn, d = 0.1f, a = 40f, ox = 12f, oy = 17.5f), role = SolidRole.Line)
     }).also { _brandPagespeedInsights = it }

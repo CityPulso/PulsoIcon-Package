@@ -18,8 +18,9 @@ val PulsoIcons.FileDislike: PulsoIconSpec
         path("M14 3v4a1 1 0 0 0 1 1h4")
         path("M5 11v-6a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2h-2.5")
     }, solid = {
-        path("M3 15a1 1 0 0 1 1 -1h1a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1l0 -3", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f))
-        path("M6 15a1 1 0 0 1 1 -1h3.756a1 1 0 0 1 .958 .713l1.2 3c.09 .303 .133 .63 -.056 .884c-.188 .254 -.542 .403 -.858 .403h-2v2.467a1.1 1.1 0 0 1 -2.015 .61l-1.985 -3.077v-4", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f))
+        path("M6.88 4L13 4L13 7.5L13.38 8.25L13.75 8.63L14.5 9L18 9L18 19.13L17.88 19.5L17.5 19.88L17.13 20L16 20L16 12.38L15.75 11.88L15.13 11.25L14.63 11L14 11L13.88 10.88L6 10.88L6 4.88L6.13 4.5L6.5 4.13Z")
         path("M14 3v4a1 1 0 0 0 1 1h4", fill = false)
         path("M5 11v-6a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2h-2.5", fill = false)
+        path("M3 15a1 1 0 0 1 1 -1h1a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1l0 -3", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f))
+        path("M6 15a1 1 0 0 1 1 -1h3.756a1 1 0 0 1 .958 .713l1.2 3c.09 .303 .133 .63 -.056 .884c-.188 .254 -.542 .403 -.858 .403h-2v2.467a1.1 1.1 0 0 1 -2.015 .61l-1.985 -3.077v-4", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f))
     }).also { _fileDislike = it }

@@ -25,6 +25,7 @@ val PulsoIcons.LoadBalancer: PulsoIconSpec
         path("M9.101 12.214l-6.075 -2.211", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, y = -0.35f, a = 1.5f))
         path("M6.871 8.21l-3.845 1.793l1.793 3.845", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, y = -0.35f, a = 1.5f))
     }, solid = {
+        path("M12 11L13.13 11.38L13.63 11.88L14 13L13.63 14.13L13.13 14.63L12 15L10.88 14.63L10.38 14.13L10 13L10.38 11.88L10.88 11.38Z", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 13f))
         path("M9 13a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 13f), fill = false)
         path("M11 20a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", fill = false)
         path("M12 16v3", fill = false)

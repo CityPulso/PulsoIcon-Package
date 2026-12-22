@@ -18,8 +18,10 @@ val PulsoIcons.BrandGoogleAssistant: PulsoIconSpec
         circle(15.5f, 18.5f, 2.8f, motion = IconMotion(Recipe.Pulse, d = 0.2f, a = 0.15f, ox = 15.5f, oy = 18.5f))
         path("M20.5 6.5h.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20.5f, oy = 6.5f))
     }, solid = {
+        path("M7 4L7.13 4.13L8.25 4.25L9.13 4.75L9.75 5.38L10.13 6L10.38 7.38L10.5 7.5L10.38 7.63L10.25 8.75L9.75 9.63L9.13 10.25L8.5 10.63L7.13 10.88L7 11L6.88 10.88L5.75 10.75L4.88 10.25L4.25 9.63L3.88 9L3.63 7.63L3.5 7.5L3.63 7.38L3.75 6.25L4.25 5.38L4.88 4.75L5.5 4.38L6.88 4.13Z", motion = IconMotion(Recipe.Pulse, a = 0.12f, ox = 7f, oy = 7.5f))
+        path("M15.25 16.75L16.25 16.88L17.13 17.75L17.13 18.13L17.25 18.25L17.13 19.25L16.25 20.13L15.88 20.13L15.75 20.25L14.75 20.13L13.88 19.25L13.88 18.88L13.75 18.75L13.88 17.75L14.75 16.88L15.13 16.88Z", motion = IconMotion(Recipe.Pulse, d = 0.2f, a = 0.15f, ox = 15.5f, oy = 18.5f))
         circle(7f, 7.5f, 4.5f, motion = IconMotion(Recipe.Pulse, a = 0.12f, ox = 7f, oy = 7.5f), fill = false)
         circle(17f, 11.5f, 2f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.2f, ox = 17f, oy = 11.5f), fill = false)
-        circle(15.5f, 18.5f, 2.8f, motion = IconMotion(Recipe.Pulse, d = 0.2f, a = 0.15f, ox = 15.5f, oy = 18.5f))
+        circle(15.5f, 18.5f, 2.8f, motion = IconMotion(Recipe.Pulse, d = 0.2f, a = 0.15f, ox = 15.5f, oy = 18.5f), fill = false)
         path("M20.5 6.5h.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20.5f, oy = 6.5f), fill = false)
     }).also { _brandGoogleAssistant = it }

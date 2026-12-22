@@ -16,9 +16,7 @@ val PulsoIcons.AutoFlash: PulsoIconSpec
         path("M16 9.5L16.6923 8M22 9.5L21.3077 8M21.3077 8L19 3L16.6923 8M21.3077 8H16.6923", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 6f))
         path("M13 10H10V3L2 14H8V21L14 12.75", motion = IconMotion(Recipe.Flicker))
     }, solid = {
-        path("M16 9.5L 16.6923 8", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 6f), fill = false)
-        path("M22 9.5L 21.3077 8", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 6f), fill = false)
-        path("M21.308 8L 19 3 L 16.6923 8", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 6f))
-        path("M21.308 8H 16.6923", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 6f), fill = false)
+        path("M19 5.38L19.75 7L18.25 7Z", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 6f))
+        path("M16 9.5L16.6923 8M22 9.5L21.3077 8M21.3077 8L19 3L16.6923 8M21.3077 8H16.6923", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 6f), fill = false)
         path("M13 10H10V3L2 14H8V21L14 12.75", motion = IconMotion(Recipe.Flicker), fill = false)
     }).also { _autoFlash = it }

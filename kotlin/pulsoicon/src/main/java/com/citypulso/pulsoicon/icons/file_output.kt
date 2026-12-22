@@ -19,7 +19,7 @@ val PulsoIcons.FileOutput: PulsoIconSpec
         path("m5 11-3 3", motion = IconMotion(Recipe.Bounce, d = 0.1f, x = -1f, a = 2f, ox = 7f, oy = 14f))
         path("m5 17-3-3h10", motion = IconMotion(Recipe.Bounce, d = 0.1f, x = -1f, a = 2f, ox = 7f, oy = 14f))
     }, solid = {
-        path("M4.226 20.925A2 2 0 0 0 6 22h12a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v3.127", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M4.226 20.925A2 2 0 0 0 6 22h12a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v3.127Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
         path("m5 11-3 3", motion = IconMotion(Recipe.Bounce, d = 0.1f, x = -1f, a = 2f, ox = 7f, oy = 14f), fill = false)
         path("m5 17-3-3h10", motion = IconMotion(Recipe.Bounce, d = 0.1f, x = -1f, a = 2f, ox = 7f, oy = 14f), role = SolidRole.Line)

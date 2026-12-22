@@ -19,7 +19,7 @@ val PulsoIcons.BatteryCharging2: PulsoIconSpec
         path("M4 15v-2.5", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 6f, oy = 17f))
         path("M8 15v-2.5", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 6f, oy = 17f))
     }, solid = {
-        path("M4 9a2 2 0 0 1 2 -2h11a2 2 0 0 1 2 2v.5a.5 .5 0 0 0 .5 .5a.5 .5 0 0 1 .5 .5v3a.5 .5 0 0 1 -.5 .5a.5 .5 0 0 0 -.5 .5v.5a2 2 0 0 1 -2 2h-4.5", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M4 9a2 2 0 0 1 2 -2h11a2 2 0 0 1 2 2v.5a.5 .5 0 0 0 .5 .5a.5 .5 0 0 1 .5 .5v3a.5 .5 0 0 1 -.5 .5a.5 .5 0 0 0 -.5 .5v.5a2 2 0 0 1 -2 2h-4.5L12.5 9Z", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 12f))
         path("M3 15h6v2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2v-2", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 6f, oy = 17f))
         path("M6 22v-3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 6f, oy = 17f), fill = false)
         path("M4 15v-2.5", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 6f, oy = 17f), fill = false)

@@ -21,7 +21,7 @@ val PulsoIcons.ContactRound: PulsoIconSpec
         rect(3f, 3f, 18f, 18f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }, solid = {
         path("M16 2v2", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 3f), fill = false)
-        path("M17.915 21a6 6 0 10-12 0", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 1f, ox = 11.915f, oy = 18f), role = SolidRole.Cut)
+        path("M17.915 21a6 6 0 10-12 0", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 1f, ox = 11.915f, oy = 18f), role = SolidRole.Line)
         path("M8 2v2", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3f), fill = false)
         circle(12f, 11f, 4f, motion = IconMotion(Recipe.Float, d = 0.1f, a = 1.5f, ox = 12f, oy = 11f), role = SolidRole.Cut)
         rect(3f, 3f, 18f, 18f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))

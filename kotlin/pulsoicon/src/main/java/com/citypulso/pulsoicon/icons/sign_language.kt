@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _signLanguage: PulsoIconSpec? = null
@@ -16,6 +17,24 @@ val PulsoIcons.SignLanguage: PulsoIconSpec
         path("M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15", motion = IconMotion(Recipe.Ring, a = 10f, ox = 16f, oy = 12f), matrix = floatArrayOf(0.6f, 0f, 0f, 0.6f, 9f, 0f))
         path("M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), matrix = floatArrayOf(0.519615f, 0.3f, -0.3f, 0.519615f, 7.607695f, 5.607695f))
     }, solid = {
-        path("M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15", motion = IconMotion(Recipe.Ring, a = 10f, ox = 16f, oy = 12f), matrix = floatArrayOf(0.6f, 0f, 0f, 0.6f, 9f, 0f))
-        path("M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), matrix = floatArrayOf(0.519615f, 0.3f, -0.3f, 0.519615f, 7.607695f, 5.607695f))
+        path("M7.88 5L8.5 5.13L8.88 5.5L9 5.88L9 10.75L9.75 11.5L10.25 11.5L10.88 11L11 10.75L11 8.88L11.13 8.5L11.5 8.13L11.88 8L12.5 8.13L12.88 8.5L13 8.88L13 10.25L13.75 11L14.5 10.88L15 10.25L15.13 9.5L15.5 9.13L15.88 9L16.5 9.13L16.88 9.5L17 9.88L17 11.25L17.75 12L18.25 12L18.88 11.5L19.13 10.63L19.38 10.25L20 10L20.75 10.38L21 11L21 14.38L20.88 14.5L20.88 15.25L20.75 15.38L20.63 16.25L19.88 17.63L19.88 17.88L17.88 19.88L17.63 19.88L16.25 20.63L15.88 20.63L15.25 20.88L14.5 20.88L14.38 21L11.13 21L11 20.88L9.75 20.75L7.75 19.88L3.13 15.38L3 15.13L3 14.25L3.38 13.88L3.75 13.75L4.13 13.75L4.63 14L6.75 16L7.5 15.88L8 15.25L7.88 14.5L7 13.63L7 5.88L7.13 5.5L7.5 5.13Z", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f))
+        path("M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15", motion = IconMotion(Recipe.Ring, a = 10f, ox = 16f, oy = 12f), fill = false, matrix = floatArrayOf(0.6f, 0f, 0f, 0.6f, 9f, 0f))
+        path("M18 11L18 9", motion = IconMotion(Recipe.Ring, a = 10f, ox = 16f, oy = 12f), role = SolidRole.Cut)
+        path("M14 10L14 8", motion = IconMotion(Recipe.Ring, a = 10f, ox = 16f, oy = 12f), role = SolidRole.Cut)
+        path("M10 10.5L10 7", motion = IconMotion(Recipe.Ring, a = 10f, ox = 16f, oy = 12f), role = SolidRole.Cut)
+        path("M9.41 4.59L8.94 4.24", motion = IconMotion(Recipe.Ring, a = 10f, ox = 16f, oy = 12f), role = SolidRole.Cut)
+        path("M8.58 4.1L8 4L7.42 4.1", motion = IconMotion(Recipe.Ring, a = 10f, ox = 16f, oy = 12f), role = SolidRole.Cut)
+        path("M7.06 4.24L6.59 4.59", motion = IconMotion(Recipe.Ring, a = 10f, ox = 16f, oy = 12f), role = SolidRole.Cut)
+        path("M6 12.75L6 14", motion = IconMotion(Recipe.Ring, a = 10f, ox = 16f, oy = 12f), role = SolidRole.Cut)
+        path("M5.08 13.14L7 15", motion = IconMotion(Recipe.Ring, a = 10f, ox = 16f, oy = 12f), role = SolidRole.Cut)
+        path("M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), fill = false, matrix = floatArrayOf(0.519615f, 0.3f, -0.3f, 0.519615f, 7.607695f, 5.607695f))
+        path("M18 11L18 10L17.85 9.23L17.54 8.74L17.11 8.34", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), role = SolidRole.Cut)
+        path("M14.89 8.34L14.59 8.59L14.15 9.23L14 10", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), role = SolidRole.Cut)
+        path("M14 10L14 9L13.85 8.23L13.41 7.59L13.11 7.34", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), role = SolidRole.Cut)
+        path("M10.89 7.34L10.59 7.59L10.15 8.23L10 9L10 10", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), role = SolidRole.Cut)
+        path("M10 9.5L10 7", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), role = SolidRole.Cut)
+        path("M6 12.75L6 14", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), role = SolidRole.Cut)
+        path("M18 11L18.15 10.23L18.59 9.59L18.91 9.37", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), role = SolidRole.Cut)
+        path("M21.09 9.37L21.41 9.59L21.52 9.75", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), role = SolidRole.Cut)
+        path("M5.08 13.14L7 15", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f, ox = 6f, oy = 18f), role = SolidRole.Cut)
     }).also { _signLanguage = it }

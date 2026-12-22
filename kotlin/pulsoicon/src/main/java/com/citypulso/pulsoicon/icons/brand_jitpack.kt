@@ -18,7 +18,7 @@ val PulsoIcons.BrandJitpack: PulsoIconSpec
         path("M7.5 16.5l-4 4 M5 14.5l-2 2 M9.5 18.5l-2 2", motion = IconMotion(Recipe.Shoot, x = -1f, y = 1f, a = 2f))
     }, solid = {
         path("M9 13a20 20 0 0 1 2-4A12 12 0 0 1 20 4c0 2.5-.8 6.5-5 9a20 20 0 0 1-4 2z", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 13f, oy = 9f))
-        path("M9 13H 5.5 s 0.5 -2.5 2 -3.5 c 1.3 -0.8 3.5 0 3.5 0", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 13f, oy = 9f))
+        path("M9 13H 5.5 s 0.5 -2.5 2 -3.5 c 1.3 -0.8 3.5 0 3.5 0", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 13f, oy = 9f), fill = false)
         path("M11 15v 3.5 s 2.5 -0.5 3.5 -2 c 0.8 -1.3 0 -3.5 0 -3.5", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 13f, oy = 9f), fill = false)
         path("M7.5 16.5l -4 4", motion = IconMotion(Recipe.Shoot, x = -1f, y = 1f, a = 2f), fill = false)
         path("M5 14.5l -2 2", motion = IconMotion(Recipe.Shoot, x = -1f, y = 1f, a = 2f), fill = false)

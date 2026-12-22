@@ -1,7 +1,6 @@
 import { icon } from "../icon.js";
 
 export const CpuAi = icon("CpuAi", "cpu-ai", {
-  text: true,
   nodes: [
     ["path", { d: "M12 20v2" }, { r: "grow", d: 0.14, o: [12, 21] }],
     ["path", { d: "M12 2v2" }, { r: "grow", d: 0.05, o: [12, 3] }],

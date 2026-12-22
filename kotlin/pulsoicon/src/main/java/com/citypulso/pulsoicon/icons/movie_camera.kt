@@ -19,7 +19,7 @@ val PulsoIcons.MovieCamera: PulsoIconSpec
         circle(12f, 6f, 2.5f, motion = IconMotion(Recipe.Pulse, d = 0.15f, a = 0.15f, ox = 12f, oy = 6f))
     }, solid = {
         rect(2f, 11f, 13f, 9f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 8.5f, oy = 15.5f))
-        path("m15 14 5.2-2.6a.5.5 0 0 1 .8.4v6.4a.5.5 0 0 1-.8.4L15 16", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 18f, oy = 15f))
+        path("m15 14 5.2-2.6a.5.5 0 0 1 .8.4v6.4a.5.5 0 0 1-.8.4L15 16", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 18f, oy = 15f), fill = false)
         circle(5f, 6f, 2.5f, motion = IconMotion(Recipe.Pulse, a = 0.15f, ox = 5f, oy = 6f))
         circle(12f, 6f, 2.5f, motion = IconMotion(Recipe.Pulse, d = 0.15f, a = 0.15f, ox = 12f, oy = 6f))
     }).also { _movieCamera = it }

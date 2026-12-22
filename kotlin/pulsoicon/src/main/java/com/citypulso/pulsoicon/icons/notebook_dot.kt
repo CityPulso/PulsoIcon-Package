@@ -22,12 +22,13 @@ val PulsoIcons.NotebookDot: PulsoIconSpec
         path("M20 11.75V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h5.65", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         circle(18f, 5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18f, oy = 5f))
     }, solid = {
-        rect(4f, 2f, 16f, 20f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
-        path("M16 2v20", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Cut)
-        path("M2 6h4", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 2f, oy = 12f), role = SolidRole.Line)
+        path("M5.88 3L11.88 3L11.88 9L12 9.13L12 9.63L12.25 10.13L12.88 10.75L13.38 11L15.25 11.13L15 11.5L15 21L5.88 21L5.5 20.88L5.13 20.5L5 20.13L5 19L6.25 19L7 18.25L7 17.75L6.5 17.13L6.25 17L5 17L5 15L6.25 15L7 14.25L7 13.75L6.5 13.13L6.25 13L5 13L5 11L6.25 11L7 10.25L7 9.75L6.5 9.13L6.25 9L5 9L5 7L6.25 7L7 6.25L7 5.75L6.5 5.13L6.25 5L5 5L5 3.88L5.13 3.5L5.5 3.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M16.75 11.13L19.25 11.13L19 11.5L19 20.13L18.88 20.5L18.5 20.88L18.13 21L17 21L17 11.5Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M16 11.75V22", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Cut)
         path("M2 10h4", motion = IconMotion(Recipe.GrowX, d = 0.09f, ox = 2f, oy = 12f), role = SolidRole.Line)
         path("M2 14h4", motion = IconMotion(Recipe.GrowX, d = 0.13f, ox = 2f, oy = 12f), role = SolidRole.Line)
         path("M2 18h4", motion = IconMotion(Recipe.GrowX, d = 0.17f, ox = 2f, oy = 12f), role = SolidRole.Line)
-        circle(18f, 5f, 5f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18f, oy = 5f), role = SolidRole.Cut)
+        path("M2 6h4", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 2f, oy = 12f), role = SolidRole.Line)
+        path("M20 11.75V20a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h5.65", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         circle(18f, 5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18f, oy = 5f))
     }).also { _notebookDot = it }

@@ -17,5 +17,5 @@ val PulsoIcons.BrandTelegram: PulsoIconSpec
         path("M9 13.5V19l3-3", motion = IconMotion(Recipe.Shoot, x = 1f, y = -1f, a = 4f, ox = 10.5f, oy = 16f))
     }, solid = {
         path("M21 4 3 11l6 2.5L19 7l-7.5 8.2L18 20z", motion = IconMotion(Recipe.Shoot, x = 1f, y = -1f, a = 4f, ox = 12f, oy = 12f))
-        path("M9 13.5V19l3-3", motion = IconMotion(Recipe.Shoot, x = 1f, y = -1f, a = 4f, ox = 10.5f, oy = 16f))
+        path("M9 13.5V19l3-3", motion = IconMotion(Recipe.Shoot, x = 1f, y = -1f, a = 4f, ox = 10.5f, oy = 16f), fill = false)
     }).also { _brandTelegram = it }

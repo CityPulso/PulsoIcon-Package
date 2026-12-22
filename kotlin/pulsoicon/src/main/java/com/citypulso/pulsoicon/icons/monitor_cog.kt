@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _monitorCog: PulsoIconSpec? = null
@@ -31,13 +30,12 @@ val PulsoIcons.MonitorCog: PulsoIconSpec
         path("m14.305 7.53.923-.382", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 6f), fill = false)
         path("m15.228 4.852-.923-.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 6f), fill = false)
         path("m16.852 3.228-.383-.924", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 6f), fill = false)
-        path("m16.852 8.772-.383.923", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 6f), role = SolidRole.Line)
+        path("m16.852 8.772-.383.923", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 6f), fill = false)
         path("m19.148 3.228.383-.924", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 6f), fill = false)
         path("m19.53 9.696-.382-.924", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 6f), fill = false)
         path("m20.772 4.852.924-.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 6f), fill = false)
         path("m20.772 7.148.924.383", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 6f), fill = false)
-        path("M22 13v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 10f))
+        path("M22 13v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7L11 13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 10f))
         path("M8 21h8", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 19f), fill = false)
         circle(18f, 6f, 3f, motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 6f))
-        circle(18f, 6f, 5f, motion = IconMotion(Recipe.Spin, d = 0.05f, a = 180f, ox = 18f, oy = 6f), role = SolidRole.Cut)
     }).also { _monitorCog = it }

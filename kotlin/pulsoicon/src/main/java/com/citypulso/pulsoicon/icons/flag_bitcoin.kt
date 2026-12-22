@@ -23,6 +23,6 @@ val PulsoIcons.FlagBitcoin: PulsoIconSpec
         path("M17 18h 3", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 18h 0.5 a 1.5 1.5 0 0 1 0 3 h -3.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 18h 0.5 a 1.5 1.5 0 0 0 0 -3 h -3.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M13.222 14.882a5 5 0 0 1 -1.222 -.882a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v5", motion = IconMotion(Recipe.Swing, a = 5f, ox = 5f, oy = 9.5f), fill = false)
+        path("M13.222 14.882a5 5 0 0 1 -1.222 -.882a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v5L13.222 10Z", motion = IconMotion(Recipe.Swing, a = 5f, ox = 5f, oy = 9.5f))
         path("M5 21v-7", fill = false)
     }).also { _flagBitcoin = it }

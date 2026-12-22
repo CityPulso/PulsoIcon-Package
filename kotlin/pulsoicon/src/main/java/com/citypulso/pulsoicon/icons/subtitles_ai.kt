@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _subtitlesAi: PulsoIconSpec? = null
@@ -19,9 +20,10 @@ val PulsoIcons.SubtitlesAi: PulsoIconSpec
         path("M11 12h-1", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 10f, oy = 12f))
         path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 19f, oy = 19f))
     }, solid = {
+        path("M5.63 6L18.38 6L18.75 6.25L19 6.25L19.5 6.63L20 7.63L20 12.25L20.13 12.38L17.88 12.38L18 12.25L18 11.75L17.25 11L13.75 11L13 11.75L13 12.25L13.38 12.75L12.88 13.13L11.88 12.38L12 12.25L12 11.75L11.5 11.13L11.25 11L9.75 11L9 11.75L9.13 12.5L9.75 13L11.38 13L12.5 13.63L12.63 13.75L12.5 14.13L12.25 14L6.75 14L6.13 14.5L6 15.25L6.75 16L12.25 16L12.38 15.88L12.38 18.63L11.75 18L5.63 18L5.25 17.75L5 17.75L4.5 17.38L4 16.38L4 7.63L4.5 6.63Z")
         path("M11.5 19h-5.5a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v4", fill = false)
-        path("M7 15h5", motion = IconMotion(Recipe.GrowX, ox = 7f, oy = 15f), fill = false)
-        path("M17 12h-3", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 14f, oy = 12f), fill = false)
-        path("M11 12h-1", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 10f, oy = 12f), fill = false)
-        path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 19f, oy = 19f), fill = false)
+        path("M7 15h5", motion = IconMotion(Recipe.GrowX, ox = 7f, oy = 15f), role = SolidRole.Cut)
+        path("M17 12h-3", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 14f, oy = 12f), role = SolidRole.Cut)
+        path("M11 12h-1", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 10f, oy = 12f), role = SolidRole.Cut)
+        path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 19f, oy = 19f))
     }).also { _subtitlesAi = it }

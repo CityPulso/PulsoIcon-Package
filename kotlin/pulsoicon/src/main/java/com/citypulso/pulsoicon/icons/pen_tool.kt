@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _penTool: PulsoIconSpec? = null
@@ -18,5 +19,14 @@ val PulsoIcons.PenTool: PulsoIconSpec
         path("m3 3 6.586 6.586", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f))
         circle(11f, 11f, 2f, motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f))
     }, solid = {
-        path("M22.81 7.627 16.372 1.189a1.5 1.5 0 0 0-2.122 0L11.584 3.855l-5.438 2.04A1.5 1.5 0 0 0 5.19 7.053L3.243 18.734a0.375 0.375 0 0 0 0.635 0.327l5.344-5.344a2.236 2.236 0 0 1-0.215-1.133 2.25 2.25 0 1 1 1.275 2.194l-5.344 5.344a0.375 0.375 0 0 0 0.327 0.635l11.682-1.947a1.5 1.5 0 0 0 1.158-0.953l2.041-5.444L22.81 9.75a1.5 1.5 0 0 0 0-2.122ZM19.5 10.939 13.061 4.5l2.25-2.25L21.75 8.689Z", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f), stroke = false)
+        path("M4.63 3L6.25 3.38L8.63 4.25L9 4.25L11 5L11.38 5L13.38 5.75L14.13 5.88L15.13 6.38L15.88 7.13L16.38 8.38L16.63 11L16.88 11.88L16.88 12.75L12.75 16.88L11.88 16.88L11 16.63L10.13 16.63L10 16.5L7.88 16.25L7.13 15.88L6.38 15.13L5.88 14.13L5.75 13.38L5 11.38L5 11L4.25 9L4.25 8.63L3.38 6.25L3.38 5.88L3 5L3 4.63L3.13 4.5L8.25 9.63L8 10.5L8.13 12L8.63 12.88L9.5 13.63L10.5 14L11.5 14L11.63 13.88L12 13.88L12.88 13.38L13.38 12.88L13.88 12L14 10.5L13.88 10.38L13.88 10L13.38 9.13L12.5 8.38L11.5 8L10.5 8L9.63 8.25L4.5 3.13Z", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f))
+        path("M11 10L11.63 10.25L12 11L11.75 11.63L11 12L10.38 11.75L10 11L10.25 10.38Z", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f))
+        path("M19.5 13L20.88 14.25L21 14.5L20.88 14.75L14.75 20.88L14.5 21L14.25 20.88L13.13 19.75L13 19.5L13.13 19.25Z", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f))
+        path("m18 13-.654-4.736a4 4 0 00-2.756-3.266l-9.163-2.9a2 2 0 00-2.017.493l-.82.819a2 2 0 00-.492 2.017l2.9 9.163a4 4 0 003.266 2.756L13 18", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f), fill = false)
+        path("M18 13L17.84 11.82", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f), role = SolidRole.Cut)
+        path("M11.82 17.84L13 18", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f), role = SolidRole.Cut)
+        path("M18.648 12.352a1.205 1.205 0 011.704 0l1.296 1.296a1.205 1.205 0 010 1.704l-6.296 6.296a1.205 1.205 0 01-1.704 0l-1.296-1.296a1.205 1.205 0 010-1.704z", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f), fill = false)
+        path("M12.35 18.65L18.65 12.35", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f), role = SolidRole.Cut)
+        path("m3 3 6.586 6.586", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f), role = SolidRole.Cut)
+        circle(11f, 11f, 2f, motion = IconMotion(Recipe.Tilt, a = 12f, ox = 21f, oy = 21f), role = SolidRole.Cut)
     }).also { _penTool = it }

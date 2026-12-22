@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _box3dThreePoints: PulsoIconSpec? = null
@@ -18,16 +19,14 @@ val PulsoIcons.Box3dThreePoints: PulsoIconSpec
         circle(5.072f, 16f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5.072f, oy = 16f))
         circle(18.928f, 16f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 18.928f, oy = 16f))
     }, solid = {
-        path("M13.732 5L18.928 8", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), fill = false)
-        path("M18.928 8L18.928 14", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), fill = false)
-        path("M17.196 17L12 20", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), fill = false)
-        path("M12 20L6.804 17", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), fill = false)
-        path("M5.072 14L5.072 8", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), fill = false)
-        path("M5.072 8L10.268 5", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), fill = false)
-        path("M5.072 8L12 12", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), fill = false)
-        path("M18.928 8L12 12", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), fill = false)
-        path("M12 20L12 12", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), fill = false)
-        circle(12f, 4f, 1.5f, motion = IconMotion(Recipe.Pop, ox = 12f, oy = 4f))
-        circle(5.072f, 16f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5.072f, oy = 16f))
-        circle(18.928f, 16f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 18.928f, oy = 16f))
+        path("M10.38 6.13L10.75 6.13L11.5 6.5L12.5 6.5L13.25 6.13L13.63 6.13L16.88 8L12 10.88L7.13 8Z", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f))
+        path("M6.13 9.75L7 10.38L11 12.63L11 18.25L7.63 16.38L7.63 15.75L7.38 14.88L6.5 13.88L6.13 13.75Z", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f))
+        path("M17.88 9.75L17.88 13.75L17.5 13.88L16.63 14.88L16.38 15.75L16.38 16.38L13 18.25L13 12.63L17 10.38Z", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f))
+        path("M13.732 5 18.928 8M18.928 8 18.928 14M17.196 17 12 20M12 20 6.804 17M5.072 14 5.072 8M5.072 8 10.268 5M5.072 8 12 12M18.928 8 12 12M12 20 12 12", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), fill = false)
+        path("M6.15 8.63L12 12", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M17.85 8.63L12 12", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M12 18.75L12 12", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        circle(12f, 4f, 1.5f, motion = IconMotion(Recipe.Pop, ox = 12f, oy = 4f), fill = false)
+        circle(5.072f, 16f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5.072f, oy = 16f), fill = false)
+        circle(18.928f, 16f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 18.928f, oy = 16f), fill = false)
     }).also { _box3dThreePoints = it }

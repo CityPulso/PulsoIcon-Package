@@ -18,8 +18,7 @@ val PulsoIcons.BookUser: PulsoIconSpec
         path("M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
         circle(12f, 8f, 2f, motion = IconMotion(Recipe.Float, d = 0.1f, ox = 12f, oy = 8f))
     }, solid = {
-        path("M15 13a3 3 0 1 0-6 0", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f, ox = 12f, oy = 11.5f))
-        path("M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
-        circle(12f, 8f, 2f, motion = IconMotion(Recipe.Float, d = 0.1f, ox = 12f, oy = 8f))
-        circle(12f, 8f, 4f, motion = IconMotion(Recipe.Float, d = 0.1f, ox = 12f, oy = 8f), role = SolidRole.Cut)
+        path("M15 13a3 3 0 1 0-6 0", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f, ox = 12f, oy = 11.5f), role = SolidRole.Cut)
+        path("M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
+        circle(12f, 8f, 2f, motion = IconMotion(Recipe.Float, d = 0.1f, ox = 12f, oy = 8f), role = SolidRole.Cut)
     }).also { _bookUser = it }

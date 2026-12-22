@@ -21,10 +21,9 @@ val PulsoIcons.CalendarStats: PulsoIconSpec
         path("M7 3v4")
         path("M3 11h16")
     }, solid = {
-        path("M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4")
+        path("M11.795 21h-6.795a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4L11.795 11Z")
         path("M18 14v4h4", motion = IconMotion(Recipe.Spin, ox = 18f, oy = 18f), role = SolidRole.Line)
         path("M14 18a4 4 0 1 0 8 0a4 4 0 1 0 -8 0", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 18f, oy = 18f))
-        circle(18f, 18f, 6f, motion = IconMotion(Recipe.Press, a = 0.06f, ox = 18f, oy = 18f), role = SolidRole.Cut)
         path("M15 3v4", role = SolidRole.Line)
         path("M7 3v4", role = SolidRole.Line)
         path("M3 11h16", role = SolidRole.Line)

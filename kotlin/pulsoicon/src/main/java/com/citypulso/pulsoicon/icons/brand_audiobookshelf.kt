@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandAudiobookshelf: PulsoIconSpec? = null
@@ -19,9 +20,11 @@ val PulsoIcons.BrandAudiobookshelf: PulsoIconSpec
         rect(8f, 11f, 8f, 10f, 1f, 1f, motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f))
         path("M12 11v10", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f))
     }, solid = {
+        path("M9 12L11 12L11 20L9 20Z", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f))
+        path("M13 12L15 12L15 20L13 20Z", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f))
         path("M3.5 18v-6a8.5 8.5 0 0 1 17 0v6", motion = IconMotion(Recipe.Draw), fill = false)
         path("M3.5 14v5", fill = false)
         path("M20.5 14v5", fill = false)
         rect(8f, 11f, 8f, 10f, 1f, 1f, motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f), fill = false)
-        path("M12 11v10", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f), fill = false)
+        path("M12 11v10", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f), role = SolidRole.Cut)
     }).also { _brandAudiobookshelf = it }

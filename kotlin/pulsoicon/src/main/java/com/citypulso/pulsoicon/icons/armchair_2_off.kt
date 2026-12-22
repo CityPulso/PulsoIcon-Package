@@ -21,10 +21,13 @@ val PulsoIcons.Armchair2Off: PulsoIconSpec
         path("M17 19v2", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M5 10v-4a3 3 0 0 1 3 -3h8a3 3 0 0 1 3 3v4", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), fill = false)
-        path("M16 15v-2a3 3 0 1 1 3 3v3h-14v-3a3 3 0 1 1 3 -3v2", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), fill = false)
-        path("M8 12h8", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), fill = false)
+        path("M4.5 11.13L5.75 11.25L6.63 11.88L7 13.13L7 15.25L7.5 15.88L8.25 16L8.88 15.5L9 15.25L9 13L11.63 13L16.63 18L6 18L6 15.75L5.88 15.5L5 14.88L3.88 14.63L3.38 14L3.13 13.38L3.13 12.5L3.38 12L3.63 11.63Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f))
+        path("M5 10v-4a3 3 0 0 1 .128 -.869m2.038 -2.013c.264 -.078 .544 -.118 .834 -.118h8a3 3 0 0 1 3 3v4", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), fill = false)
+        path("M16.124 12.145a3 3 0 1 1 3.756 3.724m-.88 3.131h-14v-3a3 3 0 1 1 3 -3v2", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), fill = false)
+        path("M7.78 12.29L8 13L8 15", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M8 12h4", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), fill = false)
+        path("M10.25 12L11.25 12", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), role = SolidRole.Cut)
         path("M7 19v2", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), fill = false)
         path("M17 19v2", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 21f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _armchair2Off = it }

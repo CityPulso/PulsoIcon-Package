@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _hexagonalPrismPlus: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.HexagonalPrismPlus: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M20.792 6.996l-3.775 2.643a2.005 2.005 0 0 1 -1.147 .361h-7.74c-.41 0 -.81 -.126 -1.146 -.362l-3.774 -2.641", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
-        path("M8 10v11", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 8f, oy = 21f), fill = false)
-        path("M16 10v3.5", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
-        path("M21 12.5v-5.131c0 -.655 -.318 -1.268 -.853 -1.643l-3.367 -2.363a2 2 0 0 0 -1.147 -.363h-7.266c-.41 0 -.811 .126 -1.147 .363l-3.367 2.363a2.006 2.006 0 0 0 -.853 1.644v9.261c0 .655 .318 1.269 .853 1.644l3.367 2.363a2 2 0 0 0 1.147 .362h4.133", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
+        path("M20.792 6.996l-3.775 2.643a2.005 2.005 0 0 1 -1.147 .361h-7.74c-.41 0 -.81 -.126 -1.146 -.362l-3.774 -2.641", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M8 10v11", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 8f, oy = 21f), role = SolidRole.Line)
+        path("M16 10v3.5", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M21 12.5v-5.131c0 -.655 -.318 -1.268 -.853 -1.643l-3.367 -2.363a2 2 0 0 0 -1.147 -.363h-7.266c-.41 0 -.811 .126 -1.147 .363l-3.367 2.363a2.006 2.006 0 0 0 -.853 1.644v9.261c0 .655 .318 1.269 .853 1.644l3.367 2.363a2 2 0 0 0 1.147 .362h4.133L12.5 12.5Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f), fill = false)
     }).also { _hexagonalPrismPlus = it }

@@ -18,6 +18,6 @@ val PulsoIcons.FolderLock: PulsoIconSpec
         path("M20 17v-2a2 2 0 1 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 18f, oy = 15f))
     }, solid = {
         rect(14f, 17f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.15f, a = 0.8f, ox = 18f, oy = 19.5f))
-        path("M10 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v2.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), fill = false)
-        path("M20 17v-2a2 2 0 1 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 18f, oy = 15f))
+        path("M10 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v2.5L10 10.5Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
+        path("M20 17v-2a2 2 0 1 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 18f, oy = 15f), fill = false)
     }).also { _folderLock = it }

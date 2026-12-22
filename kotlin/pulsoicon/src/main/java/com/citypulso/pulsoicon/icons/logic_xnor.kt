@@ -20,10 +20,11 @@ val PulsoIcons.LogicXnor: PulsoIconSpec
         path("M8 5c10.667 2.1 10.667 12.6 0 14c1.806 -4.667 1.806 -9.333 0 -14", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f))
         path("M16 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 18f, oy = 12f))
     }, solid = {
+        path("M9.63 6.63L10.25 6.75L11.38 7.25L11.75 7.63L13 8.38L13.5 8.88L14.5 10.25L14.63 11.13L15 12.25L14.63 13.38L14.63 13.88L13.38 15.75L12 16.5L11.25 17.13L10.88 17.13L9.75 17.5L9.63 17.5L9.63 17.13L9.88 16.63L9.88 16.13L10.13 15.38L10.13 14.63L10.25 14.5L10.38 10.88L10.25 10.75L10.13 8.63L10 8.5L10 8Z", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f))
         path("M22 12h-2", motion = IconMotion(Recipe.Draw, d = 0.4f), fill = false)
         path("M2 9h4", motion = IconMotion(Recipe.Draw), fill = false)
         path("M2 15h4", motion = IconMotion(Recipe.Draw), fill = false)
         path("M5 19c1.778 -4.667 1.778 -9.333 0 -14", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f), fill = false)
         path("M8 5c10.667 2.1 10.667 12.6 0 14c1.806 -4.667 1.806 -9.333 0 -14", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f), fill = false)
-        path("M16 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 18f, oy = 12f))
+        path("M16 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 18f, oy = 12f), fill = false)
     }).also { _logicXnor = it }

@@ -11,13 +11,4 @@ export const LadderOff = icon("LadderOff", "ladder-off", {
     ["path", { d: "M8 18h8" }, { r: "fade" }],
     ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.2 }],
   ],
-  solid: [
-    ["path", { d: "M7 2v20", fill: "none" }],
-    ["path", { d: "M17 2v20", fill: "none" }],
-    ["path", { d: "M7 6h10", fill: "none" }, { r: "fade" }],
-    ["path", { d: "M7 10h10", fill: "none" }, { r: "fade" }],
-    ["path", { d: "M7 14h10", fill: "none" }, { r: "fade" }],
-    ["path", { d: "M7 18h10", fill: "none" }, { r: "fade" }],
-    ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.2 }, "line"],
-  ],
 });

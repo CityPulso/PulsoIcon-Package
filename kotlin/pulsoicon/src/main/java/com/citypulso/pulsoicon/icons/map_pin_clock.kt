@@ -19,8 +19,9 @@ val PulsoIcons.MapPinClock: PulsoIconSpec
         circle(17.5f, 17.5f, 4.5f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.06f, ox = 17.5f, oy = 17.5f))
         path("M17.5 15.5v2l1.5 1", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 17.5f, oy = 17.5f))
     }, solid = {
-        path("M19.9 11.3A8 8 0 0 0 20 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
-        circle(12f, 10f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f))
+        path("M19.9 11.3A8 8 0 0 0 20 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 1.202 0L12.601 11.3Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f))
+        circle(12f, 10f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         circle(17.5f, 17.5f, 4.5f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.06f, ox = 17.5f, oy = 17.5f))
+        circle(17.5f, 17.5f, 6.5f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.06f, ox = 17.5f, oy = 17.5f), role = SolidRole.Cut)
         path("M17.5 15.5v2l1.5 1", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 17.5f, oy = 17.5f), role = SolidRole.Line)
     }).also { _mapPinClock = it }

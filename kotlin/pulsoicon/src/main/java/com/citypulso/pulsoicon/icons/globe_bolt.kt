@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _globeBolt: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.GlobeBolt: PulsoIconSpec
         path("M12.5 3c2.313 3.706 3.07 7.856 2.27 12")
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker, d = 0.1f))
     }, solid = {
-        path("M20.985 12.52a9 9 0 1 0 -7.52 8.36", fill = false)
-        path("M3.6 9h16.8", fill = false)
-        path("M3.6 15h10.9", fill = false)
-        path("M11.5 3a17 17 0 0 0 0 18", fill = false)
-        path("M12.5 3c2.313 3.706 3.07 7.856 2.27 12", fill = false)
+        path("M20.985 12.52a9 9 0 1 0 -7.52 8.36L13.465 12.52Z")
+        path("M3.6 9h16.8", role = SolidRole.Line)
+        path("M3.6 15h10.9", role = SolidRole.Line)
+        path("M11.5 3a17 17 0 0 0 0 18", role = SolidRole.Line)
+        path("M12.5 3c2.313 3.706 3.07 7.856 2.27 12", role = SolidRole.Line)
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker, d = 0.1f), fill = false)
     }).also { _globeBolt = it }

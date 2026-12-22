@@ -17,6 +17,7 @@ val PulsoIcons.CodeVariablePlus: PulsoIconSpec
         path("M16 18h6", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 18f))
         path("M19 15v6", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 18f))
     }, solid = {
+        path("M5.88 9L18.13 9L18.5 9.13L18.88 9.5L19 9.88L19 11.25L19.63 11.88L15 11.88L14.88 12L14.38 12L13.88 12.25L13.25 12.88L12.88 14L12.88 15L5.88 15L5.5 14.88L5.13 14.5L5 14.13L5 9.88L5.13 9.5L5.5 9.13Z")
         path("M13 16h-7a2 2 0 0 1 -2 -2v-4a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v1", fill = false)
         path("M16 18h6", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 18f), fill = false)
         path("M19 15v6", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 18f), fill = false)

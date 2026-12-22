@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _luggageOff: PulsoIconSpec? = null
@@ -21,13 +22,12 @@ val PulsoIcons.LuggageOff: PulsoIconSpec
         path("M15 20v1", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M10 6h 6 a 2 2 0 0 1 2 2 v 6", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f), fill = false)
-        path("M18 18a 2 2 0 0 1 -2 2 h -8 a 2 2 0 0 1 -2 -2 v -10 c 0 -0.546 0.218 -1.04 0.573 -1.4", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f), fill = false)
+        path("M10 6h 6 a 2 2 0 0 1 2 2 v 6L18 18a 2 2 0 0 1 -2 2 h -8 a 2 2 0 0 1 -2 -2 v -10 c 0 -0.546 0.218 -1.04 0.573 -1.4Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f))
         path("M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v1", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 4f), fill = false)
-        path("M6 10h 4", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f), fill = false)
-        path("M14 10h 4", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f), fill = false)
-        path("M6 16h10", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f), fill = false)
+        path("M6 10h 4", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f), role = SolidRole.Line)
+        path("M14 10h 4", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f), role = SolidRole.Line)
+        path("M6 16h10", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f), role = SolidRole.Line)
         path("M9 20v1", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f), fill = false)
         path("M15 20v1", motion = IconMotion(Recipe.Bounce, y = -1f, a = 0.8f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _luggageOff = it }

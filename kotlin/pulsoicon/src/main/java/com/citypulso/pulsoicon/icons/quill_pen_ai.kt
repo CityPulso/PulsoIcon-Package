@@ -20,6 +20,7 @@ val PulsoIcons.QuillPenAi: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.3f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.4f))
     }, solid = {
+        path("M16 16L16.75 16.38L17 17L17 18L15 18L15 17L15.13 16.63L15.38 16.25Z", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M20 3c-7 0-12 4-12.5 13 2.5-.15 4.6-.8 6.3-1.9", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 4f, oy = 20f), fill = false)
         path("M17.6 11.5C19.2 9.3 20 6.4 20 3", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 4f, oy = 20f), fill = false)
         path("M16 7 4 20", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 4f, oy = 20f), fill = false)

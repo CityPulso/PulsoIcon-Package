@@ -19,9 +19,11 @@ val PulsoIcons.NewsOff: PulsoIconSpec
         path("M8 16h4", motion = IconMotion(Recipe.GrowX, d = 0.3f, ox = 8f, oy = 16f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M15 18h-5", motion = IconMotion(Recipe.GrowX, d = 0.3f, ox = 8f, oy = 16f), fill = false)
-        path("M18 14h-8", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 8f, oy = 12f), fill = false)
-        path("M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2", motion = IconMotion(Recipe.Open, ox = 12f, oy = 12f), fill = false)
-        rect(10f, 6f, 8f, 4f, 1f, 1f, motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 8f, oy = 12f))
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M5 6.38L9.63 11L7.75 11L7.5 11.13L7 11.75L7.13 12.5L7.75 13L11.63 13L15 16.38L15 18.63L15.13 19L6.63 19L5.5 18.38L5 17.38Z", motion = IconMotion(Recipe.Open, ox = 12f, oy = 12f))
+        path("M16 6h3a1 1 0 0 1 1 1v9m-.606 3.435a2 2 0 0 1 -3.394 -1.435v-2m0 -4v-7a1 1 0 0 0 -1 -1h-7m-3.735 .321a1 1 0 0 0 -.265 .679v12a3 3 0 0 0 3 3h11", motion = IconMotion(Recipe.Open, ox = 12f, oy = 12f), fill = false)
+        path("M16.25 18.93L16.08 18.58L16 18L16 16.75", motion = IconMotion(Recipe.Open, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M8 12h4", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 8f, oy = 12f), fill = false)
+        path("M8 12L11.25 12", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 8f, oy = 12f), role = SolidRole.Cut)
+        path("M8 16h4", motion = IconMotion(Recipe.GrowX, d = 0.3f, ox = 8f, oy = 16f), role = SolidRole.Cut)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _newsOff = it }

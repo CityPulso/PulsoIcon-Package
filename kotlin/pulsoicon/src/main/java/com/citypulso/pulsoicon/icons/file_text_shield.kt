@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _fileTextShield: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.FileTextShield: PulsoIconSpec
         path("M8 16.997l2 0", motion = IconMotion(Recipe.GrowX, d = 0.21f, ox = 8f, oy = 17f))
         path("M21 15.994c0 4 -2.5 6 -3.5 6s-3.5 -2 -3.5 -6c1 0 2.5 -.5 3.5 -1.5c1 1 2.5 1.5 3.5 1.5", motion = IconMotion(Recipe.Pulse, d = 0.3f, a = 0.12f, ox = 17.5f, oy = 18f))
     }, solid = {
-        path("M13 3v4a.997 .997 0 0 0 1 1h4", fill = false)
-        path("M11 21h-5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v3.5", fill = false)
-        path("M8 9h1", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 8f, oy = 9f), fill = false)
-        path("M8 12.994l3 0", motion = IconMotion(Recipe.GrowX, d = 0.13f, ox = 8f, oy = 13f), fill = false)
-        path("M8 16.997l2 0", motion = IconMotion(Recipe.GrowX, d = 0.21f, ox = 8f, oy = 17f), fill = false)
+        path("M13 3v4a.997 .997 0 0 0 1 1h4", role = SolidRole.Line)
+        path("M11 21h-5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v3.5L11 11.5Z")
+        path("M8 9h1", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 8f, oy = 9f), role = SolidRole.Line)
+        path("M8 12.994l3 0", motion = IconMotion(Recipe.GrowX, d = 0.13f, ox = 8f, oy = 13f), role = SolidRole.Line)
+        path("M8 16.997l2 0", motion = IconMotion(Recipe.GrowX, d = 0.21f, ox = 8f, oy = 17f), role = SolidRole.Line)
         path("M21 15.994c0 4 -2.5 6 -3.5 6s-3.5 -2 -3.5 -6c1 0 2.5 -.5 3.5 -1.5c1 1 2.5 1.5 3.5 1.5", motion = IconMotion(Recipe.Pulse, d = 0.3f, a = 0.12f, ox = 17.5f, oy = 18f))
     }).also { _fileTextShield = it }

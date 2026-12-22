@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _passwordXmark: PulsoIconSpec? = null
@@ -23,8 +24,8 @@ val PulsoIcons.PasswordXmark: PulsoIconSpec
         path("M17.243 18.243L 19.364 16.1213", motion = IconMotion(Recipe.Draw), fill = false)
         path("M17.243 18.243L 15.1213 16.1213", motion = IconMotion(Recipe.Draw), fill = false)
         path("M17.243 18.243L 19.364 20.364", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M21 13V8C21 6.89543 20.1046 6 19 6H5C3.89543 6 3 6.89543 3 8V14C3 15.1046 3.89543 16 5 16H11", fill = false)
-        path("M12 11.01L12.01 10.9989", motion = IconMotion(Recipe.Shake, d = 0.1f, a = 1f), fill = false)
-        path("M16 11.01L16.01 10.9989", motion = IconMotion(Recipe.Shake, d = 0.1f, a = 1f), fill = false)
-        path("M8 11.01L8.01 10.9989", motion = IconMotion(Recipe.Shake, d = 0.1f, a = 1f), fill = false)
+        path("M21 13V8C21 6.89543 20.1046 6 19 6H5C3.89543 6 3 6.89543 3 8V14C3 15.1046 3.89543 16 5 16H11L11 13Z")
+        path("M12 11.01L12.01 10.9989", motion = IconMotion(Recipe.Shake, d = 0.1f, a = 1f), role = SolidRole.Line)
+        path("M16 11.01L16.01 10.9989", motion = IconMotion(Recipe.Shake, d = 0.1f, a = 1f), role = SolidRole.Line)
+        path("M8 11.01L8.01 10.9989", motion = IconMotion(Recipe.Shake, d = 0.1f, a = 1f), role = SolidRole.Line)
     }).also { _passwordXmark = it }

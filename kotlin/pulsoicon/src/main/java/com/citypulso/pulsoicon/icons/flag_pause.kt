@@ -18,7 +18,7 @@ val PulsoIcons.FlagPause: PulsoIconSpec
         path("M17 17v5", motion = IconMotion(Recipe.Press, d = 0.1f, ox = 19f, oy = 19.5f))
         path("M21 17v5", motion = IconMotion(Recipe.Press, d = 0.1f, ox = 19f, oy = 19.5f))
     }, solid = {
-        path("M13.536 15.029a4.987 4.987 0 0 1 -1.536 -1.029a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v8.5", motion = IconMotion(Recipe.Swing, a = 4f, ox = 5f, oy = 9.5f), fill = false)
+        path("M13.536 15.029a4.987 4.987 0 0 1 -1.536 -1.029a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v8.5Z", motion = IconMotion(Recipe.Swing, a = 4f, ox = 5f, oy = 9.5f))
         path("M5 21v-7", fill = false)
         path("M17 17v5", motion = IconMotion(Recipe.Press, d = 0.1f, ox = 19f, oy = 19.5f), fill = false)
         path("M21 17v5", motion = IconMotion(Recipe.Press, d = 0.1f, ox = 19f, oy = 19.5f), fill = false)

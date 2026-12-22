@@ -17,7 +17,10 @@ val PulsoIcons.BrandWondershare: PulsoIconSpec
         polygon(floatArrayOf(9.5f, 16f, 12.5f, 13f, 15.5f, 16f, 12.5f, 19f), motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12.5f, oy = 16f))
         polygon(floatArrayOf(15f, 9.5f, 18f, 6.5f, 21f, 9.5f, 18f, 12.5f), motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 18f, oy = 9.5f))
     }, solid = {
+        path("M5 6.88L9.63 11.5L8 13.13L3.38 8.5Z", motion = IconMotion(Recipe.Pop, ox = 6.5f, oy = 10f))
+        path("M18 7.88L19.63 9.5L18 11.13L16.38 9.5Z", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 18f, oy = 9.5f))
+        path("M12.5 14.38L14.13 16L12.5 17.63L10.88 16Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12.5f, oy = 16f))
         polygon(floatArrayOf(2f, 8.5f, 5f, 5.5f, 11f, 11.5f, 8f, 14.5f), motion = IconMotion(Recipe.Pop, ox = 6.5f, oy = 10f), fill = false)
-        polygon(floatArrayOf(9.5f, 16f, 12.5f, 13f, 15.5f, 16f, 12.5f, 19f), motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12.5f, oy = 16f))
+        polygon(floatArrayOf(9.5f, 16f, 12.5f, 13f, 15.5f, 16f, 12.5f, 19f), motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12.5f, oy = 16f), fill = false)
         polygon(floatArrayOf(15f, 9.5f, 18f, 6.5f, 21f, 9.5f, 18f, 12.5f), motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 18f, oy = 9.5f), fill = false)
     }).also { _brandWondershare = it }

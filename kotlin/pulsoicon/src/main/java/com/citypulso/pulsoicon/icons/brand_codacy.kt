@@ -15,5 +15,5 @@ val PulsoIcons.BrandCodacy: PulsoIconSpec
     get() = _brandCodacy ?: icon("BrandCodacy", "brand-codacy", outline = {
         circle(12f, 12f, 9f, motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), dash = floatArrayOf(4f, 3.07f))
     }, solid = {
-        circle(12f, 12f, 9f, motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), dash = floatArrayOf(4f, 3.07f))
+        circle(12f, 12f, 9f, motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false, dash = floatArrayOf(4f, 3.07f))
     }).also { _brandCodacy = it }

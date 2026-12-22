@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandMyspace: PulsoIconSpec? = null
@@ -20,10 +21,16 @@ val PulsoIcons.BrandMyspace: PulsoIconSpec
         circle(18.5f, 7.5f, 3f, motion = IconMotion(Recipe.Bounce, d = 0.2f, y = -1f, a = 1f))
         path("M14.5 18v-2a4 4 0 0 1 8 0v2")
     }, solid = {
+        path("M18.5 5.5L19.63 5.88L20.13 6.38L20.5 7.5L20.13 8.63L19.63 9.13L18.5 9.5L17.38 9.13L16.88 8.63L16.5 7.5L16.88 6.38L17.38 5.88Z", motion = IconMotion(Recipe.Bounce, d = 0.2f, y = -1f, a = 1f))
+        path("M11.5 7L12.5 7.38L13 8.5L12.63 9.5L11.5 10L10.5 9.63L10 8.5L10.38 7.5Z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1f))
+        path("M5 9L5.63 9.25L6 10L5.75 10.63L5 11L4.38 10.75L4 10L4.25 9.38Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f))
+        path("M14.88 9.13L15.25 9.88L16.13 10.75L17.13 11.25L16.5 11.38L15.5 12.13L15.13 12.25L14.63 12.75L13.38 11.88L12.75 11.75L13.5 11.38L14.38 10.5L14.88 9.63Z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1f))
         circle(5f, 10f, 2f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f), fill = false)
         path("M2 18v-1.5a3 3 0 0 1 6 0V18", fill = false)
         circle(11.5f, 8.5f, 2.5f, motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1f), fill = false)
+        path("M14 8.5L13.81 9.46L13.27 10.27L12.46 10.81L11.74 10.95", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1f), role = SolidRole.Cut)
         path("M8 18v-2a3.5 3.5 0 0 1 7 0v2", fill = false)
         circle(18.5f, 7.5f, 3f, motion = IconMotion(Recipe.Bounce, d = 0.2f, y = -1f, a = 1f), fill = false)
+        path("M18.73 10.45L18.5 10.5L17.35 10.27L16.38 9.62L15.73 8.65L15.55 7.73", motion = IconMotion(Recipe.Bounce, d = 0.2f, y = -1f, a = 1f), role = SolidRole.Cut)
         path("M14.5 18v-2a4 4 0 0 1 8 0v2", fill = false)
     }).also { _brandMyspace = it }

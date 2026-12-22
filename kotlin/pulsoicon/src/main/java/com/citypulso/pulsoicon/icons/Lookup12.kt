@@ -7,6 +7,166 @@ import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 
 internal fun chunk12(key: String): PulsoIconSpec? = when (key) {
+    "code-asterisk" -> PulsoIcons.CodeAsterisk
+    "code-brackets-square" -> PulsoIcons.CodeBracketsSquare
+    "code-circle" -> PulsoIcons.CodeCircle
+    "code-circle-2" -> PulsoIcons.CodeCircle2
+    "code-dots" -> PulsoIcons.CodeDots
+    "code-minus" -> PulsoIcons.CodeMinus
+    "code-off" -> PulsoIcons.CodeOff
+    "code-plus" -> PulsoIcons.CodePlus
+    "code-variable" -> PulsoIcons.CodeVariable
+    "code-variable-minus" -> PulsoIcons.CodeVariableMinus
+    "code-variable-plus" -> PulsoIcons.CodeVariablePlus
+    "code-xml" -> PulsoIcons.CodeXml
+    "codeblock" -> PulsoIcons.Codeblock
+    "coffee" -> PulsoIcons.Coffee
+    "coffee-bean" -> PulsoIcons.CoffeeBean
+    "coffee-off" -> PulsoIcons.CoffeeOff
+    "coffee-pin" -> PulsoIcons.CoffeePin
+    "coffin" -> PulsoIcons.Coffin
+    "cog" -> PulsoIcons.Cog
+    "coin-bitcoin" -> PulsoIcons.CoinBitcoin
+    "coin-monero" -> PulsoIcons.CoinMonero
+    "coin-off" -> PulsoIcons.CoinOff
+    "coin-rupee" -> PulsoIcons.CoinRupee
+    "coin-square-hole" -> PulsoIcons.CoinSquareHole
+    "coin-taka" -> PulsoIcons.CoinTaka
+    "coin-vertical" -> PulsoIcons.CoinVertical
+    "coin-yen" -> PulsoIcons.CoinYen
+    "coin-yuan" -> PulsoIcons.CoinYuan
+    "coins" -> PulsoIcons.Coins
+    "coins-swap" -> PulsoIcons.CoinsSwap
+    "collage-frame" -> PulsoIcons.CollageFrame
+    "color-filter" -> PulsoIcons.ColorFilter
+    "color-filter-sparkle" -> PulsoIcons.ColorFilterSparkle
+    "color-picker-off" -> PulsoIcons.ColorPickerOff
+    "color-swatch-off" -> PulsoIcons.ColorSwatchOff
+    "color-wheel" -> PulsoIcons.ColorWheel
+    "column-insert-left" -> PulsoIcons.ColumnInsertLeft
+    "column-insert-right" -> PulsoIcons.ColumnInsertRight
+    "column-remove" -> PulsoIcons.ColumnRemove
+    "columns-1" -> PulsoIcons.Columns1
+    "columns-2" -> PulsoIcons.Columns2
+    "columns-3" -> PulsoIcons.Columns3
+    "columns-3-cog" -> PulsoIcons.Columns3Cog
+    "columns-4" -> PulsoIcons.Columns4
+    "columns-balanced" -> PulsoIcons.ColumnsBalanced
+    "columns-off" -> PulsoIcons.ColumnsOff
+    "columns-plus-left" -> PulsoIcons.ColumnsPlusLeft
+    "columns-plus-right" -> PulsoIcons.ColumnsPlusRight
+    "columns-unbalanced" -> PulsoIcons.ColumnsUnbalanced
+    "combine" -> PulsoIcons.Combine
+    "comet" -> PulsoIcons.Comet
+    "command" -> PulsoIcons.Command
+    "command-off" -> PulsoIcons.CommandOff
+    "commodity" -> PulsoIcons.Commodity
+    "community" -> PulsoIcons.Community
+    "compass" -> PulsoIcons.Compass
+    "compass-off" -> PulsoIcons.CompassOff
+    "compass-rose" -> PulsoIcons.CompassRose
+    "component" -> PulsoIcons.Component
+    "components-off" -> PulsoIcons.ComponentsOff
+    "compress-lines" -> PulsoIcons.CompressLines
+    "computer" -> PulsoIcons.Computer
+    "concierge-bell" -> PulsoIcons.ConciergeBell
+    "cone" -> PulsoIcons.Cone
+    "cone-2" -> PulsoIcons.Cone2
+    "cone-off" -> PulsoIcons.ConeOff
+    "cone-plus" -> PulsoIcons.ConePlus
+    "confetti" -> PulsoIcons.Confetti
+    "confetti-off" -> PulsoIcons.ConfettiOff
+    "confucius" -> PulsoIcons.Confucius
+    "congruent-to" -> PulsoIcons.CongruentTo
+    "conjunction" -> PulsoIcons.Conjunction
+    "connect" -> PulsoIcons.Connect
+    "connection" -> PulsoIcons.Connection
+    "constrained-surface" -> PulsoIcons.ConstrainedSurface
+    "construction" -> PulsoIcons.Construction
+    "consumable" -> PulsoIcons.Consumable
+    "contact" -> PulsoIcons.Contact
+    "contact-round" -> PulsoIcons.ContactRound
+    "contactless-payment" -> PulsoIcons.ContactlessPayment
+    "container" -> PulsoIcons.Container
+    "container-off" -> PulsoIcons.ContainerOff
+    "contract" -> PulsoIcons.Contract
+    "contrast" -> PulsoIcons.Contrast
+    "contrast-2" -> PulsoIcons.Contrast2
+    "contrast-2-off" -> PulsoIcons.Contrast2Off
+    "contrast-off" -> PulsoIcons.ContrastOff
+    "control" -> PulsoIcons.Control
+    "control-slider" -> PulsoIcons.ControlSlider
+    "cooker" -> PulsoIcons.Cooker
+    "cookie" -> PulsoIcons.Cookie
+    "cookie-man" -> PulsoIcons.CookieMan
+    "cookie-off" -> PulsoIcons.CookieOff
+    "cooking-pot" -> PulsoIcons.CookingPot
+    "cooling-square" -> PulsoIcons.CoolingSquare
+    "copy" -> PulsoIcons.Copy
+    "copy-check" -> PulsoIcons.CopyCheck
+    "copy-minus" -> PulsoIcons.CopyMinus
+    "copy-off" -> PulsoIcons.CopyOff
+    "copy-plus" -> PulsoIcons.CopyPlus
+    "copy-slash" -> PulsoIcons.CopySlash
+    "copy-x" -> PulsoIcons.CopyX
+    "copyleft" -> PulsoIcons.Copyleft
+    "copyleft-off" -> PulsoIcons.CopyleftOff
+    "copyright-off" -> PulsoIcons.CopyrightOff
+    "coral" -> PulsoIcons.Coral
+    "corner-bottom-left" -> PulsoIcons.CornerBottomLeft
+    "corner-bottom-right" -> PulsoIcons.CornerBottomRight
+    "corner-down-left" -> PulsoIcons.CornerDownLeft
+    "corner-down-left-double" -> PulsoIcons.CornerDownLeftDouble
+    "corner-down-right" -> PulsoIcons.CornerDownRight
+    "corner-down-right-double" -> PulsoIcons.CornerDownRightDouble
+    "corner-left-down" -> PulsoIcons.CornerLeftDown
+    "corner-left-down-double" -> PulsoIcons.CornerLeftDownDouble
+    "corner-left-up" -> PulsoIcons.CornerLeftUp
+    "corner-left-up-double" -> PulsoIcons.CornerLeftUpDouble
+    "corner-right-down" -> PulsoIcons.CornerRightDown
+    "corner-right-down-double" -> PulsoIcons.CornerRightDownDouble
+    "corner-right-up" -> PulsoIcons.CornerRightUp
+    "corner-right-up-double" -> PulsoIcons.CornerRightUpDouble
+    "corner-top-left" -> PulsoIcons.CornerTopLeft
+    "corner-top-right" -> PulsoIcons.CornerTopRight
+    "corner-up-left" -> PulsoIcons.CornerUpLeft
+    "corner-up-left-double" -> PulsoIcons.CornerUpLeftDouble
+    "corner-up-right" -> PulsoIcons.CornerUpRight
+    "corner-up-right-double" -> PulsoIcons.CornerUpRightDouble
+    "cow" -> PulsoIcons.Cow
+    "cowboy-hat" -> PulsoIcons.CowboyHat
+    "cpu" -> PulsoIcons.Cpu
+    "cpu-2" -> PulsoIcons.Cpu2
+    "cpu-ai" -> PulsoIcons.CpuAi
+    "cpu-off" -> PulsoIcons.CpuOff
+    "cpu-warning" -> PulsoIcons.CpuWarning
+    "crane" -> PulsoIcons.Crane
+    "crane-off" -> PulsoIcons.CraneOff
+    "creative-commons" -> PulsoIcons.CreativeCommons
+    "creative-commons-by" -> PulsoIcons.CreativeCommonsBy
+    "creative-commons-nc" -> PulsoIcons.CreativeCommonsNc
+    "creative-commons-nd" -> PulsoIcons.CreativeCommonsNd
+    "creative-commons-off" -> PulsoIcons.CreativeCommonsOff
+    "creative-commons-sa" -> PulsoIcons.CreativeCommonsSa
+    "creative-commons-zero" -> PulsoIcons.CreativeCommonsZero
+    "credit-card" -> PulsoIcons.CreditCard
+    "credit-card-check" -> PulsoIcons.CreditCardCheck
+    "credit-card-hand" -> PulsoIcons.CreditCardHand
+    "credit-card-minus" -> PulsoIcons.CreditCardMinus
+    "credit-card-off" -> PulsoIcons.CreditCardOff
+    "credit-card-pay" -> PulsoIcons.CreditCardPay
+    "credit-card-plus" -> PulsoIcons.CreditCardPlus
+    "credit-card-reader" -> PulsoIcons.CreditCardReader
+    "credit-card-refund" -> PulsoIcons.CreditCardRefund
+    "credit-card-x" -> PulsoIcons.CreditCardX
+    "credit-cards" -> PulsoIcons.CreditCards
+    "creditcard-numbers" -> PulsoIcons.CreditcardNumbers
+    "credits" -> PulsoIcons.Credits
+    "crib" -> PulsoIcons.Crib
+    "cricket" -> PulsoIcons.Cricket
+    "croissant" -> PulsoIcons.Croissant
+    "crop" -> PulsoIcons.Crop
+    "crop-1-1" -> PulsoIcons.Crop11
     "crop-16-9" -> PulsoIcons.Crop169
     "crop-3-2" -> PulsoIcons.Crop32
     "crop-5-4" -> PulsoIcons.Crop54
@@ -128,12 +288,17 @@ internal fun chunk12(key: String): PulsoIconSpec? = when (key) {
     "data-transfer-up" -> PulsoIcons.DataTransferUp
     "data-transfer-warning" -> PulsoIcons.DataTransferWarning
     "database" -> PulsoIcons.Database
+    "database-ai" -> PulsoIcons.DatabaseAi
     "database-arrow-down" -> PulsoIcons.DatabaseArrowDown
     "database-arrow-up" -> PulsoIcons.DatabaseArrowUp
     "database-backup" -> PulsoIcons.DatabaseBackup
+    "database-bolt" -> PulsoIcons.DatabaseBolt
+    "database-cancel" -> PulsoIcons.DatabaseCancel
     "database-check" -> PulsoIcons.DatabaseCheck
+    "database-code" -> PulsoIcons.DatabaseCode
     "database-cog" -> PulsoIcons.DatabaseCog
     "database-dollar" -> PulsoIcons.DatabaseDollar
+    "database-down" -> PulsoIcons.DatabaseDown
     "database-edit" -> PulsoIcons.DatabaseEdit
     "database-exclamation" -> PulsoIcons.DatabaseExclamation
     "database-export" -> PulsoIcons.DatabaseExport
@@ -143,7 +308,10 @@ internal fun chunk12(key: String): PulsoIconSpec? = when (key) {
     "database-minus" -> PulsoIcons.DatabaseMinus
     "database-monitor" -> PulsoIcons.DatabaseMonitor
     "database-off" -> PulsoIcons.DatabaseOff
+    "database-pause" -> PulsoIcons.DatabasePause
+    "database-pin" -> PulsoIcons.DatabasePin
     "database-plus" -> PulsoIcons.DatabasePlus
+    "database-question" -> PulsoIcons.DatabaseQuestion
     "database-restore" -> PulsoIcons.DatabaseRestore
     "database-script" -> PulsoIcons.DatabaseScript
     "database-script-minus" -> PulsoIcons.DatabaseScriptMinus
@@ -155,6 +323,7 @@ internal fun chunk12(key: String): PulsoIconSpec? = when (key) {
     "database-star" -> PulsoIcons.DatabaseStar
     "database-stats" -> PulsoIcons.DatabaseStats
     "database-tag" -> PulsoIcons.DatabaseTag
+    "database-up" -> PulsoIcons.DatabaseUp
     "database-warning" -> PulsoIcons.DatabaseWarning
     "database-x" -> PulsoIcons.DatabaseX
     "database-zap" -> PulsoIcons.DatabaseZap
@@ -188,6 +357,9 @@ internal fun chunk12(key: String): PulsoIconSpec? = when (key) {
     "device-analytics" -> PulsoIcons.DeviceAnalytics
     "device-camera-phone" -> PulsoIcons.DeviceCameraPhone
     "device-computer-camera-2" -> PulsoIcons.DeviceComputerCamera2
+    "device-desktop-flame" -> PulsoIcons.DeviceDesktopFlame
+    "device-desktop-key" -> PulsoIcons.DeviceDesktopKey
+    "device-desktop-spark" -> PulsoIcons.DeviceDesktopSpark
     "device-heart-monitor" -> PulsoIcons.DeviceHeartMonitor
     "device-imac" -> PulsoIcons.DeviceImac
     "device-imac-bolt" -> PulsoIcons.DeviceImacBolt
@@ -198,7 +370,9 @@ internal fun chunk12(key: String): PulsoIconSpec? = when (key) {
     "device-imac-dollar" -> PulsoIcons.DeviceImacDollar
     "device-imac-down" -> PulsoIcons.DeviceImacDown
     "device-imac-exclamation" -> PulsoIcons.DeviceImacExclamation
+    "device-imac-flame" -> PulsoIcons.DeviceImacFlame
     "device-imac-heart" -> PulsoIcons.DeviceImacHeart
+    "device-imac-key" -> PulsoIcons.DeviceImacKey
     "device-imac-minus" -> PulsoIcons.DeviceImacMinus
     "device-imac-off" -> PulsoIcons.DeviceImacOff
     "device-imac-pause" -> PulsoIcons.DeviceImacPause
@@ -207,6 +381,7 @@ internal fun chunk12(key: String): PulsoIconSpec? = when (key) {
     "device-imac-question" -> PulsoIcons.DeviceImacQuestion
     "device-imac-search" -> PulsoIcons.DeviceImacSearch
     "device-imac-share" -> PulsoIcons.DeviceImacShare
+    "device-imac-spark" -> PulsoIcons.DeviceImacSpark
     "device-imac-star" -> PulsoIcons.DeviceImacStar
     "device-imac-up" -> PulsoIcons.DeviceImacUp
     "device-imac-x" -> PulsoIcons.DeviceImacX
@@ -218,7 +393,12 @@ internal fun chunk12(key: String): PulsoIconSpec? = when (key) {
     "device-ipad-dollar" -> PulsoIcons.DeviceIpadDollar
     "device-ipad-down" -> PulsoIcons.DeviceIpadDown
     "device-ipad-exclamation" -> PulsoIcons.DeviceIpadExclamation
+    "device-ipad-flame" -> PulsoIcons.DeviceIpadFlame
     "device-ipad-heart" -> PulsoIcons.DeviceIpadHeart
+    "device-ipad-horizontal-flame" -> PulsoIcons.DeviceIpadHorizontalFlame
+    "device-ipad-horizontal-key" -> PulsoIcons.DeviceIpadHorizontalKey
+    "device-ipad-horizontal-spark" -> PulsoIcons.DeviceIpadHorizontalSpark
+    "device-ipad-key" -> PulsoIcons.DeviceIpadKey
     "device-ipad-minus" -> PulsoIcons.DeviceIpadMinus
     "device-ipad-off" -> PulsoIcons.DeviceIpadOff
     "device-ipad-pause" -> PulsoIcons.DeviceIpadPause
@@ -227,185 +407,5 @@ internal fun chunk12(key: String): PulsoIconSpec? = when (key) {
     "device-ipad-question" -> PulsoIcons.DeviceIpadQuestion
     "device-ipad-search" -> PulsoIcons.DeviceIpadSearch
     "device-ipad-share" -> PulsoIcons.DeviceIpadShare
-    "device-ipad-star" -> PulsoIcons.DeviceIpadStar
-    "device-ipad-up" -> PulsoIcons.DeviceIpadUp
-    "device-ipad-x" -> PulsoIcons.DeviceIpadX
-    "device-landline-phone" -> PulsoIcons.DeviceLandlinePhone
-    "device-nintendo" -> PulsoIcons.DeviceNintendo
-    "device-nintendo-off" -> PulsoIcons.DeviceNintendoOff
-    "device-remote" -> PulsoIcons.DeviceRemote
-    "device-rotate" -> PulsoIcons.DeviceRotate
-    "device-screen" -> PulsoIcons.DeviceScreen
-    "device-sd-card" -> PulsoIcons.DeviceSdCard
-    "device-sim" -> PulsoIcons.DeviceSim
-    "device-sim-1" -> PulsoIcons.DeviceSim1
-    "device-sim-2" -> PulsoIcons.DeviceSim2
-    "device-sim-3" -> PulsoIcons.DeviceSim3
-    "device-sim-exclamation" -> PulsoIcons.DeviceSimExclamation
-    "device-tablet-bolt" -> PulsoIcons.DeviceTabletBolt
-    "device-tablet-camera" -> PulsoIcons.DeviceTabletCamera
-    "device-tablet-cancel" -> PulsoIcons.DeviceTabletCancel
-    "device-tablet-check" -> PulsoIcons.DeviceTabletCheck
-    "device-tablet-code" -> PulsoIcons.DeviceTabletCode
-    "device-tablet-cog" -> PulsoIcons.DeviceTabletCog
-    "device-tablet-dollar" -> PulsoIcons.DeviceTabletDollar
-    "device-tablet-down" -> PulsoIcons.DeviceTabletDown
-    "device-tablet-exclamation" -> PulsoIcons.DeviceTabletExclamation
-    "device-tablet-heart" -> PulsoIcons.DeviceTabletHeart
-    "device-tablet-minus" -> PulsoIcons.DeviceTabletMinus
-    "device-tablet-off" -> PulsoIcons.DeviceTabletOff
-    "device-tablet-pause" -> PulsoIcons.DeviceTabletPause
-    "device-tablet-pin" -> PulsoIcons.DeviceTabletPin
-    "device-tablet-plus" -> PulsoIcons.DeviceTabletPlus
-    "device-tablet-question" -> PulsoIcons.DeviceTabletQuestion
-    "device-tablet-search" -> PulsoIcons.DeviceTabletSearch
-    "device-tablet-share" -> PulsoIcons.DeviceTabletShare
-    "device-tablet-speaker" -> PulsoIcons.DeviceTabletSpeaker
-    "device-tablet-star" -> PulsoIcons.DeviceTabletStar
-    "device-tablet-up" -> PulsoIcons.DeviceTabletUp
-    "device-tablet-x" -> PulsoIcons.DeviceTabletX
-    "device-unknown" -> PulsoIcons.DeviceUnknown
-    "device-usb" -> PulsoIcons.DeviceUsb
-    "device-vision-pro" -> PulsoIcons.DeviceVisionPro
-    "device-vision-pro-wifi" -> PulsoIcons.DeviceVisionProWifi
-    "device-workstation" -> PulsoIcons.DeviceWorkstation
-    "devices" -> PulsoIcons.Devices
-    "devices-2" -> PulsoIcons.Devices2
-    "devices-bolt" -> PulsoIcons.DevicesBolt
-    "devices-cancel" -> PulsoIcons.DevicesCancel
-    "devices-check" -> PulsoIcons.DevicesCheck
-    "devices-code" -> PulsoIcons.DevicesCode
-    "devices-cog" -> PulsoIcons.DevicesCog
-    "devices-dollar" -> PulsoIcons.DevicesDollar
-    "devices-down" -> PulsoIcons.DevicesDown
-    "devices-exclamation" -> PulsoIcons.DevicesExclamation
-    "devices-heart" -> PulsoIcons.DevicesHeart
-    "devices-minus" -> PulsoIcons.DevicesMinus
-    "devices-off" -> PulsoIcons.DevicesOff
-    "devices-pause" -> PulsoIcons.DevicesPause
-    "devices-pc" -> PulsoIcons.DevicesPc
-    "devices-pc-off" -> PulsoIcons.DevicesPcOff
-    "devices-pin" -> PulsoIcons.DevicesPin
-    "devices-plus" -> PulsoIcons.DevicesPlus
-    "devices-question" -> PulsoIcons.DevicesQuestion
-    "devices-search" -> PulsoIcons.DevicesSearch
-    "devices-share" -> PulsoIcons.DevicesShare
-    "devices-star" -> PulsoIcons.DevicesStar
-    "devices-up" -> PulsoIcons.DevicesUp
-    "devices-x" -> PulsoIcons.DevicesX
-    "dew-point" -> PulsoIcons.DewPoint
-    "diabolo" -> PulsoIcons.Diabolo
-    "diabolo-off" -> PulsoIcons.DiaboloOff
-    "diabolo-plus" -> PulsoIcons.DiaboloPlus
-    "diagram-flow-horizontal" -> PulsoIcons.DiagramFlowHorizontal
-    "diagram-flow-vertical" -> PulsoIcons.DiagramFlowVertical
-    "dialpad" -> PulsoIcons.Dialpad
-    "dialpad-off" -> PulsoIcons.DialpadOff
-    "diameter" -> PulsoIcons.Diameter
-    "diamond" -> PulsoIcons.Diamond
-    "diamond-exclamation-point" -> PulsoIcons.DiamondExclamationPoint
-    "diamond-info" -> PulsoIcons.DiamondInfo
-    "diamond-minus" -> PulsoIcons.DiamondMinus
-    "diamond-off" -> PulsoIcons.DiamondOff
-    "diamond-percent" -> PulsoIcons.DiamondPercent
-    "diamond-plus" -> PulsoIcons.DiamondPlus
-    "diamonds" -> PulsoIcons.Diamonds
-    "diamonds-four" -> PulsoIcons.DiamondsFour
-    "diaper" -> PulsoIcons.Diaper
-    "dice-1" -> PulsoIcons.Dice1
-    "dice-2" -> PulsoIcons.Dice2
-    "dice-3" -> PulsoIcons.Dice3
-    "dice-4" -> PulsoIcons.Dice4
-    "dice-5" -> PulsoIcons.Dice5
-    "dice-6" -> PulsoIcons.Dice6
-    "dices" -> PulsoIcons.Dices
-    "diff" -> PulsoIcons.Diff
-    "dimensions" -> PulsoIcons.Dimensions
-    "dimmer-switch" -> PulsoIcons.DimmerSwitch
-    "dino" -> PulsoIcons.Dino
-    "direction-arrows" -> PulsoIcons.DirectionArrows
-    "direction-sign" -> PulsoIcons.DirectionSign
-    "direction-sign-off" -> PulsoIcons.DirectionSignOff
-    "directions-off" -> PulsoIcons.DirectionsOff
-    "director-chair" -> PulsoIcons.DirectorChair
-    "disabled" -> PulsoIcons.Disabled
-    "disabled-2" -> PulsoIcons.Disabled2
-    "disabled-off" -> PulsoIcons.DisabledOff
-    "disc" -> PulsoIcons.Disc
-    "disc-2" -> PulsoIcons.Disc2
-    "disc-3" -> PulsoIcons.Disc3
-    "disc-ai" -> PulsoIcons.DiscAi
-    "disc-album" -> PulsoIcons.DiscAlbum
-    "disc-golf" -> PulsoIcons.DiscGolf
-    "disc-off" -> PulsoIcons.DiscOff
-    "disco-ball" -> PulsoIcons.DiscoBall
-    "discount-off" -> PulsoIcons.DiscountOff
-    "dishwasher" -> PulsoIcons.Dishwasher
-    "display-4k" -> PulsoIcons.Display4k
-    "divide" -> PulsoIcons.Divide
-    "divide-three" -> PulsoIcons.DivideThree
-    "dna" -> PulsoIcons.Dna
-    "dna-2" -> PulsoIcons.Dna2
-    "dna-2-off" -> PulsoIcons.Dna2Off
-    "dna-off" -> PulsoIcons.DnaOff
-    "dns" -> PulsoIcons.Dns
-    "doc-magnifying-glass" -> PulsoIcons.DocMagnifyingGlass
-    "doc-magnifying-glass-in" -> PulsoIcons.DocMagnifyingGlassIn
-    "doc-star" -> PulsoIcons.DocStar
-    "doc-star-in" -> PulsoIcons.DocStarIn
-    "dock" -> PulsoIcons.Dock
-    "dog" -> PulsoIcons.Dog
-    "dog-bowl" -> PulsoIcons.DogBowl
-    "dogecoin-rotate-out" -> PulsoIcons.DogecoinRotateOut
-    "dollar-sign" -> PulsoIcons.DollarSign
-    "dome" -> PulsoIcons.Dome
-    "domotic-warning" -> PulsoIcons.DomoticWarning
-    "donate" -> PulsoIcons.Donate
-    "donut" -> PulsoIcons.Donut
-    "door-closed" -> PulsoIcons.DoorClosed
-    "door-closed-cog" -> PulsoIcons.DoorClosedCog
-    "door-closed-locked" -> PulsoIcons.DoorClosedLocked
-    "door-closed-package" -> PulsoIcons.DoorClosedPackage
-    "door-enter" -> PulsoIcons.DoorEnter
-    "door-exit" -> PulsoIcons.DoorExit
-    "door-hanger" -> PulsoIcons.DoorHanger
-    "door-lock" -> PulsoIcons.DoorLock
-    "door-off" -> PulsoIcons.DoorOff
-    "door-open" -> PulsoIcons.DoorOpen
-    "door-stairwell" -> PulsoIcons.DoorStairwell
-    "dot" -> PulsoIcons.Dot
-    "dot-arrow-down" -> PulsoIcons.DotArrowDown
-    "dot-arrow-left" -> PulsoIcons.DotArrowLeft
-    "dot-arrow-right" -> PulsoIcons.DotArrowRight
-    "dot-arrow-up" -> PulsoIcons.DotArrowUp
-    "dot-outline" -> PulsoIcons.DotOutline
-    "dots-diagonal" -> PulsoIcons.DotsDiagonal
-    "dots-diagonal-2" -> PulsoIcons.DotsDiagonal2
-    "dots-three-circle-vertical" -> PulsoIcons.DotsThreeCircleVertical
-    "dots-three-outline" -> PulsoIcons.DotsThreeOutline
-    "dots-three-outline-vertical" -> PulsoIcons.DotsThreeOutlineVertical
-    "download" -> PulsoIcons.Download
-    "download-circle" -> PulsoIcons.DownloadCircle
-    "download-data-window" -> PulsoIcons.DownloadDataWindow
-    "download-off" -> PulsoIcons.DownloadOff
-    "download-square" -> PulsoIcons.DownloadSquare
-    "downvote" -> PulsoIcons.Downvote
-    "drafting-compass" -> PulsoIcons.DraftingCompass
-    "drag" -> PulsoIcons.Drag
-    "drag-drop" -> PulsoIcons.DragDrop
-    "drag-drop-2" -> PulsoIcons.DragDrop2
-    "drag-hand-gesture" -> PulsoIcons.DragHandGesture
-    "dragon" -> PulsoIcons.Dragon
-    "drama" -> PulsoIcons.Drama
-    "drawer" -> PulsoIcons.Drawer
-    "dress" -> PulsoIcons.Dress
-    "dresser" -> PulsoIcons.Dresser
-    "drill" -> PulsoIcons.Drill
-    "drone" -> PulsoIcons.Drone
-    "drone-charge-full" -> PulsoIcons.DroneChargeFull
-    "drone-charge-half" -> PulsoIcons.DroneChargeHalf
-    "drone-charge-low" -> PulsoIcons.DroneChargeLow
-    "drone-check" -> PulsoIcons.DroneCheck
-    "drone-landing" -> PulsoIcons.DroneLanding
     else -> null
 }

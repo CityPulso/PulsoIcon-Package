@@ -22,7 +22,7 @@ val PulsoIcons.HeartCog: PulsoIconSpec
         path("M15.97 17.25l1.3 .75", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 19f, oy = 19f))
         path("M20.733 20l1.3 .75", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12 20l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 0 1 8.21 5.697", motion = IconMotion(Recipe.Beat, a = 0.06f, ox = 12f, oy = 12f), fill = false)
+        path("M12 20l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 0 1 8.21 5.697L12 11.703Z", motion = IconMotion(Recipe.Beat, a = 0.06f, ox = 12f, oy = 12f))
         path("M17.001 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 19f, oy = 19f))
         path("M19.001 15.5v1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 19f, oy = 19f), fill = false)
         path("M19.001 21v1.5", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 19f, oy = 19f), fill = false)

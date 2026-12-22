@@ -27,7 +27,7 @@ val PulsoIcons.MultiMacOsWindow: PulsoIconSpec
         path("M10 12.01L10.01 11.9989", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f), role = SolidRole.Line)
         path("M12 12.01L12.01 11.9989", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f), role = SolidRole.Line)
         path("M14 12.01L14.01 11.9989", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f), role = SolidRole.Line)
-        path("M6.5 16H4C2.89543 16 2 15.1046 2 14V6C2 4.89543 2.89543 4 4 4H15C16.1046 4 17 4.89543 17 6V9")
+        path("M6.5 16H4C2.89543 16 2 15.1046 2 14V6C2 4.89543 2.89543 4 4 4H15C16.1046 4 17 4.89543 17 6V9L6.5 9Z")
         path("M5 7.01L5.01 6.99889", role = SolidRole.Line)
         path("M7 7.01L7.01 6.99889", role = SolidRole.Line)
         path("M9 7.01L9.01 6.99889", role = SolidRole.Line)

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _databasePlus: PulsoIconSpec? = null
@@ -20,10 +21,15 @@ val PulsoIcons.DatabasePlus: PulsoIconSpec
         path("M3 5V19A9 3 0 0 0 13.318 21.968", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f))
         ellipse(12f, 5f, 9f, 3f, motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
     }, solid = {
-        path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 19f, oy = 19f), fill = false)
+        path("M11.38 3L14.5 3.13L14.63 3.25L15.5 3.25L16.13 3.5L17.75 3.75L19.63 4.63L19.88 5L19.63 5.38L18.13 6.13L17.25 6.25L16.63 6.5L16.13 6.5L15.5 6.75L14.63 6.75L14.5 6.88L12.75 6.88L12.63 7L9.5 6.88L9.38 6.75L8.5 6.75L7.88 6.5L6.25 6.25L4.38 5.38L4.13 5L4.38 4.63L6.25 3.75L6.75 3.75L8.5 3.25L11.25 3.13Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
+        path("M4 7.5L5.25 8.13L7.38 8.5L8 8.75L10.75 8.88L10.88 9L13.13 9L13.25 8.88L16 8.75L16.63 8.5L18.75 8.13L20 7.5L20 12.75L20.13 12.88L15 12.88L13.88 13.25L13.25 14L9.13 13.88L9 13.75L6.63 13.38L4.5 12.5L4 11.88Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
+        path("M4 14.5L4.63 14.88L6.13 15.38L7.88 15.63L8.63 15.88L12.88 16L12.88 21L10.88 21L10.75 20.88L9.25 20.88L9.13 20.75L7.75 20.63L7.63 20.5L6.13 20.25L4.5 19.5L4 18.88Z", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f))
         path("M21 12.536V5", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        path("M22 19h-6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 19f, oy = 19f), fill = false)
         path("M3 12A9 3 0 0 0 15.1824 14.8061", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
+        path("M3.57 12.99L4.03 13.39L5.26 13.99L6.88 14.47L8.8 14.8L10.91 14.98L13.08 14.98L14.25 14.88", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Cut)
         path("M3 5V19A9 3 0 0 0 13.318 21.968", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        ellipse(12f, 5f, 9f, 3f, motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
+        ellipse(12f, 5f, 9f, 3f, motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f), fill = false)
+        path("M20.43 5.96L20.31 6.15L18.36 7.12L15.44 7.77L12 8L8.56 7.77L5.64 7.12L3.69 6.15L3.57 5.96", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f), role = SolidRole.Cut)
+        path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 19f, oy = 19f), fill = false)
+        path("M22 19h-6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 19f, oy = 19f), fill = false)
     }).also { _databasePlus = it }

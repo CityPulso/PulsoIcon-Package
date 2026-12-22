@@ -18,7 +18,7 @@ val PulsoIcons.BookmarkAi: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
-        path("M10.02 18.32l-4.02 2.68v-14a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v4.5", fill = false)
+        path("M10.02 18.32l-4.02 2.68v-14a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v4.5L10.02 11.5Z")
         path("M14 21v-4a2 2 0 1 1 4 0v4", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)

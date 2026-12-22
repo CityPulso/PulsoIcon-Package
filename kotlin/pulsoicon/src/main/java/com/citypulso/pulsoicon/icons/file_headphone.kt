@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _fileHeadphone: PulsoIconSpec? = null
@@ -17,7 +18,12 @@ val PulsoIcons.FileHeadphone: PulsoIconSpec
         path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         path("M2 19a2 2 0 0 1 4 0v1a2 2 0 0 1-4 0v-4a6 6 0 0 1 12 0v4a2 2 0 0 1-4 0v-1a2 2 0 0 1 4 0", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 8f, oy = 16f))
     }, solid = {
+        path("M15 3.38L18.63 7L15 7Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M4 18L4.63 18.25L5 19L5 20L4.88 20.38L4.63 20.75L4 21L3.38 20.75L3 20L3 19L3.13 18.63L3.38 18.25Z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 8f, oy = 16f))
+        path("M12 18L12.63 18.25L13 19L13 20L12.88 20.38L12.63 20.75L12 21L11.38 20.75L11 20L11 19L11.13 18.63L11.38 18.25Z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 8f, oy = 16f))
         path("M4 6.835V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-.343", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("M2 19a2 2 0 0 1 4 0v1a2 2 0 0 1-4 0v-4a6 6 0 0 1 12 0v4a2 2 0 0 1-4 0v-1a2 2 0 0 1 4 0", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 8f, oy = 16f), fill = false)
+        path("M2.48 17.75L2.59 17.59L2.91 17.37", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 8f, oy = 16f), role = SolidRole.Cut)
+        path("M13.09 17.37L13.41 17.59L13.52 17.75", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 8f, oy = 16f), role = SolidRole.Cut)
     }).also { _fileHeadphone = it }

@@ -16,6 +16,8 @@ val PulsoIcons.BrandFlickr: PulsoIconSpec
         path("M4 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
         path("M14 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f))
     }, solid = {
+        path("M7 10L8.13 10.38L8.63 10.88L9 12L8.63 13.13L8.13 13.63L7 14L5.88 13.63L5.38 13.13L5 12L5.38 10.88L5.88 10.38Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
+        path("M17 10L18.13 10.38L18.63 10.88L19 12L18.63 13.13L18.13 13.63L17 14L15.88 13.63L15.38 13.13L15 12L15.38 10.88L15.88 10.38Z", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f))
         path("M4 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), fill = false)
         path("M14 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f), fill = false)
     }).also { _brandFlickr = it }

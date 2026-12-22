@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brainElectricity: PulsoIconSpec? = null
@@ -25,10 +26,15 @@ val PulsoIcons.BrainElectricity: PulsoIconSpec
         path("M14 22C12.8954 22 12 21.1046 12 20")
         path("M18.6667 16L17 19H21L19.3333 22", motion = IconMotion(Recipe.Flicker))
     }, solid = {
+        path("M9.25 3L9.75 3L10.38 3.25L10.75 3.63L11 4.25L11 20.13L10.88 20.5L10.5 20.88L10.13 21L9.5 20.88L9.13 20.5L9 19.63L8.5 19L8.25 18.88L6.63 19L6.25 18.75L6 18.75L5.5 18.38L5 17.38L5 16.63L5.5 15.63L6.63 15L7.5 14.88L8 14.25L7.88 13.5L7.25 13L6.13 13L5 13.5L4 14.25L3.5 13.63L3 12.38L3 11.63L3.25 10.75L4.38 9.25L4.38 8.5L4 7.63L4 7.25L4.25 6.63L4.63 6.25L5.25 6L6.13 6.13L6.38 6.38L7 6.63L7.75 6.5L8.25 5.88L8.25 5.25L8 4.75L8.13 3.88L8.63 3.25Z")
         path("M7 14C5.34315 14 4 15.3431 4 17C4 18.6569 5.34315 20 7 20C7.35064 20 7.68722 19.9398 8 19.8293", fill = false)
+        path("M7 14L6.4 14.06L5.83 14.24L5.32 14.51L4.88 14.88L4.33 15.66", role = SolidRole.Cut)
         path("M4.26392 15.6046C2.9243 14.9582 2.00004 13.587 2.00004 12C2.00004 10.7883 2.53877 9.70251 3.38978 8.96898", fill = false)
         path("M3.42053 8.8882C3.1549 8.49109 3 8.01363 3 7.5C3 6.11929 4.11929 5 5.5 5C6.06291 5 6.58237 5.18604 7.00024 5.5", fill = false)
+        path("M6.67 5.29L7 5.5", role = SolidRole.Cut)
         path("M7.23769 5.56533C7.08524 5.24215 7 4.88103 7 4.5C7 3.11929 8.11929 2 9.5 2C10.8807 2 12 3.11929 12 4.5V20", fill = false)
+        path("M7.24 5.57L7.02 4.78", role = SolidRole.Cut)
+        path("M12 9L12 9.75", role = SolidRole.Cut)
         path("M8 20C8 21.1046 8.89543 22 10 22C11.1046 22 12 21.1046 12 20", fill = false)
         path("M12 7C12 8.65685 13.3431 10 15 10", fill = false)
         path("M20.6102 8.96898C21.4612 9.70251 22 10.7883 22 12C22 12.7031 21.8186 13.3638 21.5 13.9379", fill = false)

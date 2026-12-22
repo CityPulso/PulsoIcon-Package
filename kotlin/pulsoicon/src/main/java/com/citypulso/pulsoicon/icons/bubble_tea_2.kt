@@ -20,7 +20,7 @@ val PulsoIcons.BubbleTea2: PulsoIconSpec
         path("M12 9l4 -7", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 12f, oy = 9f))
         path("M7 14c.593 .642 1.484 1.017 2.5 1c1.016 .017 1.907 -.358 2.5 -1s1.484 -1.017 2.5 -1c1.016 -.017 1.907 .358 2.5 1", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 4f, ox = 12f, oy = 14f))
     }, solid = {
-        path("M17.95 9l-1.478 8.69c-.25 1.463 -.374 2.195 -.936 2.631c-1.2 .931 -6.039 .88 -7.172 0c-.562 -.436 -.687 -1.168 -.936 -2.632l-1.478 -8.689")
+        path("M17.95 9l-1.478 8.69c-.25 1.463 -.374 2.195 -.936 2.631c-1.2 .931 -6.039 .88 -7.172 0c-.562 -.436 -.687 -1.168 -.936 -2.632l-1.478 -8.689Z")
         path("M6 9l.514 -1.286a5.908 5.908 0 0 1 10.972 0l.514 1.286", fill = false)
         path("M5 9h14", fill = false)
         path("M12 9l4 -7", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 12f, oy = 9f), fill = false)

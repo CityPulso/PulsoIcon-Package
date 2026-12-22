@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandPythonanywhere: PulsoIconSpec? = null
@@ -19,12 +20,12 @@ val PulsoIcons.BrandPythonanywhere: PulsoIconSpec
         path("M13.5 14.5h.01M16.5 14.5h.01", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 15f, oy = 14.5f))
         path("M18 11.5l2.5-3.5M20.5 8V4.5M20.5 8l1.5-1.5", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
-        path("M2.5 4h6.5L5.75 9.5z", motion = IconMotion(Recipe.Pop, ox = 5.75f, oy = 6f))
+        path("M4.25 5L7.25 5L7.25 5.13L5.75 7.5Z", motion = IconMotion(Recipe.Pop, ox = 5.75f, oy = 6f))
+        path("M15 11.5L15.13 11.63L16.25 11.75L17.13 12.25L17.75 12.88L18.13 13.5L18.38 14.88L18.5 15L18.38 15.13L18.25 16.25L17.75 17.13L17.13 17.75L16.5 18.13L15.13 18.38L15 18.5L14.88 18.38L13.75 18.25L12.88 17.75L12.25 17.13L11.88 16.5L11.63 15.13L11.5 15L11.63 14.88L11.75 13.75L12.25 12.88L12.88 12.25L13.5 11.88L14.88 11.63Z", motion = IconMotion(Recipe.Wobble, d = 0.15f, a = 8f, ox = 15f, oy = 15f))
+        path("M3.5 14.13L5.13 15L5.38 15L6.13 15.5L6.38 15.5L6.13 15.5L5.38 16L5.13 16L3.5 16.88Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 4.5f, oy = 15.5f))
+        path("M2.5 4h6.5L5.75 9.5z", motion = IconMotion(Recipe.Pop, ox = 5.75f, oy = 6f), fill = false)
         path("M2.5 12.5l6 3-6 3z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 4.5f, oy = 15.5f), fill = false)
         circle(15f, 15f, 4.5f, motion = IconMotion(Recipe.Wobble, d = 0.15f, a = 8f, ox = 15f, oy = 15f), fill = false)
-        path("M13.5 14.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 15f, oy = 14.5f), fill = false)
-        path("M16.5 14.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 15f, oy = 14.5f), fill = false)
-        path("M18 11.5l 2.5 -3.5", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
-        path("M20.5 8V 4.5", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
-        path("M20.5 8l 1.5 -1.5", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
+        path("M13.5 14.5h.01M16.5 14.5h.01", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 15f, oy = 14.5f), role = SolidRole.Cut)
+        path("M18 11.5l2.5-3.5M20.5 8V4.5M20.5 8l1.5-1.5", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
     }).also { _brandPythonanywhere = it }

@@ -1,0 +1,16 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "building-share" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const BuildingShare = icon("BuildingShare", "building-share", {
+  nodes: [
+    ["path", { d: "M3 21h9.126" }],
+    ["path", { d: "M9 8l1 0" }],
+    ["path", { d: "M9 12l1 0" }],
+    ["path", { d: "M9 16l1 0" }],
+    ["path", { d: "M14 8l1 0" }],
+    ["path", { d: "M14 12l1 0" }],
+    ["path", { d: "M5 21v-16c0 -1.105 .895 -2 2 -2h10c1.105 0 2 .895 2 2v8" }],
+    ["path", { d: "M16 22l5 -5" }, { r: "slide", x: 1, y: -1, a: 1.5 }],
+    ["path", { d: "M21 21.5v-4.5h-4.5" }, { r: "slide", x: 1, y: -1, a: 1.5 }],
+  ],
+});

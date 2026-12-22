@@ -20,6 +20,7 @@ val PulsoIcons.Ad2: PulsoIconSpec
         path("M18 6l2 -2", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 19f, oy = 5f))
         path("M19 9h2", motion = IconMotion(Recipe.Flicker, d = 0.2f, ox = 20f, oy = 9f))
     }, solid = {
+        path("M10 10L13 10L13 12L10 12Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 11.5f, oy = 11f))
         path("M11.933 5h-6.933v16h13v-8", fill = false)
         path("M14 17h-5", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 9f, oy = 17f), fill = false)
         path("M9 13h5v-4h-5v4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 11.5f, oy = 11f), fill = false)

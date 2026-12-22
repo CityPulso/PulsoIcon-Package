@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _washTemperature2: PulsoIconSpec? = null
@@ -18,8 +19,9 @@ val PulsoIcons.WashTemperature2: PulsoIconSpec
         path("M14 13h.01", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 14f, oy = 13f))
         path("M10 13h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 10f, oy = 13f))
     }, solid = {
+        path("M7.5 9L9 9.13L10.13 9.75L11 10L13 10L13.88 9.75L15 9.13L16.5 9L16.63 9.13L17 9.13L18.13 9.75L19.25 10L18.88 12.75L18.75 12.88L18.75 13.63L18.63 13.75L18.63 14.38L18.38 15.25L18.38 15.88L18 16.75L17.5 17L6.5 17L6 16.75L5.63 15.88L5.63 15.25L5.5 15.13L5.5 14.5L5.38 14.38L4.75 10L5.88 9.75L7 9.13L7.38 9.13Z")
         path("M3.486 8.965c.168 .02 .34 .033 .514 .035c.79 .009 1.539 -.178 2 -.5c.461 -.32 1.21 -.507 2 -.5c.79 -.007 1.539 .18 2 .5c.461 .322 1.21 .509 2 .5c.79 .009 1.539 -.178 2 -.5c.461 -.32 1.21 -.507 2 -.5c.79 -.007 1.539 .18 2 .5c.461 .322 1.21 .509 2 .5c.17 0 .339 -.014 .503 -.034", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 9f), fill = false)
         path("M3 6l1.721 10.329a2 2 0 0 0 1.973 1.671h10.612a2 2 0 0 0 1.973 -1.671l1.721 -10.329", fill = false)
-        path("M14 13h.01", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 14f, oy = 13f), fill = false)
-        path("M10 13h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 10f, oy = 13f), fill = false)
+        path("M14 13h.01", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 14f, oy = 13f), role = SolidRole.Cut)
+        path("M10 13h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 10f, oy = 13f), role = SolidRole.Cut)
     }).also { _washTemperature2 = it }

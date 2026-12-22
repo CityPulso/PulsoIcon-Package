@@ -20,9 +20,14 @@ val PulsoIcons.Macro: PulsoIconSpec
         path("M12 21v-10", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 21f))
         path("M12 11a5 5 0 0 1 -5 -5v-3l3 2l2 -2l2 2l3 -2v3a5 5 0 0 1 -5 5", motion = IconMotion(Recipe.Sway, d = 0.15f, a = 10f, ox = 12f, oy = 11f))
     }, solid = {
-        path("M6 15a6 6 0 1 0 12 0", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 5f, ox = 12f, oy = 21f))
-        path("M18 15a6 6 0 0 0 -6 6", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 5f, ox = 12f, oy = 21f), role = SolidRole.Line)
-        path("M12 21a6 6 0 0 0 -6 -6", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 5f, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M12 4.38L13.75 6L14.25 6L16 4.88L16 6.38L15.88 6.5L15.75 7.38L15.38 8.13L14.13 9.38L13.38 9.75L12.5 9.88L12.38 10L11 9.88L9.88 9.38L9.38 9L8.63 8.13L8.25 7.38L8.13 6.5L8 6.38L8 4.88L9.25 5.75L9.75 6L10.25 6Z", motion = IconMotion(Recipe.Sway, d = 0.15f, a = 10f, ox = 12f, oy = 11f))
+        path("M7.25 16.25L7.88 16.38L9 17L10.25 18.38L10.63 19.13L10.75 19.75L10.13 19.63L9.13 18.88L8.75 18.75L8.25 18.25L8.13 17.88L7.5 17.13Z", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 5f, ox = 12f, oy = 21f))
+        path("M16.5 16.25L16.75 16.25L16.63 16.88L15.88 17.88L15.75 18.25L15.25 18.75L14.88 18.88L14.13 19.5L13.25 19.75L13.38 19.13L14 18L15 17Z", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 5f, ox = 12f, oy = 21f))
+        path("M6 15a6 6 0 1 0 12 0", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 5f, ox = 12f, oy = 21f), fill = false)
+        path("M18 15a6 6 0 0 0 -6 6", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 5f, ox = 12f, oy = 21f), fill = false)
+        path("M13.16 17.48L12.46 18.7L12.12 19.83", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 5f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M12 21a6 6 0 0 0 -6 -6", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 5f, ox = 12f, oy = 21f), fill = false)
+        path("M11.88 19.83L11.54 18.7L10.84 17.48", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 5f, ox = 12f, oy = 21f), role = SolidRole.Cut)
         path("M12 21v-10", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 21f), role = SolidRole.Line)
-        path("M12 11a5 5 0 0 1 -5 -5v-3l3 2l2 -2l2 2l3 -2v3a5 5 0 0 1 -5 5", motion = IconMotion(Recipe.Sway, d = 0.15f, a = 10f, ox = 12f, oy = 11f))
+        path("M12 11a5 5 0 0 1 -5 -5v-3l3 2l2 -2l2 2l3 -2v3a5 5 0 0 1 -5 5", motion = IconMotion(Recipe.Sway, d = 0.15f, a = 10f, ox = 12f, oy = 11f), fill = false)
     }).also { _macro = it }

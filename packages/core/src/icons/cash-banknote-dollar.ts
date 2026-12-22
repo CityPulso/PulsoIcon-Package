@@ -1,0 +1,13 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "cash-banknote-dollar" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const CashBanknoteDollar = icon("CashBanknoteDollar", "cash-banknote-dollar", {
+  nodes: [
+    ["path", { d: "M14.988 12.267c.008 -.088 .012 -.177 .012 -.267c0 -1.657 -1.343 -3 -3 -3c-1.657 0 -3 1.343 -3 3c0 1.657 1.343 3 3 3c.466 0 .906 -.106 1.3 -.295" }],
+    ["path", { d: "M13.207 18h-8.207c-1.105 0 -2 -.895 -2 -2v-8c0 -1.105 .895 -2 2 -2h14c1.105 0 2 .895 2 2v2.535" }],
+    ["path", { d: "M6 12h.01" }],
+    ["path", { d: "M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5" }, { r: "draw", d: 0.1 }],
+    ["path", { d: "M19 21v1" }, { r: "draw", d: 0.1 }],
+    ["path", { d: "M19 14v1" }, { r: "draw", d: 0.1 }],
+  ],
+});

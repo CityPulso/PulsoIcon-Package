@@ -19,6 +19,6 @@ val PulsoIcons.HighlighterCircle: PulsoIconSpec
         path("M10 14V9l4-2v7", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 12f, oy = 21f))
     }, solid = {
         circle(12f, 12f, 10f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
-        path("M8.5 21.4V15a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6.4", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M8.5 21.4V15a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6.4", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M10 14V9l4-2v7", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 12f, oy = 21f), role = SolidRole.Cut)
     }).also { _highlighterCircle = it }

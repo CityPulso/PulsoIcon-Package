@@ -26,7 +26,9 @@ val PulsoIcons.FileCog: PulsoIconSpec
         path("m9.773 19.148.922.383", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 7f, oy = 18f))
         circle(7f, 18f, 3f, motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 7f, oy = 18f))
     }, solid = {
-        path("M15 8a1 1 0 0 1-1-1V2a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M15 3.38L18.63 7L15 7Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M7 16L8.13 16.38L8.63 16.88L9 18L8.63 19.13L8.13 19.63L7 20L5.88 19.63L5.38 19.13L5 18L5.38 16.88L5.88 16.38Z", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 7f, oy = 18f))
+        path("M15 8a1 1 0 0 1-1-1V2a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("M20 8v12a2 2 0 0 1-2 2h-4.182", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("m3.305 19.53.923-.382", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 7f, oy = 18f), fill = false)
         path("M4 10.592V4a2 2 0 0 1 2-2h8", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
@@ -37,5 +39,5 @@ val PulsoIcons.FileCog: PulsoIconSpec
         path("m8.53 21.696-.382-.924", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 7f, oy = 18f), fill = false)
         path("m9.773 16.852.922-.383", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 7f, oy = 18f), fill = false)
         path("m9.773 19.148.922.383", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 7f, oy = 18f), fill = false)
-        circle(7f, 18f, 3f, motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 7f, oy = 18f))
+        circle(7f, 18f, 3f, motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 7f, oy = 18f), fill = false)
     }).also { _fileCog = it }

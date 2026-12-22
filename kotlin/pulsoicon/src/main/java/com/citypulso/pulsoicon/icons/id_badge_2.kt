@@ -21,7 +21,7 @@ val PulsoIcons.IdBadge2: PulsoIconSpec
         path("M14 12h4", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 14f, oy = 12f))
     }, solid = {
         path("M7 12h3v4h-3l0 -4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 8.5f, oy = 14f), role = SolidRole.Cut)
-        path("M10 6h-6a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h16a1 1 0 0 0 1 -1v-12a1 1 0 0 0 -1 -1h-6")
+        path("M10 6h-6a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h16a1 1 0 0 0 1 -1v-12a1 1 0 0 0 -1 -1h-6Z")
         path("M10 4a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f))
         path("M14 16h2", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 14f, oy = 16f), role = SolidRole.Line)
         path("M14 12h4", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 14f, oy = 12f), role = SolidRole.Line)

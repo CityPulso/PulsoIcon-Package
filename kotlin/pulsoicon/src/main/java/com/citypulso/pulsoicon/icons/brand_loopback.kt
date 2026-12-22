@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandLoopback: PulsoIconSpec? = null
@@ -16,6 +17,11 @@ val PulsoIcons.BrandLoopback: PulsoIconSpec
         polygon(floatArrayOf(8.5f, 6f, 13.7f, 9f, 13.7f, 15f, 8.5f, 18f, 3.3f, 15f, 3.3f, 9f), motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 8.5f, oy = 12f))
         polygon(floatArrayOf(15.5f, 6f, 20.7f, 9f, 20.7f, 15f, 15.5f, 18f, 10.3f, 15f, 10.3f, 9f), motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 15.5f, oy = 12f))
     }, solid = {
-        polygon(floatArrayOf(8.5f, 6f, 13.7f, 9f, 13.7f, 15f, 8.5f, 18f, 3.3f, 15f, 3.3f, 9f), motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 8.5f, oy = 12f))
-        polygon(floatArrayOf(15.5f, 6f, 20.7f, 9f, 20.7f, 15f, 15.5f, 18f, 10.3f, 15f, 10.3f, 9f), motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 15.5f, oy = 12f))
+        path("M8.5 7.13L10 8L9.25 8.75L9.25 15.25L10 16L8.5 16.88L4.25 14.38L4.25 9.63Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 8.5f, oy = 12f))
+        path("M15.5 7.13L19.75 9.63L19.75 14.38L15.5 16.88L14 16L14.75 15.25L14.75 8.75L14 8Z", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 15.5f, oy = 12f))
+        path("M11.88 9.25L12.13 9.25L12.75 9.63L12.75 14.38L12.13 14.75L11.88 14.75L11.25 14.38L11.25 9.63Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 8.5f, oy = 12f))
+        polygon(floatArrayOf(8.5f, 6f, 13.7f, 9f, 13.7f, 15f, 8.5f, 18f, 3.3f, 15f, 3.3f, 9f), motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 8.5f, oy = 12f), fill = false)
+        path("M12.45 8.28L13.7 9L13.7 15L12.45 15.72", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 8.5f, oy = 12f), role = SolidRole.Cut)
+        polygon(floatArrayOf(15.5f, 6f, 20.7f, 9f, 20.7f, 15f, 15.5f, 18f, 10.3f, 15f, 10.3f, 9f), motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 15.5f, oy = 12f), fill = false)
+        path("M11.55 15.72L10.3 15L10.3 9L11.55 8.28", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 15.5f, oy = 12f), role = SolidRole.Cut)
     }).also { _brandLoopback = it }

@@ -19,10 +19,9 @@ val PulsoIcons.LockOff: PulsoIconSpec
         path("M8 11v-3m.719 -3.289a4 4 0 0 1 7.281 2.289v4", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 7f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M15 11h 2 a 2 2 0 0 1 2 2 v 2", fill = false)
-        path("M19 19a 2 2 0 0 1 -2 2 h -10 a 2 2 0 0 1 -2 -2 v -6 a 2 2 0 0 1 2 -2 h 4")
+        path("M15 11h 2 a 2 2 0 0 1 2 2 v 2L19 19a 2 2 0 0 1 -2 2 h -10 a 2 2 0 0 1 -2 -2 v -6 a 2 2 0 0 1 2 -2 h 4Z")
         path("M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 16f), role = SolidRole.Line)
         path("M8 11v -3", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 7f), fill = false)
         path("M8.719 4.711a 4 4 0 0 1 7.281 2.289 v 4", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 7f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _lockOff = it }

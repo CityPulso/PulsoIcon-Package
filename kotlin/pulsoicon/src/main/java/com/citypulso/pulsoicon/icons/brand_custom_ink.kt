@@ -23,7 +23,7 @@ val PulsoIcons.BrandCustomInk: PulsoIconSpec
         circle(16.25f, 19.25f, 1.25f, motion = IconMotion(Recipe.Sway, d = 0.15f, a = 10f, ox = 15f, oy = 14f))
         circle(20f, 16f, 1.25f, motion = IconMotion(Recipe.Sway, d = 0.2f, a = 12f, ox = 17f, oy = 13f))
     }, solid = {
-        path("M3 11a9 9 0 0 1 18 0", motion = IconMotion(Recipe.Draw))
+        path("M3 11a9 9 0 0 1 18 0", motion = IconMotion(Recipe.Draw), fill = false)
         path("M7.5 13.5a4.5 4.5 0 0 1 9 0z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 11f))
         path("M10.5 11.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 11.5f), role = SolidRole.Line)
         path("M13.5 11.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 11.5f), role = SolidRole.Line)

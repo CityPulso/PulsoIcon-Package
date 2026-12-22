@@ -19,8 +19,8 @@ val PulsoIcons.CameraCancel: PulsoIconSpec
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12 20h-7a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v3.5", fill = false)
-        path("M14.984 13.307a3 3 0 1 0 -2.32 2.62", fill = false)
+        path("M12 20h-7a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v3.5L12 12.5Z")
+        path("M14.984 13.307a3 3 0 1 0 -2.32 2.62", role = SolidRole.Line)
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 19f, oy = 19f), role = SolidRole.Line)
     }).also { _cameraCancel = it }

@@ -19,8 +19,8 @@ val PulsoIcons.MailCancel: PulsoIconSpec
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f))
         path("M3 7l9 6l9 -6")
     }, solid = {
-        path("M12 19h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v5", fill = false)
+        path("M12 19h-7a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v5L12 12Z")
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Line)
-        path("M3 7l9 6l9 -6", fill = false)
+        path("M3 7l9 6l9 -6", role = SolidRole.Line)
     }).also { _mailCancel = it }

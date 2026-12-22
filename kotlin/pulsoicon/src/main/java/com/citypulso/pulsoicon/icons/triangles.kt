@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _triangles: PulsoIconSpec? = null
@@ -16,6 +17,11 @@ val PulsoIcons.Triangles: PulsoIconSpec
         path("M9.974 21h8.052a.975 .975 0 0 0 .81 -1.517l-4.025 -6.048a.973 .973 0 0 0 -1.622 0l-4.025 6.048a.977 .977 0 0 0 .81 1.517", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f))
         path("M4.98 16h14.04c.542 0 .98 -.443 .98 -.989a1 1 0 0 0 -.156 -.534l-7.02 -11.023a.974 .974 0 0 0 -1.648 0l-7.02 11.023a1 1 0 0 0 .294 1.366a.973 .973 0 0 0 .53 .157", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f))
     }, solid = {
-        path("M9.974 21h8.052a.975 .975 0 0 0 .81 -1.517l-4.025 -6.048a.973 .973 0 0 0 -1.622 0l-4.025 6.048a.977 .977 0 0 0 .81 1.517", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f))
-        path("M4.98 16h14.04c.542 0 .98 -.443 .98 -.989a1 1 0 0 0 -.156 -.534l-7.02 -11.023a.974 .974 0 0 0 -1.648 0l-7.02 11.023a1 1 0 0 0 .294 1.366a.973 .973 0 0 0 .53 .157", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f))
+        path("M12 4L13.5 6.5L13.88 6.88L14.38 7.88L14.75 8.25L15.25 9.25L16 10.25L16.5 11.25L16.88 11.63L19 15L17 15L15.88 13.13L15 12.25L14.5 12L13.5 12L13 12.25L12.13 13.13L11 15L5 15L5.88 13.75L6.38 12.75L7.5 11.25L8 10.25L8.75 9.25L9.25 8.25L9.63 7.88L10.13 6.88L10.5 6.5Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f))
+        path("M14 14L14.63 15L13.38 15Z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f))
+        path("M12 17L16 17L16.13 17.38L18 20L10 20L11.88 17.38Z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f))
+        path("M9.974 21h8.052a.975 .975 0 0 0 .81 -1.517l-4.025 -6.048a.973 .973 0 0 0 -1.622 0l-4.025 6.048a.977 .977 0 0 0 .81 1.517", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f), fill = false)
+        path("M17.09 16.86L14.81 13.44L14.46 13.12L14 13L13.54 13.12L13.19 13.44L10.91 16.86", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f), role = SolidRole.Cut)
+        path("M4.98 16h14.04c.542 0 .98 -.443 .98 -.989a1 1 0 0 0 -.156 -.534l-7.02 -11.023a.974 .974 0 0 0 -1.648 0l-7.02 11.023a1 1 0 0 0 .294 1.366a.973 .973 0 0 0 .53 .157", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f), fill = false)
+        path("M10.4 16L17.54 16", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f), role = SolidRole.Cut)
     }).also { _triangles = it }

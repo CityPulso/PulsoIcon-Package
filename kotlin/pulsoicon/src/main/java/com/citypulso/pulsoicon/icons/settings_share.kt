@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _settingsShare: PulsoIconSpec? = null
@@ -18,8 +19,10 @@ val PulsoIcons.SettingsShare: PulsoIconSpec
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f))
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f))
     }, solid = {
+        path("M12 4L12.63 4.38L13 5.38L13.88 6.25L14.38 6.5L14.75 6.63L16 6.63L17.13 6.13L17.75 6.5L17.88 6.88L17.38 8L17.38 9.25L17.5 9.63L17.75 10.13L18.63 11L19.63 11.38L19.88 11.63L20 12.13L19.63 12.75L19.63 13.25L20.25 13.88L15.5 13.88L15.75 13.5L15.88 12.63L16 12.5L16 11.5L15.88 11.38L15.75 10.5L15.25 9.63L14.38 8.75L13.5 8.25L12.63 8.13L12.5 8L11.5 8L11.38 8.13L10.5 8.25L9.63 8.75L8.75 9.63L8.25 10.5L8.13 11.38L8 11.5L8.13 13.13L8.75 14.38L10 15.5L11.5 16L13 15.88L12.88 16L12.88 20.63L12.5 20.13L11.63 19.88L11.38 19.63L11 18.63L10.13 17.75L9.63 17.5L9.25 17.38L8 17.38L6.88 17.88L6.5 17.75L6.13 17.25L6.63 16L6.63 14.75L6.5 14.38L6.25 13.88L5.38 13L4.38 12.63L4 12L4.38 11.38L5.38 11L6.25 10.13L6.5 9.63L6.63 9.25L6.63 8L6.13 6.88L6.25 6.5L6.75 6.13L7.63 6.38L8 6.63L9.25 6.63L9.63 6.5L10.13 6.25L10.88 5.5L11.38 4.63L11.38 4.38Z")
+        path("M12 10L13.13 10.38L13.63 10.88L14 12L13.63 13.13L13.13 13.63L12 14L10.88 13.63L10.38 13.13L10 12L10.38 10.88L10.88 10.38Z")
         path("M12.004 21c-.732 .002 -1.466 -.437 -1.679 -1.317a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c1.306 .317 1.64 1.78 1.004 2.684", fill = false)
-        path("M12 15a3 3 0 1 0 0 -6a3 3 0 0 0 0 6")
+        path("M12 15a3 3 0 1 0 0 -6a3 3 0 0 0 0 6", role = SolidRole.Cut)
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)
     }).also { _settingsShare = it }

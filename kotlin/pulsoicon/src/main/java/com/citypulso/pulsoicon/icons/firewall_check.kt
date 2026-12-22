@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _firewallCheck: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.FirewallCheck: PulsoIconSpec
         path("M11 21h-6a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v8")
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw))
     }, solid = {
-        path("M9 3v18", fill = false)
-        path("M3 9h18", fill = false)
-        path("M3 15h10", fill = false)
-        path("M15 3v10", fill = false)
-        path("M11 21h-6a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v8", fill = false)
+        path("M9 3v18", role = SolidRole.Line)
+        path("M3 9h18", role = SolidRole.Line)
+        path("M3 15h10", role = SolidRole.Line)
+        path("M15 3v10", role = SolidRole.Line)
+        path("M11 21h-6a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v8L11 13Z")
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw), fill = false)
     }).also { _firewallCheck = it }

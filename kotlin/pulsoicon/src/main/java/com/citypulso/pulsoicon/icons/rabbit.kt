@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _rabbit: PulsoIconSpec? = null
@@ -19,9 +20,16 @@ val PulsoIcons.Rabbit: PulsoIconSpec
         path("M20 8.54V4a2 2 0 1 0-4 0v3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f))
         path("M7.612 12.524a3 3 0 1 0-1.6 4.3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f))
     }, solid = {
+        path("M10.63 4.13L11.38 4.13L11.63 4.25L15.25 7.88L17.5 8.25L18.88 8.88L20.13 10.13L20.75 11.5L20.88 12.5L21 12.63L21 14.13L20.88 14.5L20.5 14.88L20.13 15L18.13 15L17 15.5L16 16.38L15.25 15.63L14.25 15.13L12.75 15L12.13 15.5L12 16.25L12.5 16.88L13.63 17.13L14.5 17.63L15 18.75L15 19.25L14.75 20L9.75 20L9.63 19.88L9.13 19.88L8 19.25L7.25 18.25L7.13 17.88L7 16.63L7.13 16.5L7.13 15.75L7.38 15.25L7.38 14.88L8 13.63L8.75 12.75L9.63 12L10.88 11.38L11.25 11.38L11.75 11.13L13.5 11L14.25 10.25L14.13 9.5L10.25 5.63L10.13 5.38L10.13 4.63Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f))
+        path("M4.63 12.13L5.88 12.25L6.25 12.63L5.38 14.38L5.38 14.75L5.13 15.25L5.13 15.88L4.5 15.88L3.75 15.5L3.13 14.5L3.13 13.38L3.88 12.38Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f))
         path("M13 16a3 3 0 0 1 2.24 5", motion = IconMotion(Recipe.Fade, ox = 14.502f, oy = 18.5f), fill = false)
-        path("M18 12h.01", motion = IconMotion(Recipe.Blink, d = 0.15f, ox = 18.005f, oy = 12f), fill = false)
+        path("M13 16L13.85 16.12L14.63 16.48L15.28 17.05L15.74 17.77", motion = IconMotion(Recipe.Fade, ox = 14.502f, oy = 18.5f), role = SolidRole.Cut)
+        path("M18 12h.01", motion = IconMotion(Recipe.Blink, d = 0.15f, ox = 18.005f, oy = 12f), role = SolidRole.Cut)
         path("M18 21h-8a4 4 0 0 1-4-4 7 7 0 0 1 7-7h.2L9.6 6.4a1 1 0 1 1 2.8-2.8L15.8 7h.2c3.3 0 6 2.7 6 6v1a2 2 0 0 1-2 2h-1a3 3 0 0 0-3 3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f), fill = false)
-        path("M20 8.54V4a2 2 0 1 0-4 0v3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f))
+        path("M6 17L6.13 15.63L6.53 14.32L7.18 13.11L7.47 12.76", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f), role = SolidRole.Cut)
+        path("M12.09 10.09L13.2 10L12.34 9.14", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f), role = SolidRole.Cut)
+        path("M15.12 6.32L15.8 7L16 7", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f), role = SolidRole.Cut)
+        path("M19.14 7.92L19.7 8.32", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f), role = SolidRole.Cut)
+        path("M20 8.54V4a2 2 0 1 0-4 0v3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f), role = SolidRole.Line)
         path("M7.612 12.524a3 3 0 1 0-1.6 4.3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2.5f, ox = 12f, oy = 11.5f), fill = false)
     }).also { _rabbit = it }

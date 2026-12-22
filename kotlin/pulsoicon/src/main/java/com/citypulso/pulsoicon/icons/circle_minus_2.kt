@@ -16,6 +16,6 @@ val PulsoIcons.CircleMinus2: PulsoIconSpec
         path("M20.475 15.029a9 9 0 1 0 -7.962 5.957")
         path("M16 19h6", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
     }, solid = {
-        path("M20.475 15.029a9 9 0 1 0 -7.962 5.957", fill = false)
+        path("M20.475 15.029a9 9 0 1 0 -7.962 5.957L12.513 15.029Z")
         path("M16 19h6", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f), fill = false)
     }).also { _circleMinus2 = it }

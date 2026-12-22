@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _tableShortcut: PulsoIconSpec? = null
@@ -19,9 +20,9 @@ val PulsoIcons.TableShortcut: PulsoIconSpec
         path("M2 22l5 -5", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1.5f))
         path("M7 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1.5f))
     }, solid = {
-        path("M3 13v-8a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8", fill = false)
-        path("M3 10h18", fill = false)
-        path("M10 3v11", fill = false)
+        path("M3 13v-8a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-8L11 13Z")
+        path("M3 10h18", role = SolidRole.Line)
+        path("M10 3v11", role = SolidRole.Line)
         path("M2 22l5 -5", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1.5f), fill = false)
         path("M7 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1.5f), fill = false)
     }).also { _tableShortcut = it }

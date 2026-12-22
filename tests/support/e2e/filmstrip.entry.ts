@@ -1,4 +1,6 @@
 // Filmstrip page: renders icons in a column with pulsoicon-core's frame and plays them together through pulsoicon-core/dom.
+import type { IconPlayer } from "pulsoicon-core/dom";
+
 import { ICONS as DATA } from "pulsoicon-core/all";
 import { playIcon } from "pulsoicon-core/dom";
 import { frameMarkup, iconFrame } from "pulsoicon-core/frame";
@@ -7,10 +9,11 @@ declare global {
   interface Window {
     show: (keys: string[], solid: boolean) => void;
     play: () => void;
+    players: IconPlayer[];
   }
 }
 
-let players: { startAnimation: () => Promise<void> }[] = [];
+let players: IconPlayer[] = [];
 
 window.show = (keys, solid) => {
   document.body.innerHTML = "";
@@ -25,6 +28,7 @@ window.show = (keys, solid) => {
     document.body.append(cell);
     return playIcon(svg, frame, { autoAnimated: false });
   });
+  window.players = players;
 };
 
 window.play = () => {

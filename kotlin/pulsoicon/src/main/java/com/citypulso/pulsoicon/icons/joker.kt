@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _joker: PulsoIconSpec? = null
@@ -18,8 +19,15 @@ val PulsoIcons.Joker: PulsoIconSpec
         path("M12 16q 2.5 -8 6 -8q 2.5 0 3 2c-2.953 .31 -3.308 3.33 -4 6", motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 16f))
         path("M9 9.5q 2 -3.5 3 -3.5t 3 3.5", motion = IconMotion(Recipe.Swing, d = 0.05f, a = 6f, ox = 12f, oy = 16f))
     }, solid = {
-        path("M5 17.5a1.5 1.5 0 0 1 1.5 -1.5h11a1.5 1.5 0 0 1 1.5 1.5a1.5 1.5 0 0 1 -1.5 1.5h-11a1.5 1.5 0 0 1 -1.5 -1.5")
+        path("M11.88 7.13L12.13 7.13L12.63 7.63L13.88 9.5L12.88 11L12.75 11.5L12.5 11.75L12 12.88L12 13.13L11.75 12.25L11.25 11.5L11.13 11L10.13 9.5L11.38 7.63Z", motion = IconMotion(Recipe.Swing, d = 0.05f, a = 6f, ox = 12f, oy = 16f))
+        path("M5.63 9L6.63 9.13L7.38 9.5L8.5 10.63L9.75 12.75L10.13 14L10.5 14.63L10.5 15L7.75 15L7.75 14.5L7.5 14L7.25 12.75L6.38 10.88L5.38 9.88L4.5 9.38Z", motion = IconMotion(Recipe.Swing, a = -10f, ox = 12f, oy = 16f))
+        path("M17.88 9L19 9.13L19.5 9.38L18.63 9.88L17.63 10.88L16.88 12.38L16.5 14L16.25 14.5L16.25 15L13.5 15L13.5 14.63L13.88 14L14 13.38L15.5 10.63L16.63 9.5Z", motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 16f))
+        path("M6.38 17L17.63 17L18 17.38L18 17.63L17.63 18L6.38 18L6 17.63L6 17.38Z")
+        path("M5 17.5a1.5 1.5 0 0 1 1.5 -1.5h11a1.5 1.5 0 0 1 1.5 1.5a1.5 1.5 0 0 1 -1.5 1.5h-11a1.5 1.5 0 0 1 -1.5 -1.5", fill = false)
+        path("M7 16L17 16", role = SolidRole.Cut)
         path("M12 16q -2.5 -8 -6 -8q -2.5 0 -3 2c2.953 .31 3.308 3.33 4 6", motion = IconMotion(Recipe.Swing, a = -10f, ox = 12f, oy = 16f), fill = false)
+        path("M11.6 14.83L10.69 12.5L9.98 11.13L9.25 10L8.79 9.47", motion = IconMotion(Recipe.Swing, a = -10f, ox = 12f, oy = 16f), role = SolidRole.Cut)
         path("M12 16q 2.5 -8 6 -8q 2.5 0 3 2c-2.953 .31 -3.308 3.33 -4 6", motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 16f), fill = false)
-        path("M9 9.5q 2 -3.5 3 -3.5t 3 3.5", motion = IconMotion(Recipe.Swing, d = 0.05f, a = 6f, ox = 12f, oy = 16f))
+        path("M12.4 14.83L13.31 12.5L14.02 11.13L14.75 10L15.21 9.47", motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 16f), role = SolidRole.Cut)
+        path("M9 9.5q 2 -3.5 3 -3.5t 3 3.5", motion = IconMotion(Recipe.Swing, d = 0.05f, a = 6f, ox = 12f, oy = 16f), fill = false)
     }).also { _joker = it }

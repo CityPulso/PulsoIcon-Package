@@ -20,14 +20,9 @@ val PulsoIcons.WandOff: PulsoIconSpec
         path("M18.418 14.41c.36 -.36 .582 -.86 .582 -1.41a2 2 0 0 0 2 2c-.555 0 -1.056 .226 -1.419 .59", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 13f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M15 4V2", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f), fill = false)
-        path("M15 16v-2", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 13f), fill = false)
-        path("M8 9h2", motion = IconMotion(Recipe.Twinkle, ox = 7f, oy = 3f), fill = false)
-        path("M20 9h2", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f), fill = false)
-        path("M17.8 11.8 19 13", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 13f), fill = false)
-        path("M15 9h.01", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f), fill = false)
-        path("M17.8 6.2 19 5", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f), fill = false)
-        path("m3 21 9-9", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f), fill = false)
-        path("M12.2 6.2 11 5", motion = IconMotion(Recipe.Twinkle, ox = 7f, oy = 3f), fill = false)
+        path("M10.5 10.5l -7.5 7.5 l 3 3 l 7.5 -7.5L15.5 11.5l 5.5 -5.5 l -3 -3 l -5.5 5.5Z", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f))
+        path("M15 6l3 3", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f), role = SolidRole.Line)
+        path("M8.433 4.395c.35 -.36 .567 -.852 .567 -1.395a2 2 0 0 0 2 2c-.554 0 -1.055 .225 -1.417 .589", motion = IconMotion(Recipe.Twinkle, ox = 7f, oy = 3f), fill = false)
+        path("M18.418 14.41c.36 -.36 .582 -.86 .582 -1.41a2 2 0 0 0 2 2c-.555 0 -1.056 .226 -1.419 .59", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 13f), fill = false)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _wandOff = it }

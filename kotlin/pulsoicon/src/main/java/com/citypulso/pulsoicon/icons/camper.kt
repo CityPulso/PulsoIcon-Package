@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _camper: PulsoIconSpec? = null
@@ -21,11 +22,17 @@ val PulsoIcons.Camper: PulsoIconSpec
         path("M21 13h-7", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
         path("M14 8v10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
     }, solid = {
+        path("M4.88 5L17.25 5L17.38 5.13L18.25 5.25L19 5.75L19.75 6.75L19.75 7L4 7L4 5.88L4.13 5.5L4.5 5.13Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
+        path("M4 9L13 9L13 17L9.88 17L9.38 16.13L8.88 15.63L8 15.13L7.63 15.13L7.5 15L6.5 15L5.5 15.38L4.63 16.13L4.25 16.88L4 17Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
+        path("M15 9L17.5 9L17.75 9.63L19.25 12L15 12Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
+        path("M15 14L20 14L20 17L19.75 16.88L19.38 16.13L18.88 15.63L18 15.13L16.5 15L16.38 15.13L16 15.13L15 15.75Z", motion = IconMotion(Recipe.Spin, ox = 17f, oy = 18f))
         path("M5 18a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 7f, oy = 18f), fill = false)
         path("M15 18a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 17f, oy = 18f), fill = false)
         path("M5 18h-1a1 1 0 0 1 -1 -1v-11a2 2 0 0 1 2 -2h12a4 4 0 0 1 4 4h-18", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
+        path("M19 8L3.5 8", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), role = SolidRole.Cut)
         path("M9 18h6", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
         path("M19 18h1a1 1 0 0 0 1 -1v-4l-3 -5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
-        path("M21 13h-7", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
-        path("M14 8v10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
+        path("M18.5 8.83L18 8", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), role = SolidRole.Cut)
+        path("M21 13h-7", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), role = SolidRole.Line)
+        path("M14 8v10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), role = SolidRole.Cut)
     }).also { _camper = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _truckDelivery: PulsoIconSpec? = null
@@ -18,12 +19,14 @@ val PulsoIcons.TruckDelivery: PulsoIconSpec
         path("M5 17h-2v-4m-1 -8h11v12m-4 0h6m4 0h2v-6h-8m0 -5h5l3 5")
         path("M3 9l4 0", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
     }, solid = {
-        path("M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 7f, oy = 17f))
-        path("M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 17f, oy = 17f))
-        path("M5 17h -2 v -4", fill = false)
-        path("M2 5h 11 v 12", fill = false)
-        path("M9 17h 6", fill = false)
-        path("M19 17h 2 v -6 h -8", fill = false)
-        path("M13 6h 5 l 3 5", fill = false)
+        path("M14 7L17.5 7L17.75 7.63L19.25 10L14 10Z")
+        path("M14 12L20 12L20 16L19.75 15.88L19.38 15.13L18.88 14.63L18 14.13L17.63 14.13L17.5 14L16.5 14L15.5 14.38L14.63 15.13L14.25 15.88L14 16Z")
+        path("M7 16L7.63 16.25L8 17L7.75 17.63L7 18L6.38 17.75L6 17L6.25 16.38Z", motion = IconMotion(Recipe.Spin, ox = 7f, oy = 17f))
+        path("M17 16L17.63 16.25L18 17L17.75 17.63L17 18L16.38 17.75L16 17L16.25 16.38Z", motion = IconMotion(Recipe.Spin, ox = 17f, oy = 17f))
+        path("M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 7f, oy = 17f), fill = false)
+        path("M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 17f, oy = 17f), fill = false)
+        path("M18.96 16.81L18.85 16.23L18.41 15.59L17.77 15.15L17 15L16.23 15.15L15.59 15.59L15.15 16.23L15.04 16.81", motion = IconMotion(Recipe.Spin, ox = 17f, oy = 17f), role = SolidRole.Cut)
+        path("M5 17h-2v-4m-1 -8h11v12m-4 0h6m4 0h2v-6h-8m0 -5h5l3 5", fill = false)
+        path("M20.25 11L13.5 11", role = SolidRole.Cut)
         path("M3 9l4 0", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), fill = false)
     }).also { _truckDelivery = it }

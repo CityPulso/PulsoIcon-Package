@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _milkshake: PulsoIconSpec? = null
@@ -18,8 +19,13 @@ val PulsoIcons.Milkshake: PulsoIconSpec
         path("M7 13l1.81 7.243a1 1 0 0 0 .97 .757h4.44a1 1 0 0 0 .97 -.757l1.81 -7.243")
         path("M12 5v-2", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 10f, ox = 12f, oy = 5f))
     }, solid = {
-        path("M17 10a5 5 0 0 0 -10 0", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 9f))
-        path("M6 11a1 1 0 0 1 1 -1h10a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1l0 -1")
+        path("M12 6L12.13 6.13L13.63 6.38L14.75 7.13L15.63 8.38L15.75 9L8.25 9L8.38 8.38L9.25 7.13L10.38 6.38L11.88 6.13Z", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 9f))
+        path("M7 11L17 11L17 12L7 12Z")
+        path("M8.25 14L15.75 14L15.5 14.5L14.25 19.88L14.13 20L9.88 20L9.75 19.88L9.38 18L9.13 17.5L8.5 14.5Z")
+        path("M17 10a5 5 0 0 0 -10 0", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 9f), fill = false)
+        path("M6 11a1 1 0 0 1 1 -1h10a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1l0 -1", fill = false)
+        path("M7.5 10L16.5 10", role = SolidRole.Cut)
+        path("M16.5 13L7.5 13", role = SolidRole.Cut)
         path("M7 13l1.81 7.243a1 1 0 0 0 .97 .757h4.44a1 1 0 0 0 .97 -.757l1.81 -7.243", fill = false)
         path("M12 5v-2", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 10f, ox = 12f, oy = 5f), fill = false)
     }).also { _milkshake = it }

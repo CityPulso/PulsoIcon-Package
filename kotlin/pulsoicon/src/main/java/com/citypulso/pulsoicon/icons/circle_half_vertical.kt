@@ -17,6 +17,8 @@ val PulsoIcons.CircleHalfVertical: PulsoIconSpec
         path("M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f))
         path("M3 12h18")
     }, solid = {
-        path("M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f))
-        path("M3 12h18", role = SolidRole.Line)
+        path("M12 4L12.13 4.13L15 4.63L16.25 5.38L17 6L17.38 6.13L17.88 6.63L18 7L18.63 7.75L19.38 9L19.75 11L4.25 11L4.63 9L5.38 7.75L6 7L6.13 6.63L6.63 6.13L7 6L7.75 5.38L9 4.63L11.88 4.13Z", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f))
+        path("M4.25 13L19.75 13L19.75 13.25L19.63 13.38L19.63 13.88L19.25 15.25L18 17L17.88 17.38L17.38 17.88L17 18L16.25 18.63L15 19.38L12.13 19.88L12 20L11.88 19.88L9 19.38L7.75 18.63L7 18L6.63 17.88L6.13 17.38L6 17L5.38 16.25L4.63 15Z", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f))
+        path("M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f), fill = false)
+        path("M3 12h18", role = SolidRole.Cut)
     }).also { _circleHalfVertical = it }

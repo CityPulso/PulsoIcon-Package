@@ -19,7 +19,7 @@ val PulsoIcons.ScreenShareOff: PulsoIconSpec
         path("m22 3-5 5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 19.5f, oy = 5.5f))
         path("m17 3 5 5", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 19.5f, oy = 5.5f))
     }, solid = {
-        path("M13 3H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-3", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M13 3H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-3L13 12Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M8 21h8", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
         path("M12 17v4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
         path("m22 3-5 5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 19.5f, oy = 5.5f), fill = false)

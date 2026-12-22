@@ -19,6 +19,6 @@ val PulsoIcons.BrandAstral: PulsoIconSpec
         path("M11 13h2", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 12f, oy = 13f))
     }, solid = {
         rect(3f, 3f, 18f, 18f, 3f, 3f)
-        path("M8 21v-9.5a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3V21", motion = IconMotion(Recipe.Rise, a = 1.5f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M8 21v-9.5a3 3 0 0 1 3-3h2a3 3 0 0 1 3 3V21", motion = IconMotion(Recipe.Rise, a = 1.5f, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M11 13h2", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 12f, oy = 13f), role = SolidRole.Line)
     }).also { _brandAstral = it }

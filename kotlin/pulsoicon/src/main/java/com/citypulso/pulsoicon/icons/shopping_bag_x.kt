@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _shoppingBagX: PulsoIconSpec? = null
@@ -19,8 +20,10 @@ val PulsoIcons.ShoppingBagX: PulsoIconSpec
         path("m16.5 15.5 5 5", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 19f, oy = 18f))
         path("m21.5 15.5-5 5", motion = IconMotion(Recipe.Draw, d = 0.25f, ox = 19f, oy = 18f))
     }, solid = {
-        path("M16 10a4 4 0 0 1-8 0", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 12f))
-        path("M3.103 6.034h17.794", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f), fill = false)
+        path("M6.75 3L17.25 3L18 3.63L19 5L5 5L6 3.63Z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f))
+        path("M4 7L20 7L20 12.38L16.38 12.38L16.88 11.25L17 9.75L16.25 9L15.75 9L15.13 9.5L14.88 10.13L14.75 11.13L14.13 12.13L13.13 12.75L12.13 12.88L12 13L11.88 12.88L10.88 12.75L9.88 12.13L9.25 11.13L9 9.75L8.5 9.13L7.75 9L7 9.75L7 10.5L7.13 10.63L7.25 11.75L8.13 13L8.25 13.38L8.63 13.75L9 13.88L10 14.63L10.75 14.88L12.5 15L13.38 14.75L13.38 21.13L13.25 21L4.88 21L4.5 20.88L4.13 20.5L4 20.13Z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f))
+        path("M16 10a4 4 0 0 1-8 0", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M3.103 6.034h17.794", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f), role = SolidRole.Cut)
         path("M13 22H5a2 2 0 0 1-2-2V6.667a2 2 0 0 1 .4-1.2l2-2.667A2 2 0 0 1 7 2h10a2 2 0 0 1 1.6.8l2 2.667a2 2 0 0 1 .4 1.2V13", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f), fill = false)
         path("m16.5 15.5 5 5", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 19f, oy = 18f), fill = false)
         path("m21.5 15.5-5 5", motion = IconMotion(Recipe.Draw, d = 0.25f, ox = 19f, oy = 18f), fill = false)

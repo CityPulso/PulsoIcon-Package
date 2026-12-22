@@ -17,5 +17,5 @@ val PulsoIcons.ChartBellCurve: PulsoIconSpec
         path("M7 16c3.5 0 2.5-10 6-10s2.5 10 6 10", motion = IconMotion(Recipe.Draw, ox = 13f, oy = 11f))
     }, solid = {
         path("M3 3v16a2 2 0 0 0 2 2h16", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12f, oy = 12f), fill = false)
-        path("M7 16c3.5 0 2.5-10 6-10s2.5 10 6 10", motion = IconMotion(Recipe.Draw, ox = 13f, oy = 11f))
+        path("M7 16c3.5 0 2.5-10 6-10s2.5 10 6 10", motion = IconMotion(Recipe.Draw, ox = 13f, oy = 11f), fill = false)
     }).also { _chartBellCurve = it }

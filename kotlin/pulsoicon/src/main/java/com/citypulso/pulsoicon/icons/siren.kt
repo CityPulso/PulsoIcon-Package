@@ -23,7 +23,7 @@ val PulsoIcons.Siren: PulsoIconSpec
         path("m4.929 4.929.707.707", motion = IconMotion(Recipe.Flicker, d = 0.09f, ox = 5.283f, oy = 5.283f))
         path("M12 12v6", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12.5f))
     }, solid = {
-        path("M7 18v-6a5 5 0 1 1 10 0v6", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12.5f))
+        path("M7 18v-6a5 5 0 1 1 10 0v6Z", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12.5f))
         path("M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
         path("M21 12h1", motion = IconMotion(Recipe.Flicker, d = 0.21f, ox = 21.5f, oy = 12f), fill = false)
         path("M18.5 4.5 18 5", motion = IconMotion(Recipe.Flicker, d = 0.13f, ox = 18.25f, oy = 4.75f), fill = false)

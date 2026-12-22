@@ -20,6 +20,6 @@ val PulsoIcons.BrandPiHole: PulsoIconSpec
     }, solid = {
         path("M12 8l6.5 6.5L12 21l-6.5-6.5z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 14.5f))
         path("M12 8C 10.5 5.5 8 4 5.5 4 c 0.5 2.5 3 4 6.5 4 z", motion = IconMotion(Recipe.Sway, a = 6f, ox = 12f, oy = 8f))
-        path("M12 8c 0 -2.5 1.5 -4.5 4 -5.5 0.5 2.5 -1 4.5 -4 5.5", motion = IconMotion(Recipe.Sway, a = 6f, ox = 12f, oy = 8f))
+        path("M12 8c 0 -2.5 1.5 -4.5 4 -5.5 0.5 2.5 -1 4.5 -4 5.5", motion = IconMotion(Recipe.Sway, a = 6f, ox = 12f, oy = 8f), fill = false)
         path("M12 12c.3 1.7.8 2.2 2.5 2.5-1.7.3-2.2.8-2.5 2.5-.3-1.7-.8-2.2-2.5-2.5 1.7-.3 2.2-.8 2.5-2.5z", motion = IconMotion(Recipe.Twinkle, d = 0.15f, ox = 12f, oy = 14.5f), role = SolidRole.Cut)
     }).also { _brandPiHole = it }

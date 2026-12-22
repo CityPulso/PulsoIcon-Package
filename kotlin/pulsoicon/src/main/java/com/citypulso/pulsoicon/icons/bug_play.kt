@@ -23,7 +23,7 @@ val PulsoIcons.BugPlay: PulsoIconSpec
         path("m8 2 1.88 1.88", motion = IconMotion(Recipe.Shake, a = 1f, ox = 11.5f, oy = 11.5f))
         path("M9 7.13V6a3 3 0 1 1 6 0v1.13", motion = IconMotion(Recipe.Shake, a = 1f, ox = 11.5f, oy = 11.5f))
     }, solid = {
-        path("M10 19.655A6 6 0 0 1 6 14v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 3.97", motion = IconMotion(Recipe.Shake, a = 1f, ox = 11.5f, oy = 11.5f), fill = false)
+        path("M10 19.655A6 6 0 0 1 6 14v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 3.97L10 10.97Z", motion = IconMotion(Recipe.Shake, a = 1f, ox = 11.5f, oy = 11.5f))
         path("M14 15.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997a1 1 0 0 1-1.517-.86z", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 17.501f, oy = 18f))
         path("M14.12 3.88 16 2", motion = IconMotion(Recipe.Shake, a = 1f, ox = 11.5f, oy = 11.5f), fill = false)
         path("M21 5a4 4 0 0 1-3.55 3.97", motion = IconMotion(Recipe.Shake, a = 1f, ox = 11.5f, oy = 11.5f), fill = false)

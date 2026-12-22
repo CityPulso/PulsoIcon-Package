@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _receiptOff: PulsoIconSpec? = null
@@ -20,12 +21,13 @@ val PulsoIcons.ReceiptOff: PulsoIconSpec
         path("M15 11l0 .01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 15f, oy = 11f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M5 21v -16", motion = IconMotion(Recipe.Sway, a = 2f, ox = 12f, oy = 12f), fill = false)
-        path("M7 3h 10 a 2 2 0 0 1 2 2 v 10", motion = IconMotion(Recipe.Sway, a = 2f, ox = 12f, oy = 12f), fill = false)
-        path("M19 19.01v 1.99 l -3 -2 l -2 2 l -2 -2 l -2 2 l -2 -2 l -3 2", motion = IconMotion(Recipe.Sway, a = 2f, ox = 12f, oy = 12f), fill = false)
+        path("M6 7.38L8.63 10L8 10.75L8.13 11.5L8.75 12L10.63 12L12.63 14L12 14.75L12.13 15.5L12.75 16L14.63 16L17.13 18.5L16.25 18L15.75 18L14 19.63L12.5 18.13L11.75 18L10 19.63L8.5 18.13L7.75 18L6 19.13Z", motion = IconMotion(Recipe.Sway, a = 2f, ox = 12f, oy = 12f))
+        path("M5 21v-16m2 -2h10a2 2 0 0 1 2 2v10m0 4.01v1.99l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2", motion = IconMotion(Recipe.Sway, a = 2f, ox = 12f, oy = 12f), fill = false)
         path("M11 7l4 0", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 11f, oy = 7f), fill = false)
         path("M9 11l2 0", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 9f, oy = 11f), fill = false)
+        path("M9 11L10.25 11", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 9f, oy = 11f), role = SolidRole.Cut)
         path("M13 15l2 0", motion = IconMotion(Recipe.GrowX, d = 0.3f, ox = 13f, oy = 15f), fill = false)
+        path("M13 15L14.25 15", motion = IconMotion(Recipe.GrowX, d = 0.3f, ox = 13f, oy = 15f), role = SolidRole.Cut)
         path("M15 11l0 .01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 15f, oy = 11f), fill = false)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _receiptOff = it }

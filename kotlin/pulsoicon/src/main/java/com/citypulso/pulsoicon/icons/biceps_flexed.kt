@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _bicepsFlexed: PulsoIconSpec? = null
@@ -17,7 +18,12 @@ val PulsoIcons.BicepsFlexed: PulsoIconSpec
         path("M15 14a5 5 0 0 0-7.584 2", motion = IconMotion(Recipe.Beat, d = 0.05f, a = 0.1f, ox = 11.208f, oy = 11.413f))
         path("M9.964 6.825C8.019 7.977 9.5 13 8 15", motion = IconMotion(Recipe.Beat, d = 0.05f, a = 0.1f, ox = 11.208f, oy = 11.413f))
     }, solid = {
+        path("M10 3L10.38 3L10.75 3.25L11 3.25L11.5 3.63L12 4.63L12 5.13L11.88 5.5L11.5 5.88L11.13 6L10.25 5.88L9.25 5L8.75 5L8.13 5.5L8 6.25L8.5 7L8 8L8 8.75L7.88 8.88L7.63 13.25L7.5 13.38L7.5 13.75L6.38 15.75L6.38 16.25L6.88 16.88L7.63 17L8.38 16.38L8.75 15.63L9.88 14.63L10.25 14.38L11 14.13L11.63 14.13L11.75 14L13 14.13L13.38 14.38L13.75 14.38L14.75 15L15.25 15L15.88 14.5L16 13.75L15.38 13L14.25 12.38L14 12.38L14.25 12.13L14.88 11.63L16.25 11.13L17.88 11.13L18.88 11.5L20 12.38L20.75 13.63L20.88 14.75L21 14.88L20.88 16.13L20.13 17.75L19.63 18.38L18.5 19.38L16.25 20.5L15.25 20.63L14.75 20.88L13.63 20.88L13.5 21L10 20.88L9.88 20.75L8.25 20.63L7.63 20.38L6.13 20.13L5.75 19.88L4.75 19.63L3.13 18.63L3 18.25L3 16.75L3.13 16.63L3.13 14.75L3.25 14.63L3.25 13.38L3.38 13.25L3.5 11.5L3.63 11.38L3.63 10.75L3.88 10.25L3.88 9.75L4 9.63L4.25 8.25L4.88 7L4.88 6.75L5.25 6L6.63 4.25L7 4.13L8 3.38L8.63 3.38Z", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 6f, oy = 18f))
         path("M12.409 13.017A5 5 0 0 1 22 15c0 3.866-4 7-9 7-4.077 0-8.153-.82-10.371-2.462-.426-.316-.631-.832-.62-1.362C2.118 12.723 2.627 2 10 2a3 3 0 0 1 3 3 2 2 0 0 1-2 2c-1.105 0-1.64-.444-2-1", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 6f, oy = 18f), fill = false)
+        path("M9.72 6.71L9.31 6.39L9 6", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 6f, oy = 18f), role = SolidRole.Cut)
         path("M15 14a5 5 0 0 0-7.584 2", motion = IconMotion(Recipe.Beat, d = 0.05f, a = 0.1f, ox = 11.208f, oy = 11.413f), fill = false)
+        path("M15 14L14.03 13.43L12.73 13.07", motion = IconMotion(Recipe.Beat, d = 0.05f, a = 0.1f, ox = 11.208f, oy = 11.413f), role = SolidRole.Cut)
+        path("M9.68 13.57L8.59 14.37L7.98 15.03L7.42 16", motion = IconMotion(Recipe.Beat, d = 0.05f, a = 0.1f, ox = 11.208f, oy = 11.413f), role = SolidRole.Cut)
         path("M9.964 6.825C8.019 7.977 9.5 13 8 15", motion = IconMotion(Recipe.Beat, d = 0.05f, a = 0.1f, ox = 11.208f, oy = 11.413f), fill = false)
+        path("M8.62 13.26L8.44 14.12L8 15", motion = IconMotion(Recipe.Beat, d = 0.05f, a = 0.1f, ox = 11.208f, oy = 11.413f), role = SolidRole.Cut)
     }).also { _bicepsFlexed = it }

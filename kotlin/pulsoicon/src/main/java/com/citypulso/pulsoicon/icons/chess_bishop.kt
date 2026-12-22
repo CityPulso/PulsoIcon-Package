@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _chessBishop: PulsoIconSpec? = null
@@ -19,7 +20,7 @@ val PulsoIcons.ChessBishop: PulsoIconSpec
         path("M9 2h6", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 18f))
     }, solid = {
         path("M5 20a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 20f))
-        path("M15 18c1.5-.615 3-2.461 3-4.923C18 8.769 14.5 4.462 12 2 9.5 4.462 6 8.77 6 13.077 6 15.539 7.5 17.385 9 18", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 18f), fill = false)
-        path("m16 7-2.5 2.5", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 18f), fill = false)
+        path("M15 18c1.5-.615 3-2.461 3-4.923C18 8.769 14.5 4.462 12 2 9.5 4.462 6 8.77 6 13.077 6 15.539 7.5 17.385 9 18Z", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 18f))
+        path("m16 7-2.5 2.5", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 18f), role = SolidRole.Line)
         path("M9 2h6", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 18f), fill = false)
     }).also { _chessBishop = it }

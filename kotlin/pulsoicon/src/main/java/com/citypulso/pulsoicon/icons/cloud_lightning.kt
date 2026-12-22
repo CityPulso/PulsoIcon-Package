@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cloudLightning: PulsoIconSpec? = null
@@ -16,6 +17,6 @@ val PulsoIcons.CloudLightning: PulsoIconSpec
         path("M6 16.326A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 .5 8.973", motion = IconMotion(Recipe.Float, a = 1f, ox = 12.005f, oy = 9.988f))
         path("m13 12-3 5h4l-3 5", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 17f))
     }, solid = {
-        path("M6 16.326A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 .5 8.973", motion = IconMotion(Recipe.Float, a = 1f, ox = 12.005f, oy = 9.988f), fill = false)
-        path("m13 12-3 5h4l-3 5", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 17f), fill = false)
+        path("M6 16.326A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 .5 8.973Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12.005f, oy = 9.988f))
+        path("m13 12-3 5h4l-3 5", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 17f), role = SolidRole.Line)
     }).also { _cloudLightning = it }

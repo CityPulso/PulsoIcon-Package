@@ -18,7 +18,7 @@ val PulsoIcons.FileCloud: PulsoIconSpec
         path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Fold, ox = 17f, oy = 5f))
         path("M10.25 21H6a3.5 3.5 0 1 1 3.355-4.5h.895a2.25 2.25 0 1 1 0 4.5Z", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 7.5f, oy = 18f))
     }, solid = {
-        path("M4 11V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-3")
+        path("M4 11V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2h-3L15 11Z")
         path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Fold, ox = 17f, oy = 5f), role = SolidRole.Line)
         path("M10.25 21H6a3.5 3.5 0 1 1 3.355-4.5h.895a2.25 2.25 0 1 1 0 4.5Z", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 7.5f, oy = 18f))
     }).also { _fileCloud = it }

@@ -20,9 +20,15 @@ val PulsoIcons.BrandTomorrowland: PulsoIconSpec
         path("M13 11c2.5-2 7-2 7 1.5 0 2.5-3 3.5-6 3 2.5 1 3.5 3 2.5 4.5s-3.5.5-4.5-2.5", motion = IconMotion(Recipe.Jelly, a = 0.1f, ox = 12f, oy = 15f))
         path("M12 11v9", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M8 6c2-2.5 6-2.5 8 0-2 2.5-6 2.5-8 0z", motion = IconMotion(Recipe.Blink, ox = 12f, oy = 6f))
-        path("M12 6h.01", motion = IconMotion(Recipe.Blink, ox = 12f, oy = 6f), role = SolidRole.Line)
+        path("M7 10.63L8.63 10.88L10 11.5L10.75 12L11 12L11 17.38L10.25 18.75L9.63 19.38L9 19.63L8.5 19.63L8.38 19.5L8.13 18.88L8.13 18.5L8.5 17.75L9.13 17.13L10.13 16.63L10.88 16L11 15.25L10.25 14.5L9.25 14.5L9.13 14.63L7.13 14.5L5.88 14L5.25 13.38L5 12.5L5.13 11.75L5.75 11Z", motion = IconMotion(Recipe.Jelly, a = 0.1f, ox = 12f, oy = 15f))
+        path("M16.63 10.63L18 10.88L18.63 11.38L18.88 11.75L18.88 12.25L19 12.38L18.75 13.38L18.13 14L16.88 14.5L16.13 14.5L16 14.63L13.75 14.5L13 15.25L13.13 16L13.88 16.63L14.88 17.13L15.5 17.75L15.88 18.5L15.88 18.88L15.63 19.5L15.5 19.63L15 19.63L14.38 19.38L13.75 18.75L13 17.38L13 12L13.25 12L14 11.5L15.38 10.88L16.5 10.75Z", motion = IconMotion(Recipe.Jelly, a = 0.1f, ox = 12f, oy = 15f))
+        path("M8 6c2-2.5 6-2.5 8 0-2 2.5-6 2.5-8 0z", motion = IconMotion(Recipe.Blink, ox = 12f, oy = 6f), fill = false)
+        path("M12 6h.01", motion = IconMotion(Recipe.Blink, ox = 12f, oy = 6f), fill = false)
         path("M11 11c-2.5-2-7-2-7 1.5 0 2.5 3 3.5 6 3-2.5 1-3.5 3-2.5 4.5s3.5.5 4.5-2.5", motion = IconMotion(Recipe.Jelly, a = 0.1f, ox = 12f, oy = 15f), fill = false)
+        path("M7.59 15.56L8.88 15.62L10 15.5L9.13 15.92L8.41 16.41", motion = IconMotion(Recipe.Jelly, a = 0.1f, ox = 12f, oy = 15f), role = SolidRole.Cut)
+        path("M11.15 19.16L11.56 18.53L12 17.5", motion = IconMotion(Recipe.Jelly, a = 0.1f, ox = 12f, oy = 15f), role = SolidRole.Cut)
         path("M13 11c2.5-2 7-2 7 1.5 0 2.5-3 3.5-6 3 2.5 1 3.5 3 2.5 4.5s-3.5.5-4.5-2.5", motion = IconMotion(Recipe.Jelly, a = 0.1f, ox = 12f, oy = 15f), fill = false)
-        path("M12 11v9", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
+        path("M16.41 15.56L15.12 15.62L14 15.5L14.87 15.92L15.59 16.41", motion = IconMotion(Recipe.Jelly, a = 0.1f, ox = 12f, oy = 15f), role = SolidRole.Cut)
+        path("M12.85 19.16L12.44 18.53L12 17.5", motion = IconMotion(Recipe.Jelly, a = 0.1f, ox = 12f, oy = 15f), role = SolidRole.Cut)
+        path("M12 11v9", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
     }).also { _brandTomorrowland = it }

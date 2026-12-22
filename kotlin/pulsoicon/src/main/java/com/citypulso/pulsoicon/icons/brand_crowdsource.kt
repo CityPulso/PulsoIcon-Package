@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandCrowdsource: PulsoIconSpec? = null
@@ -21,12 +20,15 @@ val PulsoIcons.BrandCrowdsource: PulsoIconSpec
         circle(16.5f, 7f, 1.5f, motion = IconMotion(Recipe.Float, d = 0.1f))
         circle(12f, 3.5f, 1.5f, motion = IconMotion(Recipe.Float))
     }, solid = {
-        path("M3 9c0 6 3.5 11 9 11s9-5 9-11", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f))
-        path("M9 20v-1a3 3 0 0 1 6 0v1", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f), role = SolidRole.Line)
-        circle(12f, 11.5f, 1.5f, motion = IconMotion(Recipe.Float, d = 0.15f), role = SolidRole.Cut)
-        circle(7.5f, 7f, 1.5f, motion = IconMotion(Recipe.Float, d = 0.05f))
-        circle(7.5f, 7f, 3.5f, motion = IconMotion(Recipe.Float, d = 0.05f), role = SolidRole.Cut)
-        circle(16.5f, 7f, 1.5f, motion = IconMotion(Recipe.Float, d = 0.1f))
-        circle(16.5f, 7f, 3.5f, motion = IconMotion(Recipe.Float, d = 0.1f), role = SolidRole.Cut)
-        circle(12f, 3.5f, 1.5f, motion = IconMotion(Recipe.Float))
+        path("M12 3L12.5 3.5L12 4L11.5 3.5Z", motion = IconMotion(Recipe.Float))
+        path("M7.5 6.5L8 7L7.5 7.5L7 7Z", motion = IconMotion(Recipe.Float, d = 0.05f))
+        path("M16.5 6.5L17 7L16.5 7.5L16 7Z", motion = IconMotion(Recipe.Float, d = 0.1f))
+        path("M12 11L12.5 11.5L12 12L11.5 11.5Z", motion = IconMotion(Recipe.Float, d = 0.15f))
+        path("M12 17L13.13 17.38L13.63 17.88L13.88 18.38L13.88 18.75L12.38 18.88L12.25 19L10.13 18.75L10.13 18.38L10.38 17.88L10.88 17.38Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f))
+        path("M3 9c0 6 3.5 11 9 11s9-5 9-11", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f), fill = false)
+        path("M9 20v-1a3 3 0 0 1 6 0v1", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f), fill = false)
+        circle(12f, 11.5f, 1.5f, motion = IconMotion(Recipe.Float, d = 0.15f), fill = false)
+        circle(7.5f, 7f, 1.5f, motion = IconMotion(Recipe.Float, d = 0.05f), fill = false)
+        circle(16.5f, 7f, 1.5f, motion = IconMotion(Recipe.Float, d = 0.1f), fill = false)
+        circle(12f, 3.5f, 1.5f, motion = IconMotion(Recipe.Float), fill = false)
     }).also { _brandCrowdsource = it }

@@ -17,6 +17,6 @@ val PulsoIcons.SquareBookmark: PulsoIconSpec
         path("M11 3v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V3", motion = IconMotion(Recipe.Drop, d = 0.05f, a = 3f, ox = 14f, oy = 7.001f))
         rect(3f, 3f, 18f, 18f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M11 3v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V3", motion = IconMotion(Recipe.Drop, d = 0.05f, a = 3f, ox = 14f, oy = 7.001f), role = SolidRole.Cut)
+        path("M11 3v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V3", motion = IconMotion(Recipe.Drop, d = 0.05f, a = 3f, ox = 14f, oy = 7.001f), role = SolidRole.Line)
         rect(3f, 3f, 18f, 18f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }).also { _squareBookmark = it }

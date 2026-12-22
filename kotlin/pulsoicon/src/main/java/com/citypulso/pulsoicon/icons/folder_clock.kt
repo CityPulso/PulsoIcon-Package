@@ -19,6 +19,6 @@ val PulsoIcons.FolderClock: PulsoIconSpec
         circle(16f, 16f, 6f, motion = IconMotion(Recipe.Pulse, d = 0.05f, a = 0.06f, ox = 16f, oy = 16f))
     }, solid = {
         path("M16 14v2.2l1.6 1", motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 16f, oy = 16f), role = SolidRole.Line)
-        path("M7 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), fill = false)
+        path("M7 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2L7 8Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
         circle(16f, 16f, 6f, motion = IconMotion(Recipe.Pulse, d = 0.05f, a = 0.06f, ox = 16f, oy = 16f))
     }).also { _folderClock = it }

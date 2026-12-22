@@ -18,8 +18,12 @@ val PulsoIcons.BrandCodeBlocks: PulsoIconSpec
         path("M12 14.5l3 3-3 3-3-3z")
         path("M6.5 9l3 3-3 3-3-3z")
     }, solid = {
-        path("M12 3.5l3 3-3 3-3-3z")
+        path("M12 4.88L13.63 6.5L12 8.13L10.38 6.5Z")
+        path("M6.5 10.38L8.13 12L6.5 13.63L4.88 12Z")
+        path("M17.5 10.38L19.13 12L17.5 13.63L15.88 12Z")
+        path("M12 15.88L13.63 17.5L12 19.13L10.38 17.5Z")
+        path("M12 3.5l3 3-3 3-3-3z", fill = false)
         path("M17.5 9l3 3-3 3-3-3z", fill = false)
-        path("M12 14.5l3 3-3 3-3-3z")
+        path("M12 14.5l3 3-3 3-3-3z", fill = false)
         path("M6.5 9l3 3-3 3-3-3z", fill = false)
     }).also { _brandCodeBlocks = it }

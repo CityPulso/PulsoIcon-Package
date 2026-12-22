@@ -20,9 +20,15 @@ val PulsoIcons.Tire: PulsoIconSpec
         path("M8.5 5.5 6.5 9l2 3-2 3 2 3.5", motion = IconMotion(Recipe.Slide, d = 0.05f, y = 1f, a = 1f, ox = 7.5f, oy = 12f))
         path("M15 20h6", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 15f, oy = 20f))
     }, solid = {
-        path("M15 4H7a4.5 8 0 0 0 0 16h8", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
-        ellipse(15f, 12f, 4.5f, 8f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
+        path("M7.13 5L7.63 5L7.63 5.13L5.75 8.13L5.5 8.63L5.5 9.25L6.13 10.38L7.25 11.88L7.25 12.13L6.88 12.5L6.75 12.88L5.75 14.25L5.5 14.75L5.5 15.38L7.63 19L7.13 19L5.88 18.5L4.75 17.25L3.88 15L3.75 13.5L3.63 13.38L3.63 12.38L3.5 12.25L3.63 10.63L3.75 10.5L3.75 9.5L4.63 7L5.88 5.5Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
+        path("M9.38 5L11.63 5L11 5.75L10.13 7.75L9.75 9L9.75 10L9.63 10.13L9.63 11.13L9.5 11.25L9.5 12.75L9.63 12.88L9.63 13.88L9.75 14L9.88 15.5L10.63 17.5L11 18.25L11.63 19L9.38 19L9.5 18.13L7.75 15.25L7.75 14.88L8.13 14.5L9.5 12.25L9.5 11.75L9.25 11.25L8.25 9.88L8.13 9.5L7.75 9.13L7.75 8.75L9.5 5.88Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
+        path("M14.75 5.13L15.25 5.13L16.13 5.5L17.25 6.75L18.13 9L18.25 10.5L18.38 10.63L18.38 11.63L18.5 11.75L18.38 13.38L18.25 13.5L18.25 14.5L17.38 17L16.13 18.5L15.25 18.88L14.75 18.88L13.88 18.5L12.75 17.25L11.88 15L11.75 13.5L11.63 13.38L11.63 12.38L11.5 12.25L11.63 10.63L11.75 10.5L11.75 9.5L12.63 7L13.88 5.5Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
+        path("M15 9.63L15.5 11.5L15.38 13.25L15 14.38L14.5 12.5L14.63 10.75Z", motion = IconMotion(Recipe.Pulse, d = 0.1f, ox = 15f, oy = 12f))
+        path("M15 4H7a4.5 8 0 0 0 0 16h8", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), fill = false)
+        ellipse(15f, 12f, 4.5f, 8f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), fill = false)
+        path("M16.87 19.22L16.72 19.39L16.51 19.47", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M13.49 19.47L13.28 19.39L11.82 17.66L10.84 15.06L10.5 12L10.84 8.94L11.82 6.34L13.28 4.61L13.49 4.53", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), role = SolidRole.Cut)
         ellipse(15f, 12f, 1.5f, 3.5f, motion = IconMotion(Recipe.Pulse, d = 0.1f, ox = 15f, oy = 12f), role = SolidRole.Cut)
-        path("M8.5 5.5 6.5 9l2 3-2 3 2 3.5", motion = IconMotion(Recipe.Slide, d = 0.05f, y = 1f, a = 1f, ox = 7.5f, oy = 12f), role = SolidRole.Line)
+        path("M8.5 5.5 6.5 9l2 3-2 3 2 3.5", motion = IconMotion(Recipe.Slide, d = 0.05f, y = 1f, a = 1f, ox = 7.5f, oy = 12f), role = SolidRole.Cut)
         path("M15 20h6", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 15f, oy = 20f), fill = false)
     }).also { _tire = it }

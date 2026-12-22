@@ -19,7 +19,7 @@ val PulsoIcons.FlagDiscount: PulsoIconSpec
         path("M21 21v.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 21f, oy = 21f))
         path("M16 16v.01", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 16f, oy = 16f))
     }, solid = {
-        path("M12.804 14.641a5.02 5.02 0 0 1 -.804 -.641a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v8", fill = false)
+        path("M12.804 14.641a5.02 5.02 0 0 1 -.804 -.641a5 5 0 0 0 -7 0v-9a5 5 0 0 1 7 0a5 5 0 0 0 7 0v8Z")
         path("M5 21v-7", fill = false)
         path("M16 21l5 -5", motion = IconMotion(Recipe.Draw), fill = false)
         path("M21 21v.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 21f, oy = 21f), fill = false)

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _lockStar: PulsoIconSpec? = null
@@ -17,7 +18,8 @@ val PulsoIcons.LockStar: PulsoIconSpec
         path("M8 11v-4a4 4 0 1 1 8 0v4")
         path("M17.8 20.817l-2.172 1.138a.392 .392 0 0 1 -.568 -.41l.415 -2.411l-1.757 -1.707a.389 .389 0 0 1 .217 -.665l2.428 -.352l1.086 -2.193a.392 .392 0 0 1 .702 0l1.086 2.193l2.428 .352a.39 .39 0 0 1 .217 .665l-1.757 1.707l.414 2.41a.39 .39 0 0 1 -.567 .411l-2.172 -1.138", motion = IconMotion(Recipe.Twinkle, ox = 18f, oy = 18.4f))
     }, solid = {
+        path("M6.88 12L9.75 12L10.63 12.38L10.5 12.75L10.5 20L6.88 20L6.5 19.88L6.13 19.5L6 19.13L6 12.88L6.13 12.5L6.5 12.13Z")
         path("M11 21h-4a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2h9", fill = false)
-        path("M8 11v-4a4 4 0 1 1 8 0v4")
+        path("M8 11v-4a4 4 0 1 1 8 0v4", role = SolidRole.Line)
         path("M17.8 20.817l-2.172 1.138a.392 .392 0 0 1 -.568 -.41l.415 -2.411l-1.757 -1.707a.389 .389 0 0 1 .217 -.665l2.428 -.352l1.086 -2.193a.392 .392 0 0 1 .702 0l1.086 2.193l2.428 .352a.39 .39 0 0 1 .217 .665l-1.757 1.707l.414 2.41a.39 .39 0 0 1 -.567 .411l-2.172 -1.138", motion = IconMotion(Recipe.Twinkle, ox = 18f, oy = 18.4f))
     }).also { _lockStar = it }

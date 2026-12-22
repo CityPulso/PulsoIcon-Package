@@ -18,6 +18,6 @@ val PulsoIcons.MouseRight: PulsoIconSpec
         circle(17f, 4f, 2f, motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.3f, ox = 17f, oy = 4f))
     }, solid = {
         path("M12 7.318V10", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 8.659f), fill = false)
-        path("M19 10v5a7 7 0 0 1-14 0V9c0-3.527 2.608-6.515 6-7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M19 10v5a7 7 0 0 1-14 0V9c0-3.527 2.608-6.515 6-7L11 10Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         circle(17f, 4f, 2f, motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.3f, ox = 17f, oy = 4f))
     }).also { _mouseRight = it }

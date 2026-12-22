@@ -20,7 +20,7 @@ val PulsoIcons.FireHydrant: PulsoIconSpec
         path("M6 8h12", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.06f, ox = 12f, oy = 8f))
     }, solid = {
         path("M5 21h14", fill = false)
-        path("M17 21v-5h1a1 1 0 0 0 1 -1v-2a1 1 0 0 0 -1 -1h-1v-4a5 5 0 0 0 -10 0v4h-1a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h1v5")
+        path("M17 21v-5h1a1 1 0 0 0 1 -1v-2a1 1 0 0 0 -1 -1h-1v-4a5 5 0 0 0 -10 0v4h-1a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h1v5Z")
         path("M10 14a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Turn, a = 90f, ox = 12f, oy = 14f), role = SolidRole.Cut)
         path("M6 8h12", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.06f, ox = 12f, oy = 8f), role = SolidRole.Line)
     }).also { _fireHydrant = it }

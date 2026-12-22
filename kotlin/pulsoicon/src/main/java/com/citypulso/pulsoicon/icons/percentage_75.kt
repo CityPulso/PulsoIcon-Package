@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _percentage75: PulsoIconSpec? = null
@@ -17,7 +16,6 @@ val PulsoIcons.Percentage75: PulsoIconSpec
         path("M3 12a9 9 0 1 0 9 -9m0 0v9h-9", motion = IconMotion(Recipe.Pop, a = 0.1f, ox = 12f, oy = 12f), fill = true, stroke = false)
         path("M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M3 12a 9 9 0 1 0 9 -9", motion = IconMotion(Recipe.Pop, a = 0.1f, ox = 12f, oy = 12f), fill = false, stroke = false)
-        path("M12 3v 9 h -9", motion = IconMotion(Recipe.Pop, a = 0.1f, ox = 12f, oy = 12f), fill = true, stroke = false, role = SolidRole.Line)
-        path("M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M3 12a9 9 0 1 0 9 -9m0 0v9h-9", motion = IconMotion(Recipe.Pop, a = 0.1f, ox = 12f, oy = 12f), fill = true, stroke = false)
+        path("M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
     }).also { _percentage75 = it }

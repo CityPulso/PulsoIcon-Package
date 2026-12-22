@@ -23,8 +23,9 @@ val PulsoIcons.DragDrop: PulsoIconSpec
         path("M3 11l0 .01")
         path("M3 15l0 .01")
     }, solid = {
+        path("M14.63 14.63L19.25 16.13L19.25 16.25L17.5 17.13L17.13 17.5L16.5 18.63L16.5 18.88L16.13 19.25Z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f))
         path("M19 11v-2a2 2 0 0 0 -2 -2h-8a2 2 0 0 0 -2 2v8a2 2 0 0 0 2 2h2", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f), fill = false)
-        path("M13 13l9 3l-4 2l-2 4l-3 -9", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f))
+        path("M13 13l9 3l-4 2l-2 4l-3 -9", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f), fill = false)
         path("M3 3l0 .01", fill = false)
         path("M7 3l0 .01", fill = false)
         path("M11 3l0 .01", fill = false)

@@ -21,7 +21,7 @@ val PulsoIcons.TrainFront: PulsoIconSpec
         path("m8 19-2 3", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 20.5f))
         path("m16 19 2 3", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 20.5f))
     }, solid = {
-        path("M8 3.1V7a4 4 0 0 0 8 0V3.1", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 10.5f), role = SolidRole.Cut)
+        path("M8 3.1V7a4 4 0 0 0 8 0V3.1", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 10.5f), role = SolidRole.Line)
         path("m9 15-1-1", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 14.5f), role = SolidRole.Line)
         path("m15 15 1-1", motion = IconMotion(Recipe.Flicker, d = 0.16f, ox = 12f, oy = 14.5f), role = SolidRole.Line)
         path("M9 19c-2.8 0-5-2.2-5-5v-4a8 8 0 0 1 16 0v4c0 2.8-2.2 5-5 5Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 10.5f))

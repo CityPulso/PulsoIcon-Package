@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _faceShare: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.FaceShare: PulsoIconSpec
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f, ox = 18.5f, oy = 19.5f))
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f, ox = 18.5f, oy = 19.5f))
     }, solid = {
-        path("M20.942 13.018a9 9 0 1 0 -8.942 7.982", fill = false)
-        path("M9 10h.01", fill = false)
-        path("M15 10h.01", fill = false)
-        path("M9.5 15c.658 .672 1.56 1 2.5 1c.213 0 .424 -.017 .63 -.05", fill = false)
+        path("M20.942 13.018a9 9 0 1 0 -8.942 7.982L12 13.018Z")
+        path("M9 10h.01", role = SolidRole.Line)
+        path("M15 10h.01", role = SolidRole.Line)
+        path("M9.5 15c.658 .672 1.56 1 2.5 1c.213 0 .424 -.017 .63 -.05", role = SolidRole.Line)
         path("M16 22l5 -5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f, ox = 18.5f, oy = 19.5f), fill = false)
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f, ox = 18.5f, oy = 19.5f), fill = false)
     }).also { _faceShare = it }

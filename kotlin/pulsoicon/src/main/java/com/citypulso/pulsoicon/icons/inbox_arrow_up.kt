@@ -19,7 +19,7 @@ val PulsoIcons.InboxArrowUp: PulsoIconSpec
         path("M12 11V2", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 6.5f))
         path("m8.5 5.5 3.5-3.5 3.5 3.5", motion = IconMotion(Recipe.Slide, d = 0.1f, y = -1f, a = 1.5f, ox = 12f, oy = 4f))
     }, solid = {
-        path("M9 4H7.24a2 2 0 0 0-1.79 1.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H15", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f))
+        path("M9 4H7.24a2 2 0 0 0-1.79 1.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H15Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f))
         polyline(floatArrayOf(22f, 12f, 16f, 12f, 14f, 15f, 10f, 15f, 8f, 12f, 2f, 12f), motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 13.5f), role = SolidRole.Line)
         path("M12 11V2", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 6.5f), role = SolidRole.Line)
         path("m8.5 5.5 3.5-3.5 3.5 3.5", motion = IconMotion(Recipe.Slide, d = 0.1f, y = -1f, a = 1.5f, ox = 12f, oy = 4f), role = SolidRole.Line)

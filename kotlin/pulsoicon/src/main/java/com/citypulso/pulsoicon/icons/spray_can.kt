@@ -32,7 +32,7 @@ val PulsoIcons.SprayCan: PulsoIconSpec
         path("M7 9h.01", motion = IconMotion(Recipe.Pop, d = 0.09f, ox = 7.005f, oy = 9f), fill = false)
         path("M3 11h.01", motion = IconMotion(Recipe.Pop, d = 0.17f, ox = 3.005f, oy = 11f), fill = false)
         rect(15f, 5f, 4f, 4f, 0f, 0f, motion = IconMotion(Recipe.Press, a = 0.2f, ox = 17f, oy = 7f))
-        path("m19 9 2 2v10c0 .6-.4 1-1 1h-6c-.6 0-1-.4-1-1V11l2-2", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 17f, oy = 15.5f))
+        path("m19 9 2 2v10c0 .6-.4 1-1 1h-6c-.6 0-1-.4-1-1V11l2-2Z", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 17f, oy = 15.5f))
         path("m13 14 8-2", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 17f, oy = 15.5f), role = SolidRole.Line)
         path("m13 19 8-2", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 17f, oy = 15.5f), role = SolidRole.Line)
     }).also { _sprayCan = it }

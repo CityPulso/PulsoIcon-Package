@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _christmasTreeOff: PulsoIconSpec? = null
@@ -17,8 +18,7 @@ val PulsoIcons.ChristmasTreeOff: PulsoIconSpec
         path("M14 17v3a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-3", motion = IconMotion(Recipe.Press, ox = 12f, oy = 20f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M9.5 5.5l 2.5 -2.5 l 4 4 l -2 1 l 4 4 l -1.5 0.5", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 17f), fill = false)
-        path("M17 17h -12 l 4 -4 l -3 -1 l 3 -3", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 17f), fill = false)
-        path("M14 17v3a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-3", motion = IconMotion(Recipe.Press, ox = 12f, oy = 20f))
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
+        path("M9.5 5.5l 2.5 -2.5 l 4 4 l -2 1 l 4 4 l -1.5 0.5L17 17h -12 l 4 -4 l -3 -1 l 3 -3Z", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 17f))
+        path("M14 17v3a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-3", motion = IconMotion(Recipe.Press, ox = 12f, oy = 20f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _christmasTreeOff = it }

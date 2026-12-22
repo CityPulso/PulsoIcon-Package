@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _handsPraying: PulsoIconSpec? = null
@@ -18,5 +19,12 @@ val PulsoIcons.HandsPraying: PulsoIconSpec
         path("M4.5 13.5l4 4-2 2-4-4Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 14f))
         path("m19.5 13.5-4 4 2 2 4-4Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 14f))
     }, solid = {
-        path("M22.061 16.875l-3.397-3.398L15.246 2.199A2.04 2.04 0 0 0 12 1.212 2.04 2.04 0 0 0 8.754 2.199L5.336 13.477 1.939 16.875a1.5 1.5 0 0 0 0 2.121l3.065 3.065a1.5 1.5 0 0 0 2.122 0L11.651 17.531a3.814 3.814 0 0 0 0.349-0.402 3.814 3.814 0 0 0 0.349 0.402L16.875 22.061a1.5 1.5 0 0 0 2.122 0l3.065-3.065A1.5 1.5 0 0 0 22.061 16.875ZM11.25 14.883a2.236 2.236 0 0 1-0.656 1.594L8.314 18.75 5.25 15.686l1.28-1.281a0.75 0.75 0 0 0 0.188-0.313l3.469-11.458A0.542 0.542 0 0 1 11.25 2.792Zm4.447 3.879L13.406 16.474a2.236 2.236 0 0 1-0.656-1.594v-12.094a0.542 0.542 0 0 1 1.06-0.158l3.469 11.458a0.75 0.75 0 0 0 0.188 0.313l1.358 1.358Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 14f), stroke = false)
+        path("M9.88 5L10.5 5.13L10.88 5.5L11 5.88L11 13.63L8.5 16.13L5.75 13.38L5.75 13.13L8.5 7.13L9 5.75L9.5 5.13Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 14f))
+        path("M13.88 5L14.5 5.13L15 5.75L15.5 7.13L18.25 13.13L18.25 13.38L15.5 16.13L13 13.63L13 5.88L13.13 5.5L13.5 5.13Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 14f))
+        path("M8.5 17.5 12 14V6a2 2 0 0 0-3.85-.77L4.5 13.5", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 14f), fill = false)
+        path("M12 13.75L12 6L11.89 5.32L11.77 5.12", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 14f), role = SolidRole.Cut)
+        path("M15.5 17.5 12 14V6a2 2 0 0 1 3.85-.77l3.65 8.27", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 14f), fill = false)
+        path("M12 13.75L12 6L12.11 5.32L12.23 5.12", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 14f), role = SolidRole.Cut)
+        path("M4.5 13.5l4 4-2 2-4-4Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 14f), fill = false)
+        path("m19.5 13.5-4 4 2 2 4-4Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 14f), fill = false)
     }).also { _handsPraying = it }

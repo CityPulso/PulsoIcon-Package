@@ -20,6 +20,7 @@ val PulsoIcons.BrandOctopusDeploy: PulsoIconSpec
         path("M14.5 14.5c.3 2.6 1.5 4.7 3.5 5.8", motion = IconMotion(Recipe.Sway, d = 0.1f, ox = 14.5f, oy = 14.5f))
         path("M17 13.5c1 2 2.8 3.3 4.5 3.5", motion = IconMotion(Recipe.Sway, d = 0.05f, ox = 17f, oy = 13.5f))
     }, solid = {
+        path("M12 3.5L12.13 3.63L13.88 3.88L15.38 4.75L16.25 5.63L17.13 7.13L17.13 7.63L17.5 9L17.38 10.5L16.75 12.13L16.25 12.75L16 13.38L8 13.38L7.75 12.75L7 11.63L6.5 9.75L6.5 9L6.63 8.88L6.88 7.13L7.25 6.38L8.13 5.13L9.38 4.25L10.13 3.88L10.63 3.88Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 9f))
         path("M7 13.5a7 7 0 0 1-1.5-4.5 6.5 6.5 0 0 1 13 0c0 1.7-.5 3.2-1.5 4.5", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 9f), fill = false)
         path("M7 13.5c-1 2-2.8 3.3-4.5 3.5", motion = IconMotion(Recipe.Sway, d = 0.05f, ox = 7f, oy = 13.5f), fill = false)
         path("M9.5 14.5c-.3 2.6-1.5 4.7-3.5 5.8", motion = IconMotion(Recipe.Sway, d = 0.1f, ox = 9.5f, oy = 14.5f), fill = false)

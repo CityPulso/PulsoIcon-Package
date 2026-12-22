@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandFigma: PulsoIconSpec? = null
@@ -19,9 +20,24 @@ val PulsoIcons.BrandFigma: PulsoIconSpec
         path("M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z", motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 8.5f, oy = 19.5f))
         path("M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 8.5f, oy = 12.5f))
     }, solid = {
+        path("M8.25 3L11 3L11 8L8.25 8L7.13 7.63L6.38 6.88L6 5.75L6.25 4.38L7.13 3.38Z", motion = IconMotion(Recipe.Pop, ox = 8.5f, oy = 5.5f))
+        path("M13 3L15.5 3L15.63 3.13L16.5 3.25L17.25 3.75L17.75 4.5L17.88 5.38L18 5.5L17.88 5.63L17.75 6.5L17.25 7.25L16.5 7.75L15.63 7.88L15.5 8L13 8Z", motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 15.5f, oy = 5.5f))
+        path("M8.25 10L11 10L11 15L8.25 15L7.13 14.63L6.38 13.88L6 12.75L6.25 11.38L7.13 10.38Z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 8.5f, oy = 12.5f))
+        path("M15.5 10L15.63 10.13L16.5 10.25L17.25 10.75L17.75 11.5L17.88 12.38L18 12.5L17.88 12.63L17.75 13.5L17.25 14.25L16.5 14.75L15.63 14.88L15.5 15L15.38 14.88L14.5 14.75L13.75 14.25L13.25 13.5L13.13 12.63L13 12.5L13.13 12.38L13.25 11.5L13.75 10.75L14.5 10.25L15.38 10.13Z", motion = IconMotion(Recipe.Roll, d = 0.12f, x = 1f, a = 1f, ox = 15.5f, oy = 12.5f))
+        path("M8.25 17L11 17L11 19.5L10.88 19.63L10.75 20.5L10.25 21.25L9.75 21.63L8.5 22L8.38 21.88L7.5 21.75L6.75 21.25L6.25 20.5L6.13 19.63L6 19.5L6.38 18.13L7.13 17.38Z", motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 8.5f, oy = 19.5f))
         path("M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z", motion = IconMotion(Recipe.Pop, ox = 8.5f, oy = 5.5f), fill = false)
+        path("M12 2.5L12 8.75", motion = IconMotion(Recipe.Pop, ox = 8.5f, oy = 5.5f), role = SolidRole.Cut)
+        path("M11.75 9L8.5 9L7.82 8.93L7.16 8.73L6.76 8.52", motion = IconMotion(Recipe.Pop, ox = 8.5f, oy = 5.5f), role = SolidRole.Cut)
         path("M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z", motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 15.5f, oy = 5.5f), fill = false)
+        path("M17.03 8.61L16.84 8.73L15.5 9L12.25 9", motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 15.5f, oy = 5.5f), role = SolidRole.Cut)
+        path("M12 8.75L12 2.5", motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 15.5f, oy = 5.5f), role = SolidRole.Cut)
         path("M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z", motion = IconMotion(Recipe.Roll, d = 0.12f, x = 1f, a = 1f, ox = 15.5f, oy = 12.5f), fill = false)
-        path("M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z", motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 8.5f, oy = 19.5f))
+        path("M12 12.5L12.27 11.16L13.03 10.03L14.16 9.27L15.5 9L16.84 9.27L17.03 9.39", motion = IconMotion(Recipe.Roll, d = 0.12f, x = 1f, a = 1f, ox = 15.5f, oy = 12.5f), role = SolidRole.Cut)
+        path("M12.9 14.79L12.27 13.84L12 12.5", motion = IconMotion(Recipe.Roll, d = 0.12f, x = 1f, a = 1f, ox = 15.5f, oy = 12.5f), role = SolidRole.Cut)
+        path("M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z", motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 8.5f, oy = 19.5f), fill = false)
+        path("M6.76 16.48L7.16 16.27L7.82 16.07L8.5 16L11.5 16", motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 8.5f, oy = 19.5f), role = SolidRole.Cut)
         path("M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 8.5f, oy = 12.5f), fill = false)
+        path("M6.76 9.48L7.16 9.27L7.82 9.07L8.5 9L11.75 9", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 8.5f, oy = 12.5f), role = SolidRole.Cut)
+        path("M12 9.25L12 15.5", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 8.5f, oy = 12.5f), role = SolidRole.Cut)
+        path("M11.5 16L8.5 16L7.82 15.93L7.16 15.73L6.76 15.52", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 8.5f, oy = 12.5f), role = SolidRole.Cut)
     }).also { _brandFigma = it }

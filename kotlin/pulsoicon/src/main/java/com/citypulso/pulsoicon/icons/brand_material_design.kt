@@ -20,5 +20,5 @@ val PulsoIcons.BrandMaterialDesign: PulsoIconSpec
     }, solid = {
         circle(12f, 12f, 10f, motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f))
         path("M5 5h14v14H5z", role = SolidRole.Cut)
-        path("M5 5l7 14 7-14", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Cut)
+        path("M5 5l7 14 7-14", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
     }).also { _brandMaterialDesign = it }

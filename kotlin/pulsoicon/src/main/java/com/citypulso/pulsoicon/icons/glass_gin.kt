@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _glassGin: PulsoIconSpec? = null
@@ -20,6 +21,6 @@ val PulsoIcons.GlassGin: PulsoIconSpec
     }, solid = {
         path("M8 21h8", fill = false)
         path("M12 15v6", fill = false)
-        path("M5.5 5a6.5 2 0 1 0 13 0a6.5 2 0 1 0 -13 0", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 10f))
-        path("M5.75 4.5c-.612 .75 -.75 2 -.75 3.5a7 7 0 0 0 14 0c0 -1.5 -.094 -2.75 -.75 -3.5", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 10f), fill = false)
+        path("M5.5 5a6.5 2 0 1 0 13 0a6.5 2 0 1 0 -13 0", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 10f), role = SolidRole.Line)
+        path("M5.75 4.5c-.612 .75 -.75 2 -.75 3.5a7 7 0 0 0 14 0c0 -1.5 -.094 -2.75 -.75 -3.5Z", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 10f))
     }).also { _glassGin = it }

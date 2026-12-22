@@ -9,11 +9,4 @@ export const FriendsOff = icon("FriendsOff", "friends-off", {
     ["path", { d: "M15 22v-4h-2l1.254 -3.763m1.036 -2.942a1 1 0 0 1 .71 -.295h2a1 1 0 0 1 1 1l1.503 4.508m-1.503 2.492v3" }, { r: "bounce", d: 0.1, y: -1, a: 1 }],
     ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.2 }],
   ],
-  solid: [
-    ["path", { d: "M5 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" }, { r: "bounce", y: -1, a: 1 }],
-    ["path", { d: "M5 22v-5l-1 -1v-4a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4l-1 1v5", fill: "none" }, { r: "bounce", y: -1, a: 1 }],
-    ["path", { d: "M15 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" }, { r: "bounce", d: 0.1, y: -1, a: 1 }],
-    ["path", { d: "M15 22v-4h-2l2 -6a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1l2 6h-2v4", fill: "none" }, { r: "bounce", d: 0.1, y: -1, a: 1 }],
-    ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.2 }, "line"],
-  ],
 });

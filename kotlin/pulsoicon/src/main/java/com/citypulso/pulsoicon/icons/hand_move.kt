@@ -20,10 +20,10 @@ val PulsoIcons.HandMove: PulsoIconSpec
         path("M2.541 5.594a13.487 13.487 0 0 1 2.46 -1.427", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M14 3.458c1.32 .354 2.558 .902 3.685 1.612", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M8 13v-8.5a1.5 1.5 0 0 1 3 0v7.5", motion = IconMotion(Recipe.Sway, a = 8f, ox = 12f, oy = 21f))
+        path("M8 13v-8.5a1.5 1.5 0 0 1 3 0v7.5", motion = IconMotion(Recipe.Sway, a = 8f, ox = 12f, oy = 21f), fill = false)
         path("M11 11.5v-2a1.5 1.5 0 0 1 3 0v2.5", motion = IconMotion(Recipe.Sway, a = 8f, ox = 12f, oy = 21f))
         path("M14 10.5a1.5 1.5 0 0 1 3 0v1.5", motion = IconMotion(Recipe.Sway, a = 8f, ox = 12f, oy = 21f), fill = false)
-        path("M17 11.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1 -6 6h-2h.208a6 6 0 0 1 -5.012 -2.7l-.196 -.3c-.312 -.479 -1.407 -2.388 -3.286 -5.728a1.5 1.5 0 0 1 .536 -2.022a1.867 1.867 0 0 1 2.28 .28l1.47 1.47", motion = IconMotion(Recipe.Sway, a = 8f, ox = 12f, oy = 21f))
+        path("M17 11.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1 -6 6h-2h.208a6 6 0 0 1 -5.012 -2.7l-.196 -.3c-.312 -.479 -1.407 -2.388 -3.286 -5.728a1.5 1.5 0 0 1 .536 -2.022a1.867 1.867 0 0 1 2.28 .28l1.47 1.47Z", motion = IconMotion(Recipe.Sway, a = 8f, ox = 12f, oy = 21f))
         path("M2.541 5.594a13.487 13.487 0 0 1 2.46 -1.427", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M14 3.458c1.32 .354 2.558 .902 3.685 1.612", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
     }).also { _handMove = it }

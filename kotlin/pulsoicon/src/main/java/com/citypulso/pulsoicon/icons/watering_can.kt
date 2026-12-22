@@ -20,7 +20,7 @@ val PulsoIcons.WateringCan: PulsoIconSpec
         path("M21 13h.01M20 16h.01", motion = IconMotion(Recipe.Drop, d = 0.3f, y = -1f, a = 3f, ox = 20.5f, oy = 14.5f))
     }, solid = {
         path("M3 11a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z", motion = IconMotion(Recipe.Turn, a = 14f, ox = 9f, oy = 21f))
-        path("M9 9V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v5", motion = IconMotion(Recipe.Turn, a = 14f, ox = 9f, oy = 21f))
+        path("M9 9V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v5", motion = IconMotion(Recipe.Turn, a = 14f, ox = 9f, oy = 21f), fill = false)
         path("M14 15.5 19.5 8.5", motion = IconMotion(Recipe.Turn, a = 14f, ox = 9f, oy = 21f), fill = false)
         path("m18 7.3 3 2.4", motion = IconMotion(Recipe.Turn, a = 14f, ox = 9f, oy = 21f), fill = false)
         path("M21 13h 0.01", motion = IconMotion(Recipe.Drop, d = 0.3f, y = -1f, a = 3f, ox = 20.5f, oy = 14.5f), fill = false)

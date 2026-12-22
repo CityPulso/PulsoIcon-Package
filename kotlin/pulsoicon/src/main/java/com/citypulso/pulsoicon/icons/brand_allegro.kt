@@ -18,7 +18,7 @@ val PulsoIcons.BrandAllegro: PulsoIconSpec
         path("M14 5v12.5", motion = IconMotion(Recipe.Draw, d = 0.16f))
         path("M18.5 5v11a1.5 1.5 0 0 0 2.5 1.2", motion = IconMotion(Recipe.Draw, d = 0.24f))
     }, solid = {
-        circle(6.5f, 14f, 3.5f, motion = IconMotion(Recipe.Draw))
+        circle(6.5f, 14f, 3.5f, motion = IconMotion(Recipe.Draw), fill = false)
         path("M10 10.5v7", motion = IconMotion(Recipe.Draw, d = 0.08f), fill = false)
         path("M14 5v12.5", motion = IconMotion(Recipe.Draw, d = 0.16f), fill = false)
         path("M18.5 5v11a1.5 1.5 0 0 0 2.5 1.2", motion = IconMotion(Recipe.Draw, d = 0.24f), fill = false)

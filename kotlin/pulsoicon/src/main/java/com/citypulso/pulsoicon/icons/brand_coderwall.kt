@@ -20,10 +20,16 @@ val PulsoIcons.BrandCoderwall: PulsoIconSpec
         circle(19.5f, 12f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 19.5f, oy = 12f))
         circle(19.5f, 19.5f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19.5f, oy = 19.5f))
     }, solid = {
+        path("M4.5 3.75L4.88 3.88L5.25 4.5L5.13 4.88L4.5 5.25L4.13 5.13L3.75 4.5L3.88 4.13Z", motion = IconMotion(Recipe.Pop, ox = 4.5f, oy = 4.5f))
+        path("M12 3.75L12.38 3.88L12.75 4.5L12.63 4.88L12 5.25L11.63 5.13L11.25 4.5L11.38 4.13Z", motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 12f, oy = 4.5f))
+        path("M19.5 3.75L19.88 3.88L20.25 4.5L20.13 4.88L19.5 5.25L19.13 5.13L18.75 4.5L18.88 4.13Z", motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 19.5f, oy = 4.5f))
+        path("M12 11.25L12.38 11.38L12.75 12L12.63 12.38L12 12.75L11.63 12.63L11.25 12L11.38 11.63Z", motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 12f, oy = 12f))
+        path("M19.5 11.25L19.88 11.38L20.25 12L20.13 12.38L19.5 12.75L19.13 12.63L18.75 12L18.88 11.63Z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 19.5f, oy = 12f))
+        path("M19.5 18.75L19.88 18.88L20.25 19.5L20.13 19.88L19.5 20.25L19.13 20.13L18.75 19.5L18.88 19.13Z", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19.5f, oy = 19.5f))
         circle(4.5f, 4.5f, 1.75f, motion = IconMotion(Recipe.Pop, ox = 4.5f, oy = 4.5f), fill = false)
         circle(12f, 4.5f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 12f, oy = 4.5f), fill = false)
         circle(19.5f, 4.5f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 19.5f, oy = 4.5f), fill = false)
         circle(12f, 12f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 12f, oy = 12f), fill = false)
         circle(19.5f, 12f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 19.5f, oy = 12f), fill = false)
-        circle(19.5f, 19.5f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19.5f, oy = 19.5f))
+        circle(19.5f, 19.5f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19.5f, oy = 19.5f), fill = false)
     }).also { _brandCoderwall = it }

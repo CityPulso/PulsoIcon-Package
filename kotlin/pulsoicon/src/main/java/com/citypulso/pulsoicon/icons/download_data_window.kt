@@ -21,7 +21,7 @@ val PulsoIcons.DownloadDataWindow: PulsoIconSpec
         path("M11 5.01L11.01 4.99889")
         path("M19.5 16V22M19.5 22L17 19.5M19.5 22L22 19.5", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 19.5f, oy = 19f))
     }, solid = {
-        path("M14 21H4C2.89543 21 2 20.1046 2 19V5C2 3.89543 2.89543 3 4 3H20C21.1046 3 22 3.89543 22 5V14")
+        path("M14 21H4C2.89543 21 2 20.1046 2 19V5C2 3.89543 2.89543 3 4 3H20C21.1046 3 22 3.89543 22 5V14L14 14Z")
         path("M2 7L22 7", role = SolidRole.Line)
         path("M5 5.01L5.01 4.99889", role = SolidRole.Line)
         path("M8 5.01L8.01 4.99889", role = SolidRole.Line)

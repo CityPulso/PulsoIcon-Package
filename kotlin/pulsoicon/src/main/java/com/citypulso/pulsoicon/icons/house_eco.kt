@@ -19,8 +19,8 @@ val PulsoIcons.HouseEco: PulsoIconSpec
         path("M16 22s0 -2 3 -4", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 8f, ox = 16f, oy = 22f))
         path("M19 21a3 3 0 0 1 0 -6h3v3a3 3 0 0 1 -3 3", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 8f, ox = 16f, oy = 22f))
     }, solid = {
-        path("M20 11l-8 -8l-9 9h2v7a2 2 0 0 0 2 2h5", fill = false)
-        path("M9 21v-6a2 2 0 0 1 2 -2h2c.325 0 .631 .077 .902 .215", fill = false)
+        path("M20 11l-8 -8l-9 9h2v7a2 2 0 0 0 2 2h5L12 11Z")
+        path("M9 21v-6a2 2 0 0 1 2 -2h2c.325 0 .631 .077 .902 .215", role = SolidRole.Line)
         path("M16 22s0 -2 3 -4", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 8f, ox = 16f, oy = 22f), role = SolidRole.Line)
         path("M19 21a3 3 0 0 1 0 -6h3v3a3 3 0 0 1 -3 3", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 8f, ox = 16f, oy = 22f))
     }).also { _houseEco = it }

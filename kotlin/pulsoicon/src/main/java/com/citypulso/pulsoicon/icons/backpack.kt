@@ -23,6 +23,6 @@ val PulsoIcons.Backpack: PulsoIconSpec
         path("M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z")
         path("M8 10h8", role = SolidRole.Line)
         path("M8 18h8", role = SolidRole.Line)
-        path("M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6", motion = IconMotion(Recipe.Lift, d = 0.1f, y = -1f, ox = 12f, oy = 18f), role = SolidRole.Cut)
+        path("M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6", motion = IconMotion(Recipe.Lift, d = 0.1f, y = -1f, ox = 12f, oy = 18f), role = SolidRole.Line)
         path("M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2", fill = false)
     }).also { _backpack = it }

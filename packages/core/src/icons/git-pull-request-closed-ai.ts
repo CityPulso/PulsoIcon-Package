@@ -2,7 +2,6 @@ import { icon } from "../icon.js";
 
 // Adapted from Tabler Icons "git-pull-request-closed-ai" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
 export const GitPullRequestClosedAi = icon("GitPullRequestClosedAi", "git-pull-request-closed-ai", {
-  text: true,
   nodes: [
     ["path", { d: "M4 18a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" }],
     ["path", { d: "M4 6a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" }],

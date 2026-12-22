@@ -17,7 +17,7 @@ val PulsoIcons.MessageUser: PulsoIconSpec
         path("M17 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 17f))
         path("M22 22a2 2 0 0 0 -2 -2h-2a2 2 0 0 0 -2 2", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M13 18l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v4.5", fill = false)
+        path("M13 18l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v4.5L13 11.5Z")
         path("M17 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 17f))
         path("M22 22a2 2 0 0 0 -2 -2h-2a2 2 0 0 0 -2 2", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _messageUser = it }

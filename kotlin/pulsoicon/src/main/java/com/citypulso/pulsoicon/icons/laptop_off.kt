@@ -18,7 +18,7 @@ val PulsoIcons.LaptopOff: PulsoIconSpec
         path("M10 6h8a1 1 0 0 1 1 1v8m-3 1h-10a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 16f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 16f))
-        path("M20.054 15.987H3.946", role = SolidRole.Line)
+        path("M3 19h16", fill = false)
+        path("M10 6h 8 a 1 1 0 0 1 1 1 v 8L16 16h -10 a 1 1 0 0 1 -1 -1 v -8 a 1 1 0 0 1 1 -1Z", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 16f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _laptopOff = it }

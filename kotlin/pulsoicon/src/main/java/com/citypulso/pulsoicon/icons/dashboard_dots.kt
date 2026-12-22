@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _dashboardDots: PulsoIconSpec? = null
@@ -24,14 +25,15 @@ val PulsoIcons.DashboardDots: PulsoIconSpec
         path("M8.5 20.001H4C2.74418 18.3295 2 16.2516 2 14C2 8.47715 6.47715 4 12 4C17.5228 4 22 8.47715 22 14C22 16.2516 21.2558 18.3295 20 20.001L15.5 20")
         path("M12 23C13.6569 23 15 21.6569 15 20C15 18.3431 13.6569 17 12 17C10.3431 17 9 18.3431 9 20C9 21.6569 10.3431 23 12 23Z")
     }, solid = {
-        path("M12 7.01L12.01 6.99889", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 7f), fill = false)
-        path("M16 9.01L16.01 8.99889", motion = IconMotion(Recipe.Pop, d = 0.04f, ox = 16f, oy = 9f), fill = false)
-        path("M8 9.01L8.01 8.99889", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 8f, oy = 9f), fill = false)
-        path("M18 13.01L18.01 12.9989", motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 18f, oy = 13f), fill = false)
-        path("M6 13.01L6.01 12.9989", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 6f, oy = 13f), fill = false)
-        path("M17 17.01L17.01 16.9989", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 17f, oy = 17f), fill = false)
-        path("M7 17.01L7.01 16.9989", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 7f, oy = 17f), fill = false)
-        path("M12 17L13 11", motion = IconMotion(Recipe.Turn, a = 40f, ox = 12f, oy = 17f), fill = false)
-        path("M8.5 20.001H4C2.74418 18.3295 2 16.2516 2 14C2 8.47715 6.47715 4 12 4C17.5228 4 22 8.47715 22 14C22 16.2516 21.2558 18.3295 20 20.001L15.5 20", fill = false)
+        path("M12 7.01L12.01 6.99889", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 7f), role = SolidRole.Line)
+        path("M16 9.01L16.01 8.99889", motion = IconMotion(Recipe.Pop, d = 0.04f, ox = 16f, oy = 9f), role = SolidRole.Line)
+        path("M8 9.01L8.01 8.99889", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 8f, oy = 9f), role = SolidRole.Line)
+        path("M18 13.01L18.01 12.9989", motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 18f, oy = 13f), role = SolidRole.Line)
+        path("M6 13.01L6.01 12.9989", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 6f, oy = 13f), role = SolidRole.Line)
+        path("M17 17.01L17.01 16.9989", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 17f, oy = 17f), role = SolidRole.Line)
+        path("M7 17.01L7.01 16.9989", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 7f, oy = 17f), role = SolidRole.Line)
+        path("M12 17L13 11", motion = IconMotion(Recipe.Turn, a = 40f, ox = 12f, oy = 17f), role = SolidRole.Line)
+        path("M8.5 20.001H4C2.74418 18.3295 2 16.2516 2 14C2 8.47715 6.47715 4 12 4C17.5228 4 22 8.47715 22 14C22 16.2516 21.2558 18.3295 20 20.001L15.5 20Z")
         path("M12 23C13.6569 23 15 21.6569 15 20C15 18.3431 13.6569 17 12 17C10.3431 17 9 18.3431 9 20C9 21.6569 10.3431 23 12 23Z")
+        path("M12 23C13.6569 23 15 21.6569 15 20C15 18.3431 13.6569 17 12 17C10.3431 17 9 18.3431 9 20C9 21.6569 10.3431 23 12 23Z", role = SolidRole.Cut)
     }).also { _dashboardDots = it }

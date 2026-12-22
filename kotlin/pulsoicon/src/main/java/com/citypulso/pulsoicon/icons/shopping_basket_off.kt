@@ -20,12 +20,10 @@ val PulsoIcons.ShoppingBasketOff: PulsoIconSpec
         path("M12 12a2 2 0 1 0 2 2", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("m15 11-1 9", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f), fill = false)
-        path("m19 11-4-7", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f), fill = false)
-        path("M2 11h20", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f), fill = false)
-        path("m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f), fill = false)
-        path("M4.5 15.5h15", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f), fill = false)
-        path("m5 11 4-7", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f), fill = false)
-        path("m9 11 1 9", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f), fill = false)
+        path("M17 10l-2 -6", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f), role = SolidRole.Line)
+        path("M7 10l 0.75 -2.252", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f), role = SolidRole.Line)
+        path("M8.751 4.746l 0.249 -0.746", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f), fill = false)
+        path("M12 8h 7 a 2 2 0 0 1 1.977 2.304 c -0.442 2.516 -0.756 4.438 -0.977 5.696L18.99 19.003a 2.997 2.997 0 0 1 -2.234 0.997 h -9.512 a 3 3 0 0 1 -2.965 -2.544 l -1.255 -7.152 a 2 2 0 0 1 1.977 -2.304 h 2.999Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f))
+        path("M12 12a2 2 0 1 0 2 2", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 15f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _shoppingBasketOff = it }

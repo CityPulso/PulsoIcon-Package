@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _soapDispenserDroplet: PulsoIconSpec? = null
@@ -18,8 +19,10 @@ val PulsoIcons.SoapDispenserDroplet: PulsoIconSpec
         path("M19.29 14.76A6.67 6.67 0 0 1 17 11a6.6 6.6 0 0 1-2.29 3.76c-1.15.92-1.71 2.04-1.71 3.19 0 2.22 1.8 4.05 4 4.05s4-1.83 4-4.05c0-1.16-.57-2.26-1.71-3.19", motion = IconMotion(Recipe.Drop, d = 0.15f, a = 3f, ox = 17f, oy = 16.5f))
         path("M9.607 21H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h7V7a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 8.5f, oy = 13.5f))
     }, solid = {
-        path("M10.5 2v4", motion = IconMotion(Recipe.Press, a = 0.2f, ox = 10f, oy = 2f), fill = false)
+        path("M9 7L12 7L12 9L9 9Z", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 8.5f, oy = 13.5f))
+        path("M17 13.63L17.38 14.25L19.5 16.38L20 17.63L19.88 18.88L19.13 20.13L18.63 20.5L17.38 21L16.13 20.88L15 20.25L14.5 19.63L14.13 18.88L14.13 18.38L14 18.25L14.13 17.13L14.5 16.38L16.63 14.25Z", motion = IconMotion(Recipe.Drop, d = 0.15f, a = 3f, ox = 17f, oy = 16.5f))
+        path("M10.5 2v4", motion = IconMotion(Recipe.Press, a = 0.2f, ox = 10f, oy = 2f), role = SolidRole.Line)
         path("M14 2H7a2 2 0 0 0-2 2", motion = IconMotion(Recipe.Press, a = 0.2f, ox = 10f, oy = 2f), fill = false)
-        path("M19.29 14.76A6.67 6.67 0 0 1 17 11a6.6 6.6 0 0 1-2.29 3.76c-1.15.92-1.71 2.04-1.71 3.19 0 2.22 1.8 4.05 4 4.05s4-1.83 4-4.05c0-1.16-.57-2.26-1.71-3.19", motion = IconMotion(Recipe.Drop, d = 0.15f, a = 3f, ox = 17f, oy = 16.5f))
+        path("M19.29 14.76A6.67 6.67 0 0 1 17 11a6.6 6.6 0 0 1-2.29 3.76c-1.15.92-1.71 2.04-1.71 3.19 0 2.22 1.8 4.05 4 4.05s4-1.83 4-4.05c0-1.16-.57-2.26-1.71-3.19", motion = IconMotion(Recipe.Drop, d = 0.15f, a = 3f, ox = 17f, oy = 16.5f), fill = false)
         path("M9.607 21H6a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h7V7a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 8.5f, oy = 13.5f), fill = false)
     }).also { _soapDispenserDroplet = it }

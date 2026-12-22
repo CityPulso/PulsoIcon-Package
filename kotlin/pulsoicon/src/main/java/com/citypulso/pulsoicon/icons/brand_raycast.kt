@@ -19,11 +19,10 @@ val PulsoIcons.BrandRaycast: PulsoIconSpec
         path("M12 3h-4.5M3 7.5V12", motion = IconMotion(Recipe.Fade, d = 0.1f))
         path("M12 21h4.5M21 16.5V12", motion = IconMotion(Recipe.Fade, d = 0.1f))
     }, solid = {
+        path("M9 9L15 9L15 15L9 15Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f))
         rect(8f, 8f, 8f, 8f, 1f, 1f, motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), fill = false)
         path("M15 3l6 6", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.5f), fill = false)
         path("M3 15l6 6", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1.5f), fill = false)
-        path("M12 3h -4.5", motion = IconMotion(Recipe.Fade, d = 0.1f), fill = false)
-        path("M3 7.5V 12", motion = IconMotion(Recipe.Fade, d = 0.1f), fill = false)
-        path("M12 21h 4.5", motion = IconMotion(Recipe.Fade, d = 0.1f), fill = false)
-        path("M21 16.5V 12", motion = IconMotion(Recipe.Fade, d = 0.1f), fill = false)
+        path("M12 3h-4.5M3 7.5V12", motion = IconMotion(Recipe.Fade, d = 0.1f), fill = false)
+        path("M12 21h4.5M21 16.5V12", motion = IconMotion(Recipe.Fade, d = 0.1f), fill = false)
     }).also { _brandRaycast = it }

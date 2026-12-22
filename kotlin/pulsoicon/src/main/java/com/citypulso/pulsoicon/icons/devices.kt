@@ -17,7 +17,7 @@ val PulsoIcons.Devices: PulsoIconSpec
         path("M18 8v-3a1 1 0 0 0 -1 -1h-13a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h9", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.05f, ox = 10f, oy = 11f))
         path("M16 9h2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 9f))
     }, solid = {
-        path("M13 9a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1v-10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 14f))
-        path("M18 8v-3a1 1 0 0 0 -1 -1h-13a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h9", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.05f, ox = 10f, oy = 11f), fill = false)
+        path("M13 9a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1v-10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 14f), fill = false)
+        path("M18 8v-3a1 1 0 0 0 -1 -1h-13a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h9L13 8Z", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.05f, ox = 10f, oy = 11f))
         path("M16 9h2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 9f), fill = false)
     }).also { _devices = it }

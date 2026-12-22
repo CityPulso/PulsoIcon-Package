@@ -22,6 +22,6 @@ val PulsoIcons.PrinterX: PulsoIconSpec
         path("M12.531 22H7a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h6.377", motion = IconMotion(Recipe.Fade, ox = 9.689f, oy = 18f), fill = false)
         path("m16.5 16.5 5 5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 19f, oy = 19f), fill = false)
         path("m16.5 21.5 5-5", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 19f, oy = 19f), fill = false)
-        path("M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1.5", motion = IconMotion(Recipe.Shake, a = 1f, ox = 12f, oy = 10f), fill = false)
+        path("M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1.5L6 12.5Z", motion = IconMotion(Recipe.Shake, a = 1f, ox = 12f, oy = 10f))
         path("M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6", motion = IconMotion(Recipe.Shake, a = 1f, ox = 12f, oy = 10f), fill = false)
     }).also { _printerX = it }

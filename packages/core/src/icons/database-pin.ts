@@ -1,0 +1,13 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "database-pin" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const DatabasePin = icon("DatabasePin", "database-pin", {
+  nodes: [
+    ["path", { d: "M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0" }],
+    ["path", { d: "M4 6v6c0 1.657 3.582 3 8 3c.229 0 .455 -.004 .678 -.011" }],
+    ["path", { d: "M20 11.072v-5.072" }],
+    ["path", { d: "M4 12v6c0 1.657 3.582 3 8 3c.225 0 .448 -.003 .668 -.01" }],
+    ["path", { d: "M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879" }, { r: "bounce", y: -1, a: 2 }],
+    ["path", { d: "M19 18v.01" }, { r: "bounce", y: -1, a: 2 }],
+  ],
+});

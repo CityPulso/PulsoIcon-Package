@@ -17,7 +17,9 @@ val PulsoIcons.BrandSpacehey: PulsoIconSpec
         path("M14 20h6v-6a3 3 0 0 0 -6 0v6")
         path("M11 8v2.5a3.5 3.5 0 0 1 -3.5 3.5h-.5a3 3 0 0 1 0 -6h4", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 8f, oy = 11f))
     }, solid = {
-        path("M15 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f))
+        path("M7 9L10 9L10 10.75L9.75 11.63L8.63 12.75L7.75 13L6.38 12.88L5.88 12.63L5.38 12.13L5.13 11.63L5.13 11.13L5 11L5.38 9.88L5.88 9.38Z", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 8f, oy = 11f))
+        path("M17 12L18.13 12.38L18.63 12.88L18.88 13.38L18.88 13.88L19 14L19 19L15 19L15 14L15.13 13.88L15.13 13.38L15.38 12.88L15.88 12.38Z")
+        path("M15 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f), fill = false)
         path("M14 20h6v-6a3 3 0 0 0 -6 0v6", fill = false)
         path("M11 8v2.5a3.5 3.5 0 0 1 -3.5 3.5h-.5a3 3 0 0 1 0 -6h4", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 8f, oy = 11f), fill = false)
     }).also { _brandSpacehey = it }

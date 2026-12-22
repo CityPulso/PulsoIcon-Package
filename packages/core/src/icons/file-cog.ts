@@ -15,4 +15,21 @@ export const FileCog = icon("FileCog", "file-cog", {
     ["path", { d: "m9.773 19.148.922.383" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
     ["circle", { cx: "7", cy: "18", r: "3" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
   ],
+  // Solid drawn from the regions the outline encloses (scripts/solid-regions.ts): fills first, then the strokes.
+  solid: [
+    ["path", { d: "M15 3.38L18.63 7L15 7Z" }, { r: "press", a: 0.04, o: [12, 22] }],
+    ["path", { d: "M7 16L8.13 16.38L8.63 16.88L9 18L8.63 19.13L8.13 19.63L7 20L5.88 19.63L5.38 19.13L5 18L5.38 16.88L5.88 16.38Z" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
+    ["path", { d: "M15 8a1 1 0 0 1-1-1V2a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8z", fill: "none" }, { r: "press", a: 0.04, o: [12, 22] }],
+    ["path", { d: "M20 8v12a2 2 0 0 1-2 2h-4.182", fill: "none" }, { r: "press", a: 0.04, o: [12, 22] }],
+    ["path", { d: "m3.305 19.53.923-.382", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
+    ["path", { d: "M4 10.592V4a2 2 0 0 1 2-2h8", fill: "none" }, { r: "press", a: 0.04, o: [12, 22] }],
+    ["path", { d: "m4.228 16.852-.924-.383", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
+    ["path", { d: "m5.852 15.228-.383-.923", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
+    ["path", { d: "m5.852 20.772-.383.924", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
+    ["path", { d: "m8.148 15.228.383-.923", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
+    ["path", { d: "m8.53 21.696-.382-.924", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
+    ["path", { d: "m9.773 16.852.922-.383", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
+    ["path", { d: "m9.773 19.148.922.383", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
+    ["circle", { cx: "7", cy: "18", r: "3", fill: "none" }, { r: "spin", d: 0.1, a: 180, o: [7, 18] }],
+  ],
 });

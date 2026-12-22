@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _vipOff: PulsoIconSpec? = null
@@ -21,10 +20,11 @@ val PulsoIcons.VipOff: PulsoIconSpec
         path("M16 12v-3h2a2 2 0 1 1 0 4h-1", motion = IconMotion(Recipe.Draw, d = 0.16f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M3 5h18", fill = false)
-        path("M3 19h18", fill = false)
+        path("M3 5h 2", fill = false)
+        path("M9 5h 12", fill = false)
+        path("M3 19h16", fill = false)
         path("M4 9l2 6h1l2 -6", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M12 9v6", motion = IconMotion(Recipe.Draw, d = 0.08f), fill = false)
-        path("M16 15v-6h2a2 2 0 1 1 0 4h-2", motion = IconMotion(Recipe.Draw, d = 0.16f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M12 12v3", motion = IconMotion(Recipe.Draw, d = 0.08f), fill = false)
+        path("M16 12v-3h2a2 2 0 1 1 0 4h-1", motion = IconMotion(Recipe.Draw, d = 0.16f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _vipOff = it }

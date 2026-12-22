@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _rainbow: PulsoIconSpec? = null
@@ -18,7 +17,7 @@ val PulsoIcons.Rainbow: PulsoIconSpec
         path("M6 17a6 6 0 0 1 12 0", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 14f))
         path("M10 17a2 2 0 0 1 4 0", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 16f))
     }, solid = {
-        path("M22 17a10 10 0 0 0-20 0", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 12f))
-        path("M6 17a6 6 0 0 1 12 0", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Cut)
-        path("M10 17a2 2 0 0 1 4 0", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 16f), role = SolidRole.Line)
+        path("M22 17a10 10 0 0 0-20 0", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 12f), fill = false)
+        path("M6 17a6 6 0 0 1 12 0", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 14f), fill = false)
+        path("M10 17a2 2 0 0 1 4 0", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 16f), fill = false)
     }).also { _rainbow = it }

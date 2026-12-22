@@ -21,7 +21,15 @@ val PulsoIcons.CartonOff: PulsoIconSpec
         path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
         path("M7.034 7.034 5.539 8.633A2 2 0 005 10", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M13 22V10a2 2 0 01.539-1.367L16 6H8L5.539 8.633A2 2 0 005 10v10a2 2 0 002 2h10a2 2 0 002-2V10a2 2 0 00-.539-1.367L16 6V3a1 1 0 00-1-1H9a1 1 0 00-1 1v3", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
-        path("M5 10h8", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
-        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M6 11L9.63 11L12 13.38L12 21L6.88 21L6.5 20.88L6.13 20.5L6 20.13Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
+        path("M14 15.38L18 19.38L18 20.13L17.88 20.5L17.5 20.88L17.13 21L14 21Z", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
+        path("M10 10H5v10a2 2 0 002 2h10a2 2 0 002-2v-1", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
+        path("M9.25 10L8.25 10", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M6 10L5.5 10", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M13 22v-9", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
+        path("M13 21.5L13 13.75", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M13.902 8.245 16 6h-4.343", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
+        path("M19 13.343V10a2 2 0 00-.539-1.367L16 6V3a1 1 0 00-1-1H9a1 1 0 00-.857.486", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
+        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
+        path("M7.034 7.034 5.539 8.633A2 2 0 005 10", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
     }).also { _cartonOff = it }

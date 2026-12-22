@@ -18,8 +18,9 @@ val PulsoIcons.BrandDWaveSystems: PulsoIconSpec
         circle(16f, 12f, 3f, motion = IconMotion(Recipe.Pulse, d = 0.16f, a = 0.15f, ox = 16f, oy = 12f))
         circle(16f, 19.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.24f))
     }, solid = {
-        circle(7f, 4.5f, 1.5f, motion = IconMotion(Recipe.Pop))
+        path("M16 10L17.13 10.38L17.63 10.88L18 12L17.63 13.13L17.13 13.63L16 14L14.88 13.63L14.38 13.13L14 12L14.38 10.88L14.88 10.38Z", motion = IconMotion(Recipe.Pulse, d = 0.16f, a = 0.15f, ox = 16f, oy = 12f))
+        circle(7f, 4.5f, 1.5f, motion = IconMotion(Recipe.Pop), fill = false)
         circle(7f, 12f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.08f), fill = false)
         circle(16f, 12f, 3f, motion = IconMotion(Recipe.Pulse, d = 0.16f, a = 0.15f, ox = 16f, oy = 12f), fill = false)
-        circle(16f, 19.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.24f))
+        circle(16f, 19.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.24f), fill = false)
     }).also { _brandDWaveSystems = it }

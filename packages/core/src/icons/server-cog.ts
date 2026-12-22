@@ -15,4 +15,24 @@ export const ServerCog = icon("ServerCog", "server-cog", {
     ["path", { d: "m9.228 10.852-.923-.383" }, { r: "spin", d: 0.05, a: 180, o: [12, 12] }],
     ["path", { d: "m9.228 13.148-.923.383" }, { r: "spin", d: 0.05, a: 180, o: [12, 12] }],
   ],
+  // Solid drawn from the regions the outline encloses (scripts/solid-regions.ts): fills first, then the strokes.
+  solid: [
+    [
+      "path",
+      { d: "M12 10L13.13 10.38L13.63 10.88L14 12L13.63 13.13L13.13 13.63L12 14L10.88 13.63L10.38 13.13L10 12L10.38 10.88L10.88 10.38Z" },
+      { r: "spin", d: 0.05, a: 180, o: [12, 12] },
+    ],
+    ["path", { d: "m10.852 14.772-.383.923", fill: "none" }, { r: "spin", d: 0.05, a: 180, o: [12, 12] }],
+    ["path", { d: "M13.148 14.772a3 3 0 1 0-2.296-5.544l-.383-.923", fill: "none" }, { r: "spin", d: 0.05, a: 180, o: [12, 12] }],
+    ["path", { d: "m13.148 9.228.383-.923", fill: "none" }, { r: "spin", d: 0.05, a: 180, o: [12, 12] }],
+    ["path", { d: "m13.53 15.696-.382-.924a3 3 0 1 1-2.296-5.544", fill: "none" }, { r: "spin", d: 0.05, a: 180, o: [12, 12] }],
+    ["path", { d: "m14.772 10.852.923-.383", fill: "none" }, { r: "spin", d: 0.05, a: 180, o: [12, 12] }],
+    ["path", { d: "m14.772 13.148.923.383", fill: "none" }, { r: "spin", d: 0.05, a: 180, o: [12, 12] }],
+    ["path", { d: "M4.5 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-.5", fill: "none" }, { r: "press", a: 0.03, o: [12, 12] }],
+    ["path", { d: "M4.5 14H4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-.5", fill: "none" }, { r: "press", a: 0.03, o: [12, 12] }],
+    ["path", { d: "M6 18h.01", fill: "none" }, { r: "press", a: 0.03, o: [12, 12] }],
+    ["path", { d: "m9.228 10.852-.923-.383", fill: "none" }, { r: "spin", d: 0.05, a: 180, o: [12, 12] }],
+    ["path", { d: "m9.228 13.148-.923.383", fill: "none" }, { r: "spin", d: 0.05, a: 180, o: [12, 12] }],
+    ["path", { d: "M6 6h.01", fill: "none" }, { r: "press", a: 0.03, o: [12, 12] }],
+  ],
 });

@@ -20,5 +20,5 @@ val PulsoIcons.LogNoAccess: PulsoIconSpec
         path("M17.857 9.2C 17.1306 8.45946 16.119 8 15 8 C 12.7909 8 11 9.79086 11 12 C 11 13.0902 11.4361 14.0785 12.1434 14.8", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
         path("M17.857 9.2C 18.5639 9.9215 19 10.9098 19 12 C 19 14.2091 17.2091 16 15 16 C 13.881 16 12.8694 15.5405 12.1434 14.8", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
         path("M17.857 9.2L 12.1434 14.8", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
-        path("M19 6V5C19 3.89543 18.1046 3 17 3H7C5.89543 3 5 3.89543 5 5V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V18", motion = IconMotion(Recipe.Shake, d = 0.3f, a = 1f, ox = 12f, oy = 12f))
+        path("M19 6V5C19 3.89543 18.1046 3 17 3H7C5.89543 3 5 3.89543 5 5V19C5 20.1046 5.89543 21 7 21H17C18.1046 21 19 20.1046 19 19V18Z", motion = IconMotion(Recipe.Shake, d = 0.3f, a = 1f, ox = 12f, oy = 12f))
     }).also { _logNoAccess = it }

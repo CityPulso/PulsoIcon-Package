@@ -19,10 +19,10 @@ val PulsoIcons.PizzaOff: PulsoIconSpec
         path("M11 14v-.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 11f, oy = 14f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("m12 14-1 1", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 11f, oy = 14f), role = SolidRole.Line)
-        path("m13.75 18.25-1.25 1.42", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 11f, oy = 14f), role = SolidRole.Line)
-        path("M17.775 5.654a15.68 15.68 0 0 0-12.121 12.12", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M18.8 9.3a1 1 0 0 0 2.1 7.7", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 11f, oy = 14f), role = SolidRole.Line)
-        path("M21.964 20.732a1 1 0 0 1-1.232 1.232l-18-5a1 1 0 0 1-.695-1.232A19.68 19.68 0 0 1 15.732 2.037a1 1 0 0 1 1.232.695z", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 12f))
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M9.25 10.63L14.88 16.25L13.38 16.38L13.25 16.5L11.25 16.5L11.13 16.38L10.13 16.38L8.88 16L8.38 16L6.75 15.38Z", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 12f))
+        path("M5.75 17.25L6.38 17.38L7.88 18L8.38 18L9.63 18.38L10.63 18.38L10.75 18.5L13.75 18.5L13.88 18.38L14.75 18.38L14.88 18.25L16.63 18L18 19.5L15.75 20.13L14.38 20.25L14.25 20.38L13.38 20.38L13.25 20.5L10.88 20.5L10.75 20.38L8.88 20.25L8.75 20.13L8.25 20.13L8.13 20L6.75 19.75L4.88 19L5.63 17.75Z", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 12f))
+        path("M10.313 6.277l1.687 -3.277l5.34 10.376m2.477 6.463a19.093 19.093 0 0 1 -7.817 1.661c-3.04 0 -5.952 -.714 -8.5 -1.983l5.434 -10.559", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 12f), fill = false)
+        path("M5.38 15.866a14.94 14.94 0 0 0 6.815 1.634c1.56 0 3.105 -.24 4.582 -.713", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M11 14v-.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 11f, oy = 14f), role = SolidRole.Cut)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _pizzaOff = it }

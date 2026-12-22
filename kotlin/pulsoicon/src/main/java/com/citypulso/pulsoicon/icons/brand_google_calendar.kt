@@ -19,8 +19,9 @@ val PulsoIcons.BrandGoogleCalendar: PulsoIconSpec
         path("M7.5 8.5h3.5l-2 2.5a2 2 0 1 1-1.8 3", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 9f, oy = 11.5f))
         path("M13.5 9.5l2-1v7", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 14.5f, oy = 12f))
     }, solid = {
-        path("M16 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v11z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
-        path("M16 21v-5h5", motion = IconMotion(Recipe.Draw, d = 0.05f, ox = 18.5f, oy = 18.5f), role = SolidRole.Line)
-        path("M7.5 8.5h3.5l-2 2.5a2 2 0 1 1-1.8 3", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 9f, oy = 11.5f), role = SolidRole.Line)
-        path("M13.5 9.5l2-1v7", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 14.5f, oy = 12f), role = SolidRole.Line)
+        path("M4.88 4L19.13 4L19.5 4.13L19.88 4.5L20 4.88L20 15L16.5 15L16.5 8.25L16 7.63L15.13 7.5L14.38 8L14.13 8L13 8.63L12.5 9.25L12.63 10L13.25 10.5L13.88 10.5L14.5 10.13L14.5 15.75L15 16.38L15 20L4.88 20L4.5 19.88L4.13 19.5L4 19.13L4 4.88L4.13 4.5L4.5 4.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M16 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v11z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M16 21v-5h5", motion = IconMotion(Recipe.Draw, d = 0.05f, ox = 18.5f, oy = 18.5f), fill = false)
+        path("M7.5 8.5h3.5l-2 2.5a2 2 0 1 1-1.8 3", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 9f, oy = 11.5f), role = SolidRole.Cut)
+        path("M13.5 9.5l2-1v7", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 14.5f, oy = 12f), role = SolidRole.Cut)
     }).also { _brandGoogleCalendar = it }

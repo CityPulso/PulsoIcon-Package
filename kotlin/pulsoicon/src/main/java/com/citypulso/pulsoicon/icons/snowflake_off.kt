@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _snowflakeOff: PulsoIconSpec? = null
@@ -28,6 +27,18 @@ val PulsoIcons.SnowflakeOff: PulsoIconSpec
         path("M3.34 7l5.629 3.25l.802 -.466", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M12 2.25A9.75 9.75 0 1 0 21.75 12 9.76 9.76 0 0 0 12 2.25Zm3.972 11.177 1.776-0.634a0.75 0.75 0 1 1 0.504 1.414l-1.451 0.517 0.424 1.582a0.75 0.75 0 0 1-0.531 0.919A0.772 0.772 0 0 1 16.5 17.25a0.75 0.75 0 0 1-0.725-0.556l-0.522-1.95L12.75 13.299v2.89l1.281 1.28a0.75 0.75 0 0 1-1.061 1.061L12 17.56l-0.969 0.97a0.75 0.75 0 0 1-1.061-1.061L11.25 16.19V13.299L8.747 14.744l-0.522 1.95A0.75 0.75 0 0 1 7.5 17.25a0.772 0.772 0 0 1-0.194-0.025 0.75 0.75 0 0 1-0.531-0.919l0.424-1.582-1.451-0.517a0.75 0.75 0 0 1 0.504-1.414l1.776 0.634L10.5 12 8.028 10.573l-1.776 0.634A0.767 0.767 0 0 1 6 11.25a0.75 0.75 0 0 1-0.252-1.457l1.451-0.517L6.775 7.694a0.75 0.75 0 0 1 1.449-0.388l0.522 1.95L11.25 10.701V7.81L9.969 6.531a0.75 0.75 0 0 1 1.061-1.061L12 6.44l0.969-0.97a0.75 0.75 0 0 1 1.061 1.061L12.75 7.81v2.89l2.503-1.445 0.522-1.95a0.75 0.75 0 0 1 1.449 0.388l-0.424 1.582 1.451 0.517A0.75 0.75 0 0 1 18 11.25a0.767 0.767 0 0 1-0.252-0.043l-1.776-0.634L13.5 12Z", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), stroke = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M10 4l2 1l2 -1", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M12 2v 6", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M13.196 9.186l 1.804 1.034", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M17.928 6.268l.134 2.232l1.866 1.232", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M20.66 7l-5.629 3.25l-.031 .75", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M19.928 14.268l-1.015 .67", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M14.212 14.226l-2.171 1.262", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M14 20l-2 -1l-2 1", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M12 22v-6.5l-3 -1.72", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M6.072 17.732l-.134 -2.232l-1.866 -1.232", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M3.34 17l5.629 -3.25l-.01 -3.458", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M4.072 9.732l1.866 -1.232l.134 -2.232", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M3.34 7l5.629 3.25l.802 -.466", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _snowflakeOff = it }

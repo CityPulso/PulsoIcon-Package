@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandAdidas: PulsoIconSpec? = null
@@ -17,7 +18,12 @@ val PulsoIcons.BrandAdidas: PulsoIconSpec
         polygon(floatArrayOf(14.97f, 17.83f, 10.38f, 9.87f, 6.65f, 12.02f, 10f, 17.83f), motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 18f))
         polygon(floatArrayOf(21.6f, 17.83f, 14.64f, 5.77f, 10.92f, 7.92f, 16.63f, 17.83f), motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 12f, oy = 18f))
     }, solid = {
-        polygon(floatArrayOf(6.13f, 13.98f, 8.35f, 17.83f, 3.38f, 17.83f, 2.4f, 16.13f), motion = IconMotion(Recipe.Grow, ox = 12f, oy = 18f))
-        polygon(floatArrayOf(14.97f, 17.83f, 10.38f, 9.87f, 6.65f, 12.02f, 10f, 17.83f), motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 18f))
-        polygon(floatArrayOf(21.6f, 17.83f, 14.64f, 5.77f, 10.92f, 7.92f, 16.63f, 17.83f), motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 12f, oy = 18f))
+        path("M14.25 7.13L19.88 16.88L17.25 16.88L13.38 10.25L13.13 9.63L12.5 8.75L12.25 8.25L13.38 7.75Z", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 12f, oy = 18f))
+        path("M10 11.25L13.25 16.88L10.63 16.88L9.25 14.38L8.63 13.5L8 12.38Z", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 18f))
+        polygon(floatArrayOf(6.13f, 13.98f, 8.35f, 17.83f, 3.38f, 17.83f, 2.4f, 16.13f), motion = IconMotion(Recipe.Grow, ox = 12f, oy = 18f), fill = false)
+        polygon(floatArrayOf(14.97f, 17.83f, 10.38f, 9.87f, 6.65f, 12.02f, 10f, 17.83f), motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 18f), fill = false)
+        path("M14.35 16.75L10.63 10.3", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 18f), role = SolidRole.Cut)
+        path("M7.27 13.1L9.63 17.18", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 18f), role = SolidRole.Cut)
+        polygon(floatArrayOf(21.6f, 17.83f, 14.64f, 5.77f, 10.92f, 7.92f, 16.63f, 17.83f), motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 12f, oy = 18f), fill = false)
+        path("M11.54 9L16.26 17.18", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 12f, oy = 18f), role = SolidRole.Cut)
     }).also { _brandAdidas = it }

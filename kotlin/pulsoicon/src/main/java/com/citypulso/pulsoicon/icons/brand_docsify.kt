@@ -21,5 +21,5 @@ val PulsoIcons.BrandDocsify: PulsoIconSpec
         path("M3 16.5V13a9 9 0 0 1 18 0v3.5a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 19.5f))
         path("M9 11.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.15f, ox = 12f, oy = 11.5f), role = SolidRole.Line)
         path("M15 11.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.15f, ox = 12f, oy = 11.5f), role = SolidRole.Line)
-        path("M9.5 14.5a2.5 2.5 0 0 0 5 0", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 15.5f), role = SolidRole.Cut)
+        path("M9.5 14.5a2.5 2.5 0 0 0 5 0", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 15.5f), role = SolidRole.Line)
     }).also { _brandDocsify = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _databaseX: PulsoIconSpec? = null
@@ -21,11 +22,16 @@ val PulsoIcons.DatabaseX: PulsoIconSpec
         path("M3 5V19A9 3 0 0 0 13 21.981", motion = IconMotion(Recipe.Shake, a = 1f, ox = 12f, oy = 13.5f))
         ellipse(12f, 5f, 9f, 3f, motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
     }, solid = {
-        path("m17 17 5 5", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 19.5f, oy = 19.5f), fill = false)
+        path("M11.38 3L14.5 3.13L14.63 3.25L15.5 3.25L16.13 3.5L17.75 3.75L19.63 4.63L19.88 5L19.63 5.38L18.13 6.13L17.25 6.25L16.63 6.5L16.13 6.5L15.5 6.75L14.63 6.75L14.5 6.88L12.75 6.88L12.63 7L9.5 6.88L9.38 6.75L8.5 6.75L7.88 6.5L6.25 6.25L4.38 5.38L4.13 5L4.38 4.63L6.25 3.75L6.75 3.75L8.5 3.25L11.25 3.13Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
+        path("M4 7.5L5.25 8.13L7.38 8.5L8 8.75L10.75 8.88L10.88 9L13.13 9L13.25 8.88L16 8.75L16.63 8.5L18.75 8.13L20 7.5L20 12L18.5 13.25L18.38 13.88L16 13.88L15.88 14L15.38 14L14.5 14.63L13.88 14L10.75 14L10.63 13.88L8.38 13.75L8.25 13.63L6.63 13.38L5.13 12.88L4.5 12.5L4 11.88Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
+        path("M4 14.5L4.63 14.88L6.13 15.38L7.75 15.63L7.88 15.75L10.13 15.88L10.25 16L13.88 16L13.88 21.63L13.25 21L10.75 21L10.63 20.88L9.25 20.88L9.13 20.75L7.63 20.63L7.13 20.38L5.75 20.13L4.5 19.5L4 18.88Z", motion = IconMotion(Recipe.Shake, a = 1f, ox = 12f, oy = 13.5f))
         path("M19.323 13.744A9 3 0 0 0 21 12", motion = IconMotion(Recipe.Fade, ox = 20.162f, oy = 12.872f), fill = false)
         path("M21 13.127V5", motion = IconMotion(Recipe.Shake, a = 1f, ox = 12f, oy = 13.5f), fill = false)
-        path("m22 17-5 5", motion = IconMotion(Recipe.Draw, d = 0.25f, ox = 19.5f, oy = 19.5f), fill = false)
         path("M3 12A9 3 0 0 0 13.563 14.954", motion = IconMotion(Recipe.Shake, a = 1f, ox = 12f, oy = 13.5f), fill = false)
+        path("M3.53 12.96L3.84 13.27L4.86 13.83L6.22 14.3L7.84 14.66L10.64 14.95L13.56 14.95", motion = IconMotion(Recipe.Shake, a = 1f, ox = 12f, oy = 13.5f), role = SolidRole.Cut)
         path("M3 5V19A9 3 0 0 0 13 21.981", motion = IconMotion(Recipe.Shake, a = 1f, ox = 12f, oy = 13.5f), fill = false)
-        ellipse(12f, 5f, 9f, 3f, motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
+        ellipse(12f, 5f, 9f, 3f, motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f), fill = false)
+        path("M20.43 5.96L20.31 6.15L18.36 7.12L15.44 7.77L12 8L8.56 7.77L5.64 7.12L3.69 6.15L3.57 5.96", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f), role = SolidRole.Cut)
+        path("m17 17 5 5", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 19.5f, oy = 19.5f), fill = false)
+        path("m22 17-5 5", motion = IconMotion(Recipe.Draw, d = 0.25f, ox = 19.5f, oy = 19.5f), fill = false)
     }).also { _databaseX = it }

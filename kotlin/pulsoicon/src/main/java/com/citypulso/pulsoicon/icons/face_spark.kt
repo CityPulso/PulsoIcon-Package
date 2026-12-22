@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _faceSpark: PulsoIconSpec? = null
@@ -19,9 +20,9 @@ val PulsoIcons.FaceSpark: PulsoIconSpec
         path("M9.5 15a3.5 3.5 0 0 0 5 0")
         path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, ox = 19f, oy = 19f))
     }, solid = {
-        path("M21 12a9 9 0 1 0 -8.994 9", fill = false)
-        path("M9 10h.01", fill = false)
-        path("M15 10h.01", fill = false)
-        path("M9.5 15a3.5 3.5 0 0 0 5 0", fill = false)
+        path("M21 12a9 9 0 1 0 -8.994 9L12.006 12Z")
+        path("M9 10h.01", role = SolidRole.Line)
+        path("M15 10h.01", role = SolidRole.Line)
+        path("M9.5 15a3.5 3.5 0 0 0 5 0", role = SolidRole.Line)
         path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, ox = 19f, oy = 19f))
     }).also { _faceSpark = it }

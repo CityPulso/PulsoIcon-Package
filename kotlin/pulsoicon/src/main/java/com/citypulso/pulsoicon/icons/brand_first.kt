@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandFirst: PulsoIconSpec? = null
@@ -17,7 +18,15 @@ val PulsoIcons.BrandFirst: PulsoIconSpec
         circle(12f, 12f, 3.5f, motion = IconMotion(Recipe.Roll, d = 0.15f, a = 2f, ox = 12f, oy = 12f))
         polygon(floatArrayOf(14.5f, 15.5f, 18f, 8.5f, 21.5f, 15.5f), motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 18f, oy = 13f))
     }, solid = {
+        path("M3.5 9.5L8.25 9.5L7.75 10.38L7.63 11.38L7.5 11.5L7.63 13.13L7.75 13.25L7.75 13.63L8.25 14.5L3.5 14.5Z", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 6f, oy = 12f))
+        path("M12 9.5L12.13 9.63L13 9.75L13.75 10.25L14.25 11L14.38 11.88L14.5 12L14.38 12.13L14.25 13L13.75 13.75L13 14.25L12.13 14.38L12 14.5L11.88 14.38L11 14.25L10.5 13.88L10.5 10.13L11 9.75L11.88 9.63Z", motion = IconMotion(Recipe.Roll, d = 0.15f, a = 2f, ox = 12f, oy = 12f))
+        path("M18 10.63L18 10.88L18.5 11.63L18.5 11.88L19 12.63L19 12.88L19.88 14.5L16.13 14.5L17 12.88L17 12.63L17.5 11.88L17.5 11.63L18 10.88Z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 18f, oy = 13f))
         rect(2.5f, 8.5f, 7f, 7f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 6f, oy = 12f), fill = false)
+        path("M9.5 9.25L9.5 14.75", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 6f, oy = 12f), role = SolidRole.Cut)
         circle(12f, 12f, 3.5f, motion = IconMotion(Recipe.Roll, d = 0.15f, a = 2f, ox = 12f, oy = 12f), fill = false)
+        path("M15.5 12L15.23 13.34L14.47 14.47L14.1 14.73", motion = IconMotion(Recipe.Roll, d = 0.15f, a = 2f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M9.9 14.73L9.53 14.47L8.77 13.34L8.5 12L8.77 10.66L9.53 9.53L9.9 9.27", motion = IconMotion(Recipe.Roll, d = 0.15f, a = 2f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M15.37 11.33L15.5 12", motion = IconMotion(Recipe.Roll, d = 0.15f, a = 2f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         polygon(floatArrayOf(14.5f, 15.5f, 18f, 8.5f, 21.5f, 15.5f), motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 18f, oy = 13f), fill = false)
+        path("M15.05 14.41L16.58 11.34", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 18f, oy = 13f), role = SolidRole.Cut)
     }).also { _brandFirst = it }

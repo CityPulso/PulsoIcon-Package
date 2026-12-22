@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandFormik: PulsoIconSpec? = null
@@ -18,13 +17,7 @@ val PulsoIcons.BrandFormik: PulsoIconSpec
         path("M3 7l5-4h13l-6 4M21 3v14l-6 4")
         path("M3 11.7h12M3 16.3h12M9 7v4.7M6 11.7v4.6M12 11.7v4.6M9 16.3V21", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        rect(3f, 7f, 12f, 14f, 0.5f, 0.5f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 21f))
-        path("M3 7l 5 -4 h 13 l -6 4", fill = false)
-        path("M21 3v 14 l -6 4", fill = false)
-        path("M3 11.7h 12", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
-        path("M3 16.3h 12", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
-        path("M9 7v 4.7", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
-        path("M6 11.7v 4.6", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
-        path("M12 11.7v 4.6", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
-        path("M9 16.3V 21", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
+        rect(3f, 7f, 12f, 14f, 0.5f, 0.5f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 21f), fill = false)
+        path("M3 7l5-4h13l-6 4M21 3v14l-6 4", fill = false)
+        path("M3 11.7h12M3 16.3h12M9 7v4.7M6 11.7v4.6M12 11.7v4.6M9 16.3V21", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
     }).also { _brandFormik = it }

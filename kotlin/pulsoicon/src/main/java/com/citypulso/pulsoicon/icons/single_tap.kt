@@ -24,7 +24,7 @@ val PulsoIcons.SingleTap: PulsoIconSpec
         path("M18.8 13.2L18.8 12.4A1.6 1.6 0 0 0 17.2 10.8A1.6 1.6 0 0 0 15.6 12.4", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), fill = false)
         path("M15.6 12.4L15.6 11.6A1.6 1.6 0 0 0 14 10A1.6 1.6 0 0 0 12.4 11.6L12.4 12.4", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), fill = false)
         path("M12.4 12L12.4 7.6A1.6 1.6 0 0 0 10.8 6A1.6 1.6 0 0 0 9.2 7.6L9.2 15.6", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), fill = false)
-        path("M18.8 13.2A1.6 1.6 0 1 1 22 13.2L22 15.6A6.4 6.4 0 0 1 15.6 22L14 22C11.76 22 10.4 21.312 9.208 20.128L6.328 17.248A1.6 1.6 0 0 1 8.592 14.992L10 16.4", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), fill = false)
+        path("M18.8 13.2A1.6 1.6 0 1 1 22 13.2L22 15.6A6.4 6.4 0 0 1 15.6 22L14 22C11.76 22 10.4 21.312 9.208 20.128L6.328 17.248A1.6 1.6 0 0 1 8.592 14.992L10 16.4L18.8 16.4Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f))
         path("M6.3 6.6h-2", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5.3f, oy = 6.6f), fill = false)
         path("M10.8 3.1v-2", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 10.8f, oy = 2.1f), fill = false)
         path("M15.3 6.6h2", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 16.3f, oy = 6.6f), fill = false)

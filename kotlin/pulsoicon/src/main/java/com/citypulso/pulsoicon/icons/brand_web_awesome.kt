@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandWebAwesome: PulsoIconSpec? = null
@@ -18,8 +19,11 @@ val PulsoIcons.BrandWebAwesome: PulsoIconSpec
         circle(12f, 5.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 5.5f))
         circle(20f, 8.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20f, oy = 8.5f))
     }, solid = {
+        path("M12 10.38L13.88 13.25L14.38 14.25L15 14.88L15.25 15L16 14.88L17.38 13.63L16.63 18L7.38 18L7.13 16.38L7 16.25L7 15.63L6.88 15.5L6.88 14.88L6.63 14.13L6.63 13.5L8 14.88L8.25 15L9 14.88L9.63 14.25L10.13 13.25Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 19f))
         path("M5 10.5 8.5 14 12 8.5l3.5 5.5 3.5-3.5-1.5 8.5h-11z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 19f), fill = false)
+        path("M8.5 14L8.76 13.59", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 19f), role = SolidRole.Cut)
+        path("M15.24 13.59L15.5 14", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 19f), role = SolidRole.Cut)
         circle(4f, 8.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 4f, oy = 8.5f), fill = false)
-        circle(12f, 5.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 5.5f))
+        circle(12f, 5.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 5.5f), fill = false)
         circle(20f, 8.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20f, oy = 8.5f), fill = false)
     }).also { _brandWebAwesome = it }

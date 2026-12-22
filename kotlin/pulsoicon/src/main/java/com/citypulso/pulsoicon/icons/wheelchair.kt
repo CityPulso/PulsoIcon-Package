@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _wheelchair: PulsoIconSpec? = null
@@ -21,12 +20,10 @@ val PulsoIcons.Wheelchair: PulsoIconSpec
         path("M6 8h11")
         path("M15 8v6")
     }, solid = {
-        path("M6 8h9v6h-9z")
+        path("M3 16a5 5 0 1 0 10 0a5 5 0 1 0 -10 0", motion = IconMotion(Recipe.Spin, ox = 8f, oy = 16f))
+        path("M17 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 19f, oy = 19f))
+        path("M19 17a3 3 0 0 0 -3 -3h-3.4", fill = false)
         path("M3 3h1a2 2 0 0 1 2 2v6", fill = false)
         path("M6 8h11", fill = false)
-        path("M19 17a3 3 0 0 0 -3 -3h-3.4", fill = false)
-        circle(8f, 16f, 7f, role = SolidRole.Cut)
-        path("M3 16a5 5 0 1 0 10 0a5 5 0 1 0 -10 0", motion = IconMotion(Recipe.Spin, ox = 8f, oy = 16f))
-        path("M8 13.5v5M5.5 16h5", motion = IconMotion(Recipe.Spin, ox = 8f, oy = 16f), role = SolidRole.Cut)
-        path("M17 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 19f, oy = 19f))
+        path("M15 8v6", fill = false)
     }).also { _wheelchair = it }

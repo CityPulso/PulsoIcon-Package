@@ -19,9 +19,9 @@ val PulsoIcons.WholeWord: PulsoIconSpec
         path("M14 7v8", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 17f, oy = 11f))
         path("M22 17v1c0 .5-.5 1-1 1H3c-.5 0-1-.5-1-1v-1", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 12f, oy = 18f))
     }, solid = {
-        circle(7f, 12f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 7f, oy = 12f))
+        circle(7f, 12f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 7f, oy = 12f), fill = false)
         path("M10 9v6", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 7f, oy = 12f), fill = false)
-        circle(17f, 12f, 3f, motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 17f, oy = 11f))
+        circle(17f, 12f, 3f, motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 17f, oy = 11f), fill = false)
         path("M14 7v8", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 17f, oy = 11f), fill = false)
         path("M22 17v1c0 .5-.5 1-1 1H3c-.5 0-1-.5-1-1v-1", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 12f, oy = 18f), fill = false)
     }).also { _wholeWord = it }

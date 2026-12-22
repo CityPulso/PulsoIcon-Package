@@ -21,10 +21,10 @@ val PulsoIcons.DeliveryTracking: PulsoIconSpec
         path("M22 17.5c0 2.2-2.4 4.1-2.6 4.3a.6.6 0 0 1-.8 0c-.2-.2-2.6-2.1-2.6-4.3a3 3 0 0 1 6 0", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 19f, oy = 18f))
         path("M19 17.5h.01", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 19f, oy = 18f))
     }, solid = {
-        path("M12 22V12", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 17f), fill = false)
-        path("M21 10.5V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.5-.286", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        path("M3.29 7 12 12l8.71-5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        path("m7.5 4.27 8.997 5.148", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
+        path("M12 22V12", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 17f), role = SolidRole.Line)
+        path("M21 10.5V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.5-.286L13.5 10.5Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M3.29 7 12 12l8.71-5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
+        path("m7.5 4.27 8.997 5.148", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
         path("M22 17.5c0 2.2-2.4 4.1-2.6 4.3a.6.6 0 0 1-.8 0c-.2-.2-2.6-2.1-2.6-4.3a3 3 0 0 1 6 0", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 19f, oy = 18f))
         path("M19 17.5h.01", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 19f, oy = 18f), role = SolidRole.Line)
     }).also { _deliveryTracking = it }

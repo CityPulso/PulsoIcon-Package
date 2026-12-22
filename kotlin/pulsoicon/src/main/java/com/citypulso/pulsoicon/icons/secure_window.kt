@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _secureWindow: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.SecureWindow: PulsoIconSpec
         path("M11 5.01L11.01 4.99889")
         path("M18.9923 14.125L21.5477 14.774C21.8137 14.8416 22.0013 15.0833 21.9931 15.3576C21.8214 21.1159 18.5 22 18.5 22C18.5 22 15.1786 21.1159 15.0069 15.3576C14.9987 15.0833 15.1863 14.8416 15.4523 14.774L18.0077 14.125C18.3308 14.043 18.6692 14.043 18.9923 14.125Z", motion = IconMotion(Recipe.Press, ox = 18.5f, oy = 18f))
     }, solid = {
-        path("M13 21H4C2.89543 21 2 20.1046 2 19V5C2 3.89543 2.89543 3 4 3H20C21.1046 3 22 3.89543 22 5V12", fill = false)
-        path("M2 7L22 7", fill = false)
-        path("M5 5.01L5.01 4.99889", fill = false)
-        path("M8 5.01L8.01 4.99889", fill = false)
-        path("M11 5.01L11.01 4.99889", fill = false)
+        path("M13 21H4C2.89543 21 2 20.1046 2 19V5C2 3.89543 2.89543 3 4 3H20C21.1046 3 22 3.89543 22 5V12L13 12Z")
+        path("M2 7L22 7", role = SolidRole.Line)
+        path("M5 5.01L5.01 4.99889", role = SolidRole.Line)
+        path("M8 5.01L8.01 4.99889", role = SolidRole.Line)
+        path("M11 5.01L11.01 4.99889", role = SolidRole.Line)
         path("M18.9923 14.125L21.5477 14.774C21.8137 14.8416 22.0013 15.0833 21.9931 15.3576C21.8214 21.1159 18.5 22 18.5 22C18.5 22 15.1786 21.1159 15.0069 15.3576C14.9987 15.0833 15.1863 14.8416 15.4523 14.774L18.0077 14.125C18.3308 14.043 18.6692 14.043 18.9923 14.125Z", motion = IconMotion(Recipe.Press, ox = 18.5f, oy = 18f))
     }).also { _secureWindow = it }

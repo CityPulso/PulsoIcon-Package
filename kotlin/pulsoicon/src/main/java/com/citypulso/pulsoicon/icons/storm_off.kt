@@ -20,9 +20,11 @@ val PulsoIcons.StormOff: PulsoIconSpec
         path("M18.63 9.76a14.323 14.323 0 0 1 1.368 6.251m-.37 3.608c-.087 .46 -.187 .92 -.295 1.377", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), role = SolidRole.Cut)
-        path("M5 12a7 7 0 1 0 14 0a7 7 0 1 0 -14 0", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f))
-        path("M5.369 14.236c-1.839 -3.929 -1.561 -7.616 -.704 -11.236", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
-        path("M18.63 9.76c1.837 3.928 1.561 7.615 .703 11.236", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M7.25 8.63L8.5 9.88L8 11.5L8 12.5L8.13 12.63L8.25 13.5L8.75 14.38L10 15.5L10.88 15.88L12.5 16L14.13 15.5L15.38 16.75L15.13 17L14.75 17.13L14.38 17.5L12.88 17.75L12.75 17.88L12.13 17.88L12 18L11.88 17.88L11.25 17.88L11.13 17.75L9.63 17.5L7.75 16.25L6.88 14.75L6.5 14.38L6.25 12.88L6.13 12.75L6.13 12.13L6 12L6.13 11.88L6.13 11.25L6.25 11.13L6.5 9.63Z", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f))
+        path("M9.884 9.874a3 3 0 1 0 4.24 4.246m.57 -3.441a3.012 3.012 0 0 0 -1.41 -1.39", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M7.037 7.063a7 7 0 0 0 9.907 9.892m1.585 -2.426a7 7 0 0 0 -9.058 -9.059", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M5.52 9.34L5.04 11.77", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M5.369 14.236c-1.605 -3.428 -1.597 -6.673 -1 -9.849", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M18.63 9.76a14.323 14.323 0 0 1 1.368 6.251m-.37 3.608c-.087 .46 -.187 .92 -.295 1.377", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _stormOff = it }

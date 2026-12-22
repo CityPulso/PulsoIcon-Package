@@ -25,14 +25,14 @@ val PulsoIcons.FilmAi: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.45f, ox = 21f, oy = 18f))
     }, solid = {
-        path("M11 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M11 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7L11 12Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M7 3v18", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 7f, oy = 12f), role = SolidRole.Line)
         path("M3 7.5h4", motion = IconMotion(Recipe.Slide, d = 0.03f, y = 1f, a = 1.5f, ox = 5f, oy = 7.5f), role = SolidRole.Line)
         path("M3 16.5h4", motion = IconMotion(Recipe.Slide, d = 0.06f, y = 1f, a = 1.5f, ox = 5f, oy = 16.5f), role = SolidRole.Line)
         path("M3 12h18", motion = IconMotion(Recipe.Slide, d = 0.09f, y = 1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M17 3v9", motion = IconMotion(Recipe.Slide, d = 0.12f, y = 1f, a = 1.5f, ox = 17f, oy = 7.5f), role = SolidRole.Line)
         path("M17 7.5h4", motion = IconMotion(Recipe.Slide, d = 0.15f, y = 1f, a = 1.5f, ox = 19f, oy = 7.5f), role = SolidRole.Line)
-        path("M14 21v-4a2 2 0 1 1 4 0v4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 19f), role = SolidRole.Line)
+        path("M14 21v-4a2 2 0 1 1 4 0v4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 19f), fill = false)
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f), fill = false)
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.45f, ox = 21f, oy = 18f), fill = false)
     }).also { _filmAi = it }

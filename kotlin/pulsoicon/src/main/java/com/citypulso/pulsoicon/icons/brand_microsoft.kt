@@ -18,6 +18,10 @@ val PulsoIcons.BrandMicrosoft: PulsoIconSpec
         rect(3f, 13.5f, 7.5f, 7.5f, 0f, 0f, motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 6.75f, oy = 17.25f))
         rect(13.5f, 13.5f, 7.5f, 7.5f, 0f, 0f, motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 17.25f, oy = 17.25f))
     }, solid = {
+        path("M4 4L9.5 4L9.5 9.5L4 9.5Z", motion = IconMotion(Recipe.Pop, ox = 6.75f, oy = 6.75f))
+        path("M14.5 4L20 4L20 9.5L14.5 9.5Z", motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 17.25f, oy = 6.75f))
+        path("M4 14.5L9.5 14.5L9.5 20L4 20Z", motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 6.75f, oy = 17.25f))
+        path("M14.5 14.5L20 14.5L20 20L14.5 20Z", motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 17.25f, oy = 17.25f))
         rect(3f, 3f, 7.5f, 7.5f, 0f, 0f, motion = IconMotion(Recipe.Pop, ox = 6.75f, oy = 6.75f), fill = false)
         rect(13.5f, 3f, 7.5f, 7.5f, 0f, 0f, motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 17.25f, oy = 6.75f), fill = false)
         rect(3f, 13.5f, 7.5f, 7.5f, 0f, 0f, motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 6.75f, oy = 17.25f), fill = false)

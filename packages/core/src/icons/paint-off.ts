@@ -8,10 +8,4 @@ export const PaintOff = icon("PaintOff", "paint-off", {
     ["path", { d: "M10 16a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -4" }, { r: "swing", a: 6, o: [12, 20] }],
     ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15 }],
   ],
-  solid: [
-    ["rect", { width: "16", height: "6", x: "2", y: "2", rx: "2" }, { r: "swing", a: 6, o: [12, 20] }],
-    ["path", { d: "M10 16v-2a2 2 0 0 1 2-2h8a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2", fill: "none" }, { r: "swing", a: 6, o: [12, 20] }],
-    ["rect", { width: "4", height: "6", x: "8", y: "16", rx: "1" }, { r: "swing", a: 6, o: [12, 20] }],
-    ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15 }, "line"],
-  ],
 });

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _penTabletConnectWifi: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.PenTabletConnectWifi: PulsoIconSpec
         path("M2 12H6")
         path("M6 3V21")
     }, solid = {
-        path("M17 15.51L17.01 15.4989", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17f, oy = 15.5f), fill = false)
-        path("M12 11.9999C14.5 9.00001 19.5 9 22 12", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
-        path("M14 14C15.5 12 18.5 12 20 14", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M22 7V5C22 3.89543 21.1046 3 20 3H4C2.89543 3 2 3.89543 2 5V19C2 20.1046 2.89543 21 4 21H20C21.1046 21 22 20.1046 22 19V17", fill = false)
-        path("M2 12H6", fill = false)
-        path("M6 3V21", fill = false)
+        path("M17 15.51L17.01 15.4989", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17f, oy = 15.5f), role = SolidRole.Line)
+        path("M12 11.9999C14.5 9.00001 19.5 9 22 12", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M14 14C15.5 12 18.5 12 20 14", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
+        path("M22 7V5C22 3.89543 21.1046 3 20 3H4C2.89543 3 2 3.89543 2 5V19C2 20.1046 2.89543 21 4 21H20C21.1046 21 22 20.1046 22 19V17Z")
+        path("M2 12H6", role = SolidRole.Line)
+        path("M6 3V21", role = SolidRole.Line)
     }).also { _penTabletConnectWifi = it }

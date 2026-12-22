@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _handGrab: PulsoIconSpec? = null
@@ -19,5 +20,19 @@ val PulsoIcons.HandGrab: PulsoIconSpec
         path("M6 14a2 2 0 0 0-2-2a2 2 0 0 0-2 2", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f))
         path("M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f))
     }, solid = {
-        path("M20.25 9.75v4.5a8.25 8.25 0 0 1-16.5 0V12.75a1.5 1.5 0 0 1 3 0v0.75a0.75 0.75 0 0 0 1.5 0V8.25a1.5 1.5 0 0 1 3 0v1.5a0.75 0.75 0 0 0 1.5 0V8.25a1.5 1.5 0 0 1 3 0v1.5a0.75 0.75 0 0 0 1.5 0 1.5 1.5 0 0 1 3 0Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), stroke = false)
+        path("M11.88 7L12.5 7.13L12.88 7.5L13 7.88L13 10.63L13.75 11.38L14.25 11.38L14.88 10.88L15 10.63L15 8.88L15.13 8.5L15.5 8.13L15.88 8L16.5 8.13L16.88 8.5L17 8.88L17 11.75L17.5 12.38L18.25 12.5L18.88 12L19 11.75L19 11L19.38 10.25L20 10L20.63 10.25L20.88 10.63L21 11L21 14.38L20.88 14.5L20.88 15.25L20.5 16.63L20 17.38L19.88 17.88L19.38 18.5L17.88 19.88L17.63 19.88L16.63 20.5L15.25 20.88L14.5 20.88L14.38 21L9.63 21L9.5 20.88L8.75 20.88L8.63 20.75L7.75 20.63L6.38 19.88L6.13 19.88L5.5 19.38L4.13 17.88L4.13 17.63L3.5 16.63L3.13 15.25L3.13 14.5L3 14.38L3 14L3.38 13.25L4 13L4.63 13.25L4.88 13.63L5.13 14.5L5.75 15L6.5 14.88L7 14.25L7 8.88L7.13 8.5L7.5 8.13L7.88 8L8.5 8.13L8.88 8.5L9 8.88L9 10.25L9.13 10.5L9.75 11L10.25 11L11 10.25L11 7.88L11.13 7.5L11.5 7.13Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f))
+        path("M18 11.5V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1.4", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), fill = false)
+        path("M18 11.5L18 9.25", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), role = SolidRole.Cut)
+        path("M14.34 7.89L14.04 8.61L14 10.4", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), role = SolidRole.Cut)
+        path("M14 10V8a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), fill = false)
+        path("M14 10L13.98 7.8", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), role = SolidRole.Cut)
+        path("M10.02 7.8L10 10", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), role = SolidRole.Cut)
+        path("M10 9.9V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v5", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), fill = false)
+        path("M10 9.9L9.96 8.61L9.66 7.89", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), role = SolidRole.Cut)
+        path("M6 12L6 14", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), role = SolidRole.Cut)
+        path("M6 14a2 2 0 0 0-2-2a2 2 0 0 0-2 2", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), fill = false)
+        path("M6 14L5.96 13.61L5.76 13.06L5.41 12.59L5.11 12.34", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), role = SolidRole.Cut)
+        path("M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8 2 2 0 1 1 4 0", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), fill = false)
+        path("M18 11L18.15 10.23L18.59 9.59L18.75 9.48", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), role = SolidRole.Cut)
+        path("M5.09 12.37L5.41 12.59L5.85 13.23L6 14", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 14f, oy = 16f), role = SolidRole.Cut)
     }).also { _handGrab = it }

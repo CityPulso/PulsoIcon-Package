@@ -16,6 +16,6 @@ val PulsoIcons.FolderBolt: PulsoIconSpec
         path("M13 19h-8a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v3.5")
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker))
     }, solid = {
-        path("M13 19h-8a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v3.5", fill = false)
+        path("M13 19h-8a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v3.5L13 12.5Z")
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker), fill = false)
     }).also { _folderBolt = it }

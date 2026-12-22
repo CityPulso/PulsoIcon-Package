@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _mapLock: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.MapLock: PulsoIconSpec
         path("M17 19a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-2")
         path("M18 18v-1.5a1.5 1.5 0 1 1 3 0v1.5", motion = IconMotion(Recipe.Lift, d = 0.1f, y = -1f, ox = 19.5f, oy = 16.5f))
     }, solid = {
-        path("M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0")
-        path("M13.004 21.216a2 2 0 0 1 -2.417 -.316l-4.244 -4.243a8 8 0 0 1 11.314 -11.314a7.93 7.93 0 0 1 2.343 5.657", fill = false)
+        path("M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0", role = SolidRole.Cut)
+        path("M13.004 21.216a2 2 0 0 1 -2.417 -.316l-4.244 -4.243a8 8 0 0 1 11.314 -11.314a7.93 7.93 0 0 1 2.343 5.657L13.004 11Z")
         path("M17 19a1 1 0 0 1 1 -1h3a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-2")
         path("M18 18v-1.5a1.5 1.5 0 1 1 3 0v1.5", motion = IconMotion(Recipe.Lift, d = 0.1f, y = -1f, ox = 19.5f, oy = 16.5f), fill = false)
     }).also { _mapLock = it }

@@ -18,6 +18,6 @@ val PulsoIcons.ToyBrick: PulsoIconSpec
         path("M19 8V5c0-.6-.4-1-1-1h-3a1 1 0 0 0-1 1v3", motion = IconMotion(Recipe.Bounce, d = 0.08f, y = -1f, a = 2f, ox = 16.5f, oy = 6f))
     }, solid = {
         rect(3f, 8f, 18f, 12f, 1f, 1f, motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.04f, ox = 12f, oy = 14f))
-        path("M10 8V5c0-.6-.4-1-1-1H6a1 1 0 0 0-1 1v3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 7.5f, oy = 6f))
-        path("M19 8V5c0-.6-.4-1-1-1h-3a1 1 0 0 0-1 1v3", motion = IconMotion(Recipe.Bounce, d = 0.08f, y = -1f, a = 2f, ox = 16.5f, oy = 6f))
+        path("M10 8V5c0-.6-.4-1-1-1H6a1 1 0 0 0-1 1v3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 7.5f, oy = 6f), fill = false)
+        path("M19 8V5c0-.6-.4-1-1-1h-3a1 1 0 0 0-1 1v3", motion = IconMotion(Recipe.Bounce, d = 0.08f, y = -1f, a = 2f, ox = 16.5f, oy = 6f), fill = false)
     }).also { _toyBrick = it }

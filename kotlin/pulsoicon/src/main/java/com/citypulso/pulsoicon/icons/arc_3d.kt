@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _arc3d: PulsoIconSpec? = null
@@ -19,10 +18,8 @@ val PulsoIcons.Arc3d: PulsoIconSpec
         circle(20f, 18f, 2f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 20f, oy = 18f))
         path("M12 16h.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 16f))
     }, solid = {
-        path("M4 16a8 8 0 0 1 16 0", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f))
+        path("M4 16a8 8 0 0 1 16 0", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f), fill = false)
         circle(4f, 18f, 2f, motion = IconMotion(Recipe.Pop, ox = 4f, oy = 18f))
-        circle(4f, 18f, 4f, motion = IconMotion(Recipe.Pop, ox = 4f, oy = 18f), role = SolidRole.Cut)
         circle(20f, 18f, 2f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 20f, oy = 18f))
-        circle(20f, 18f, 4f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 20f, oy = 18f), role = SolidRole.Cut)
         path("M12 16h.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 16f), fill = false)
     }).also { _arc3d = it }

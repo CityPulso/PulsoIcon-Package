@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandJabber: PulsoIconSpec? = null
@@ -17,8 +18,8 @@ val PulsoIcons.BrandJabber: PulsoIconSpec
         path("M9 18.5h6M10 21.5h4")
         path("M9.5 12c0-1.5.5-2.5 1.2-2.5s.8 1 .8 2.2c0-1.2.4-2.2 1.2-2.2s1.3 1 1.3 2.5", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 11f))
     }, solid = {
-        path("M9 15.5c-2.5-1.5-4-4-4-7a7 7 0 0 1 14 0c0 3-1.5 5.5-4 7", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 9f), fill = false)
+        path("M9 15.5c-2.5-1.5-4-4-4-7a7 7 0 0 1 14 0c0 3-1.5 5.5-4 7Z", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 9f))
         path("M9 18.5h 6", fill = false)
         path("M10 21.5h 4", fill = false)
-        path("M9.5 12c0-1.5.5-2.5 1.2-2.5s.8 1 .8 2.2c0-1.2.4-2.2 1.2-2.2s1.3 1 1.3 2.5", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 11f))
+        path("M9.5 12c0-1.5.5-2.5 1.2-2.5s.8 1 .8 2.2c0-1.2.4-2.2 1.2-2.2s1.3 1 1.3 2.5", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 11f), role = SolidRole.Cut)
     }).also { _brandJabber = it }

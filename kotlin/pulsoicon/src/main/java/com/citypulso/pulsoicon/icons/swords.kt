@@ -22,8 +22,9 @@ val PulsoIcons.Swords: PulsoIconSpec
         path("m5 21-2-2", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4f, oy = 20f))
         path("M7.5 16.5 4 20", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4f, oy = 20f))
     }, solid = {
+        path("M4 4L5.38 4L5.88 4.25L16.13 14.5L14.5 16.13L4.25 5.88L4 5.38Z", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4f, oy = 20f))
         path("m13 19 6-6", motion = IconMotion(Recipe.Turn, a = -12f, ox = 20f, oy = 20f), fill = false)
-        path("M14.5 17.5 3.586 6.586A2 2 0 013 5.172V3h2.172a2 2 0 011.414.586L17.5 14.5", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4f, oy = 20f))
+        path("M14.5 17.5 3.586 6.586A2 2 0 013 5.172V3h2.172a2 2 0 011.414.586L17.5 14.5", motion = IconMotion(Recipe.Turn, a = 12f, ox = 4f, oy = 20f), fill = false)
         path("m14.828 6.172 2.586-2.586A2 2 0 0118.828 3H21v2.172a2 2 0 01-.586 1.414l-2.586 2.586", motion = IconMotion(Recipe.Turn, a = -12f, ox = 20f, oy = 20f), fill = false)
         path("m16 16 4 4", motion = IconMotion(Recipe.Turn, a = -12f, ox = 20f, oy = 20f), fill = false)
         path("m19 21 2-2", motion = IconMotion(Recipe.Turn, a = -12f, ox = 20f, oy = 20f), fill = false)

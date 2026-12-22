@@ -22,10 +22,10 @@ val PulsoIcons.FingerprintWindow: PulsoIconSpec
         path("M8 5.01L8.01 4.99889", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 8f, oy = 5f))
         path("M11 5.01L11.01 4.99889", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 11f, oy = 5f))
     }, solid = {
-        path("M9 21H4C2.89543 21 2 20.1046 2 19V5C2 3.89543 2.89543 3 4 3H20C21.1046 3 22 3.89543 22 5V11")
-        path("M12 21V 16.3615 C 12 15.8518 12.1003 15.3624 12.2845 14.9077", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M9 21H4C2.89543 21 2 20.1046 2 19V5C2 3.89543 2.89543 3 4 3H20C21.1046 3 22 3.89543 22 5V11L9 11Z")
+        path("M12 21V 16.3615 C 12 15.8518 12.1003 15.3624 12.2845 14.9077", motion = IconMotion(Recipe.Draw), fill = false)
         path("M22 21V 17.8154", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M14.222 12.735C 15.0167 12.2705 15.9721 12 17 12 C 19.2795 12 21.2027 13.3306 21.8046 15.15", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M14.222 12.735C 15.0167 12.2705 15.9721 12 17 12 C 19.2795 12 21.2027 13.3306 21.8046 15.15", motion = IconMotion(Recipe.Draw), fill = false)
         path("M15 22V 19.8235", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
         path("M19 22V 16.8529 C 19 15.8296 18.1046 15 17 15 C 15.8954 15 15 15.8296 15 16.8529 V 17.6471", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
         path("M2 7L22 7", role = SolidRole.Line)

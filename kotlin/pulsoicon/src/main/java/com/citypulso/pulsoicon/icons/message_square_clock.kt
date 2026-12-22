@@ -18,8 +18,7 @@ val PulsoIcons.MessageSquareClock: PulsoIconSpec
         circle(17f, 17f, 5f)
         path("M17 14.5V17l1.5 1", motion = IconMotion(Recipe.Turn, d = 0.1f, a = 40f, ox = 17f, oy = 17f))
     }, solid = {
-        path("M22 10V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v16.286a.71.71 0 0 0 1.212.502l2.202-2.202A2 2 0 0 1 6.828 19H10", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12.5f))
+        path("M22 10V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v16.286a.71.71 0 0 0 1.212.502l2.202-2.202A2 2 0 0 1 6.828 19H10L10 10Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12.5f))
         circle(17f, 17f, 5f)
-        circle(17f, 17f, 7f, role = SolidRole.Cut)
         path("M17 14.5V17l1.5 1", motion = IconMotion(Recipe.Turn, d = 0.1f, a = 40f, ox = 17f, oy = 17f), role = SolidRole.Line)
     }).also { _messageSquareClock = it }

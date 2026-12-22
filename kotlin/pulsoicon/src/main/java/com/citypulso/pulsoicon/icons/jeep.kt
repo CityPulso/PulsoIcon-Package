@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _jeep: PulsoIconSpec? = null
@@ -23,13 +24,15 @@ val PulsoIcons.Jeep: PulsoIconSpec
         path("M7 14.5h.01", motion = IconMotion(Recipe.Flicker, d = 0.15f, ox = 7f, oy = 14.5f))
         path("M17 14.5h.01", motion = IconMotion(Recipe.Flicker, d = 0.21f, ox = 17f, oy = 14.5f))
     }, solid = {
+        path("M6.63 6L17.38 6L18.63 10L5.38 10Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 8f))
+        path("M5 12L19 12L19 17L5 17Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 14f))
         path("M4 11l1.6-5.3A1 1 0 0 1 6.6 5h10.8a1 1 0 0 1 1 .7L20 11", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 8f), fill = false)
-        path("M2 11h20", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 11f), fill = false)
+        path("M2 11h20", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 11f), role = SolidRole.Line)
         path("M4 11v6a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-6", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 14f), fill = false)
-        path("M5 18v2a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-2")
-        path("M16 18v2a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-2")
-        path("M10.5 13.5v2", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 14f), fill = false)
-        path("M13.5 13.5v2", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 14f), fill = false)
-        path("M7 14.5h.01", motion = IconMotion(Recipe.Flicker, d = 0.15f, ox = 7f, oy = 14.5f), fill = false)
-        path("M17 14.5h.01", motion = IconMotion(Recipe.Flicker, d = 0.21f, ox = 17f, oy = 14.5f), fill = false)
+        path("M5 18v2a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-2", fill = false)
+        path("M16 18v2a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-2", fill = false)
+        path("M10.5 13.5v2", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 14f), role = SolidRole.Cut)
+        path("M13.5 13.5v2", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 14f), role = SolidRole.Cut)
+        path("M7 14.5h.01", motion = IconMotion(Recipe.Flicker, d = 0.15f, ox = 7f, oy = 14.5f), role = SolidRole.Cut)
+        path("M17 14.5h.01", motion = IconMotion(Recipe.Flicker, d = 0.21f, ox = 17f, oy = 14.5f), role = SolidRole.Cut)
     }).also { _jeep = it }

@@ -21,10 +21,10 @@ val PulsoIcons.BrandJaeger: PulsoIconSpec
         path("M11 17h2")
         path("M3 21h18")
     }, solid = {
+        path("M11.75 4.5L12.88 4.63L14 5.13L14.88 6.13L15.25 6.88L15.38 7.5L8.63 7.5L8.75 6.88L9.13 6.13L10 5.13L10.75 4.75L11.63 4.63Z", motion = IconMotion(Recipe.Lift, y = -1f, a = 6f, ox = 12f, oy = 8.5f))
         path("M4.5 8.5h15", motion = IconMotion(Recipe.Lift, y = -1f, a = 6f, ox = 12f, oy = 8.5f), fill = false)
-        path("M7.5 8.5c0-3 2-5 4.5-5s4.5 2 4.5 5", motion = IconMotion(Recipe.Lift, y = -1f, a = 6f, ox = 12f, oy = 8.5f))
-        path("M6.5 11v 10", fill = false)
-        path("M17.5 11v 10", fill = false)
+        path("M7.5 8.5c0-3 2-5 4.5-5s4.5 2 4.5 5", motion = IconMotion(Recipe.Lift, y = -1f, a = 6f, ox = 12f, oy = 8.5f), fill = false)
+        path("M6.5 11v10M17.5 11v10", fill = false)
         circle(9.5f, 13f, 1.5f, motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 13f), fill = false)
         circle(14.5f, 13f, 1.5f, motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 13f), fill = false)
         path("M11 17h2", fill = false)

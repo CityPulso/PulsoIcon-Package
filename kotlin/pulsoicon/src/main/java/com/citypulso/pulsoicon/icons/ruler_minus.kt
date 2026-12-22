@@ -18,7 +18,7 @@ val PulsoIcons.RulerMinus: PulsoIconSpec
         path("M11 7V2.6C11 2.26863 10.7314 2 10.4 2H3.6C3.26863 2 3 2.26863 3 2.6V21.4C3 21.7314 3.26863 22 3.6 22H10.4C10.7314 22 11 21.7314 11 21.4V17M11 7H8M11 7V12M11 12H8M11 12V17M11 17H8")
     }, solid = {
         path("M15 5H18H21", motion = IconMotion(Recipe.Pop, ox = 18f, oy = 5f), fill = false)
-        path("M11 7V 2.6 C 11 2.26863 10.7314 2 10.4 2 H 3.6 C 3.26863 2 3 2.26863 3 2.6 V 21.4 C 3 21.7314 3.26863 22 3.6 22 H 10.4 C 10.7314 22 11 21.7314 11 21.4 V 17")
+        path("M11 7V 2.6 C 11 2.26863 10.7314 2 10.4 2 H 3.6 C 3.26863 2 3 2.26863 3 2.6 V 21.4 C 3 21.7314 3.26863 22 3.6 22 H 10.4 C 10.7314 22 11 21.7314 11 21.4 V 17Z")
         path("M11 7H 8", role = SolidRole.Line)
         path("M11 7V 12", fill = false)
         path("M11 12H 8", role = SolidRole.Line)

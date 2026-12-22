@@ -36,6 +36,8 @@ internal fun chunk0(key: String): PulsoIconSpec? = when (key) {
     "address-book-off" -> PulsoIcons.AddressBookOff
     "address-book-tabs" -> PulsoIcons.AddressBookTabs
     "address-book-up" -> PulsoIcons.AddressBookUp
+    "adjustments-flame" -> PulsoIcons.AdjustmentsFlame
+    "adjustments-key" -> PulsoIcons.AdjustmentsKey
     "aerial-lift" -> PulsoIcons.AerialLift
     "affiliate" -> PulsoIcons.Affiliate
     "african-tree" -> PulsoIcons.AfricanTree
@@ -96,6 +98,7 @@ internal fun chunk0(key: String): PulsoIconSpec? = when (key) {
     "align-box-top-left" -> PulsoIcons.AlignBoxTopLeft
     "align-box-top-right" -> PulsoIcons.AlignBoxTopRight
     "align-center-horizontal" -> PulsoIcons.AlignCenterHorizontal
+    "align-center-justified" -> PulsoIcons.AlignCenterJustified
     "align-center-vertical" -> PulsoIcons.AlignCenterVertical
     "align-end-horizontal" -> PulsoIcons.AlignEndHorizontal
     "align-end-vertical" -> PulsoIcons.AlignEndVertical
@@ -108,7 +111,9 @@ internal fun chunk0(key: String): PulsoIconSpec? = when (key) {
     "align-horizontal-space-around" -> PulsoIcons.AlignHorizontalSpaceAround
     "align-horizontal-space-between" -> PulsoIcons.AlignHorizontalSpaceBetween
     "align-left-2" -> PulsoIcons.AlignLeft2
+    "align-left-justified" -> PulsoIcons.AlignLeftJustified
     "align-right-2" -> PulsoIcons.AlignRight2
+    "align-right-justified" -> PulsoIcons.AlignRightJustified
     "align-start-horizontal" -> PulsoIcons.AlignStartHorizontal
     "align-start-vertical" -> PulsoIcons.AlignStartVertical
     "align-top-simple" -> PulsoIcons.AlignTopSimple
@@ -294,9 +299,13 @@ internal fun chunk0(key: String): PulsoIconSpec? = when (key) {
     "arrow-merge-left" -> PulsoIcons.ArrowMergeLeft
     "arrow-merge-right" -> PulsoIcons.ArrowMergeRight
     "arrow-move-down" -> PulsoIcons.ArrowMoveDown
+    "arrow-move-down-x" -> PulsoIcons.ArrowMoveDownX
     "arrow-move-left" -> PulsoIcons.ArrowMoveLeft
+    "arrow-move-left-x" -> PulsoIcons.ArrowMoveLeftX
     "arrow-move-right" -> PulsoIcons.ArrowMoveRight
+    "arrow-move-right-x" -> PulsoIcons.ArrowMoveRightX
     "arrow-move-up" -> PulsoIcons.ArrowMoveUp
+    "arrow-move-up-x" -> PulsoIcons.ArrowMoveUpX
     "arrow-ramp-left" -> PulsoIcons.ArrowRampLeft
     "arrow-ramp-left-2" -> PulsoIcons.ArrowRampLeft2
     "arrow-ramp-left-3" -> PulsoIcons.ArrowRampLeft3
@@ -398,14 +407,5 @@ internal fun chunk0(key: String): PulsoIconSpec? = when (key) {
     "arrows-up-left" -> PulsoIcons.ArrowsUpLeft
     "arrows-up-right" -> PulsoIcons.ArrowsUpRight
     "artboard" -> PulsoIcons.Artboard
-    "artboard-off" -> PulsoIcons.ArtboardOff
-    "article" -> PulsoIcons.Article
-    "article-medium" -> PulsoIcons.ArticleMedium
-    "article-ny-times" -> PulsoIcons.ArticleNyTimes
-    "article-off" -> PulsoIcons.ArticleOff
-    "asclepius" -> PulsoIcons.Asclepius
-    "aspect-ratio" -> PulsoIcons.AspectRatio
-    "aspect-ratio-off" -> PulsoIcons.AspectRatioOff
-    "assembly" -> PulsoIcons.Assembly
     else -> null
 }

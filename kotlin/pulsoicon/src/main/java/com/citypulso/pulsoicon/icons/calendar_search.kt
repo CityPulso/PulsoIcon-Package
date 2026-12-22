@@ -22,10 +22,9 @@ val PulsoIcons.CalendarSearch: PulsoIconSpec
         circle(18f, 17f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 18f, oy = 17f))
     }, solid = {
         path("M16 2v3", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 3.5f), role = SolidRole.Line)
-        path("M21 10.69V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.25", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
+        path("M21 10.69V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h7.25L12.25 10.69Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
         path("m22 21-1.875-1.875", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 18f, oy = 17f), fill = false)
         path("M3 9h18", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M8 2v3", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3.5f), role = SolidRole.Line)
         circle(18f, 17f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 18f, oy = 17f))
-        circle(18f, 17f, 5f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 18f, oy = 17f), role = SolidRole.Cut)
     }).also { _calendarSearch = it }

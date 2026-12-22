@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _tent: PulsoIconSpec? = null
@@ -18,8 +19,10 @@ val PulsoIcons.Tent: PulsoIconSpec
         path("M15.5 21 12 15l-3.5 6", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 21f))
         path("M2 21h20", motion = IconMotion(Recipe.GrowX, ox = 12f, oy = 21f))
     }, solid = {
+        path("M12 8.38L18.75 20L16.13 20L13.25 15L12.25 14L11.75 14L11.13 14.5L8.88 18.5L8.25 19.38L8 20L5.25 20Z", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 21f))
         path("M3.5 21 14 3", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 21f), fill = false)
         path("M20.5 21 10 3", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 21f), fill = false)
         path("M15.5 21 12 15l-3.5 6", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 21f), fill = false)
+        path("M12.5 15.86L12 15L11.5 15.86", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 21f), role = SolidRole.Cut)
         path("M2 21h20", motion = IconMotion(Recipe.GrowX, ox = 12f, oy = 21f), fill = false)
     }).also { _tent = it }

@@ -17,7 +17,7 @@ val PulsoIcons.IceCreamCone: PulsoIconSpec
         path("M17 7A5 5 0 0 0 7 7", motion = IconMotion(Recipe.Drop, a = 3f, ox = 12f, oy = 4.5f))
         path("M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4", motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.1f, ox = 12f, oy = 11f))
     }, solid = {
-        path("m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11", motion = IconMotion(Recipe.Press, d = 0.2f, a = 0.04f, ox = 12f, oy = 22f))
+        path("m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11Z", motion = IconMotion(Recipe.Press, d = 0.2f, a = 0.04f, ox = 12f, oy = 22f))
         path("M17 7A5 5 0 0 0 7 7", motion = IconMotion(Recipe.Drop, a = 3f, ox = 12f, oy = 4.5f))
         path("M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4", motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.1f, ox = 12f, oy = 11f), fill = false)
     }).also { _iceCreamCone = it }

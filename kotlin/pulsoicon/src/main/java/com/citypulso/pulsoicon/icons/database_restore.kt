@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _databaseRestore: PulsoIconSpec? = null
@@ -20,10 +21,13 @@ val PulsoIcons.DatabaseRestore: PulsoIconSpec
         path("m15 13-3 3 3 3", motion = IconMotion(Recipe.Slide, d = 0.15f, x = -1f, a = 1.5f, ox = 16f, oy = 16f))
         path("M12 16h6.5a2.5 2.5 0 0 1 0 5H16", motion = IconMotion(Recipe.Slide, d = 0.15f, x = -1f, a = 1.5f, ox = 16f, oy = 16f))
     }, solid = {
+        path("M11.38 3L14.5 3.13L14.63 3.25L15.5 3.25L16.13 3.5L17.75 3.75L19.63 4.63L19.88 5L19.63 5.38L18.13 6.13L17.25 6.25L16.63 6.5L16.13 6.5L15.5 6.75L14.63 6.75L14.5 6.88L12.75 6.88L12.63 7L9.5 6.88L9.38 6.75L8.5 6.75L7.88 6.5L6.25 6.25L4.38 5.38L4.13 5L4.38 4.63L6.25 3.75L6.75 3.75L8.5 3.25L11.25 3.13Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
         path("M21 10.5V5", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("M3 12a9 3 0 0 0 7.599 2.963", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("M3 5v14a9 3 0 0 0 8.148 2.987", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        ellipse(12f, 5f, 9f, 3f, motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
+        ellipse(12f, 5f, 9f, 3f, motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f), fill = false)
+        path("M20.43 5.96L20.31 6.15L20.1 6.26", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f), role = SolidRole.Cut)
+        path("M3.9 6.26L3.69 6.15L3.57 5.96", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f), role = SolidRole.Cut)
         path("m15 13-3 3 3 3", motion = IconMotion(Recipe.Slide, d = 0.15f, x = -1f, a = 1.5f, ox = 16f, oy = 16f), fill = false)
-        path("M12 16h6.5a2.5 2.5 0 0 1 0 5H16", motion = IconMotion(Recipe.Slide, d = 0.15f, x = -1f, a = 1.5f, ox = 16f, oy = 16f))
+        path("M12 16h6.5a2.5 2.5 0 0 1 0 5H16", motion = IconMotion(Recipe.Slide, d = 0.15f, x = -1f, a = 1.5f, ox = 16f, oy = 16f), fill = false)
     }).also { _databaseRestore = it }

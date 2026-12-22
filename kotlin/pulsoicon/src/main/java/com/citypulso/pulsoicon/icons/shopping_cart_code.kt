@@ -21,7 +21,7 @@ val PulsoIcons.ShoppingCartCode: PulsoIconSpec
     }, solid = {
         path("M4 19a2 2 0 1 0 4 0a2 2 0 0 0 -4 0")
         path("M11.5 17h-5.5v-14h-2", fill = false)
-        path("M6 5l14 1l-1 7h-13")
+        path("M6 5l14 1l-1 7h-13Z")
         path("M20 21l2 -2l-2 -2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), fill = false)
         path("M17 17l-2 2l2 2", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f), fill = false)
     }).also { _shoppingCartCode = it }

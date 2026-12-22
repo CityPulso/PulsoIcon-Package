@@ -26,5 +26,5 @@ val PulsoIcons.BrandTado: PulsoIconSpec
         path("M15.5 9v 7.5", motion = IconMotion(Recipe.Draw, d = 0.16f), fill = false)
         path("M15.5 14.5a 2 2 0 1 1 -4 0 2 2 0 0 1 4 0", motion = IconMotion(Recipe.Draw, d = 0.16f), fill = false)
         circle(19.5f, 14.5f, 2f, motion = IconMotion(Recipe.Draw, d = 0.24f), fill = false)
-        circle(22f, 9.5f, 1f, motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 22f, oy = 9.5f), fill = false)
+        circle(22f, 9.5f, 1f, motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 22f, oy = 9.5f))
     }).also { _brandTado = it }

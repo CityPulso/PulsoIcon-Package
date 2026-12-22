@@ -17,7 +17,7 @@ val PulsoIcons.SourceCode: PulsoIconSpec
         path("M6 5l-2 2l2 2", motion = IconMotion(Recipe.Slide, d = 0.05f, x = -1f, a = 1f, ox = 5f, oy = 7f))
         path("M10 9l2 -2l-2 -2", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 11f, oy = 7f))
     }, solid = {
-        path("M14.5 4h2.5a3 3 0 0 1 3 3v10a3 3 0 0 1 -3 3h-10a3 3 0 0 1 -3 -3v-5", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M14.5 4h2.5a3 3 0 0 1 3 3v10a3 3 0 0 1 -3 3h-10a3 3 0 0 1 -3 -3v-5L14.5 12Z", motion = IconMotion(Recipe.Draw))
         path("M6 5l-2 2l2 2", motion = IconMotion(Recipe.Slide, d = 0.05f, x = -1f, a = 1f, ox = 5f, oy = 7f), fill = false)
         path("M10 9l2 -2l-2 -2", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 11f, oy = 7f), fill = false)
     }).also { _sourceCode = it }

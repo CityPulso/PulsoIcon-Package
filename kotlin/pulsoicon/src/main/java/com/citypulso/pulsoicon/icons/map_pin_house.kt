@@ -20,7 +20,8 @@ val PulsoIcons.MapPinHouse: PulsoIconSpec
         circle(10f, 10f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 10f, oy = 12f))
     }, solid = {
         path("M15 22a1 1 0 0 1-1-1v-4a1 1 0 0 1 .445-.832l3-2a1 1 0 0 1 1.11 0l3 2A1 1 0 0 1 22 17v4a1 1 0 0 1-1 1z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 18f, oy = 18f))
-        path("M18 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 .601.2", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 10f, oy = 12f), fill = false)
+        path("M18 10a8 8 0 0 0-16 0c0 4.993 5.539 10.193 7.399 11.799a1 1 0 0 0 .601.2L10 10Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 10f, oy = 12f))
         path("M18 22v-3", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 18f, oy = 18f), role = SolidRole.Line)
         circle(10f, 10f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 10f, oy = 12f))
+        circle(10f, 10f, 5f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 10f, oy = 12f), role = SolidRole.Cut)
     }).also { _mapPinHouse = it }

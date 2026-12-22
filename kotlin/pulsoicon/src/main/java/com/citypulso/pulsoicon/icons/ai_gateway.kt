@@ -19,9 +19,9 @@ val PulsoIcons.AiGateway: PulsoIconSpec
         path("M4 17.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Pop, ox = 6.5f, oy = 17.5f))
         path("M8.5 15.5l7 -7", motion = IconMotion(Recipe.Draw))
     }, solid = {
-        path("M4 6.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Pulse, d = 0.4f, ox = 6.5f, oy = 6.5f), fill = false)
-        path("M15 6.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17.5f, oy = 6.5f), fill = false)
-        path("M15 17.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Pulse, d = 0.4f, ox = 17.5f, oy = 17.5f), fill = false)
-        path("M4 17.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Pop, ox = 6.5f, oy = 17.5f), fill = false)
+        path("M4 6.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Pulse, d = 0.4f, ox = 6.5f, oy = 6.5f))
+        path("M15 6.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17.5f, oy = 6.5f))
+        path("M15 17.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Pulse, d = 0.4f, ox = 17.5f, oy = 17.5f))
+        path("M4 17.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Pop, ox = 6.5f, oy = 17.5f))
         path("M8.5 15.5l7 -7", motion = IconMotion(Recipe.Draw), fill = false)
     }).also { _aiGateway = it }

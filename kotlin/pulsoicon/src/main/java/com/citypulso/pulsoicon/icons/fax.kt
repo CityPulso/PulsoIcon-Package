@@ -21,7 +21,7 @@ val PulsoIcons.Fax: PulsoIconSpec
     }, solid = {
         rect(2f, 9f, 20f, 12f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 15f))
         path("M8 9v12", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 15f), role = SolidRole.Line)
-        path("M11 9V3h5l2 2v4", motion = IconMotion(Recipe.Slide, y = -1f, a = 1.5f, ox = 14.5f, oy = 6f))
+        path("M11 9V3h5l2 2v4", motion = IconMotion(Recipe.Slide, y = -1f, a = 1.5f, ox = 14.5f, oy = 6f), fill = false)
         path("M12 13h 0.01", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 15f, oy = 15f), role = SolidRole.Line)
         path("M15 13h 0.01", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 15f, oy = 15f), role = SolidRole.Line)
         path("M18 13h 0.01", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 15f, oy = 15f), role = SolidRole.Line)

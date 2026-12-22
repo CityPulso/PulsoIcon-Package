@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _repositoryLock: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.RepositoryLock: PulsoIconSpec
         rect(9f, 9f, 6f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.1f, a = 0.8f, ox = 12f, oy = 11.5f))
         path("M10.5 9V7.5a1.5 1.5 0 0 1 3 0V9", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 7f))
     }, solid = {
-        path("M4 19V5a2 2 0 0 1 2-2h14v18H6a2 2 0 0 1 0-4h14", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        rect(9f, 9f, 6f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.1f, a = 0.8f, ox = 12f, oy = 11.5f))
-        path("M10.5 9V7.5a1.5 1.5 0 0 1 3 0V9", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 7f), fill = false)
+        path("M4 19V5a2 2 0 0 1 2-2h14v18H6a2 2 0 0 1 0-4h14Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        rect(9f, 9f, 6f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.1f, a = 0.8f, ox = 12f, oy = 11.5f), role = SolidRole.Cut)
+        path("M10.5 9V7.5a1.5 1.5 0 0 1 3 0V9", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 7f), role = SolidRole.Line)
     }).also { _repositoryLock = it }

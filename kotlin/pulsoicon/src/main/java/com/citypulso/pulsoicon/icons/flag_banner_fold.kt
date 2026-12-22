@@ -17,6 +17,9 @@ val PulsoIcons.FlagBannerFold: PulsoIconSpec
         path("M13 21 21 3H10l-3 8h10.4", motion = IconMotion(Recipe.Swing, a = 6f, ox = 13f, oy = 21f))
         path("M8.1 8H3l3 4-3 4h8.5l-1-5", motion = IconMotion(Recipe.Swing, d = 0.08f, a = 8f, ox = 13f, oy = 21f))
     }, solid = {
-        path("M13 21 21 3H10l-3 8h10.4", motion = IconMotion(Recipe.Swing, a = 6f, ox = 13f, oy = 21f), role = SolidRole.Line)
-        path("M8.1 8H3l3 4-3 4h8.5l-1-5", motion = IconMotion(Recipe.Swing, d = 0.08f, a = 8f, ox = 13f, oy = 21f))
+        path("M10.75 4L19.5 4L18.88 5.13L18.88 5.38L16.75 10L8.5 10Z", motion = IconMotion(Recipe.Swing, a = 6f, ox = 13f, oy = 21f))
+        path("M7 12L9.63 12L10.25 15L5 15L6.75 12.75Z", motion = IconMotion(Recipe.Swing, d = 0.08f, a = 8f, ox = 13f, oy = 21f))
+        path("M13 21 21 3H10l-3 8h10.4", motion = IconMotion(Recipe.Swing, a = 6f, ox = 13f, oy = 21f), fill = false)
+        path("M7.5 11L10.96 11", motion = IconMotion(Recipe.Swing, a = 6f, ox = 13f, oy = 21f), role = SolidRole.Cut)
+        path("M8.1 8H3l3 4-3 4h8.5l-1-5", motion = IconMotion(Recipe.Swing, d = 0.08f, a = 8f, ox = 13f, oy = 21f), fill = false)
     }).also { _flagBannerFold = it }

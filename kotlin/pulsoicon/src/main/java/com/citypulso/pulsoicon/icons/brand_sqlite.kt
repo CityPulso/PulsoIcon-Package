@@ -18,7 +18,11 @@ val PulsoIcons.BrandSqlite: PulsoIconSpec
         path("M12 16c4.5-1.5 8-6.5 8.5-13.5-4.5 2-7.5 6-8.5 11.5z", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 11f, oy = 21f))
         path("M14.5 9.5 11 21", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 11f, oy = 21f))
     }, solid = {
+        path("M16.38 3.88L14.88 5.38L13.88 6.63L12.13 9.75L11.88 10.75L11.5 11.5L11.5 11.88L11 13.5L11 16.25L11.25 16.63L11.25 16.88L11 17.25L10.88 18L4.88 18L4.5 17.88L4.13 17.5L4 17.13L4 4.88L4.13 4.5L4.5 4.13L4.88 4L16.25 4Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 8f, oy = 12f))
+        path("M19.13 4.38L19.25 4.38L19.25 4.63L19.13 4.75L18.63 7.13L17.38 10L16.13 11.88L14.38 13.5L15.5 9.88L15.5 9.25L15.13 8.75L15.25 8.25L16.25 6.88L17.75 5.38Z", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 11f, oy = 21f))
         path("M12 19H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 8f, oy = 12f), fill = false)
-        path("M12 16c4.5-1.5 8-6.5 8.5-13.5-4.5 2-7.5 6-8.5 11.5z", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 11f, oy = 21f))
-        path("M14.5 9.5 11 21", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 11f, oy = 21f), role = SolidRole.Line)
+        path("M12 16c4.5-1.5 8-6.5 8.5-13.5-4.5 2-7.5 6-8.5 11.5z", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 11f, oy = 21f), fill = false)
+        path("M16.43 5.27L14.94 6.94L13.94 8.47L13.12 10.16L12.47 12.01L12 14L12 16", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 11f, oy = 21f), role = SolidRole.Cut)
+        path("M14.5 9.5 11 21", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 11f, oy = 21f), fill = false)
+        path("M14.5 9.5L13.36 13.26", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 11f, oy = 21f), role = SolidRole.Cut)
     }).also { _brandSqlite = it }

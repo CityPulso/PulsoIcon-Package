@@ -23,7 +23,7 @@ val PulsoIcons.BatteryIndicator: PulsoIconSpec
         path("M10 13H 8", motion = IconMotion(Recipe.Pop, ox = 8f, oy = 13f), role = SolidRole.Line)
         path("M8 13V 11", motion = IconMotion(Recipe.Pop, ox = 8f, oy = 13f), role = SolidRole.Line)
         path("M8 13V 15", motion = IconMotion(Recipe.Pop, ox = 8f, oy = 13f), role = SolidRole.Line)
-        path("M6 7H 2.6 C 2.26863 7 2 7.26863 2 7.6 V 18.4 C 2 18.7314 2.26863 19 2.6 19 H 21.4 C 21.7314 19 22 18.7314 22 18.4 V 7.6 C 22 7.26863 21.7314 7 21.4 7 H 18")
+        path("M6 7H 2.6 C 2.26863 7 2 7.26863 2 7.6 V 18.4 C 2 18.7314 2.26863 19 2.6 19 H 21.4 C 21.7314 19 22 18.7314 22 18.4 V 7.6 C 22 7.26863 21.7314 7 21.4 7 H 18Z")
         path("M6 7V 5 H 8 V 7", fill = false)
         path("M6 7H 8", fill = false)
         path("M8 7H 16", fill = false)

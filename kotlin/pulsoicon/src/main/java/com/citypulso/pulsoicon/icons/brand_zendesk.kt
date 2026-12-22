@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandZendesk: PulsoIconSpec? = null
@@ -18,8 +19,14 @@ val PulsoIcons.BrandZendesk: PulsoIconSpec
         path("M13 4.5h8.5L13 15z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 16f, oy = 8f))
         path("M13 19.5a4.25 4.25 0 0 1 8.5 0z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 17.25f, oy = 17.5f))
     }, solid = {
-        path("M2.5 4.5h8.5a4.25 4.25 0 0 1-8.5 0z", motion = IconMotion(Recipe.Rise, a = 2f, ox = 6.75f, oy = 6.5f))
+        path("M3.75 5.5L9.75 5.5L9.75 5.75L8.75 7L8 7.5L7.5 7.5L6.75 7.75L6.63 7.63L5.5 7.5L4.75 7L4.25 6.5L3.75 5.75Z", motion = IconMotion(Recipe.Rise, a = 2f, ox = 6.75f, oy = 6.5f))
+        path("M14 5.5L19.38 5.5L14 12.13Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 16f, oy = 8f))
+        path("M10 11.88L10 18.5L4.63 18.5Z", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 8f, oy = 16f))
+        path("M17.25 16.25L17.38 16.38L18.5 16.5L19.25 17L19.75 17.5L20.25 18.25L20.25 18.5L14.25 18.5L14.25 18.25L15.25 17L16 16.5L16.5 16.5Z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 17.25f, oy = 17.5f))
+        path("M2.5 4.5h8.5a4.25 4.25 0 0 1-8.5 0z", motion = IconMotion(Recipe.Rise, a = 2f, ox = 6.75f, oy = 6.5f), fill = false)
         path("M11 9v10.5H2.5z", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 8f, oy = 16f), fill = false)
+        path("M11 11.5L11 14.75", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 8f, oy = 16f), role = SolidRole.Cut)
         path("M13 4.5h8.5L13 15z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 16f, oy = 8f), fill = false)
-        path("M13 19.5a4.25 4.25 0 0 1 8.5 0z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 17.25f, oy = 17.5f))
+        path("M13 12.5L13 9.25", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 16f, oy = 8f), role = SolidRole.Cut)
+        path("M13 19.5a4.25 4.25 0 0 1 8.5 0z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 17.25f, oy = 17.5f), fill = false)
     }).also { _brandZendesk = it }

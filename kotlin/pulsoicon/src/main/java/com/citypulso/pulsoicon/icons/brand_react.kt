@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandReact: PulsoIconSpec? = null
@@ -19,8 +18,8 @@ val PulsoIcons.BrandReact: PulsoIconSpec
         ellipse(12f, 12f, 10f, 4f, matrix = floatArrayOf(-0.5f, 0.866025f, -0.866025f, -0.5f, 28.392305f, 7.607695f))
         circle(12f, 12f, 1f)
     }, solid = {
-        ellipse(12f, 12f, 10f, 4f)
-        ellipse(12f, 12f, 10f, 4f, matrix = floatArrayOf(0.5f, 0.866025f, -0.866025f, 0.5f, 16.392305f, -4.392305f))
-        ellipse(12f, 12f, 10f, 4f, matrix = floatArrayOf(-0.5f, 0.866025f, -0.866025f, -0.5f, 28.392305f, 7.607695f))
-        circle(12f, 12f, 1f, role = SolidRole.Cut)
+        ellipse(12f, 12f, 10f, 4f, fill = false)
+        ellipse(12f, 12f, 10f, 4f, fill = false, matrix = floatArrayOf(0.5f, 0.866025f, -0.866025f, 0.5f, 16.392305f, -4.392305f))
+        ellipse(12f, 12f, 10f, 4f, fill = false, matrix = floatArrayOf(-0.5f, 0.866025f, -0.866025f, -0.5f, 28.392305f, 7.607695f))
+        circle(12f, 12f, 1f, fill = false)
     }).also { _brandReact = it }

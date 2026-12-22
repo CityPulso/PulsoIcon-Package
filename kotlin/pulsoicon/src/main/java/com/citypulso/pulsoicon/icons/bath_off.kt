@@ -20,10 +20,10 @@ val PulsoIcons.BathOff: PulsoIconSpec
         path("M20 21l-1 -1.5", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 17f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M10 4 8 6", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 17f), fill = false)
-        path("M17 19v2", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 17f), fill = false)
-        path("M2 12h20", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 17f), fill = false)
-        path("M7 19v2", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 17f), fill = false)
-        path("M9 5 7.621 3.621A2.121 2.121 0 0 0 4 5v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 17f), fill = false)
+        path("M16 12h 4 a 1 1 0 0 1 1 1 v 3 c 0 0.311 -0.036 0.614 -0.103 0.904L19.287 19.282a 3.982 3.982 0 0 1 -2.287 0.718 h -10 a 4 4 0 0 1 -4 -4 v -3 a 1 1 0 0 1 1 -1 h 8Z", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 17f))
+        path("M6 12v -6", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 17f), fill = false)
+        path("M7.178 3.176c 0.252 -0.113 0.53 -0.176 0.822 -0.176 h 3 v 2.25", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 17f), fill = false)
+        path("M4 21l1 -1.5", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 17f), fill = false)
+        path("M20 21l-1 -1.5", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 17f), fill = false)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _bathOff = it }

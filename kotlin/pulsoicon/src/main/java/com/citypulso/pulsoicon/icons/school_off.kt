@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _schoolOff: PulsoIconSpec? = null
@@ -17,10 +18,10 @@ val PulsoIcons.SchoolOff: PulsoIconSpec
         path("M6 10.6v5.4c0 1.657 2.686 3 6 3c2.334 0 4.357 -.666 5.35 -1.64m.65 -3.36v-3.4")
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M22 9l -10 -4 l -2.136 0.854", motion = IconMotion(Recipe.Lift, y = -1f, a = 1.5f, ox = 12f, oy = 9f), fill = false)
-        path("M7 7l -5 2 l 10 4 l 0.697 -0.279", motion = IconMotion(Recipe.Lift, y = -1f, a = 1.5f, ox = 12f, oy = 9f), fill = false)
-        path("M15.575 11.57l 6.425 -2.57 v 6", motion = IconMotion(Recipe.Lift, y = -1f, a = 1.5f, ox = 12f, oy = 9f), fill = false)
-        path("M6 10.6v 5.4 c 0 1.657 2.686 3 6 3 c 2.334 0 4.357 -0.666 5.35 -1.64", fill = false)
-        path("M18 14v -3.4", fill = false)
+        path("M6.63 8.25L6.88 8.25L9.5 10.88L8.38 10.38L7.75 10.25L7.13 9.88L6.5 9.75L5.88 9.38L4.63 9L5.25 8.88Z", motion = IconMotion(Recipe.Lift, y = -1f, a = 1.5f, ox = 12f, oy = 9f))
+        path("M7 12.13L11.63 14L12.38 14L12.5 13.88L15.75 17.25L14.38 17.75L13 17.88L12.88 18L11 18L10.88 17.88L10.25 17.88L10.13 17.75L9.25 17.63L8.25 17.25L7.63 16.88L7.13 16.38L7 16Z")
+        path("M22 9l-10 -4l-2.136 .854m-2.864 1.146l-5 2l10 4l.697 -.279m2.878 -1.151l6.425 -2.57v6", motion = IconMotion(Recipe.Lift, y = -1f, a = 1.5f, ox = 12f, oy = 9f), fill = false)
+        path("M6.32 10.73L12 13L12.17 12.93", motion = IconMotion(Recipe.Lift, y = -1f, a = 1.5f, ox = 12f, oy = 9f), role = SolidRole.Cut)
+        path("M6 10.6v5.4c0 1.657 2.686 3 6 3c2.334 0 4.357 -.666 5.35 -1.64m.65 -3.36v-3.4", fill = false)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _schoolOff = it }

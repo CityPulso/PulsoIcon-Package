@@ -19,5 +19,5 @@ val PulsoIcons.RotateCwSquare: PulsoIconSpec
     }, solid = {
         path("M12 5H6a2 2 0 0 0-2 2v3", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1f, ox = 8f, oy = 6f), fill = false)
         path("m9 8 3-3-3-3", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1f, ox = 8f, oy = 6f), fill = false)
-        path("M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("M4 14v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2L16 14Z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
     }).also { _rotateCwSquare = it }

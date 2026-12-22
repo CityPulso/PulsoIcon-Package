@@ -21,11 +21,11 @@ val PulsoIcons.Medal: PulsoIconSpec
         circle(12f, 17f, 5f, motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 2f))
         path("M12 18v-2h-.5", motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 2f))
     }, solid = {
-        path("M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 11.998f, oy = 8.5f))
+        path("M7.21 15 2.66 7.14a2 2 0 0 1 .13-2.2L4.4 2.8A2 2 0 0 1 6 2h12a2 2 0 0 1 1.6.8l1.6 2.14a2 2 0 0 1 .14 2.2L16.79 15Z", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 11.998f, oy = 8.5f))
         path("M11 12 5.12 2.2", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 11.998f, oy = 8.5f), role = SolidRole.Line)
         path("m13 12 5.88-9.8", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 11.998f, oy = 8.5f), role = SolidRole.Line)
         path("M8 7h8", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 11.998f, oy = 8.5f), role = SolidRole.Line)
         circle(12f, 17f, 5f, motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 2f))
-        circle(12f, 17f, 7f, motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 2f), role = SolidRole.Cut)
+        circle(12f, 17f, 5f, motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 2f), role = SolidRole.Cut)
         path("M12 18v-2h-.5", motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 2f), role = SolidRole.Line)
     }).also { _medal = it }

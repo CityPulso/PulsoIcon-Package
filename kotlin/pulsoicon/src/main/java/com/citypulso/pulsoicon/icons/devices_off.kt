@@ -19,8 +19,11 @@ val PulsoIcons.DevicesOff: PulsoIconSpec
         path("M16 9h2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 14f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M13 9a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1v-10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 14f))
-        path("M18 8v-3a1 1 0 0 0 -1 -1h-13a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h9", fill = false)
+        path("M4 5.38L12 13.38L12 17L4 17Z")
+        path("M14 15.38L17.63 19L14 19Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 14f))
+        path("M13 9a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1v8m-1 3h-6a1 1 0 0 1 -1 -1v-6", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 14f), fill = false)
+        path("M13 18L13 13.75", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 14f), role = SolidRole.Cut)
+        path("M18 8v-3a1 1 0 0 0 -1 -1h-9m-4 0a1 1 0 0 0 -1 1v12a1 1 0 0 0 1 1h9", fill = false)
         path("M16 9h2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 14f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _devicesOff = it }

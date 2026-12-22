@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandDuplicati: PulsoIconSpec? = null
@@ -17,7 +18,11 @@ val PulsoIcons.BrandDuplicati: PulsoIconSpec
         path("M12.5 14v4a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-4", motion = IconMotion(Recipe.Drop, d = 0.1f, y = -1f, a = 1.5f))
         rect(3f, 15f, 6.5f, 6f, 1.5f, 1.5f, motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f))
     }, solid = {
-        rect(10f, 3f, 11f, 11f, 2f, 2f)
+        path("M11 4L20 4L20 13L11 13Z")
+        path("M13.5 15L16.5 15L16.5 18.13L16.38 18.5L16 18.88L15.63 19L14.38 19L14 18.88L13.63 18.5L13.5 18.13Z", motion = IconMotion(Recipe.Drop, d = 0.1f, y = -1f, a = 1.5f))
+        path("M4 16L8.5 16L8.5 20L4 20Z", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f))
+        rect(10f, 3f, 11f, 11f, 2f, 2f, fill = false)
+        path("M17.5 14L12.5 14", role = SolidRole.Cut)
         path("M12.5 14v4a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-4", motion = IconMotion(Recipe.Drop, d = 0.1f, y = -1f, a = 1.5f), fill = false)
         rect(3f, 15f, 6.5f, 6f, 1.5f, 1.5f, motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f), fill = false)
     }).also { _brandDuplicati = it }

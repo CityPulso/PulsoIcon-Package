@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _calendarCheck2: PulsoIconSpec? = null
@@ -25,6 +26,7 @@ val PulsoIcons.CalendarCheck2: PulsoIconSpec
         path("M5 21 L12.5 21", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M8 2v3", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3.5f))
     }, solid = {
+        path("M4.88 4L7 4L7 5.25L7.75 6L8.25 6L8.88 5.5L9 5.25L9 4L15 4L15 5.25L15.75 6L16.25 6L16.88 5.5L17 5.25L17 4L19.13 4L19.5 4.13L19.88 4.5L20 4.88L20 8L4 8L4 4.88L4.13 4.5L4.5 4.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M 19 3 L 5 3", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
         path("M 21 13 L 21 5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
         path("M 21 5 A2 2 0 0 0 19 3", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
@@ -32,8 +34,8 @@ val PulsoIcons.CalendarCheck2: PulsoIconSpec
         path("M 3 5 L 3 19", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
         path("M 5 3 A2 2 0 0 0 3 5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
         path("m16 19 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 19f, oy = 19f), fill = false)
-        path("M16 2v3", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 3.5f), fill = false)
+        path("M16 2v3", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 3.5f), role = SolidRole.Line)
         path("M3 9h18", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
         path("M5 21 L12.5 21", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M8 2v3", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3.5f), fill = false)
+        path("M8 2v3", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3.5f), role = SolidRole.Line)
     }).also { _calendarCheck2 = it }

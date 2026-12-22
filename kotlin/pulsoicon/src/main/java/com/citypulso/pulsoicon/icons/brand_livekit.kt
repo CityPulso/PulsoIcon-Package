@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandLivekit: PulsoIconSpec? = null
@@ -20,10 +21,17 @@ val PulsoIcons.BrandLivekit: PulsoIconSpec
         rect(12f, 15f, 4f, 4f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.34f, ox = 14f, oy = 17f))
         rect(16f, 17f, 4f, 4f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.42f, ox = 18f, oy = 19f))
     }, solid = {
+        path("M17 4L19 4L19 6L17 6Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 18f, oy = 5f))
+        path("M13 8L15 8L15 10L13 10Z", motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 14f, oy = 9f))
+        path("M9 12L11 12L11 14L9 14Z", motion = IconMotion(Recipe.Pop, d = 0.26f, ox = 10f, oy = 13f))
+        path("M13 16L15 16L15 18L13 18Z", motion = IconMotion(Recipe.Pop, d = 0.34f, ox = 14f, oy = 17f))
+        path("M17 18L19 18L19 20L17 20Z", motion = IconMotion(Recipe.Pop, d = 0.42f, ox = 18f, oy = 19f))
         path("M3 3v18h6", motion = IconMotion(Recipe.Draw), fill = false)
-        rect(16f, 3f, 4f, 4f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 18f, oy = 5f))
-        rect(12f, 7f, 4f, 4f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 14f, oy = 9f))
-        rect(8f, 11f, 4f, 4f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.26f, ox = 10f, oy = 13f))
+        rect(16f, 3f, 4f, 4f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 18f, oy = 5f), fill = false)
+        rect(12f, 7f, 4f, 4f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 14f, oy = 9f), fill = false)
+        rect(8f, 11f, 4f, 4f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.26f, ox = 10f, oy = 13f), fill = false)
         rect(12f, 15f, 4f, 4f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.34f, ox = 14f, oy = 17f), fill = false)
+        path("M16 17L16 19", motion = IconMotion(Recipe.Pop, d = 0.34f, ox = 14f, oy = 17f), role = SolidRole.Cut)
         rect(16f, 17f, 4f, 4f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.42f, ox = 18f, oy = 19f), fill = false)
+        path("M16 19L16 17", motion = IconMotion(Recipe.Pop, d = 0.42f, ox = 18f, oy = 19f), role = SolidRole.Cut)
     }).also { _brandLivekit = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandReactHookForm: PulsoIconSpec? = null
@@ -18,10 +19,11 @@ val PulsoIcons.BrandReactHookForm: PulsoIconSpec
         path("M8 11h3M13 11h3", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M8 16h3M13 16h3", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
+        path("M10 3L14 3L14 5L10 5Z", motion = IconMotion(Recipe.Lift, y = -0.4f, ox = 12f, oy = 4f))
+        path("M6.88 5L8 5L8 6.25L8.75 7L15.25 7L16 6.25L16 5L17.13 5L17.5 5.13L17.88 5.5L18 5.88L18 20.13L17.88 20.5L17.5 20.88L17.13 21L6.88 21L6.5 20.88L6.13 20.5L6 20.13L6 5.88L6.13 5.5L6.5 5.13Z")
         path("M15 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2", fill = false)
-        rect(9f, 2f, 6f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, y = -0.4f, ox = 12f, oy = 4f))
-        path("M8 11h 3", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M13 11h 3", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M8 16h 3", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
-        path("M13 16h 3", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
+        rect(9f, 2f, 6f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, y = -0.4f, ox = 12f, oy = 4f), fill = false)
+        path("M15 4L15 6L9 6L9 4", motion = IconMotion(Recipe.Lift, y = -0.4f, ox = 12f, oy = 4f), role = SolidRole.Cut)
+        path("M8 11h3M13 11h3", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Cut)
+        path("M8 16h3M13 16h3", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Cut)
     }).also { _brandReactHookForm = it }

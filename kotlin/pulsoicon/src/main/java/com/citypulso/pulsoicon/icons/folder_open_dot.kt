@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _folderOpenDot: PulsoIconSpec? = null
@@ -16,6 +17,8 @@ val PulsoIcons.FolderOpenDot: PulsoIconSpec
         path("m6 14 1.45-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.55 6a2 2 0 0 1-1.94 1.5H4a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2h3.93a2 2 0 0 1 1.66.9l.82 1.2a2 2 0 0 0 1.66.9H18a2 2 0 0 1 2 2v2", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f))
         circle(14f, 15f, 1f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 14f, oy = 15f))
     }, solid = {
+        path("M3.88 4L8 4L8.38 4.13L8.75 4.38L9.5 5.63L10.5 6.63L11.5 7L18.13 7L18.5 7.13L18.88 7.5L19 7.88L19 9L8.5 9L7.88 9.25L6.75 10.25L6.38 10.88L6 11.88L5.75 12.13L5.5 12.88L5 13.63L5 14.25L5.75 15L6.5 14.88L7.25 13.88L7.5 13.13L7.75 12.88L8.38 11.5L8.75 11.13L9.13 11L20.13 11L20.5 11.13L20.88 11.5L21 12.25L20.5 13.75L19.5 18L19.13 18.75L18.63 19L3.88 19L3.5 18.88L3.13 18.5L3 18.13L3 4.88L3.13 4.5L3.5 4.13Z", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f))
         path("m6 14 1.45-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.55 6a2 2 0 0 1-1.94 1.5H4a2 2 0 0 1-2-2V5c0-1.1.9-2 2-2h3.93a2 2 0 0 1 1.66.9l.82 1.2a2 2 0 0 0 1.66.9H18a2 2 0 0 1 2 2v2", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), fill = false)
-        circle(14f, 15f, 1f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 14f, oy = 15f))
+        path("M6 14L7.59 10.86L8.19 10.3L8.69 10.07L9.24 10L19.76 10", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        circle(14f, 15f, 1f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 14f, oy = 15f), role = SolidRole.Cut)
     }).also { _folderOpenDot = it }

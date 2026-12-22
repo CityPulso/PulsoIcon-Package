@@ -20,7 +20,11 @@ val PulsoIcons.MouthOff: PulsoIconSpec
         path("M21 11a1 1 0 011 1 51 51 0 01-3.734.61", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 12.501f))
         path("M7.695 7.695c-1.7 1.247-2.92 1.967-5.238 3.464a1 1 0 00-.307 1.369 11.6 11.6 0 0014.766 4.388", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 12.501f))
     }, solid = {
-        path("M2 12a50.5 50.5 0 0020 0 1 1 0 00-1-1", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 12.501f), role = SolidRole.Line)
-        path("M2.457 11.159a1 1 0 00-.307 1.369 11.59 11.59 0 0019.7 0 1 1 0 00-.308-1.368c-2.426-1.568-3.65-2.284-5.479-3.644a2.6 2.6 0 00-3.373.208 1 1 0 01-1.38 0 2.62 2.62 0 00-3.373-.208c-1.83 1.36-3.053 2.076-5.48 3.643", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 12.501f))
-        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M7.63 9L10.63 12L8 11.88L7.88 11.75L6.75 11.75L6.63 11.63L5.63 11.63L5.5 11.5L4.13 11.38L4.13 11.25L6.25 10Z", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 12.501f))
+        path("M4.13 13.38L5 13.5L5.13 13.63L6 13.63L6.13 13.75L7.38 13.75L7.5 13.88L12.63 14L15.13 16.5L14.38 16.75L12.88 16.88L12.75 17L11 17L10.88 16.88L9.25 16.63L7.25 15.88L5.75 15Z", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 12.501f))
+        path("M13.074 7.417a2.6 2.6 0 012.989.099c1.829 1.36 3.053 2.076 5.479 3.644a1 1 0 01.308 1.368 11.6 11.6 0 01-1.617 2.05", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 12.501f), fill = false)
+        path("M2 12a50.5 50.5 0 0010.99.99", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 12.501f), role = SolidRole.Line)
+        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), fill = false)
+        path("M21 11a1 1 0 011 1 51 51 0 01-3.734.61", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 12.501f), fill = false)
+        path("M7.695 7.695c-1.7 1.247-2.92 1.967-5.238 3.464a1 1 0 00-.307 1.369 11.6 11.6 0 0014.766 4.388", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 12.501f), fill = false)
     }).also { _mouthOff = it }

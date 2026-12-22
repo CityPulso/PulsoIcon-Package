@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandPrisma: PulsoIconSpec? = null
@@ -16,6 +17,8 @@ val PulsoIcons.BrandPrisma: PulsoIconSpec
         path("M4.186 16.202l3.615 5.313c.265 .39 .754 .57 1.215 .447l10.166 -2.718a1.086 1.086 0 0 0 .713 -1.511l-7.505 -15.483a.448 .448 0 0 0 -.787 -.033l-7.453 12.838a1.07 1.07 0 0 0 .037 1.147l-.001 0", motion = IconMotion(Recipe.Press, ox = 12f, oy = 13f))
         path("M8.5 22l3.5 -20", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
+        path("M12.5 4.88L13.13 6L13.25 6.5L13.63 7L13.75 7.5L14 7.75L14 8L15.25 10.38L15.25 10.63L16.13 12.13L16.13 12.38L16.88 13.75L16.88 14L17.75 15.5L17.75 15.75L18.88 17.88L18.88 18.25L17.75 18.63L16.38 18.88L15.88 19.13L13.5 19.63L12.63 20L10.75 20.38L9.75 20.75L10 19L10.38 17.63L10.75 14.75L11 14L11.13 12.63L11.38 11.88L11.5 10.5L11.75 9.75L12.13 6.88L12.5 5.5Z", motion = IconMotion(Recipe.Press, ox = 12f, oy = 13f))
+        path("M10.13 6.75L9.88 8.5L9.75 8.63L9.75 9.25L9.5 10L9.5 10.63L9.38 10.75L9.38 11.38L9.13 12.13L9 13.5L8.75 14.25L8.38 17.13L8 18.5L7.88 19.88L5 15.63Z", motion = IconMotion(Recipe.Press, ox = 12f, oy = 13f))
         path("M4.186 16.202l3.615 5.313c.265 .39 .754 .57 1.215 .447l10.166 -2.718a1.086 1.086 0 0 0 .713 -1.511l-7.505 -15.483a.448 .448 0 0 0 -.787 -.033l-7.453 12.838a1.07 1.07 0 0 0 .037 1.147l-.001 0", motion = IconMotion(Recipe.Press, ox = 12f, oy = 13f), fill = false)
-        path("M8.5 22l3.5 -20", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
+        path("M8.5 22l3.5 -20", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
     }).also { _brandPrisma = it }

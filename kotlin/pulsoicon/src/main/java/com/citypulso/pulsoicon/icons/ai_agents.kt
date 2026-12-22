@@ -23,9 +23,9 @@ val PulsoIcons.AiAgents: PulsoIconSpec
         path("M18 12a1 1 0 1 0 2 0a1 1 0 0 0 -2 0", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 19f, oy = 12f))
         path("M11 19a1 1 0 1 0 2 0a1 1 0 0 0 -2 0", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 19f))
     }, solid = {
-        path("M17 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 19f), fill = false)
-        path("M3 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 5f, oy = 19f), fill = false)
-        path("M10 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 5f), fill = false)
+        path("M17 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 19f))
+        path("M3 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 5f, oy = 19f))
+        path("M10 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 5f))
         path("M6 5a1 1 0 1 0 -2 0a1 1 0 0 0 2 0", motion = IconMotion(Recipe.Twinkle, d = 0.3f, ox = 5f, oy = 5f), fill = false)
         path("M18 5a1 1 0 1 0 2 0a1 1 0 0 0 -2 0", motion = IconMotion(Recipe.Twinkle, d = 0.3f, ox = 19f, oy = 5f), fill = false)
         path("M4 12a1 1 0 1 0 2 0a1 1 0 0 0 -2 0", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5f, oy = 12f), fill = false)

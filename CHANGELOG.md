@@ -1,9 +1,83 @@
 # Changelog
 
-## Unreleased
+## 7.0.0
+
+### Solid drawings
+
+Every solid drawing was looked at next to its outline, all 10380 of them, and about 2900 were redrawn. An icon's solid
+is now the filled version of the same icon, not just its closed shapes filled in.
+
+- **A body opened for a badge is filled.** A calendar, bell, camera, file, folder, cloud, heart, flag or building with a
+  plus, check, arrow or other badge at its corner used to stay an outline, because the gap left for the badge made it an
+  open path. It is now the filled body with a bite taken out where the badge sits (about 1250 icons).
+- **"-off" icons are the whole shape, filled, with the slash cut through it.** The slash breaks the outline into runs;
+  they are joined across the gaps the slash makes.
+- **A body under a lid, a cap or a round top is filled**: boxes, jars, bottles, clipboards, cylinders and the
+  `database-*` family.
+- **Bodies made of several strokes are filled** (about 980 icons): vehicles, pots, houses, beds, birds, brains, tools,
+  and brand marks made of separate blocks or dots. Their solid is drawn from the regions the outline really encloses
+  (`scripts/solid-regions.ts`), with the inner strokes cut out as white lines. The same tool closes a body around a corner badge
+  (`badge=`) and joins the ends of an open shape (`close=`).
+- **Lines stay lines.** A padlock's shackle and other handles are no longer filled into a dome, the arc an arrow leaves
+  or lands on is no longer a half disc, note stems keep their beams, and the `percentage-*` pies, Olympic rings and
+  degree signs keep their shape.
+- **Letters and digits stay strokes** in more icons (`at-sign`, `automatic-gearbox`, `exposure-0`, `file-digit`,
+  several brand wordmarks), while a box or badge around a letter is filled.
+- About 190 solid drawings borrowed from other sets, which showed a different design from the outline, were dropped: the
+  solid now follows the outline.
+- `augmented-reality` and `augmented-reality-off` draw their cube as one filled hexagon with its inner edges cut out;
+  `atom-off` keeps its cut orbits.
+- **A shape the outline leaves open is closed before it is filled**: a ring broken for a check mark, a dome with no
+  floor, a cat's silhouette (`brand-github`, `brand-norton`, `brand-mamp`, `thinking-low`, `wallet-minimal`).
+- Icons that would lose their meaning when filled stay strokes: `half-note`, the `transform-point-*` handles (one is
+  filled, three are hollow), overlapping rings and a few brand marks made of lines.
+- The review state of every solid is in `preview/shared/solid-review.json` and shows in the preview; none is left
+  marked `todo`.
+
+This is a major version because solid icons look different; props, names and outline drawings are unchanged.
+
+### Added
+
+- **425 more icons (10380 in all)**, built on the shapes [Tabler Icons](https://tabler.io/icons) added between 3.51
+  and 3.61, each with its motion, on every platform:
+  - Badge families: `-flame` (41), `-key` (39), `-spark` (30) and `-pin` (29) icons, and the `bolt`, `cancel`, `check`,
+    `code`, `cog`, `dollar`, `down`, `up`, `exclamation`, `question`, `heart`, `pause`, `search`, `share`, `star`, `x` and
+    `ai` versions of `bookmark`, `building`, `cash`, `cash-banknote`, `database`, `file-text`, `link`, `shopping-bag`,
+    `table`, `tag` and `users`. The badge moves the way it does in the families the set already had.
+  - 41 circuit symbols (`circuit-led`, `circuit-transformer`, `circuit-mosfet-n`, `circuit-opamp`, …), the eight moon
+    phases (`moon-new` … `moon-waning-crescent`), planet and aspect glyphs (`mercury`, `jupiter`, `saturn`, `uranus`,
+    `neptune`, `pluto`, `conjunction`, `opposition`, `lunar-node`), trailers, distribution curves, `border-all-*`,
+    `square-corner-*`, `sort-off`, `text-height`, `text-width`, `tray-empty`, `tray-filled`, `gift-open`, `starburst`
+    and others.
+  - Five brand logos: `brand-cohere`, `brand-fedora`, `brand-nginx`, `brand-stability-ai`, `brand-tabler`.
+- Two more names for icons the set already had: `MuscleBicep` is `BicepsFlexed`, `BrandBash` is `BrandGnuBash`.
+
+### Changed
+
+- **pulsoicon-react is much smaller.** It now renders the same resting frame and uses the same player from
+  `pulsoicon-core` as the Vue, Svelte, Solid, Preact and Astro packages, instead of Motion's React components. Three
+  icons with Motion included went from 176 kB to 106 kB minified (64 kB to 40 kB gzipped). Icons look and move the same,
+  and props, the ref handle and `play` are unchanged. `motion` is still the peer dependency; `motion/react` is no
+  longer loaded.
+- **pulsoicon-react accepts every SVG event prop again**: `onAnimationStart`, `onAnimationEnd`, `onAnimationIteration`,
+  `onDrag`, `onDragStart` and `onDragEnd` were left out of the types because Motion's components used those names.
+- **Motion 12.0.8 is the oldest supported Motion** (the peer range was `>=12.0.0`). With Motion 12.0.0 to 12.0.6,
+  `animate()` does not move, turn or scale SVG elements, so most icons stood still. Motion 13, 14 and 15 are unchanged.
+- **pulsoicon-solid declares SolidJS 1.8 – 1.9** (`^1.8.0`; it was `>=1.8.0`). Solid 2 moved the APIs the package is
+  built on, and npm now installs Solid 2 by default, which did not work. Solid 2 is not supported yet.
+- Releasing: the version is written only in the root `package.json`; CI copies it into the eight npm packages before
+  it tests and publishes, so a release can no longer fail because a package was left on the old version.
 
 ### Fixed
 
+- **`await startAnimation()` always continues.** In every web package, the promise of a play that was cut short (the
+  icon was played again, sent back to rest with `stopAnimation()`, switched to `animated={false}` or removed) never
+  settled, so code waiting for it stopped there. It now resolves as soon as the play is cut short. A browser test
+  covers each case.
+- **pulsoicon-react: no `useLayoutEffect` warning when rendering on the server with React 18.**
+- **No stray dot while a stroke draws on.** In every web package, a stroke that draws itself on (`draw`, `drawBack`,
+  `drawOut`, `redraw`) showed a dot at its far end until the line got there: the dash pattern repeated exactly at the
+  end of the path, and the next dash appeared as its round cap. The gap after the dash is now as long as the path.
 - **Check marks draw the way a hand writes them.** A check now starts at the end of its short arm, goes down through
   the corner and finishes at the top of its long arm. 12 icons drew it backwards, from the top of the long arm:
   `check`, `check-check`, `check-line`, `circle-check`, `square-check`, `badge-check`, `cloud-check`, `spell-check`,

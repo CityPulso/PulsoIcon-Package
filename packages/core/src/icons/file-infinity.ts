@@ -2,6 +2,7 @@ import { icon } from "../icon.js";
 
 // Adapted from Tabler Icons "file-infinity" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
 export const FileInfinity = icon("FileInfinity", "file-infinity", {
+  text: true,
   nodes: [
     [
       "path",

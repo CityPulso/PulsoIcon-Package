@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _airVent: PulsoIconSpec? = null
@@ -19,7 +20,7 @@ val PulsoIcons.AirVent: PulsoIconSpec
         path("M6.6 15.572A2 2 0 1 0 10 17v-5", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 10f, ox = 12f, oy = 12f))
     }, solid = {
         path("M18 17.5a2.5 2.5 0 1 1-4 2.03V12", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 10f, ox = 12f, oy = 12f), fill = false)
-        path("M6 12H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 7.5f), fill = false)
-        path("M6 8h12", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 7.5f), fill = false)
+        path("M6 12H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 7.5f))
+        path("M6 8h12", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 7.5f), role = SolidRole.Line)
         path("M6.6 15.572A2 2 0 1 0 10 17v-5", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 10f, ox = 12f, oy = 12f), fill = false)
     }).also { _airVent = it }

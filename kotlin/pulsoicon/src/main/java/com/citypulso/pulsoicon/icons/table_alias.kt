@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _tableAlias: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.TableAlias: PulsoIconSpec
         path("M10 3v10")
         path("M2 17a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5f, oy = 19f))
     }, solid = {
-        path("M3 12v-7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-7", fill = false)
-        path("M3 10h18", fill = false)
-        path("M10 3v10", fill = false)
+        path("M3 12v-7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-7L12 12Z")
+        path("M3 10h18", role = SolidRole.Line)
+        path("M10 3v10", role = SolidRole.Line)
         path("M2 17a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5f, oy = 19f))
     }).also { _tableAlias = it }

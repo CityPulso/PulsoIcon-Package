@@ -18,7 +18,7 @@ val PulsoIcons.UserLock: PulsoIconSpec
         circle(10f, 7f, 4f, motion = IconMotion(Recipe.Float, a = 1.5f, ox = 8.5f, oy = 12f))
         rect(13f, 16f, 8f, 5f, 0.899f, 0.899f, motion = IconMotion(Recipe.Shake, d = 0.15f, a = 0.8f, ox = 17f, oy = 18.5f))
     }, solid = {
-        path("M19 16v-2a2 2 0 0 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 17f, oy = 14f))
+        path("M19 16v-2a2 2 0 0 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 17f, oy = 14f), fill = false)
         path("M9.5 15H7a4 4 0 0 0-4 4v2", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 8.5f, oy = 12f), fill = false)
         circle(10f, 7f, 4f, motion = IconMotion(Recipe.Float, a = 1.5f, ox = 8.5f, oy = 12f))
         rect(13f, 16f, 8f, 5f, 0.899f, 0.899f, motion = IconMotion(Recipe.Shake, d = 0.15f, a = 0.8f, ox = 17f, oy = 18.5f))

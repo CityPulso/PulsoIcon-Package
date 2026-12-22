@@ -18,8 +18,10 @@ val PulsoIcons.PrinterCloud: PulsoIconSpec
         path("M9.5 22H7a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h3.5", motion = IconMotion(Recipe.Slide, d = 0.05f, y = 1f, a = 1.5f, ox = 8f, oy = 18f))
         path("M19.75 22H15.5a3.5 3.5 0 1 1 3.355-4.5h.895a2.25 2.25 0 1 1 0 4.5z", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1f, ox = 17.5f, oy = 18.5f))
     }, solid = {
+        path("M7 3L17 3L17 8L7 8Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 10f))
+        path("M15 16.13L16 16.13L16.88 16.63L17.13 16.63L17.75 17.75L18.63 18.5L19.75 18.5L20.5 18.75L20.75 19L21 19.75L20.75 20.5L20.5 20.75L19.75 21L15.63 21L14.63 20.63L14.25 20.63L13.25 19.5L13.13 18L13.5 17.38L13.5 17.13L14.5 16.25L14.88 16.25Z", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1f, ox = 17.5f, oy = 18.5f))
         path("M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 10f), fill = false)
         path("M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 10f), fill = false)
         path("M9.5 22H7a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h3.5", motion = IconMotion(Recipe.Slide, d = 0.05f, y = 1f, a = 1.5f, ox = 8f, oy = 18f), fill = false)
-        path("M19.75 22H15.5a3.5 3.5 0 1 1 3.355-4.5h.895a2.25 2.25 0 1 1 0 4.5z", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1f, ox = 17.5f, oy = 18.5f))
+        path("M19.75 22H15.5a3.5 3.5 0 1 1 3.355-4.5h.895a2.25 2.25 0 1 1 0 4.5z", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1f, ox = 17.5f, oy = 18.5f), fill = false)
     }).also { _printerCloud = it }

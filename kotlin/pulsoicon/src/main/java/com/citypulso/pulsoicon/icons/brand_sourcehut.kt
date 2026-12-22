@@ -15,5 +15,5 @@ val PulsoIcons.BrandSourcehut: PulsoIconSpec
     get() = _brandSourcehut ?: icon("BrandSourcehut", "brand-sourcehut", outline = {
         circle(12f, 12f, 9f, motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 12f))
     }, solid = {
-        circle(12f, 12f, 9f, motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 12f))
+        circle(12f, 12f, 9f, motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 12f), fill = false)
     }).also { _brandSourcehut = it }

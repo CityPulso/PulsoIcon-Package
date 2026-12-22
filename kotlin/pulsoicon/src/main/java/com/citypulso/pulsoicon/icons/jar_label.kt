@@ -20,7 +20,7 @@ val PulsoIcons.JarLabel: PulsoIconSpec
         path("M5 18h14", motion = IconMotion(Recipe.GrowX, d = 0.26f, ox = 5f, oy = 18f))
     }, solid = {
         rect(7f, 2f, 10f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, a = 8f, ox = 12f, oy = 4f))
-        path("M8 6c-2 .7-3 2-3 4v9a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-9c0-2-1-3.3-3-4", motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.04f, ox = 12f, oy = 22f))
+        path("M8 6c-2 .7-3 2-3 4v9a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-9c0-2-1-3.3-3-4Z", motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.04f, ox = 12f, oy = 22f))
         path("M5 11h14", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 5f, oy = 11f), role = SolidRole.Line)
         path("M5 18h14", motion = IconMotion(Recipe.GrowX, d = 0.26f, ox = 5f, oy = 18f), role = SolidRole.Line)
     }).also { _jarLabel = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandMicrosoftCopilot: PulsoIconSpec? = null
@@ -16,8 +17,11 @@ val PulsoIcons.BrandMicrosoftCopilot: PulsoIconSpec
         path("M13.8 4c.9 0 1.6.6 1.8 1.5l.2 1c.2 1.2 1.1 2 2.2 2h-6.6m0 0-1.1 4.8c-.3 1.3-1.4 2.2-2.6 2.2H4.8c-1.2 0-2.1-1.3-1.7-2.5l1.3-6.1C4.9 5.2 6.3 4 8 4h5.8c-.7 0-1.4.6-1.6 1.4l-.8 3.1z", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 9f, oy = 10f))
         path("M10.2 20c-.9 0-1.6-.6-1.8-1.5l-.2-1c-.2-1.2-1.1-2-2.2-2h6.6m0 0 1.1-4.8c.3-1.3 1.4-2.2 2.6-2.2h2.9c1.2 0 2.1 1.3 1.7 2.5l-1.3 6.1c-.5 1.7-1.9 2.9-3.6 2.9h-5.8c.7 0 1.4-.6 1.6-1.4l.8-3.1z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 15f, oy = 14f))
     }, solid = {
-        path("M13.8 4c 0.9 0 1.6 0.6 1.8 1.5 l 0.2 1 c 0.2 1.2 1.1 2 2.2 2 h -6.6", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 9f, oy = 10f))
-        path("M11.4 8.5l-1.1 4.8 c -0.3 1.3 -1.4 2.2 -2.6 2.2 H 4.8 c -1.2 0 -2.1 -1.3 -1.7 -2.5 l 1.3 -6.1 C 4.9 5.2 6.3 4 8 4 h 5.8 c -0.7 0 -1.4 0.6 -1.6 1.4 l -0.8 3.1 z", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 9f, oy = 10f))
-        path("M10.2 20c -0.9 0 -1.6 -0.6 -1.8 -1.5 l -0.2 -1 c -0.2 -1.2 -1.1 -2 -2.2 -2 h 6.6", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 15f, oy = 14f))
-        path("M12.6 15.5l1.1 -4.8 c 0.3 -1.3 1.4 -2.2 2.6 -2.2 h 2.9 c 1.2 0 2.1 1.3 1.7 2.5 l -1.3 6.1 c -0.5 1.7 -1.9 2.9 -3.6 2.9 h -5.8 c 0.7 0 1.4 -0.6 1.6 -1.4 l 0.8 -3.1 z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 15f, oy = 14f))
+        path("M7.63 5L11.25 5L10.38 8.13L10.38 8.63L9.88 10.25L9.88 10.75L9.63 11.38L9.63 11.88L9.5 12L9.25 13.38L8.5 14.25L7.88 14.5L4.63 14.5L4.25 14.25L4 13.5L4.13 13.38L4.25 12.25L4.75 10.5L4.75 10L4.88 9.88L5.38 7.13L5.75 6.25L6.63 5.38Z", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 9f, oy = 10f))
+        path("M12.25 9.5L13.13 9.5L12.75 10.13L12.75 10.5L12.38 11.63L12.38 12.13L12.13 12.75L12.13 13.25L11.88 13.75L11.88 14.25L11.75 14.5L10.88 14.5L11.25 13.88L11.25 13.5L11.5 13L11.63 11.88Z", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 9f, oy = 10f))
+        path("M16.13 9.5L19.38 9.5L19.75 9.75L20 10.25L18.5 17.25L18.25 17.75L17.38 18.63L16.38 19L12.75 19L13.63 15.88L13.63 15.38L14.13 13.75L14.13 13.25L14.38 12.63L14.38 12.13L14.5 12L14.75 10.63L15.5 9.75Z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 15f, oy = 14f))
+        path("M13.8 4c.9 0 1.6.6 1.8 1.5l.2 1c.2 1.2 1.1 2 2.2 2h-6.6m0 0-1.1 4.8c-.3 1.3-1.4 2.2-2.6 2.2H4.8c-1.2 0-2.1-1.3-1.7-2.5l1.3-6.1C4.9 5.2 6.3 4 8 4h5.8c-.7 0-1.4.6-1.6 1.4l-.8 3.1z", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 9f, oy = 10f), fill = false)
+        path("M11.4 8.5L10.15 13.77L9.66 14.57L9.15 15.02", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 9f, oy = 10f), role = SolidRole.Cut)
+        path("M10.2 20c-.9 0-1.6-.6-1.8-1.5l-.2-1c-.2-1.2-1.1-2-2.2-2h6.6m0 0 1.1-4.8c.3-1.3 1.4-2.2 2.6-2.2h2.9c1.2 0 2.1 1.3 1.7 2.5l-1.3 6.1c-.5 1.7-1.9 2.9-3.6 2.9h-5.8c.7 0 1.4-.6 1.6-1.4l.8-3.1z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 15f, oy = 14f), fill = false)
+        path("M12.6 15.5L13.85 10.23L14.34 9.43L14.85 8.98", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 15f, oy = 14f), role = SolidRole.Cut)
     }).also { _brandMicrosoftCopilot = it }

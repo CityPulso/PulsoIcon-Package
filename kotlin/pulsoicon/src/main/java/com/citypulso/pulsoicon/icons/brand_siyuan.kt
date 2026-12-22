@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandSiyuan: PulsoIconSpec? = null
@@ -17,7 +18,11 @@ val PulsoIcons.BrandSiyuan: PulsoIconSpec
         path("M9 10v10", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M15 4v10", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
+        path("M4 6.38L8 10.38L8 17.63L4 13.63Z", motion = IconMotion(Recipe.Draw))
+        path("M14 6.38L14 13.63L10 17.63L10 10.38Z", motion = IconMotion(Recipe.Draw))
+        path("M16 6.38L20 10.38L20 17.63L16 13.63Z", motion = IconMotion(Recipe.Draw))
         path("M3 20V4l6 6 6-6 6 6v10l-6-6-6 6-6-6", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M9 10v10", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
-        path("M15 4v10", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
+        path("M3.88 14.88L3.53 14.53", motion = IconMotion(Recipe.Draw), role = SolidRole.Cut)
+        path("M9 10v10", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M15 4v10", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Line)
     }).also { _brandSiyuan = it }

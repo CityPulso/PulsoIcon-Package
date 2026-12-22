@@ -19,9 +19,9 @@ val PulsoIcons.AutomaticGearbox: PulsoIconSpec
         path("M5 7v3a1 1 0 0 0 1 1h3v7a1 1 0 0 0 1 1h3", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M9 11h4", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
-        path("M17 17v4h1a2 2 0 1 0 0 -4h-1", motion = IconMotion(Recipe.Pop, d = 0.4f, ox = 18f, oy = 19f))
+        path("M17 17v4h1a2 2 0 1 0 0 -4h-1", motion = IconMotion(Recipe.Pop, d = 0.4f, ox = 18f, oy = 19f), fill = false)
         path("M17 11h1.5a1.5 1.5 0 0 0 0 -3h-1.5v5", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 18f, oy = 10f), fill = false)
-        path("M3 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pulse, a = 0.15f, ox = 5f, oy = 5f))
+        path("M3 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pulse, a = 0.15f, ox = 5f, oy = 5f), fill = false)
         path("M5 7v3a1 1 0 0 0 1 1h3v7a1 1 0 0 0 1 1h3", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M9 11h4", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
     }).also { _automaticGearbox = it }

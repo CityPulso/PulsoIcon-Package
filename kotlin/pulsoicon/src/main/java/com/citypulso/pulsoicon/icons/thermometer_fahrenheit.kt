@@ -17,7 +17,7 @@ val PulsoIcons.ThermometerFahrenheit: PulsoIconSpec
         path("M13 12l5 0", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 15.5f, oy = 12f))
         path("M20 6h-6a1 1 0 0 0 -1 1v11", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 16.5f, oy = 12f))
     }, solid = {
-        path("M4 8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, ox = 6f, oy = 8f))
+        path("M4 8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, ox = 6f, oy = 8f), fill = false)
         path("M13 12l5 0", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 15.5f, oy = 12f), fill = false)
         path("M20 6h-6a1 1 0 0 0 -1 1v11", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 16.5f, oy = 12f), fill = false)
     }).also { _thermometerFahrenheit = it }

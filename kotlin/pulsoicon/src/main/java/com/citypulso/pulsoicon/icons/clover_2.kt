@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _clover2: PulsoIconSpec? = null
@@ -19,9 +20,21 @@ val PulsoIcons.Clover2: PulsoIconSpec
         path("M7.56 7.603a2.104 2.104 0 0 0 -2.95 0a2.04 2.04 0 0 0 0 2.912l.39 .485l-.39 .485a2.04 2.04 0 0 0 0 2.912a2.104 2.104 0 0 0 2.95 0", motion = IconMotion(Recipe.Pop, d = 0.24f, a = 0.15f, ox = 6.5f, oy = 11f))
         path("M15 15l6 6", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
+        path("M8.88 5L9.75 5.25L10.25 5.75L10.75 6L11.25 6L11.75 5.75L12.25 5.25L13.13 5L13.75 5.38L14 6.25L13.88 6.63L11 9.63L8.13 6.63L8 6.25L8.13 5.63L8.5 5.13Z", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 11f, oy = 7f))
+        path("M6 8L6.63 8.13L7.13 8.5L9.63 11L7.13 13.5L6.25 14L5.38 13.75L5 13.13L5.25 12.25L5.75 11.75L6 11.25L6 10.75L5.75 10.25L5.25 9.75L5 8.88L5.38 8.25Z", motion = IconMotion(Recipe.Pop, d = 0.24f, a = 0.15f, ox = 6.5f, oy = 11f))
+        path("M15.75 8L16.63 8.25L17 8.88L16.75 9.75L16.25 10.25L16 10.75L16 11.25L16.25 11.75L16.75 12.25L17 13.13L16.63 13.75L16 14L15.38 13.88L14.88 13.5L12.38 11L14.88 8.5Z", motion = IconMotion(Recipe.Pop, d = 0.08f, a = 0.15f, ox = 15.5f, oy = 11f))
+        path("M11 12.38L13.88 15.38L14 16L13.75 16.63L13.5 16.88L13.13 17L12.5 16.88L11.25 16L10.75 16L10.25 16.25L9.75 16.75L9.13 17L8.5 16.88L8.25 16.63L8 16L8.13 15.38Z", motion = IconMotion(Recipe.Pop, d = 0.16f, a = 0.15f, ox = 11f, oy = 15f))
         path("M11 11l-3.397 -3.44a2.104 2.104 0 0 1 0 -2.95a2.04 2.04 0 0 1 2.912 0l.485 .39l.485 -.39a2.04 2.04 0 0 1 2.912 0a2.104 2.104 0 0 1 0 2.95l-3.397 3.44", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 11f, oy = 7f), fill = false)
+        path("M11 11L7.6 7.56L7.16 6.88", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 11f, oy = 7f), role = SolidRole.Cut)
+        path("M14.84 6.88L14.4 7.56L11 11", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 11f, oy = 7f), role = SolidRole.Cut)
         path("M11 11l-3.397 3.44a2.104 2.104 0 0 0 0 2.95a2.04 2.04 0 0 0 2.912 0l.485 -.39l.485 .39a2.04 2.04 0 0 0 2.912 0a2.104 2.104 0 0 0 0 -2.95l-3.397 -3.44", motion = IconMotion(Recipe.Pop, d = 0.16f, a = 0.15f, ox = 11f, oy = 15f), fill = false)
+        path("M11 11L7.6 14.44L7.16 15.12", motion = IconMotion(Recipe.Pop, d = 0.16f, a = 0.15f, ox = 11f, oy = 15f), role = SolidRole.Cut)
+        path("M14.98 15.71L14.84 15.12L14.4 14.44L11 11", motion = IconMotion(Recipe.Pop, d = 0.16f, a = 0.15f, ox = 11f, oy = 15f), role = SolidRole.Cut)
         path("M14.44 7.603a2.104 2.104 0 0 1 2.95 0a2.04 2.04 0 0 1 0 2.912l-.39 .485l.39 .485a2.04 2.04 0 0 1 0 2.912a2.104 2.104 0 0 1 -2.95 0", motion = IconMotion(Recipe.Pop, d = 0.08f, a = 0.15f, ox = 15.5f, oy = 11f), fill = false)
+        path("M14.44 7.6L15.12 7.16", motion = IconMotion(Recipe.Pop, d = 0.08f, a = 0.15f, ox = 15.5f, oy = 11f), role = SolidRole.Cut)
+        path("M15.71 14.98L15.12 14.84L14.44 14.4", motion = IconMotion(Recipe.Pop, d = 0.08f, a = 0.15f, ox = 15.5f, oy = 11f), role = SolidRole.Cut)
         path("M7.56 7.603a2.104 2.104 0 0 0 -2.95 0a2.04 2.04 0 0 0 0 2.912l.39 .485l-.39 .485a2.04 2.04 0 0 0 0 2.912a2.104 2.104 0 0 0 2.95 0", motion = IconMotion(Recipe.Pop, d = 0.24f, a = 0.15f, ox = 6.5f, oy = 11f), fill = false)
-        path("M15 15l6 6", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
+        path("M7.56 7.6L6.88 7.16", motion = IconMotion(Recipe.Pop, d = 0.24f, a = 0.15f, ox = 6.5f, oy = 11f), role = SolidRole.Cut)
+        path("M6.88 14.84L7.56 14.4", motion = IconMotion(Recipe.Pop, d = 0.24f, a = 0.15f, ox = 6.5f, oy = 11f), role = SolidRole.Cut)
+        path("M15 15l6 6", motion = IconMotion(Recipe.Draw, d = 0.3f), role = SolidRole.Line)
     }).also { _clover2 = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _externalLink: PulsoIconSpec? = null
@@ -18,6 +19,6 @@ val PulsoIcons.ExternalLink: PulsoIconSpec
         path("M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 10.5f, oy = 13.5f))
     }, solid = {
         path("M15 3h6v6", motion = IconMotion(Recipe.Shoot, d = 0.05f, x = 1f, y = -1f, a = 3f, ox = 15.5f, oy = 8.5f), fill = false)
-        path("M10 14 21 3", motion = IconMotion(Recipe.Shoot, d = 0.05f, x = 1f, y = -1f, a = 3f, ox = 15.5f, oy = 8.5f), fill = false)
-        path("M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 10.5f, oy = 13.5f), fill = false)
+        path("M10 14 21 3", motion = IconMotion(Recipe.Shoot, d = 0.05f, x = 1f, y = -1f, a = 3f, ox = 15.5f, oy = 8.5f), role = SolidRole.Line)
+        path("M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6L11 13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 10.5f, oy = 13.5f))
     }).also { _externalLink = it }

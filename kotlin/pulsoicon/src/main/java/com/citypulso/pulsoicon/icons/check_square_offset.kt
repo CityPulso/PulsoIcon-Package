@@ -16,6 +16,6 @@ val PulsoIcons.CheckSquareOffset: PulsoIconSpec
         path("M3 12V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("m3.5 17.5 3 3 6-6", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 8f, oy = 17.5f))
     }, solid = {
-        path("M3 12V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M3 12V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7L12 12Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("m3.5 17.5 3 3 6-6", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 8f, oy = 17.5f), fill = false)
     }).also { _checkSquareOffset = it }

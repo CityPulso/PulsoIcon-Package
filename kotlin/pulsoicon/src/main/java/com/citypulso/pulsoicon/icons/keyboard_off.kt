@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _keyboardOff: PulsoIconSpec? = null
@@ -24,14 +25,15 @@ val PulsoIcons.KeyboardOff: PulsoIconSpec
         path("M6 8h.01", motion = IconMotion(Recipe.Fade, d = 0.21f, ox = 12f, oy = 12f))
         path("M8 12h.01", motion = IconMotion(Recipe.Fade, d = 0.24f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M3.5 5.13L3.75 5.13L5.63 7L5 7.75L5 8.25L5.5 8.88L6.25 9L7 8.38L13.63 15L6.75 15L6 15.75L6 16.25L6.5 16.88L6.75 17L15.63 17L17.63 19L3.88 19L3.5 18.88L3.13 18.5L3 18.13L3 5.88L3.13 5.5Z", motion = IconMotion(Recipe.Fade, d = 0.18f, ox = 12f, oy = 12f))
         path("M 20 4 A2 2 0 0 1 22 6", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 12f), fill = false)
         path("M 22 6 L 22 16.41", motion = IconMotion(Recipe.Fade, d = 0.03f, ox = 12f, oy = 12f), fill = false)
-        path("M 7 16 L 16 16", motion = IconMotion(Recipe.Fade, d = 0.06f, ox = 12f, oy = 12f), fill = false)
+        path("M 7 16 L 16 16", motion = IconMotion(Recipe.Fade, d = 0.06f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M 9.69 4 L 20 4", motion = IconMotion(Recipe.Fade, d = 0.09f, ox = 12f, oy = 12f), fill = false)
         path("M14 8h.01", motion = IconMotion(Recipe.Fade, d = 0.12f, ox = 12f, oy = 12f), fill = false)
         path("M18 8h.01", motion = IconMotion(Recipe.Fade, d = 0.15f, ox = 12f, oy = 12f), fill = false)
         path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
         path("M20 20H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2", motion = IconMotion(Recipe.Fade, d = 0.18f, ox = 12f, oy = 12f), fill = false)
-        path("M6 8h.01", motion = IconMotion(Recipe.Fade, d = 0.21f, ox = 12f, oy = 12f), fill = false)
-        path("M8 12h.01", motion = IconMotion(Recipe.Fade, d = 0.24f, ox = 12f, oy = 12f), fill = false)
+        path("M6 8h.01", motion = IconMotion(Recipe.Fade, d = 0.21f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M8 12h.01", motion = IconMotion(Recipe.Fade, d = 0.24f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _keyboardOff = it }

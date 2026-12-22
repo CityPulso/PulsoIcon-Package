@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _multiplePagesPlus: PulsoIconSpec? = null
@@ -23,6 +24,6 @@ val PulsoIcons.MultiplePagesPlus: PulsoIconSpec
         path("M4.992 19V 16", motion = IconMotion(Recipe.Pop, ox = 5f, oy = 19f), fill = false)
         path("M4.992 19V 22", motion = IconMotion(Recipe.Pop, ox = 5f, oy = 19f), fill = false)
         path("M7 2L16.5 2L21 6.5V19", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1f), fill = false)
-        path("M11 22H16.5C17.3284 22 18 21.3284 18 20.5V8.74853C18 8.5894 17.9368 8.43679 17.8243 8.32426L14.6757 5.17574C14.5632 5.06321 14.4106 5 14.2515 5H4.5C3.67157 5 3 5.67157 3 6.5V13", fill = false)
-        path("M14 5V8.4C14 8.73137 14.2686 9 14.6 9H18", fill = false)
+        path("M11 22H16.5C17.3284 22 18 21.3284 18 20.5V8.74853C18 8.5894 17.9368 8.43679 17.8243 8.32426L14.6757 5.17574C14.5632 5.06321 14.4106 5 14.2515 5H4.5C3.67157 5 3 5.67157 3 6.5V13L11 13Z")
+        path("M14 5V8.4C14 8.73137 14.2686 9 14.6 9H18", role = SolidRole.Line)
     }).also { _multiplePagesPlus = it }

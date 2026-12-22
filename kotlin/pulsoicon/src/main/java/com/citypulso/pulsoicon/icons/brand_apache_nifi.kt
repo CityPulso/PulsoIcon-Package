@@ -18,8 +18,11 @@ val PulsoIcons.BrandApacheNifi: PulsoIconSpec
         rect(13.5f, 15f, 7f, 6f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17f, oy = 18f))
         path("M17 15v6M13.5 18h7", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17f, oy = 18f))
     }, solid = {
+        path("M14.5 16L16 16L16 17L14.5 17Z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17f, oy = 18f))
+        path("M18 16L19.5 16L19.5 17L18 17Z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17f, oy = 18f))
+        path("M14.5 19L16 19L16 20L14.5 20Z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17f, oy = 18f))
+        path("M18 19L19.5 19L19.5 20L18 20Z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17f, oy = 18f))
         path("M12 21A6.5 6.5 0 0 1 3.5 14.5C3.5 10.5 7 6.5 10 2.5c3 4 6 7.5 6.5 10.5", motion = IconMotion(Recipe.Drop, y = -1f, a = 3f), fill = false)
-        rect(13.5f, 15f, 7f, 6f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17f, oy = 18f))
-        path("M17 15v 6", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17f, oy = 18f), role = SolidRole.Line)
-        path("M13.5 18h 7", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17f, oy = 18f), role = SolidRole.Line)
+        rect(13.5f, 15f, 7f, 6f, 0.5f, 0.5f, motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17f, oy = 18f), fill = false)
+        path("M17 15v6M13.5 18h7", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17f, oy = 18f), role = SolidRole.Line)
     }).also { _brandApacheNifi = it }

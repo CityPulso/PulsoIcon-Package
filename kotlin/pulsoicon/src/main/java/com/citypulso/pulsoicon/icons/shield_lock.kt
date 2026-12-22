@@ -17,7 +17,7 @@ val PulsoIcons.ShieldLock: PulsoIconSpec
         path("M19 17v-2a2 2 0 00-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 17f, oy = 15f))
         rect(13f, 17f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.15f, a = 0.8f, ox = 17f, oy = 19.5f))
     }, solid = {
-        path("M20 9.807V6a1 1 0 00-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 00-1.52 0C9.5 3.8 7 5 5 5a1 1 0 00-1 1v7c0 3.88 2.107 6.254 5 7.796", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 11.398f), fill = false)
-        path("M19 17v-2a2 2 0 00-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 17f, oy = 15f))
+        path("M20 9.807V6a1 1 0 00-1-1c-2 0-4.49-1.19-6.24-2.72a1.17 1.17 0 00-1.52 0C9.5 3.8 7 5 5 5a1 1 0 00-1 1v7c0 3.88 2.107 6.254 5 7.796L9 9.807Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 11.398f))
+        path("M19 17v-2a2 2 0 00-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 17f, oy = 15f), fill = false)
         rect(13f, 17f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.15f, a = 0.8f, ox = 17f, oy = 19.5f))
     }).also { _shieldLock = it }

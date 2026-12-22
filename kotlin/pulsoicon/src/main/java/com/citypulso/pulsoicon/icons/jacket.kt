@@ -20,7 +20,7 @@ val PulsoIcons.Jacket: PulsoIconSpec
         path("M8.5 14h1", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f))
         path("M14.5 14h1", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f))
     }, solid = {
-        path("M9 3 4.3 4.6A2 2 0 0 0 3 6.5V17a1 1 0 0 0 1 1h2v2a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-2h2a1 1 0 0 0 1-1V6.5a2 2 0 0 0-1.3-1.9L15 3", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f))
+        path("M9 3 4.3 4.6A2 2 0 0 0 3 6.5V17a1 1 0 0 0 1 1h2v2a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-2h2a1 1 0 0 0 1-1V6.5a2 2 0 0 0-1.3-1.9L15 3Z", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f))
         path("M9 3V2h6v1l-3 2z", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f))
         path("M12 5v16", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 13f), role = SolidRole.Line)
         path("M8.5 14h1", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f), role = SolidRole.Line)

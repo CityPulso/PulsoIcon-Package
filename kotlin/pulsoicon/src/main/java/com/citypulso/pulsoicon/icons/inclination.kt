@@ -16,6 +16,6 @@ val PulsoIcons.Inclination: PulsoIconSpec
         path("M22 19H3.41074C2.88164 19 2.61154 18.3649 2.97855 17.9838L16.4444 4", motion = IconMotion(Recipe.Tilt, a = 4f, ox = 3f, oy = 19f))
         path("M20 16C19.5 12.5 19 11 17 8", motion = IconMotion(Recipe.Draw))
     }, solid = {
-        path("M22 19H3.41074C2.88164 19 2.61154 18.3649 2.97855 17.9838L16.4444 4", motion = IconMotion(Recipe.Tilt, a = 4f, ox = 3f, oy = 19f))
+        path("M22 19H3.41074C2.88164 19 2.61154 18.3649 2.97855 17.9838L16.4444 4", motion = IconMotion(Recipe.Tilt, a = 4f, ox = 3f, oy = 19f), fill = false)
         path("M20 16C19.5 12.5 19 11 17 8", motion = IconMotion(Recipe.Draw), fill = false)
     }).also { _inclination = it }

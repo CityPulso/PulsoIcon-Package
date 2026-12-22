@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandSonarqubeCloud: PulsoIconSpec? = null
@@ -19,9 +20,16 @@ val PulsoIcons.BrandSonarqubeCloud: PulsoIconSpec
         path("M14 2.5a8 8 0 0 1 7.5 7.5", motion = IconMotion(Recipe.Draw, d = 0.25f))
         path("M15 5.5a5 5 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Draw, d = 0.32f))
     }, solid = {
+        path("M10.5 6.5L10.63 6.63L11.63 6.75L12.63 7.38L13.25 8.38L13.38 9.38L13.5 9.5L13.38 9.63L13.25 10.63L12.88 11.25L11 12.38L10.5 12.38L9 11.38L8.13 11.13L7.75 10.63L7.63 9.63L7.5 9.5L7.63 9.38L7.75 8.38L8.38 7.38L9.38 6.75L10.38 6.63Z", motion = IconMotion(Recipe.Pop, ox = 10.5f, oy = 9.5f))
+        path("M14.5 13L14.63 13.13L15.63 13.25L16.63 13.88L17.25 14.88L17.38 15.88L17.5 16L17.38 16.13L17.25 17.13L16.63 18.13L15.63 18.75L14.63 18.88L14.5 19L14.38 18.88L13.38 18.75L12.75 18.38L12.38 18.13L11.88 17.25L11.88 16.63L12 16.5L11.88 14.75L12.13 14.25L12.5 14.13L13.5 13.38Z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 14.5f, oy = 16f))
+        path("M6.38 13.13L7 13.13L8.5 14.13L9.38 14.38L9.63 14.75L9.63 15.38L9.5 15.5L9.63 17.25L9.38 17.75L9.13 18.13L8.13 18.75L7.13 18.88L7 19L6.88 18.88L5.88 18.75L4.88 18.13L4.25 17.13L4.13 16.13L4 16L4.13 15.88L4.25 14.88L4.88 13.88L5.88 13.25L6.25 13.25Z", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 7f, oy = 16f))
         circle(10.5f, 9.5f, 4f, motion = IconMotion(Recipe.Pop, ox = 10.5f, oy = 9.5f), fill = false)
+        path("M14.07 11.22L13.33 12.33L12.03 13.2L10.5 13.5L8.97 13.2L7.67 12.33L7.05 11.4", motion = IconMotion(Recipe.Pop, ox = 10.5f, oy = 9.5f), role = SolidRole.Cut)
         circle(7f, 16f, 4f, motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 7f, oy = 16f), fill = false)
+        path("M11 16L10.7 17.53L10.32 18.09", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 7f, oy = 16f), role = SolidRole.Cut)
+        path("M6.56 12.09L7 12L8.53 12.3L9.83 13.17L10.7 14.47L11 16", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 7f, oy = 16f), role = SolidRole.Cut)
         circle(14.5f, 16f, 4f, motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 14.5f, oy = 16f), fill = false)
+        path("M11.18 18.09L10.8 17.53L10.5 16L10.8 14.47L11.67 13.17L12.78 12.43L12.97 12.3L14.5 12", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 14.5f, oy = 16f), role = SolidRole.Cut)
         path("M14 2.5a8 8 0 0 1 7.5 7.5", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
         path("M15 5.5a5 5 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Draw, d = 0.32f), fill = false)
     }).also { _brandSonarqubeCloud = it }

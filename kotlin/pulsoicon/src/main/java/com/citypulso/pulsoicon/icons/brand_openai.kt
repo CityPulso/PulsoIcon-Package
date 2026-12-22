@@ -17,7 +17,7 @@ val PulsoIcons.BrandOpenai: PulsoIconSpec
         ellipse(12f, 12f, 3.5f, 8.5f, matrix = floatArrayOf(0.5f, 0.866025f, -0.866025f, 0.5f, 16.392305f, -4.392305f))
         ellipse(12f, 12f, 3.5f, 8.5f, matrix = floatArrayOf(-0.5f, 0.866025f, -0.866025f, -0.5f, 28.392305f, 7.607695f))
     }, solid = {
-        ellipse(12f, 12f, 3.5f, 8.5f)
-        ellipse(12f, 12f, 3.5f, 8.5f, matrix = floatArrayOf(0.5f, 0.866025f, -0.866025f, 0.5f, 16.392305f, -4.392305f))
-        ellipse(12f, 12f, 3.5f, 8.5f, matrix = floatArrayOf(-0.5f, 0.866025f, -0.866025f, -0.5f, 28.392305f, 7.607695f))
+        ellipse(12f, 12f, 3.5f, 8.5f, fill = false)
+        ellipse(12f, 12f, 3.5f, 8.5f, fill = false, matrix = floatArrayOf(0.5f, 0.866025f, -0.866025f, 0.5f, 16.392305f, -4.392305f))
+        ellipse(12f, 12f, 3.5f, 8.5f, fill = false, matrix = floatArrayOf(-0.5f, 0.866025f, -0.866025f, -0.5f, 28.392305f, 7.607695f))
     }).also { _brandOpenai = it }

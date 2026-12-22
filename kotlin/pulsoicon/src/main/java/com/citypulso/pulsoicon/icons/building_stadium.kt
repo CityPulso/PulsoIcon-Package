@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _buildingStadium: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.BuildingStadium: PulsoIconSpec
         path("M15 6h4v-3h-4v7", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 10f, ox = 15f, oy = 10f))
         path("M7 6h4v-3h-4v7", motion = IconMotion(Recipe.Swing, a = 10f, ox = 7f, oy = 10f))
     }, solid = {
-        path("M4 12a8 2 0 1 0 16 0a8 2 0 1 0 -16 0")
-        path("M4 12v7c0 .94 2.51 1.785 6 2v-3h4v3c3.435 -.225 6 -1.07 6 -2v-7", fill = false)
+        path("M4 12a8 2 0 1 0 16 0a8 2 0 1 0 -16 0", role = SolidRole.Line)
+        path("M4 12v7c0 .94 2.51 1.785 6 2v-3h4v3c3.435 -.225 6 -1.07 6 -2v-7Z")
         path("M15 6h4v-3h-4v7", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 10f, ox = 15f, oy = 10f), fill = false)
         path("M7 6h4v-3h-4v7", motion = IconMotion(Recipe.Swing, a = 10f, ox = 7f, oy = 10f), fill = false)
     }).also { _buildingStadium = it }

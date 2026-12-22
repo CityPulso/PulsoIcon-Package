@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _bedReady: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.BedReady: PulsoIconSpec
         path("M21 8L13 8L13 6")
         path("M16 20L18 22L22 18", motion = IconMotion(Recipe.Draw))
     }, solid = {
-        path("M21 16V4C21 2.89543 20.1046 2 19 2H5C3.89543 2 3 2.89543 3 4V20C3 21.1046 3.89543 22 5 22H14", fill = false)
-        path("M3 8L11 8L11 6", fill = false)
-        path("M21 8L13 8L13 6", fill = false)
+        path("M21 16V4C21 2.89543 20.1046 2 19 2H5C3.89543 2 3 2.89543 3 4V20C3 21.1046 3.89543 22 5 22H14L14 16Z")
+        path("M3 8L11 8L11 6", role = SolidRole.Line)
+        path("M21 8L13 8L13 6", role = SolidRole.Line)
         path("M16 20L18 22L22 18", motion = IconMotion(Recipe.Draw), fill = false)
     }).also { _bedReady = it }

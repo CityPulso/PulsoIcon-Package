@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _buildingBurjAlArab: PulsoIconSpec? = null
@@ -20,10 +21,15 @@ val PulsoIcons.BuildingBurjAlArab: PulsoIconSpec
         path("M7 13h4", motion = IconMotion(Recipe.GrowX, d = 0.45f, ox = 7f, oy = 13f))
         path("M7 17h4", motion = IconMotion(Recipe.GrowX, d = 0.55f, ox = 7f, oy = 17f))
     }, solid = {
+        path("M8 5.25L9.5 5.75L10.75 6.38L11.5 7L11.88 7.13L12.75 8L8 8Z", motion = IconMotion(Recipe.Draw, d = 0.05f))
+        path("M8 10L14.5 10L15.25 11.5L15.38 12.25L15.63 12.63L15.63 13L15.88 13.63L15.88 14.75L16 14.88L16 16.13L15.88 16.25L15.75 17.5L15.25 19.13L14.75 20L8 20L8 18L11.25 18L12 17.25L11.88 16.5L11.25 16L8 16L8 14L11.25 14L12 13.25L11.88 12.5L11.25 12L8 12Z", motion = IconMotion(Recipe.Draw, d = 0.05f))
         path("M3 21h18", fill = false)
         path("M7 21v-18", fill = false)
         path("M7 4c5.675 .908 10 5.613 10 11.28a11 11 0 0 1 -1.605 5.72", motion = IconMotion(Recipe.Draw, d = 0.05f), fill = false)
+        path("M15.2 9.28L15.53 9.86", motion = IconMotion(Recipe.Draw, d = 0.05f), role = SolidRole.Cut)
+        path("M15.84 20.18L15.67 20.51", motion = IconMotion(Recipe.Draw, d = 0.05f), role = SolidRole.Cut)
         path("M5 9h12", motion = IconMotion(Recipe.GrowX, d = 0.35f, ox = 7f, oy = 9f), fill = false)
-        path("M7 13h4", motion = IconMotion(Recipe.GrowX, d = 0.45f, ox = 7f, oy = 13f), fill = false)
-        path("M7 17h4", motion = IconMotion(Recipe.GrowX, d = 0.55f, ox = 7f, oy = 17f), fill = false)
+        path("M7.25 9L14.25 9", motion = IconMotion(Recipe.GrowX, d = 0.35f, ox = 7f, oy = 9f), role = SolidRole.Cut)
+        path("M7 13h4", motion = IconMotion(Recipe.GrowX, d = 0.45f, ox = 7f, oy = 13f), role = SolidRole.Line)
+        path("M7 17h4", motion = IconMotion(Recipe.GrowX, d = 0.55f, ox = 7f, oy = 17f), role = SolidRole.Line)
     }).also { _buildingBurjAlArab = it }

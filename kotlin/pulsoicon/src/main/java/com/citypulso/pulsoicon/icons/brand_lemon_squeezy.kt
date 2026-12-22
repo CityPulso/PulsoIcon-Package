@@ -18,8 +18,12 @@ val PulsoIcons.BrandLemonSqueezy: PulsoIconSpec
         path("M10.82 14.47L18.15 14.15A2.2 2.2 0 1 0 16.64 10.01z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 10.82f, oy = 14.47f))
         path("M10.82 16.53L16.64 20.99A2.2 2.2 0 1 0 18.15 16.85z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 10.82f, oy = 16.53f))
     }, solid = {
+        path("M6 4.38L6.5 4.38L7 4.63L7.38 5.25L6.88 9.25L5.13 5.88L5.25 4.88Z", motion = IconMotion(Recipe.Pop, ox = 7.48f, oy = 12.55f))
+        path("M13 5.63L13.13 5.75L13.5 5.75L14 6.25L14.13 6.5L14.13 7.25L11.25 9.88L12 6.25L12.25 5.88Z", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 9.5f, oy = 12.9f))
+        path("M17.38 10.88L18.13 11.13L18.5 11.63L18.5 12.5L18 13.13L17.13 13.13L17 13.25L14.25 13.25L13.88 13.38L16.75 11.13Z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 10.82f, oy = 14.47f))
+        path("M13.88 17.63L14.25 17.75L17 17.75L17.13 17.88L18 17.88L18.5 18.5L18.5 19.38L17.88 20L17.5 20.13L17 20Z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 10.82f, oy = 16.53f))
         path("M7.48 12.55L8.43 5.27A2.2 2.2 0 1 0 4.1 6.03z", motion = IconMotion(Recipe.Pop, ox = 7.48f, oy = 12.55f), fill = false)
         path("M9.5 12.9L14.91 7.94A2.2 2.2 0 1 0 11.09 5.74z", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 9.5f, oy = 12.9f), fill = false)
-        path("M10.82 14.47L18.15 14.15A2.2 2.2 0 1 0 16.64 10.01z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 10.82f, oy = 14.47f))
-        path("M10.82 16.53L16.64 20.99A2.2 2.2 0 1 0 18.15 16.85z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 10.82f, oy = 16.53f))
+        path("M10.82 14.47L18.15 14.15A2.2 2.2 0 1 0 16.64 10.01z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 10.82f, oy = 14.47f), fill = false)
+        path("M10.82 16.53L16.64 20.99A2.2 2.2 0 1 0 18.15 16.85z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 10.82f, oy = 16.53f), fill = false)
     }).also { _brandLemonSqueezy = it }

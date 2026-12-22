@@ -19,5 +19,5 @@ val PulsoIcons.BrandCarrefour: PulsoIconSpec
     }, solid = {
         path("M9 5 3 12l6 7", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), fill = false)
         path("M15 5l6 7-6 7", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f), fill = false)
-        path("M14.5 8.5A3.5 3.5 0 0 0 14.5 15.5", motion = IconMotion(Recipe.Draw, d = 0.2f))
+        path("M14.5 8.5A3.5 3.5 0 0 0 14.5 15.5", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _brandCarrefour = it }

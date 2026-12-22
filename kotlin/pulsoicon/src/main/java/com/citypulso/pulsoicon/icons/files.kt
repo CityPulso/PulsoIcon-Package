@@ -17,7 +17,7 @@ val PulsoIcons.Files: PulsoIconSpec
         path("M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f, ox = 15f, oy = 9.5f))
         path("M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 8.866f, oy = 14.5f))
     }, solid = {
-        path("M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f, ox = 15f, oy = 9.5f), fill = false)
+        path("M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8L15 8Z", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f, ox = 15f, oy = 9.5f))
         path("M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f, ox = 15f, oy = 9.5f))
         path("M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 8.866f, oy = 14.5f), fill = false)
     }).also { _files = it }

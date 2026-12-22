@@ -19,9 +19,12 @@ val PulsoIcons.HatGlasses: PulsoIconSpec
         circle(17f, 18f, 3f, motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 18f))
         circle(7f, 18f, 3f, motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 18f))
     }, solid = {
+        path("M14.75 4L15.5 4.13L15.88 4.5L17.63 10L6.38 10L6.75 8.38L7 8L7.25 6.63L7.63 5.5L8 5.13L8.38 5L12.75 5Z", motion = IconMotion(Recipe.Float, a = 2f, ox = 12f, oy = 7f))
+        path("M7 16L8.13 16.38L8.63 16.88L9 18L8.63 19.13L8.13 19.63L7 20L5.88 19.63L5.38 19.13L5 18L5.38 16.88L5.88 16.38Z", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 18f))
+        path("M17 16L18.13 16.38L18.63 16.88L19 18L18.63 19.13L18.13 19.63L17 20L15.88 19.63L15.38 19.13L15 18L15.38 16.88L15.88 16.38Z", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 18f))
         path("M14 18a2 2 0 0 0-4 0", motion = IconMotion(Recipe.Fade, d = 0.05f, ox = 12f, oy = 17f), fill = false)
         path("m19 11-2.11-6.657a2 2 0 0 0-2.752-1.148l-1.276.61A2 2 0 0 1 12 4H8.5a2 2 0 0 0-1.925 1.456L5 11", motion = IconMotion(Recipe.Float, a = 2f, ox = 12f, oy = 7f), fill = false)
         path("M2 11h20", motion = IconMotion(Recipe.Float, a = 2f, ox = 12f, oy = 7f), fill = false)
-        circle(17f, 18f, 3f, motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 18f))
-        circle(7f, 18f, 3f, motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 18f))
+        circle(17f, 18f, 3f, motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 18f), fill = false)
+        circle(7f, 18f, 3f, motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 18f), fill = false)
     }).also { _hatGlasses = it }

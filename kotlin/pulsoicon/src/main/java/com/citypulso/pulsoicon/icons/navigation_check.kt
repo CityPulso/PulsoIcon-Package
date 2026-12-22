@@ -16,6 +16,6 @@ val PulsoIcons.NavigationCheck: PulsoIconSpec
         path("M17.487 14.894l-5.487 -11.894l-7.97 17.275c-.07 .2 -.017 .424 .135 .572c.15 .148 .374 .193 .57 .116l6.275 -2.127")
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M17.487 14.894l-5.487 -11.894l-7.97 17.275c-.07 .2 -.017 .424 .135 .572c.15 .148 .374 .193 .57 .116l6.275 -2.127", fill = false)
+        path("M17.487 14.894l-5.487 -11.894l-7.97 17.275c-.07 .2 -.017 .424 .135 .572c.15 .148 .374 .193 .57 .116l6.275 -2.127L11.01 14.894Z")
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
     }).also { _navigationCheck = it }

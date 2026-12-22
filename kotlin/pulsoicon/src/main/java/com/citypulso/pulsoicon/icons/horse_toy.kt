@@ -20,7 +20,7 @@ val PulsoIcons.HorseToy: PulsoIconSpec
         path("M8 20l2 -5h4l2 5", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 20.5f))
     }, solid = {
         path("M3.5 17.5c5.667 4.667 11.333 4.667 17 0", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 20.5f), fill = false)
-        path("M19 18.5l-2 -8.5l1 -2l2 1l1.5 -1.5l-2.5 -4.5c-5.052 .218 -5.99 3.133 -7 6h-6a3 3 0 0 0 -3 3", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 20.5f))
+        path("M19 18.5l-2 -8.5l1 -2l2 1l1.5 -1.5l-2.5 -4.5c-5.052 .218 -5.99 3.133 -7 6h-6a3 3 0 0 0 -3 3Z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 20.5f))
         path("M5 18.5l2 -9.5", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 20.5f), role = SolidRole.Line)
         path("M8 20l2 -5h4l2 5", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 20.5f), role = SolidRole.Line)
     }).also { _horseToy = it }

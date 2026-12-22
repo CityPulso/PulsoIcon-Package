@@ -17,7 +17,7 @@ val PulsoIcons.TrianglePlus2: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M18.69 12.027l-5.054 -8.437a1.914 1.914 0 0 0 -3.274 0l-8.105 13.535a1.914 1.914 0 0 0 1.636 2.871h8.107", fill = false)
+        path("M18.69 12.027l-5.054 -8.437a1.914 1.914 0 0 0 -3.274 0l-8.105 13.535a1.914 1.914 0 0 0 1.636 2.871h8.107L12 12.027Z")
         path("M16 19h6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f), fill = false)
     }).also { _trianglePlus2 = it }

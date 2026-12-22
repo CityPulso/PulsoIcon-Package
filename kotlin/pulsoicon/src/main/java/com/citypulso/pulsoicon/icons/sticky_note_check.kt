@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _stickyNoteCheck: PulsoIconSpec? = null
@@ -18,6 +19,6 @@ val PulsoIcons.StickyNoteCheck: PulsoIconSpec
         path("M21 13V9a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 15 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h6.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }, solid = {
         path("m15 19 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 18f, oy = 19f), fill = false)
-        path("M15 3v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Fold, d = 0.05f, ox = 18f, oy = 6f), fill = false)
-        path("M21 13V9a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 15 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h6.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M15 3v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Fold, d = 0.05f, ox = 18f, oy = 6f), role = SolidRole.Line)
+        path("M21 13V9a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 15 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h6.5L11.5 13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }).also { _stickyNoteCheck = it }

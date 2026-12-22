@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cameraExclamation: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.CameraExclamation: PulsoIconSpec
         path("M19 16v3", motion = IconMotion(Recipe.Draw, ox = 19f, oy = 17.5f))
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 19f, oy = 22f))
     }, solid = {
-        path("M15 20h-10a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v3.5", fill = false)
-        path("M9 13a3 3 0 1 0 6 0a3 3 0 0 0 -6 0")
+        path("M15 20h-10a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v3.5L15 12.5Z")
+        path("M9 13a3 3 0 1 0 6 0a3 3 0 0 0 -6 0", role = SolidRole.Cut)
         path("M19 16v3", motion = IconMotion(Recipe.Draw, ox = 19f, oy = 17.5f), fill = false)
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 19f, oy = 22f), fill = false)
     }).also { _cameraExclamation = it }

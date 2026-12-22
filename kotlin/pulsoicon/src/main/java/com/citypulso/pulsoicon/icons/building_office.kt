@@ -27,7 +27,7 @@ val PulsoIcons.BuildingOffice: PulsoIconSpec
         path("M17.5 13v4", motion = IconMotion(Recipe.Flicker, d = 0.15f, ox = 17.5f, oy = 15f))
     }, solid = {
         path("M2 21h20", motion = IconMotion(Recipe.GrowX, ox = 12f, oy = 21f), fill = false)
-        path("M4 21V4a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v17", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
+        path("M4 21V4a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v17Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
         path("M15 9h4a1 1 0 0 1 1 1v11", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), fill = false)
         path("M8 7h.01", motion = IconMotion(Recipe.Flicker, ox = 10f, oy = 10f), role = SolidRole.Line)
         path("M11 7h.01", motion = IconMotion(Recipe.Flicker, d = 0.06f, ox = 10f, oy = 10f), role = SolidRole.Line)
@@ -35,6 +35,6 @@ val PulsoIcons.BuildingOffice: PulsoIconSpec
         path("M11 10.5h.01", motion = IconMotion(Recipe.Flicker, d = 0.18f, ox = 10f, oy = 10f), role = SolidRole.Line)
         path("M8 14h.01", motion = IconMotion(Recipe.Flicker, d = 0.24f, ox = 10f, oy = 10f), role = SolidRole.Line)
         path("M11 14h.01", motion = IconMotion(Recipe.Flicker, d = 0.3f, ox = 10f, oy = 10f), role = SolidRole.Line)
-        path("M8 21v-3a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v3", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 9.5f, oy = 21f), role = SolidRole.Cut)
+        path("M8 21v-3a1 1 0 0 1 1-1h1a1 1 0 0 1 1 1v3", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 9.5f, oy = 21f), role = SolidRole.Line)
         path("M17.5 13v4", motion = IconMotion(Recipe.Flicker, d = 0.15f, ox = 17.5f, oy = 15f), fill = false)
     }).also { _buildingOffice = it }

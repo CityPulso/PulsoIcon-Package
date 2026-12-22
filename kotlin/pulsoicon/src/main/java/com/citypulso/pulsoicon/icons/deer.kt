@@ -22,8 +22,8 @@ val PulsoIcons.Deer: PulsoIconSpec
         path("M13.5 13h.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 13f))
     }, solid = {
         path("M9 10h6l-1 8a2 2 0 0 1-4 0Z", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f))
-        path("M9 10.5c-1.5 1-4 .5-5-1 1.5-1 3.5-1 5 0", motion = IconMotion(Recipe.Swing, d = 0.1f, a = -12f, ox = 9f, oy = 10f))
-        path("M15 10.5c1.5 1 4 .5 5-1-1.5-1-3.5-1-5 0", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 12f, ox = 15f, oy = 10f))
+        path("M9 10.5c-1.5 1-4 .5-5-1 1.5-1 3.5-1 5 0", motion = IconMotion(Recipe.Swing, d = 0.1f, a = -12f, ox = 9f, oy = 10f), fill = false)
+        path("M15 10.5c1.5 1 4 .5 5-1-1.5-1-3.5-1-5 0", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 12f, ox = 15f, oy = 10f), fill = false)
         path("M10 10L8 6 5 4.5", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f), fill = false)
         path("M8 6V 2.5", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f), fill = false)
         path("M14 10l 2 -4 3 -1.5", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f), fill = false)

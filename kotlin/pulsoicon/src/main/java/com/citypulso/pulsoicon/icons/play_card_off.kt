@@ -19,7 +19,8 @@ val PulsoIcons.PlayCardOff: PulsoIconSpec
         path("M13.716 13.712l-1.716 2.288l-3 -4l1.29 -1.72", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M12.832 8.445a1 1 0 00-1.589-.098l-2.075 3.098a1 1 0 000 1.11l2 3a1 1 0 001.664 0l2-3a1 1 0 000-1.11z", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 12f), role = SolidRole.Cut)
-        rect(5f, 2f, 14f, 20f, 2f, 2f, motion = IconMotion(Recipe.Flip, ox = 12f, oy = 12f))
+        path("M7 3h 10 a 2 2 0 0 1 2 2 v 10L19 19a 2 2 0 0 1 -2 2 h -10 a 2 2 0 0 1 -2 -2 v -14Z", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 12f))
+        path("M16 18h.01", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M13.716 13.712l-1.716 2.288l-3 -4l1.29 -1.72", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _playCardOff = it }

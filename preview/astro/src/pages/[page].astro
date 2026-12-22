@@ -21,7 +21,7 @@ const { letter, names } = current;
 const counts = new Map(LETTERS.map((l) => [l, ICON_NAMES.filter((n) => n.startsWith(l)).length]));
 const siblings = PARTS.filter((p) => p.letter === letter);
 const ICONS_DIR = fileURLToPath(new URL("../../../../packages/astro/src/icons/", import.meta.url));
-// Not import.meta.glob: that puts all 9955 components in the page's module graph, and the dev server's CSS collection
+// Not import.meta.glob: that puts all 10380 components in the page's module graph, and the dev server's CSS collection
 // compiles every one of them on the first request (about a minute).
 const icons = await Promise.all(
   names.map(async (name) => ({ name, Icon: ((await import(/* @vite-ignore */ `${ICONS_DIR}${name}.astro`)) as IconModule).default })),

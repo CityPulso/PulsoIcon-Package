@@ -1,6 +1,5 @@
 import { icon } from "../icon.js";
 
-// Solid from Phosphor Icons "volleyball" fill (MIT, Copyright (c) 2023 Phosphor Icons).
 export const Volleyball = icon("Volleyball", "volleyball", {
   nodes: [
     ["path", { d: "M11 7a16 16 20 0 1 10.98 4.362" }, { r: "spin", a: 180, o: [12, 12] }],
@@ -9,15 +8,5 @@ export const Volleyball = icon("Volleyball", "volleyball", {
     ["path", { d: "M20.66 17A13 13 0 0 0 12 12a13 13 0 0 1 0-10" }, { r: "spin", a: 180, o: [12, 12] }],
     ["path", { d: "M8.17 15.366a16 16 0 0 1-1.713-11.69" }, { r: "spin", a: 180, o: [12, 12] }],
     ["circle", { cx: "12", cy: "12", r: "10" }, { r: "spin", a: 180, o: [12, 12] }],
-  ],
-  solid: [
-    [
-      "path",
-      {
-        d: "M12 2.25A9.75 9.75 0 1 0 21.75 12 9.76 9.76 0 0 0 12 2.25Zm8.215 9H17.003a9.767 9.767 0 0 0-3.354-7.334A8.267 8.267 0 0 1 20.215 11.25ZM4.175 14.613A8.245 8.245 0 0 1 7.244 5.262L8.849 8.042a9.763 9.763 0 0 0-4.674 6.571ZM5.522 17.103a8.25 8.25 0 0 1 4.077-7.762L11.134 12 7.244 18.738A8.308 8.308 0 0 1 5.522 17.103Zm14.141-2.048a8.25 8.25 0 0 1-8.765 0.354L12.433 12.75h7.781A8.171 8.171 0 0 1 19.663 15.054Z",
-        stroke: "none",
-      },
-      { r: "spin", a: 180, o: [12, 12] },
-    ],
   ],
 });

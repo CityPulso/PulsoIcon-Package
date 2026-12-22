@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _carCrane: PulsoIconSpec? = null
@@ -21,12 +22,19 @@ val PulsoIcons.CarCrane: PulsoIconSpec
         path("M4 12v-6l18 -3v2", motion = IconMotion(Recipe.Turn, a = -8f, ox = 4f, oy = 12f))
         path("M8 12v-4l-4 -2", motion = IconMotion(Recipe.Turn, a = -8f, ox = 4f, oy = 12f))
     }, solid = {
+        path("M5 7.63L7 8.63L7 11L5 11Z", motion = IconMotion(Recipe.Turn, a = -8f, ox = 4f, oy = 12f))
+        path("M13 8L14.25 8L14.88 10L14.88 10.38L15.38 11.63L15.38 12L16 12.88L16.25 13L20 13L20 17L19.88 16L19.38 15.13L18.5 14.38L17.5 14L16.5 14L15.5 14.38L14.38 15.5L14.13 16L14 17L13 17Z")
+        path("M16.38 8L16.5 8.13L17.38 8.25L18.63 9L19.38 9.88L19.88 11L17.25 11Z")
+        path("M4 13L11 13L11 17L8 17L7.88 16L7.38 15.13L6.88 14.63L6 14.13L5.63 14.13L5.5 14L4 14.13Z")
         path("M3 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 5f, oy = 17f), fill = false)
         path("M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 17f, oy = 17f), fill = false)
-        path("M7 18h 8", fill = false)
-        path("M19 18h 2 v -6 a 5 5 0 0 0 -5 -5 h -1 l 1.5 5 h 4.5", fill = false)
+        path("M7 18h8m4 0h2v-6a5 5 0 0 0 -5 -5h-1l1.5 5h4.5", fill = false)
+        path("M15.14 7.48L16.5 12L20.5 12", role = SolidRole.Cut)
         path("M12 18v-11h3", fill = false)
+        path("M12 17.5L12 12", role = SolidRole.Cut)
         path("M3 17v-5h9", fill = false)
+        path("M4 12L8 12", role = SolidRole.Cut)
         path("M4 12v-6l18 -3v2", motion = IconMotion(Recipe.Turn, a = -8f, ox = 4f, oy = 12f), fill = false)
         path("M8 12v-4l-4 -2", motion = IconMotion(Recipe.Turn, a = -8f, ox = 4f, oy = 12f), fill = false)
+        path("M6.22 7.11L5.11 6.56", motion = IconMotion(Recipe.Turn, a = -8f, ox = 4f, oy = 12f), role = SolidRole.Cut)
     }).also { _carCrane = it }

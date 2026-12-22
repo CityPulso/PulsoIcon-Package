@@ -20,7 +20,7 @@ val PulsoIcons.OctahedronPlus: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M21.498 12.911l.206 -.208a.984 .984 0 0 0 0 -1.407l-8.845 -8.948a1.233 1.233 0 0 0 -1.718 0l-8.845 8.949a.984 .984 0 0 0 0 1.407l8.845 8.949a1.234 1.234 0 0 0 1.718 -.001l.08 -.081", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f))
+        path("M21.498 12.911l.206 -.208a.984 .984 0 0 0 0 -1.407l-8.845 -8.948a1.233 1.233 0 0 0 -1.718 0l-8.845 8.949a.984 .984 0 0 0 0 1.407l8.845 8.949a1.234 1.234 0 0 0 1.718 -.001l.08 -.081L12.939 12.911Z", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f))
         path("M2 12c 0.004 0.086 0.103 0.178 0.296 0.246 l 8.845 2.632 c 0.459 0.163 1.259 0.163 1.718 0 l 2.634 -0.784", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M20.903 12.484l 0.801 -0.238 c 0.195 -0.07 0.294 -0.156 0.296 -0.243", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
         path("M12 2.12v19.76", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), role = SolidRole.Line)

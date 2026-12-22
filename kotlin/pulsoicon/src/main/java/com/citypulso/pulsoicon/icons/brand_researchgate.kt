@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandResearchgate: PulsoIconSpec? = null
@@ -17,9 +16,6 @@ val PulsoIcons.BrandResearchgate: PulsoIconSpec
         path("M4 6v14M2 20h4M2 6h6a3.5 3.5 0 0 1 0 7H4M7.5 13l3.5 7", motion = IconMotion(Recipe.Draw))
         path("M20.5 4.25A2.5 2.5 0 1 0 21 6h-2", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
-        path("M4 6v 14", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
-        path("M2 20h 4", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M2 6h 6 a 3.5 3.5 0 0 1 0 7 H 4", motion = IconMotion(Recipe.Draw))
-        path("M7.5 13l 3.5 7", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M4 6v14M2 20h4M2 6h6a3.5 3.5 0 0 1 0 7H4M7.5 13l3.5 7", motion = IconMotion(Recipe.Draw), fill = false)
         path("M20.5 4.25A2.5 2.5 0 1 0 21 6h-2", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
     }).also { _brandResearchgate = it }

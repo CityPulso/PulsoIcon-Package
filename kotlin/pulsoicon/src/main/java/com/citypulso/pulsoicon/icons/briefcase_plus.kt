@@ -19,7 +19,7 @@ val PulsoIcons.BriefcasePlus: PulsoIconSpec
         path("M16 17h6", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 19f, oy = 17f))
         path("M19 14v6", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 19f, oy = 17f))
     }, solid = {
-        path("M13.354 20H4a2 2 0 01-2-2V8a2 2 0 012-2h16a2 2 0 012 2v3.354", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 11f))
+        path("M13.354 20H4a2 2 0 01-2-2V8a2 2 0 012-2h16a2 2 0 012 2v3.354L13.354 11.354Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 11f))
         path("M16 11.354V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v16", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 11f), role = SolidRole.Line)
         path("M16 17h6", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 19f, oy = 17f), fill = false)
         path("M19 14v6", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 19f, oy = 17f), fill = false)

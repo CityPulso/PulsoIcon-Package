@@ -17,7 +17,8 @@ val PulsoIcons.CloudDownload: PulsoIconSpec
         path("m12 21 4-4", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = 1f, a = 2f, ox = 12f, oy = 17f))
         path("M4.393 15.269A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.436 8.284", motion = IconMotion(Recipe.Float, a = 1f, ox = 12.001f, oy = 9.642f))
     }, solid = {
+        path("M8.13 4.13L11 4.38L11.88 4.88L12.25 5.25L13 5.63L13.5 6.13L14.75 8.38L15.5 9L17.63 9L17.75 9.13L18.75 9.25L19 9.5L19.5 9.63L20.38 10.5L20.5 11L20.88 11.5L20.88 12.38L21 12.63L20.88 12.75L20.75 13.75L20.25 14.63L19.13 15.63L19.13 12L19 11.88L19 11.38L18.75 10.88L18.13 10.25L17 9.88L7 9.88L6.88 10L6.38 10L5.88 10.25L5.25 10.88L5 11.38L5 11.88L4.88 12L4.88 14.25L3.5 12.25L3.25 10.38L3.13 10.25L3.13 9.25L3.75 7.63L3.75 7.25L4.25 6.5L5.75 5L7.38 4.5Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12.001f, oy = 9.642f))
+        path("M4.393 15.269A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.436 8.284", motion = IconMotion(Recipe.Float, a = 1f, ox = 12.001f, oy = 9.642f), fill = false)
         path("M12 13v8l-4-4", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = 1f, a = 2f, ox = 12f, oy = 17f), fill = false)
         path("m12 21 4-4", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = 1f, a = 2f, ox = 12f, oy = 17f), fill = false)
-        path("M4.393 15.269A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.436 8.284", motion = IconMotion(Recipe.Float, a = 1f, ox = 12.001f, oy = 9.642f), fill = false)
     }).also { _cloudDownload = it }

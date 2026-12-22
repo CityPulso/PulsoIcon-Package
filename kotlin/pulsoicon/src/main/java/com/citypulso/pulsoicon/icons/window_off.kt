@@ -19,8 +19,10 @@ val PulsoIcons.WindowOff: PulsoIconSpec
         path("M12 3v5m0 4v9", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M12 3c-3.866 0 -7 3.272 -7 7v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1 -1v-10c0 -3.728 -3.134 -7 -7 -7", fill = false)
-        path("M5 13l14 0", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), fill = false)
-        path("M12 3l0 18", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), fill = false)
+        path("M6.166 6.19a 6.903 6.903 0 0 0 -1.166 3.81 v 10 a 1 1 0 0 0 1 1 h 12 a 1 1 0 0 0 1 -1 v -1L19 15v -5 c 0 -3.728 -3.134 -7 -7 -7 a 6.86 6.86 0 0 0 -3.804 1.158Z")
+        path("M5 13h 8", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M17 13h 2", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 3v 5", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 12v 9", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _windowOff = it }

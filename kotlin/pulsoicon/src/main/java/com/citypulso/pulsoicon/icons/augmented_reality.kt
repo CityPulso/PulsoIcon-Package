@@ -26,7 +26,6 @@ val PulsoIcons.AugmentedReality: PulsoIconSpec
         path("M4 16v2a2 2 0 0 0 2 2h2", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f), fill = false)
         path("M16 4h2a2 2 0 0 1 2 2v2", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1f), fill = false)
         path("M16 20h2a2 2 0 0 0 2 -2v-2", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f), fill = false)
-        path("M12 12.5l4 -2.5", motion = IconMotion(Recipe.Turn, d = 0.1f, a = 20f, ox = 12f, oy = 13.5f), role = SolidRole.Line)
-        path("M8 10l4 2.5v4.5l4 -2.5v-4.5l-4 -2.5l-4 2.5", motion = IconMotion(Recipe.Turn, d = 0.1f, a = 20f, ox = 12f, oy = 13.5f))
-        path("M8 10v4.5l4 2.5", motion = IconMotion(Recipe.Turn, d = 0.1f, a = 20f, ox = 12f, oy = 13.5f), fill = false)
+        path("M12 7.5l4 2.5v4.5l-4 2.5l-4 -2.5v-4.5z", motion = IconMotion(Recipe.Turn, d = 0.1f, a = 20f, ox = 12f, oy = 13.5f))
+        path("M8 10l4 2.5l4 -2.5M12 12.5v4.5", motion = IconMotion(Recipe.Turn, d = 0.1f, a = 20f, ox = 12f, oy = 13.5f), role = SolidRole.Cut)
     }).also { _augmentedReality = it }

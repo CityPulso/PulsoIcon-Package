@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _deviceImacCheck: PulsoIconSpec? = null
@@ -19,8 +20,8 @@ val PulsoIcons.DeviceImacCheck: PulsoIconSpec
         path("M10 17l-.5 4")
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M11.5 17h-7.5a1 1 0 0 1 -1 -1v-12a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v9", fill = false)
-        path("M3 13h18", fill = false)
+        path("M11.5 17h-7.5a1 1 0 0 1 -1 -1v-12a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v9L11.5 13Z")
+        path("M3 13h18", role = SolidRole.Line)
         path("M8 21h3.5", fill = false)
         path("M10 17l-.5 4", fill = false)
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)

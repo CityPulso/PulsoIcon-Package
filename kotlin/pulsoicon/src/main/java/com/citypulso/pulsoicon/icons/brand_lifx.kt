@@ -17,7 +17,7 @@ val PulsoIcons.BrandLifx: PulsoIconSpec
         path("M9.5 19h5", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 19f))
         path("M10.5 22h3", motion = IconMotion(Recipe.Flicker, d = 0.2f, ox = 12f, oy = 22f))
     }, solid = {
-        path("M9.5 16a6.5 6.5 0 1 1 5 0", motion = IconMotion(Recipe.Flicker, ox = 12f, oy = 10f), fill = false)
+        path("M9.5 16a6.5 6.5 0 1 1 5 0Z", motion = IconMotion(Recipe.Flicker, ox = 12f, oy = 10f))
         path("M9.5 19h5", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 19f), fill = false)
         path("M10.5 22h3", motion = IconMotion(Recipe.Flicker, d = 0.2f, ox = 12f, oy = 22f), fill = false)
     }).also { _brandLifx = it }

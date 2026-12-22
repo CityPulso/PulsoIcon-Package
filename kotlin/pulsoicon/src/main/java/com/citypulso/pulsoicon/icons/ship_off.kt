@@ -19,10 +19,10 @@ val PulsoIcons.ShipOff: PulsoIconSpec
         path("M5 13v-6h2m4 0h2l4 6", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 4f, ox = 12f, oy = 18f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M12 2v2", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 4f, ox = 12f, oy = 18f), fill = false)
-        path("M12 9.189V13", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 4f, ox = 12f, oy = 18f), role = SolidRole.Line)
-        path("M19 12V6a2 2 0 00-2-2H7a2 2 0 00-2 2v6", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 4f, ox = 12f, oy = 18f), fill = false)
-        path("M19.38 19A11.6 11.6 0 0021 13l-8.188-3.639a2 2 0 00-1.624 0L3 13.001a11.6 11.6 0 002.81 7.76", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 4f, ox = 12f, oy = 18f))
-        path("M2 20c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1s1.2 1 2.5 1c2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), role = SolidRole.Line)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M6 8L6.63 8L10.63 12L6 12Z", motion = IconMotion(Recipe.Draw, d = 0.15f))
+        path("M2 20a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
+        path("M4 18l-1 -5h10m4 0h4l-1.334 2.668", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 4f, ox = 12f, oy = 18f), fill = false)
+        path("M5 13v-6h2m4 0h2l4 6", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 4f, ox = 12f, oy = 18f), fill = false)
+        path("M5.75 7L6.25 7", motion = IconMotion(Recipe.Sway, d = 0.05f, a = 4f, ox = 12f, oy = 18f), role = SolidRole.Cut)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _shipOff = it }

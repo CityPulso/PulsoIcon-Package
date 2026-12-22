@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _mailPen: PulsoIconSpec? = null
@@ -18,6 +19,6 @@ val PulsoIcons.MailPen: PulsoIconSpec
         path("m22 7-8.991 5.727a2 2 0 01-2.009 0L2 7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }, solid = {
         path("M15.363 17.634a2 2 0 00-.506.854l-.837 2.87a.5.5 0 00.62.62l2.87-.837a2 2 0 00.854-.506l3.013-3.009a1 1 0 10-3.004-3.004z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 15f, oy = 21f))
-        path("M22 10.38V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h6.25", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("m22 7-8.991 5.727a2 2 0 01-2.009 0L2 7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M22 10.38V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h6.25L10.25 10.38Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("m22 7-8.991 5.727a2 2 0 01-2.009 0L2 7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _mailPen = it }

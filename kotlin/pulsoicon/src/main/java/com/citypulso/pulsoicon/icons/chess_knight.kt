@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _chessKnight: PulsoIconSpec? = null
@@ -19,9 +20,16 @@ val PulsoIcons.ChessKnight: PulsoIconSpec
         path("m17 8 1.53-1.53", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 11.768f, oy = 10f))
         path("M9.713 12.185 7 18", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 11.768f, oy = 10f))
     }, solid = {
-        path("M5 20a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.06f, ox = 12f, oy = 20f))
+        path("M6.75 3L12.38 3L12.5 3.13L13.25 3.13L14.88 3.75L14 4.75L14 5.25L14.5 5.88L15.25 6L16.38 5L17 5.63L17.25 6.38L16.13 7.5L16 8.25L16.75 9L17.25 9L17.88 8.5L18 8.63L18 10.13L17.88 10.25L17.88 11.13L17.75 11.25L17.5 13L17.25 13.38L17.25 13.75L16.5 15.75L15.88 17L8.63 17L10.5 13L10.5 12.75L10.75 12.38L10.75 11.88L10 11.13L9.25 11.25L8.75 11.75L8 13.38L6.88 12.88L6.38 12.5L6.13 12.5L5.63 12L5.63 11.63L5.5 11.5L5.63 11.13L8 5.38L7.88 4.5Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 11.768f, oy = 10f))
+        path("M6.88 19L17.13 19L17.5 19.13L17.88 19.5L18 19.88L18 21L6 21L6 19.88L6.13 19.5L6.5 19.13Z", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.06f, ox = 12f, oy = 20f))
+        path("M5 20a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.06f, ox = 12f, oy = 20f), fill = false)
+        path("M7.5 18L16.75 18", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.06f, ox = 12f, oy = 20f), role = SolidRole.Cut)
         path("M16.5 18c1-2 2.5-5 2.5-9a7 7 0 0 0-7-7H6.635a1 1 0 0 0-.768 1.64L7 5l-2.32 5.802a2 2 0 0 0 .95 2.526l2.87 1.456", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 11.768f, oy = 10f), fill = false)
+        path("M16.5 18L16.8 17.4", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 11.768f, oy = 10f), role = SolidRole.Cut)
         path("m15 5 1.425-1.425", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 11.768f, oy = 10f), fill = false)
+        path("M15 5L15.95 4.05", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 11.768f, oy = 10f), role = SolidRole.Cut)
         path("m17 8 1.53-1.53", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 11.768f, oy = 10f), fill = false)
+        path("M17 8L18.02 6.98", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 11.768f, oy = 10f), role = SolidRole.Cut)
         path("M9.713 12.185 7 18", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 11.768f, oy = 10f), fill = false)
+        path("M9.71 12.19L8.46 14.87", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 11.768f, oy = 10f), role = SolidRole.Cut)
     }).also { _chessKnight = it }

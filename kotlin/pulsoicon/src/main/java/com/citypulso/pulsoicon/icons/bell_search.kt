@@ -18,7 +18,7 @@ val PulsoIcons.BellSearch: PulsoIconSpec
         path("M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Tilt, a = 14f, ox = 18f, oy = 18f))
         path("M20.2 20.2l1.8 1.8", motion = IconMotion(Recipe.Tilt, a = 14f, ox = 18f, oy = 18f))
     }, solid = {
-        path("M11 17h-7a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6a2 2 0 1 1 4 0a7 7 0 0 1 4 6", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f), fill = false)
+        path("M11 17h-7a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6a2 2 0 1 1 4 0a7 7 0 0 1 4 6L11 11Z", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f))
         path("M9 17v1a3 3 0 0 0 2.685 2.984", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f), fill = false)
         path("M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Tilt, a = 14f, ox = 18f, oy = 18f))
         path("M20.2 20.2l1.8 1.8", motion = IconMotion(Recipe.Tilt, a = 14f, ox = 18f, oy = 18f), fill = false)

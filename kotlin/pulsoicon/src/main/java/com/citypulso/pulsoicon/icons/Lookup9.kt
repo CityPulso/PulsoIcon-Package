@@ -7,6 +7,52 @@ import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 
 internal fun chunk9(key: String): PulsoIconSpec? = when (key) {
+    "brand-turborepo" -> PulsoIcons.BrandTurborepo
+    "brand-turbosquid" -> PulsoIcons.BrandTurbosquid
+    "brand-turkish-airlines" -> PulsoIcons.BrandTurkishAirlines
+    "brand-turso" -> PulsoIcons.BrandTurso
+    "brand-tuta" -> PulsoIcons.BrandTuta
+    "brand-tuxedo-computers" -> PulsoIcons.BrandTuxedoComputers
+    "brand-tv4-play" -> PulsoIcons.BrandTv4Play
+    "brand-twenty" -> PulsoIcons.BrandTwenty
+    "brand-twilio" -> PulsoIcons.BrandTwilio
+    "brand-twinkly" -> PulsoIcons.BrandTwinkly
+    "brand-twinmotion" -> PulsoIcons.BrandTwinmotion
+    "brand-twitch" -> PulsoIcons.BrandTwitch
+    "brand-twitter" -> PulsoIcons.BrandTwitter
+    "brand-twitter-x" -> PulsoIcons.BrandTwitterX
+    "brand-typeform" -> PulsoIcons.BrandTypeform
+    "brand-typeorm" -> PulsoIcons.BrandTypeorm
+    "brand-typer" -> PulsoIcons.BrandTyper
+    "brand-typescript" -> PulsoIcons.BrandTypescript
+    "brand-typo3" -> PulsoIcons.BrandTypo3
+    "brand-u-s-news" -> PulsoIcons.BrandUSNews
+    "brand-uber" -> PulsoIcons.BrandUber
+    "brand-uber-eats" -> PulsoIcons.BrandUberEats
+    "brand-uber-text" -> PulsoIcons.BrandUberText
+    "brand-ubisoft" -> PulsoIcons.BrandUbisoft
+    "brand-ublock-origin" -> PulsoIcons.BrandUblockOrigin
+    "brand-ubuntu" -> PulsoIcons.BrandUbuntu
+    "brand-ubuntu-mate" -> PulsoIcons.BrandUbuntuMate
+    "brand-udemy" -> PulsoIcons.BrandUdemy
+    "brand-ufc" -> PulsoIcons.BrandUfc
+    "brand-uikit" -> PulsoIcons.BrandUikit
+    "brand-uipath" -> PulsoIcons.BrandUipath
+    "brand-ukca" -> PulsoIcons.BrandUkca
+    "brand-ultralytics" -> PulsoIcons.BrandUltralytics
+    "brand-ulule" -> PulsoIcons.BrandUlule
+    "brand-umami" -> PulsoIcons.BrandUmami
+    "brand-umbrel" -> PulsoIcons.BrandUmbrel
+    "brand-uml" -> PulsoIcons.BrandUml
+    "brand-unacademy" -> PulsoIcons.BrandUnacademy
+    "brand-under-armour" -> PulsoIcons.BrandUnderArmour
+    "brand-underscore-js" -> PulsoIcons.BrandUnderscoreJs
+    "brand-undertale" -> PulsoIcons.BrandUndertale
+    "brand-unicode" -> PulsoIcons.BrandUnicode
+    "brand-unilever" -> PulsoIcons.BrandUnilever
+    "brand-uniqlo" -> PulsoIcons.BrandUniqlo
+    "brand-united-airlines" -> PulsoIcons.BrandUnitedAirlines
+    "brand-united-nations" -> PulsoIcons.BrandUnitedNations
     "brand-unity" -> PulsoIcons.BrandUnity
     "brand-unjs" -> PulsoIcons.BrandUnjs
     "brand-unlicense" -> PulsoIcons.BrandUnlicense
@@ -279,6 +325,7 @@ internal fun chunk9(key: String): PulsoIconSpec? = when (key) {
     "briefcase-medical" -> PulsoIcons.BriefcaseMedical
     "briefcase-metal" -> PulsoIcons.BriefcaseMetal
     "briefcase-off" -> PulsoIcons.BriefcaseOff
+    "briefcase-pin" -> PulsoIcons.BriefcasePin
     "briefcase-plus" -> PulsoIcons.BriefcasePlus
     "bright-crown" -> PulsoIcons.BrightCrown
     "bright-star" -> PulsoIcons.BrightStar
@@ -307,6 +354,7 @@ internal fun chunk9(key: String): PulsoIconSpec? = when (key) {
     "brush" -> PulsoIcons.Brush
     "brush-cleaning" -> PulsoIcons.BrushCleaning
     "brush-off" -> PulsoIcons.BrushOff
+    "brush-paint" -> PulsoIcons.BrushPaint
     "brush-sparkle" -> PulsoIcons.BrushSparkle
     "bubble" -> PulsoIcons.Bubble
     "bubble-income" -> PulsoIcons.BubbleIncome
@@ -329,83 +377,35 @@ internal fun chunk9(key: String): PulsoIconSpec? = when (key) {
     "building-airport" -> PulsoIcons.BuildingAirport
     "building-apartment" -> PulsoIcons.BuildingApartment
     "building-arch" -> PulsoIcons.BuildingArch
+    "building-bolt" -> PulsoIcons.BuildingBolt
     "building-bridge-2" -> PulsoIcons.BuildingBridge2
     "building-burj-al-arab" -> PulsoIcons.BuildingBurjAlArab
+    "building-cancel" -> PulsoIcons.BuildingCancel
     "building-capitol" -> PulsoIcons.BuildingCapitol
     "building-carousel" -> PulsoIcons.BuildingCarousel
+    "building-check" -> PulsoIcons.BuildingCheck
     "building-circus" -> PulsoIcons.BuildingCircus
+    "building-code" -> PulsoIcons.BuildingCode
     "building-cog" -> PulsoIcons.BuildingCog
     "building-community" -> PulsoIcons.BuildingCommunity
     "building-complex" -> PulsoIcons.BuildingComplex
     "building-complex-plus" -> PulsoIcons.BuildingComplexPlus
     "building-cottage" -> PulsoIcons.BuildingCottage
+    "building-dollar" -> PulsoIcons.BuildingDollar
+    "building-down" -> PulsoIcons.BuildingDown
     "building-eiffel-tower" -> PulsoIcons.BuildingEiffelTower
     "building-estate" -> PulsoIcons.BuildingEstate
+    "building-exclamation" -> PulsoIcons.BuildingExclamation
     "building-factory-2" -> PulsoIcons.BuildingFactory2
     "building-fortress" -> PulsoIcons.BuildingFortress
+    "building-garage" -> PulsoIcons.BuildingGarage
+    "building-heart" -> PulsoIcons.BuildingHeart
+    "building-hospital-pin" -> PulsoIcons.BuildingHospitalPin
     "building-minus" -> PulsoIcons.BuildingMinus
     "building-monument" -> PulsoIcons.BuildingMonument
     "building-off" -> PulsoIcons.BuildingOff
     "building-office" -> PulsoIcons.BuildingOffice
+    "building-pause" -> PulsoIcons.BuildingPause
     "building-pavilion" -> PulsoIcons.BuildingPavilion
-    "building-plus" -> PulsoIcons.BuildingPlus
-    "building-skyscraper" -> PulsoIcons.BuildingSkyscraper
-    "building-stadium" -> PulsoIcons.BuildingStadium
-    "building-tunnel" -> PulsoIcons.BuildingTunnel
-    "building-wind-turbine" -> PulsoIcons.BuildingWindTurbine
-    "buildings" -> PulsoIcons.Buildings
-    "bulldozer" -> PulsoIcons.Bulldozer
-    "bus" -> PulsoIcons.Bus
-    "bus-front" -> PulsoIcons.BusFront
-    "bus-green" -> PulsoIcons.BusGreen
-    "bus-off" -> PulsoIcons.BusOff
-    "bus-stop" -> PulsoIcons.BusStop
-    "bus-wifi" -> PulsoIcons.BusWifi
-    "businessplan" -> PulsoIcons.Businessplan
-    "butterfly" -> PulsoIcons.Butterfly
-    "c-square" -> PulsoIcons.CSquare
-    "cable" -> PulsoIcons.Cable
-    "cable-car" -> PulsoIcons.CableCar
-    "cable-tag" -> PulsoIcons.CableTag
-    "cactus" -> PulsoIcons.Cactus
-    "cactus-off" -> PulsoIcons.CactusOff
-    "cake" -> PulsoIcons.Cake
-    "cake-off" -> PulsoIcons.CakeOff
-    "cake-roll" -> PulsoIcons.CakeRoll
-    "cake-slice" -> PulsoIcons.CakeSlice
-    "calculator" -> PulsoIcons.Calculator
-    "calculator-off" -> PulsoIcons.CalculatorOff
-    "calendar" -> PulsoIcons.Calendar
-    "calendar-1" -> PulsoIcons.Calendar1
-    "calendar-arrow-down" -> PulsoIcons.CalendarArrowDown
-    "calendar-arrow-left" -> PulsoIcons.CalendarArrowLeft
-    "calendar-arrow-right" -> PulsoIcons.CalendarArrowRight
-    "calendar-arrow-up" -> PulsoIcons.CalendarArrowUp
-    "calendar-bolt" -> PulsoIcons.CalendarBolt
-    "calendar-cancel" -> PulsoIcons.CalendarCancel
-    "calendar-check" -> PulsoIcons.CalendarCheck
-    "calendar-check-2" -> PulsoIcons.CalendarCheck2
-    "calendar-chevrons-left" -> PulsoIcons.CalendarChevronsLeft
-    "calendar-chevrons-right" -> PulsoIcons.CalendarChevronsRight
-    "calendar-clock" -> PulsoIcons.CalendarClock
-    "calendar-code" -> PulsoIcons.CalendarCode
-    "calendar-cog" -> PulsoIcons.CalendarCog
-    "calendar-days" -> PulsoIcons.CalendarDays
-    "calendar-dollar" -> PulsoIcons.CalendarDollar
-    "calendar-dot" -> PulsoIcons.CalendarDot
-    "calendar-down" -> PulsoIcons.CalendarDown
-    "calendar-due" -> PulsoIcons.CalendarDue
-    "calendar-event" -> PulsoIcons.CalendarEvent
-    "calendar-exclamation" -> PulsoIcons.CalendarExclamation
-    "calendar-fold" -> PulsoIcons.CalendarFold
-    "calendar-heart" -> PulsoIcons.CalendarHeart
-    "calendar-minus" -> PulsoIcons.CalendarMinus
-    "calendar-minus-2" -> PulsoIcons.CalendarMinus2
-    "calendar-month" -> PulsoIcons.CalendarMonth
-    "calendar-off" -> PulsoIcons.CalendarOff
-    "calendar-pause" -> PulsoIcons.CalendarPause
-    "calendar-pin" -> PulsoIcons.CalendarPin
-    "calendar-plus" -> PulsoIcons.CalendarPlus
-    "calendar-plus-2" -> PulsoIcons.CalendarPlus2
     else -> null
 }

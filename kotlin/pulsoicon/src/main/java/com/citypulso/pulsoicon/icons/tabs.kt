@@ -18,7 +18,12 @@ val PulsoIcons.Tabs: PulsoIconSpec
         path("M6.36 5a2 2 0 0 1 1.962 1.608l.356 1.784a2 2 0 0 0 1.962 1.608h8.36a2 2 0 0 1 2 2", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M12.36 5a2 2 0 0 1 1.962 1.608l.356 1.784a2 2 0 0 0 1.962 1.608", motion = IconMotion(Recipe.Draw))
     }, solid = {
-        path("M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10")
-        path("M6.36 5a2 2 0 0 1 1.962 1.608l.356 1.784a2 2 0 0 0 1.962 1.608h8.36a2 2 0 0 1 2 2", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
-        path("M12.36 5a2 2 0 0 1 1.962 1.608l.356 1.784a2 2 0 0 0 1.962 1.608", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M4.88 6L6.5 6L6.88 6.13L7.25 6.5L7.63 8.63L8.13 9.75L8.75 10.38L9.63 10.88L10 11L19.13 11L19.5 11.13L19.88 11.5L20 11.88L20 17.13L19.88 17.5L19.5 17.88L19.13 18L4.88 18L4.5 17.88L4.13 17.5L4 17.13L4 6.88L4.13 6.5L4.5 6.13Z")
+        path("M9.25 6L12.5 6L12.88 6.13L13.25 6.5L13.38 6.88L13.75 9L10.5 9L10.13 8.88L9.75 8.5L9.63 8.13Z", motion = IconMotion(Recipe.Draw, d = 0.2f))
+        path("M15.25 6L19.13 6L19.5 6.13L19.88 6.5L20 6.88L20 9.13L19.63 9L16.5 9L16.13 8.88L15.75 8.5L15.63 8.13Z")
+        path("M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10", fill = false)
+        path("M6.36 5a2 2 0 0 1 1.962 1.608l.356 1.784a2 2 0 0 0 1.962 1.608h8.36a2 2 0 0 1 2 2", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
+        path("M7.75 5.57L8.23 6.28L8.68 8.39L8.92 9.03L9.37 9.55L9.97 9.88L10.64 10L19 10L19.77 10.15L20.41 10.59", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Cut)
+        path("M12.36 5a2 2 0 0 1 1.962 1.608l.356 1.784a2 2 0 0 0 1.962 1.608", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M13.75 5.57L14.23 6.28L14.68 8.39L14.92 9.03L15.13 9.31L15.65 9.74L16.13 9.93L16.64 10", motion = IconMotion(Recipe.Draw), role = SolidRole.Cut)
     }).also { _tabs = it }

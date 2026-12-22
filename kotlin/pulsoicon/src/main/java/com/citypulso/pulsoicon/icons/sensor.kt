@@ -19,6 +19,7 @@ val PulsoIcons.Sensor: PulsoIconSpec
         path("M3.5 6a9 9 0 0 0 0 12", motion = IconMotion(Recipe.Draw, d = 0.22f, ox = 2.5f, oy = 12f))
         path("M20.5 6a9 9 0 0 1 0 12", motion = IconMotion(Recipe.Draw, d = 0.22f, ox = 21.5f, oy = 12f))
     }, solid = {
+        path("M10 10L14 10L14 14L10 14Z", motion = IconMotion(Recipe.Pulse, a = 0.1f, ox = 12f, oy = 12f))
         rect(9f, 9f, 6f, 6f, 1f, 1f, motion = IconMotion(Recipe.Pulse, a = 0.1f, ox = 12f, oy = 12f), fill = false)
         path("M6 8.5a5 5 0 0 0 0 7", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 5.5f, oy = 12f), fill = false)
         path("M18 8.5a5 5 0 0 1 0 7", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 18.5f, oy = 12f), fill = false)

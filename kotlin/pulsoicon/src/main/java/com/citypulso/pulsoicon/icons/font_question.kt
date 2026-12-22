@@ -19,7 +19,7 @@ val PulsoIcons.FontQuestion: PulsoIconSpec
     }, solid = {
         path("M3.469 18.374L 4.53321 16.0325", fill = false)
         path("M14.113 18.374L 13.0489 16.0325", fill = false)
-        path("M13.049 16.032L 8.79105 6.66528 L 4.53321 16.0325")
+        path("M13.049 16.032L 8.79105 6.66528 L 4.53321 16.0325", fill = false)
         path("M13.049 16.032H 4.53321", fill = false)
         path("M15.1777 8.79421C15.1777 5.06857 21.0323 5.0686 21.0323 8.79421C21.0323 11.4554 18.3711 10.9231 18.3711 14.1164", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M18.3711 18.385L18.3817 18.3732", motion = IconMotion(Recipe.Pop, d = 0.45f, ox = 18.4f, oy = 18.4f), fill = false)

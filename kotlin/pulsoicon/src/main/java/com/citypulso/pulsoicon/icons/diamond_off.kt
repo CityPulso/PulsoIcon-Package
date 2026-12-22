@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _diamondOff: PulsoIconSpec? = null
@@ -17,8 +18,7 @@ val PulsoIcons.DiamondOff: PulsoIconSpec
         path("M10 12l-2 -2.2l.6 -1", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M9 5h 9 l 3 5 l -3.308 3.697", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f), fill = false)
-        path("M15.809 15.801l -3.309 3.699 a 0.7 0.7 0 0 1 -1 0 l -8.5 -9.5 l 2.62 -4.368", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f), fill = false)
-        path("M10 12l-2 -2.2l.6 -1", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
+        path("M9 5h 9 l 3 5 l -3.308 3.697L15.809 15.801l -3.309 3.699 a 0.7 0.7 0 0 1 -1 0 l -8.5 -9.5 l 2.62 -4.368Z", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f))
+        path("M10 12l-2 -2.2l.6 -1", motion = IconMotion(Recipe.Twinkle, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _diamondOff = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _clockBolt: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.ClockBolt: PulsoIconSpec
         path("M12 7v5l3 3", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f))
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker, d = 0.1f))
     }, solid = {
-        path("M20.984 12.53a9 9 0 1 0 -7.552 8.355", fill = false)
-        path("M12 7v5l3 3", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), fill = false)
+        path("M20.984 12.53a9 9 0 1 0 -7.552 8.355L13.432 12.53Z")
+        path("M12 7v5l3 3", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker, d = 0.1f), fill = false)
     }).also { _clockBolt = it }

@@ -17,6 +17,7 @@ val PulsoIcons.BrandPaysafe: PulsoIconSpec
         path("M12.5 7.5 17 12l-4.5 4.5", motion = IconMotion(Recipe.Slide, d = 0.08f, x = 1f, a = 1f, ox = 14.75f, oy = 12f))
         path("M17.5 7.5 22 12l-4.5 4.5", motion = IconMotion(Recipe.Slide, d = 0.16f, x = 1f, a = 1f, ox = 19.75f, oy = 12f))
     }, solid = {
+        path("M6.5 8.88L9.63 12L6.5 15.13L3.38 12Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 6.5f, oy = 12f))
         path("M2 12l4.5-4.5L11 12l-4.5 4.5z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 6.5f, oy = 12f), fill = false)
         path("M12.5 7.5 17 12l-4.5 4.5", motion = IconMotion(Recipe.Slide, d = 0.08f, x = 1f, a = 1f, ox = 14.75f, oy = 12f), fill = false)
         path("M17.5 7.5 22 12l-4.5 4.5", motion = IconMotion(Recipe.Slide, d = 0.16f, x = 1f, a = 1f, ox = 19.75f, oy = 12f), fill = false)

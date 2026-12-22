@@ -19,9 +19,12 @@ val PulsoIcons.Spy: PulsoIconSpec
         path("M14 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Blink, d = 0.25f, ox = 17f, oy = 17f))
         path("M10 17h4")
     }, solid = {
+        path("M7.63 5L16.38 5L16.75 5.25L17 5.25L17.5 5.63L18 6.63L18 10L6 10L6 6.63L6.5 5.63Z", motion = IconMotion(Recipe.Lift, y = -1f, a = -6f, ox = 12f, oy = 7.5f))
+        path("M7 15L8.13 15.38L8.63 15.88L9 17L8.63 18.13L8.13 18.63L7 19L5.88 18.63L5.38 18.13L5 17L5.38 15.88L5.88 15.38Z", motion = IconMotion(Recipe.Blink, d = 0.25f, ox = 7f, oy = 17f))
+        path("M17 15L18.13 15.38L18.63 15.88L19 17L18.63 18.13L18.13 18.63L17 19L15.88 18.63L15.38 18.13L15 17L15.38 15.88L15.88 15.38Z", motion = IconMotion(Recipe.Blink, d = 0.25f, ox = 17f, oy = 17f))
         path("M3 11h18", motion = IconMotion(Recipe.Lift, y = -1f, a = -6f, ox = 12f, oy = 7.5f), fill = false)
         path("M5 11v-4a3 3 0 0 1 3 -3h8a3 3 0 0 1 3 3v4", motion = IconMotion(Recipe.Lift, y = -1f, a = -6f, ox = 12f, oy = 7.5f), fill = false)
-        path("M4 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Blink, d = 0.25f, ox = 7f, oy = 17f))
-        path("M14 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Blink, d = 0.25f, ox = 17f, oy = 17f))
+        path("M4 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Blink, d = 0.25f, ox = 7f, oy = 17f), fill = false)
+        path("M14 17a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Blink, d = 0.25f, ox = 17f, oy = 17f), fill = false)
         path("M10 17h4", fill = false)
     }).also { _spy = it }

@@ -19,7 +19,7 @@ val PulsoIcons.AirplaneTaxiing: PulsoIconSpec
         circle(17f, 19f, 1f, motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 17f, oy = 19f))
     }, solid = {
         path("M3 4h2l3 5h11a3 3 0 0 1 0 6H8l-5-4z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 10f))
-        path("M11 9 9.5 5H12l4 4", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 10f))
+        path("M11 9 9.5 5H12l4 4", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 12f, oy = 10f), fill = false)
         circle(9f, 19f, 1f, motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 9f, oy = 19f))
         circle(17f, 19f, 1f, motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 17f, oy = 19f))
     }).also { _airplaneTaxiing = it }

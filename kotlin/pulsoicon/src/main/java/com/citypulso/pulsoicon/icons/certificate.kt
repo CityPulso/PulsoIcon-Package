@@ -20,10 +20,9 @@ val PulsoIcons.Certificate: PulsoIconSpec
         path("M6 14h4", motion = IconMotion(Recipe.GrowX, d = 0.23f, ox = 8f, oy = 14f))
         circle(19f, 13f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 10f, ox = 19f, oy = 13f))
     }, solid = {
-        path("M12 10H6", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 9f, oy = 10f), fill = false)
-        path("m20.69 15.479 1.29 4.88a.5.5 0 01-.698.591l-1.843-.849a1 1 0 00-.879.001l-1.846.85a.5.5 0 01-.692-.593l1.29-4.88", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 10f, ox = 19f, oy = 13f))
-        path("M22 6.675V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h8", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M6 14h4", motion = IconMotion(Recipe.GrowX, d = 0.23f, ox = 8f, oy = 14f), fill = false)
+        path("M12 10H6", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 9f, oy = 10f), role = SolidRole.Line)
+        path("m20.69 15.479 1.29 4.88a.5.5 0 01-.698.591l-1.843-.849a1 1 0 00-.879.001l-1.846.85a.5.5 0 01-.692-.593l1.29-4.88", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 10f, ox = 19f, oy = 13f), fill = false)
+        path("M22 6.675V6a2 2 0 00-2-2H4a2 2 0 00-2 2v12a2 2 0 002 2h8L12 6.675Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M6 14h4", motion = IconMotion(Recipe.GrowX, d = 0.23f, ox = 8f, oy = 14f), role = SolidRole.Line)
         circle(19f, 13f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 10f, ox = 19f, oy = 13f))
-        circle(19f, 13f, 5f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 10f, ox = 19f, oy = 13f), role = SolidRole.Cut)
     }).also { _certificate = it }

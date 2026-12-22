@@ -21,5 +21,5 @@ val PulsoIcons.BellPlus: PulsoIconSpec
         path("M10.268 21a2 2 0 0 0 3.464 0", motion = IconMotion(Recipe.Ring, ox = 12f, oy = 3f), fill = false)
         path("M15 8h6", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 18f, oy = 8f), fill = false)
         path("M18 5v6", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 18f, oy = 8f), fill = false)
-        path("M20.002 14.464a9 9 0 0 0 .738.863A1 1 0 0 1 20 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 8.75-5.332", motion = IconMotion(Recipe.Ring, ox = 12f, oy = 3f), fill = false)
+        path("M20.002 14.464a9 9 0 0 0 .738.863A1 1 0 0 1 20 17H4a1 1 0 0 1-.74-1.673C4.59 13.956 6 12.499 6 8a6 6 0 0 1 8.75-5.332L14.75 14.464Z", motion = IconMotion(Recipe.Ring, ox = 12f, oy = 3f))
     }).also { _bellPlus = it }

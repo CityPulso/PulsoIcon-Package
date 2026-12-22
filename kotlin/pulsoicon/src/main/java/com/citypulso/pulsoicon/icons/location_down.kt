@@ -17,7 +17,7 @@ val PulsoIcons.LocationDown: PulsoIconSpec
         path("M19 16v6", motion = IconMotion(Recipe.Slide, d = 0.1f, y = 1f, a = 2f))
         path("M22 19l-3 3l-3 -3", motion = IconMotion(Recipe.Slide, d = 0.1f, y = 1f, a = 2f))
     }, solid = {
-        path("M12 18l-2 -4l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5l-3.328 9.217", fill = false)
+        path("M12 18l-2 -4l-7 -3.5a.55 .55 0 0 1 0 -1l18 -6.5l-3.328 9.217L12 12.217Z")
         path("M19 16v6", motion = IconMotion(Recipe.Slide, d = 0.1f, y = 1f, a = 2f), fill = false)
         path("M22 19l-3 3l-3 -3", motion = IconMotion(Recipe.Slide, d = 0.1f, y = 1f, a = 2f), fill = false)
     }).also { _locationDown = it }

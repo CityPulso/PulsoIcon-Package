@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _diameter: PulsoIconSpec? = null
@@ -19,9 +20,11 @@ val PulsoIcons.Diameter: PulsoIconSpec
         path("m6.41 6.41 11.18 11.18", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f))
         path("M3.66 6.48a10 10 0 0 0 13.86 13.86", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12f, oy = 12f))
     }, solid = {
-        circle(19f, 19f, 2f, motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 19f, oy = 19f))
-        circle(5f, 5f, 2f, motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1.5f, ox = 5f, oy = 5f))
+        path("M11.38 3.13L13.25 3.13L13.75 3.38L15.88 3.88L17.13 4.88L18.38 5.63L19.13 6.88L20.13 8.13L20.38 9.38L20.88 10.75L20.88 12.63L20.75 12.75L20.75 14.13L19.88 15.88L19.88 16.13L19.5 16L18.5 16L17.63 16.25L7.75 6.38L8 5.5L8 4.5L7.88 4.13L8.13 4.13L9.88 3.25L11.25 3.25Z", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12f, oy = 12f))
+        path("M6.13 7.75L6.38 7.75L16.25 17.63L16 18.5L16 19.5L16.13 19.88L15.88 19.88L14.13 20.75L10.75 20.88L10.25 20.63L8.13 20.13L6.88 19.13L5.63 18.38L4.88 17.13L3.88 15.88L3.63 14.63L3.13 13.25L3.13 11.38L3.25 11.25L3.25 9.88L4.13 8.13L4.13 7.88L4.5 8L5.5 8Z", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12f, oy = 12f))
+        circle(19f, 19f, 2f, motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1.5f, ox = 19f, oy = 19f), fill = false)
+        circle(5f, 5f, 2f, motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1.5f, ox = 5f, oy = 5f), fill = false)
         path("M6.48 3.66a10 10 0 0 1 13.86 13.86", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12f, oy = 12f), fill = false)
-        path("m6.41 6.41 11.18 11.18", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), fill = false)
+        path("m6.41 6.41 11.18 11.18", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M3.66 6.48a10 10 0 0 0 13.86 13.86", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12f, oy = 12f), fill = false)
     }).also { _diameter = it }

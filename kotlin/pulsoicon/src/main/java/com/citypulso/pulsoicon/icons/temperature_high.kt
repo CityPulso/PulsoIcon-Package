@@ -22,12 +22,12 @@ val PulsoIcons.TemperatureHigh: PulsoIconSpec
         path("M19 7C20.1046 7 21 6.10457 21 5C21 3.89543 20.1046 3 19 3C17.8954 3 17 3.89543 17 5C17 6.10457 17.8954 7 19 7Z", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 5f))
         path("M9 14C7.89543 14 7 14.8954 7 16C7 17.1046 7.89543 18 9 18C10.1046 18 11 17.1046 11 16C11 14.8954 10.1046 14 9 14ZM9 14V6", motion = IconMotion(Recipe.Grow, ox = 9f, oy = 18f))
     }, solid = {
-        path("M6 11.9995C4.78555 12.9117 4 14.3641 4 15.9999C4 18.7613 6.23858 20.9999 9 20.9999C11.7614 20.9999 14 18.7613 14 15.9999C14 14.3641 13.2144 12.9117 12 11.9995", fill = false)
-        path("M6 12V3H12V12")
+        path("M6 11.9995C4.78555 12.9117 4 14.3641 4 15.9999C4 18.7613 6.23858 20.9999 9 20.9999C11.7614 20.9999 14 18.7613 14 15.9999C14 14.3641 13.2144 12.9117 12 11.9995Z")
+        path("M6 12V3H12V12", fill = false)
         path("M12 3L14 3", fill = false)
         path("M12 6L14 6", fill = false)
         path("M12 9H14", fill = false)
         path("M19 7C20.1046 7 21 6.10457 21 5C21 3.89543 20.1046 3 19 3C17.8954 3 17 3.89543 17 5C17 6.10457 17.8954 7 19 7Z", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 5f))
-        path("M9 14C 7.89543 14 7 14.8954 7 16 C 7 17.1046 7.89543 18 9 18 C 10.1046 18 11 17.1046 11 16 C 11 14.8954 10.1046 14 9 14 Z", motion = IconMotion(Recipe.Grow, ox = 9f, oy = 18f))
+        path("M9 14C 7.89543 14 7 14.8954 7 16 C 7 17.1046 7.89543 18 9 18 C 10.1046 18 11 17.1046 11 16 C 11 14.8954 10.1046 14 9 14 Z", motion = IconMotion(Recipe.Grow, ox = 9f, oy = 18f), role = SolidRole.Cut)
         path("M9 14V 6", motion = IconMotion(Recipe.Grow, ox = 9f, oy = 18f), role = SolidRole.Line)
     }).also { _temperatureHigh = it }

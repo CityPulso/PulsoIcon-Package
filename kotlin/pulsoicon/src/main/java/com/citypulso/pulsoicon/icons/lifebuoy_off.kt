@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _lifebuoyOff: PulsoIconSpec? = null
@@ -21,13 +22,11 @@ val PulsoIcons.LifebuoyOff: PulsoIconSpec
         path("M18.35 5.65l-3.35 3.35", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M9.171 9.172a 4 4 0 0 0 5.65 5.663", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), fill = false)
-        path("M16 12a 4 4 0 0 0 -4 -4", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), fill = false)
-        path("M5.64 5.632a 9 9 0 1 0 12.73 12.725", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), fill = false)
-        path("M20.037 16.056a 9 9 0 0 0 -12.077 -12.1", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), fill = false)
-        path("M15 15l3.35 3.35", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), fill = false)
-        path("M9 15l-3.35 3.35", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), fill = false)
-        path("M5.65 5.65l3.35 3.35", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), fill = false)
-        path("M18.35 5.65l-3.35 3.35", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
+        path("M9.171 9.172a 4 4 0 0 0 5.65 5.663L16 12a 4 4 0 0 0 -4 -4Z", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M5.64 5.632a 9 9 0 1 0 12.73 12.725L20.037 16.056a 9 9 0 0 0 -12.077 -12.1Z", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f))
+        path("M15 15l3.35 3.35", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M9 15l-3.35 3.35", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M5.65 5.65l3.35 3.35", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M18.35 5.65l-3.35 3.35", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _lifebuoyOff = it }

@@ -20,7 +20,7 @@ val PulsoIcons.WatchPin: PulsoIconSpec
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12 18h-3a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v2", fill = false)
+        path("M12 18h-3a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v2L12 11Z")
         path("M9 18v3h3.5", fill = false)
         path("M9 6v-3h6v3", fill = false)
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f))

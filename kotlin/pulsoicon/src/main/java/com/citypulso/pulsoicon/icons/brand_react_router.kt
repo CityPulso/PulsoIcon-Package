@@ -18,7 +18,10 @@ val PulsoIcons.BrandReactRouter: PulsoIconSpec
         path("M12.5 8l3.5 4.5-3.5 4.5", motion = IconMotion(Recipe.Slide, d = 0.2f, x = 1f, a = 1.5f))
         circle(20f, 16.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20f, oy = 16.5f))
     }, solid = {
-        circle(4f, 16.5f, 1.5f, motion = IconMotion(Recipe.Pop, ox = 4f, oy = 16.5f))
+        path("M8.5 12L9 12.5L8.5 13L8 12.5Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 8.5f, oy = 12.5f))
+        path("M4 16L4.5 16.5L4 17L3.5 16.5Z", motion = IconMotion(Recipe.Pop, ox = 4f, oy = 16.5f))
+        path("M20 16L20.5 16.5L20 17L19.5 16.5Z", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20f, oy = 16.5f))
+        circle(4f, 16.5f, 1.5f, motion = IconMotion(Recipe.Pop, ox = 4f, oy = 16.5f), fill = false)
         circle(8.5f, 12.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 8.5f, oy = 12.5f), fill = false)
         path("M12.5 8l3.5 4.5-3.5 4.5", motion = IconMotion(Recipe.Slide, d = 0.2f, x = 1f, a = 1.5f), fill = false)
         circle(20f, 16.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20f, oy = 16.5f), fill = false)

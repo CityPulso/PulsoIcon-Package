@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _regexOff: PulsoIconSpec? = null
@@ -23,9 +22,12 @@ val PulsoIcons.RegexOff: PulsoIconSpec
         path("M17 7.875l-3 1.688", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 17f, oy = 7.875f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M17 3v10", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 17f, oy = 7.875f), fill = false)
-        path("m12.67 5.5 8.66 5", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 17f, oy = 7.875f), fill = false)
-        path("m12.67 10.5 8.66-5", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 17f, oy = 7.875f), fill = false)
-        path("M9 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2v-2z", motion = IconMotion(Recipe.Pop, ox = 6.5f, oy = 17.5f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M6.5 15a2.5 2.5 0 1 1 0 5a2.5 2.5 0 0 1 0 -5", motion = IconMotion(Recipe.Pop, ox = 6.5f, oy = 17.5f))
+        path("M17 7.875l3 -1.687", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 17f, oy = 7.875f), fill = false)
+        path("M17 7.875v3.375", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 17f, oy = 7.875f), fill = false)
+        path("M17 7.875l-3 -1.687", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 17f, oy = 7.875f), fill = false)
+        path("M17 7.875l3 1.688", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 17f, oy = 7.875f), fill = false)
+        path("M17 4.5v3.375", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 17f, oy = 7.875f), fill = false)
+        path("M17 7.875l-3 1.688", motion = IconMotion(Recipe.Spin, d = 0.05f, ox = 17f, oy = 7.875f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _regexOff = it }

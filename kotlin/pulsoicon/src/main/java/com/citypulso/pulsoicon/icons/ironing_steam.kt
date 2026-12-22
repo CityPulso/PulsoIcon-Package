@@ -18,6 +18,7 @@ val PulsoIcons.IroningSteam: PulsoIconSpec
         path("M8 19l-1 2", motion = IconMotion(Recipe.Float, d = 0.15f, a = 1f))
         path("M16 19l1 2", motion = IconMotion(Recipe.Float, d = 0.2f, a = 1f))
     }, solid = {
+        path("M9.63 10L19 10L19 10.63L19.13 10.75L19.13 11.38L19.38 12.13L19.75 15L4.13 15L4.38 13.88L5 12.63L5.75 11.75L6.63 11L7.88 10.38L8.25 10.38L8.75 10.13L9.5 10.13Z", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f))
         path("M12 19v2", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1f), fill = false)
         path("M9 4h7.459a3 3 0 0 1 2.959 2.507l.577 3.464l.81 4.865a1 1 0 0 1 -.985 1.164h-16.82a7 7 0 0 1 7 -7h9.8", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f), fill = false)
         path("M8 19l-1 2", motion = IconMotion(Recipe.Float, d = 0.15f, a = 1f), fill = false)

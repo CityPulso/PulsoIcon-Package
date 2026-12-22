@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _notebookPen: PulsoIconSpec? = null
@@ -20,10 +21,14 @@ val PulsoIcons.NotebookPen: PulsoIconSpec
         path("M2 18h4", motion = IconMotion(Recipe.GrowX, d = 0.17f, ox = 2f, oy = 12f))
         path("M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 13f, oy = 11f))
     }, solid = {
+        path("M5.88 3L9 3L9 5.88L7 5.88L6.88 5.5L6.25 5L5 5L5 3.88L5.13 3.5L5.5 3.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M7 6.25L9 6.25L9 9.88L7 9.88L6.88 9.5L6.25 9L5 9L5 7L6.25 7Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M7 10.25L9 10.25L9 13.25L7.63 13.5L7.5 13.63L6.88 13.63L6.25 13L5 13L5 11L6.25 11Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M9 13.63L9.25 14.13L9.88 14.75L10.38 15L19 15L19 20.13L18.88 20.5L18.5 20.88L18.13 21L5.88 21L5.5 20.88L5.13 20.5L5 20.13L5 19L6.25 19L6.5 18.88L7 18.25L7 17.75L6.25 17L5 17L5 15L6.25 15L6.88 14.5L7.13 14L7.63 14Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         path("M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        path("M2 6h4", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 2f, oy = 12f), fill = false)
-        path("M2 10h4", motion = IconMotion(Recipe.GrowX, d = 0.09f, ox = 2f, oy = 12f), fill = false)
-        path("M2 14h4", motion = IconMotion(Recipe.GrowX, d = 0.13f, ox = 2f, oy = 12f), fill = false)
-        path("M2 18h4", motion = IconMotion(Recipe.GrowX, d = 0.17f, ox = 2f, oy = 12f), fill = false)
+        path("M2 6h4", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 2f, oy = 12f), role = SolidRole.Line)
+        path("M2 10h4", motion = IconMotion(Recipe.GrowX, d = 0.09f, ox = 2f, oy = 12f), role = SolidRole.Line)
+        path("M2 14h4", motion = IconMotion(Recipe.GrowX, d = 0.13f, ox = 2f, oy = 12f), role = SolidRole.Line)
+        path("M2 18h4", motion = IconMotion(Recipe.GrowX, d = 0.17f, ox = 2f, oy = 12f), role = SolidRole.Line)
         path("M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 13f, oy = 11f))
     }).also { _notebookPen = it }

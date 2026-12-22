@@ -17,6 +17,8 @@ val PulsoIcons.BrandWebgpu: PulsoIconSpec
         path("M13 6h9l-4.5 9z", motion = IconMotion(Recipe.Drop, d = 0.1f, y = -1f, a = 2f))
         path("M17.5 6l-2.25 4.5h4.5z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17.5f, oy = 9f))
     }, solid = {
+        path("M3.5 7L10.5 7L7 15.38Z", motion = IconMotion(Recipe.Drop, y = -1f, a = 2f))
+        path("M17.5 8.25L18.13 9.5L16.88 9.5Z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17.5f, oy = 9f))
         path("M2 6h10L7 18z", motion = IconMotion(Recipe.Drop, y = -1f, a = 2f), fill = false)
         path("M13 6h9l-4.5 9z", motion = IconMotion(Recipe.Drop, d = 0.1f, y = -1f, a = 2f), fill = false)
         path("M17.5 6l-2.25 4.5h4.5z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17.5f, oy = 9f), fill = false)

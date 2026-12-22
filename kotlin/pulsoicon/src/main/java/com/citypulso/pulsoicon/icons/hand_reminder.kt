@@ -24,7 +24,7 @@ val PulsoIcons.HandReminder: PulsoIconSpec
         path("M18 11v-1a2 2 0 0 0-2-2a2 2 0 0 0-2 2", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 16f), fill = false)
         path("M14 10V9a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 16f), fill = false)
         path("M10 9.5V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v10", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 16f), fill = false)
-        path("M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 16f), fill = false)
+        path("M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15L18 15Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 16f))
         path("M6 8h4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 8f, oy = 8f), fill = false)
         path("M6 8 3.5 10.5", motion = IconMotion(Recipe.Swing, d = 0.15f, a = 20f, ox = 6f, oy = 8f), fill = false)
         path("M6 8 4 5.5", motion = IconMotion(Recipe.Swing, d = 0.2f, a = -20f, ox = 6f, oy = 8f), fill = false)

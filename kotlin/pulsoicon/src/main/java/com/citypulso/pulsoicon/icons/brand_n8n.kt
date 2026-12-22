@@ -21,6 +21,10 @@ val PulsoIcons.BrandN8n: PulsoIconSpec
         path("M14 12c2 0 2 5 4 5")
         circle(20f, 17f, 2f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20f, oy = 17f))
     }, solid = {
+        path("M20 6L20.63 6.25L21 7L20.75 7.63L20 8L19.38 7.75L19 7L19.25 6.38Z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 20f, oy = 7f))
+        path("M4 11L4.63 11.25L5 12L4.75 12.63L4 13L3.38 12.75L3 12L3.25 11.38Z", motion = IconMotion(Recipe.Pop, ox = 4f, oy = 12f))
+        path("M11 11L11.63 11.25L12 12L11.75 12.63L11 13L10.38 12.75L10 12L10.25 11.38Z", motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 11f, oy = 12f))
+        path("M20 16L20.63 16.25L21 17L20.75 17.63L20 18L19.38 17.75L19 17L19.25 16.38Z", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20f, oy = 17f))
         circle(4f, 12f, 2f, motion = IconMotion(Recipe.Pop, ox = 4f, oy = 12f), fill = false)
         path("M6 12h3", fill = false)
         circle(11f, 12f, 2f, motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 11f, oy = 12f), fill = false)

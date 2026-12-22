@@ -53,6 +53,8 @@ extension PulsoIcon {
     public static var addressBookUpIcon: PulsoIcon { .addressBookUp }
     public static var contactsBookUpload: PulsoIcon { .addressBookUp }
     public static var contactsBookUploadIcon: PulsoIcon { .addressBookUp }
+    public static var adjustmentsFlameIcon: PulsoIcon { .adjustmentsFlame }
+    public static var adjustmentsKeyIcon: PulsoIcon { .adjustmentsKey }
     public static var aerialLiftIcon: PulsoIcon { .aerialLift }
     public static var affiliateIcon: PulsoIcon { .affiliate }
     public static var africanTreeIcon: PulsoIcon { .africanTree }
@@ -139,6 +141,7 @@ extension PulsoIcon {
     public static var alignCenterHorizontalIcon: PulsoIcon { .alignCenterHorizontal }
     public static var alignItemHorizontalCenter: PulsoIcon { .alignCenterHorizontal }
     public static var alignItemHorizontalCenterIcon: PulsoIcon { .alignCenterHorizontal }
+    public static var alignCenterJustifiedIcon: PulsoIcon { .alignCenterJustified }
     public static var alignCenterVerticalIcon: PulsoIcon { .alignCenterVertical }
     public static var alignItemVerticalCenter: PulsoIcon { .alignCenterVertical }
     public static var alignItemVerticalCenterIcon: PulsoIcon { .alignCenterVertical }
@@ -157,7 +160,9 @@ extension PulsoIcon {
     public static var alignHorizontalSpaceAroundIcon: PulsoIcon { .alignHorizontalSpaceAround }
     public static var alignHorizontalSpaceBetweenIcon: PulsoIcon { .alignHorizontalSpaceBetween }
     public static var alignLeft2Icon: PulsoIcon { .alignLeft2 }
+    public static var alignLeftJustifiedIcon: PulsoIcon { .alignLeftJustified }
     public static var alignRight2Icon: PulsoIcon { .alignRight2 }
+    public static var alignRightJustifiedIcon: PulsoIcon { .alignRightJustified }
     public static var alignStartHorizontalIcon: PulsoIcon { .alignStartHorizontal }
     public static var alignItemTop: PulsoIcon { .alignStartHorizontal }
     public static var alignItemTopIcon: PulsoIcon { .alignStartHorizontal }
@@ -443,9 +448,13 @@ extension PulsoIcon {
     public static var arrowMergeLeftIcon: PulsoIcon { .arrowMergeLeft }
     public static var arrowMergeRightIcon: PulsoIcon { .arrowMergeRight }
     public static var arrowMoveDownIcon: PulsoIcon { .arrowMoveDown }
+    public static var arrowMoveDownXIcon: PulsoIcon { .arrowMoveDownX }
     public static var arrowMoveLeftIcon: PulsoIcon { .arrowMoveLeft }
+    public static var arrowMoveLeftXIcon: PulsoIcon { .arrowMoveLeftX }
     public static var arrowMoveRightIcon: PulsoIcon { .arrowMoveRight }
+    public static var arrowMoveRightXIcon: PulsoIcon { .arrowMoveRightX }
     public static var arrowMoveUpIcon: PulsoIcon { .arrowMoveUp }
+    public static var arrowMoveUpXIcon: PulsoIcon { .arrowMoveUpX }
     public static var arrowRampLeftIcon: PulsoIcon { .arrowRampLeft }
     public static var arrowRampLeft2Icon: PulsoIcon { .arrowRampLeft2 }
     public static var arrowRampLeft3Icon: PulsoIcon { .arrowRampLeft3 }
@@ -785,6 +794,7 @@ extension PulsoIcon {
     public static var barcodeIcon: PulsoIcon { .barcode }
     public static var shoppingCode: PulsoIcon { .barcode }
     public static var shoppingCodeIcon: PulsoIcon { .barcode }
+    public static var barcodeBarsIcon: PulsoIcon { .barcodeBars }
     public static var barcodeOffIcon: PulsoIcon { .barcodeOff }
     public static var barrelIcon: PulsoIcon { .barrel }
     public static var barrelOffIcon: PulsoIcon { .barrelOff }
@@ -802,6 +812,9 @@ extension PulsoIcon {
     public static var baselineDensityLargeIcon: PulsoIcon { .baselineDensityLarge }
     public static var baselineDensityMediumIcon: PulsoIcon { .baselineDensityMedium }
     public static var baselineDensitySmallIcon: PulsoIcon { .baselineDensitySmall }
+    public static var basketFlameIcon: PulsoIcon { .basketFlame }
+    public static var basketKeyIcon: PulsoIcon { .basketKey }
+    public static var basketSparkIcon: PulsoIcon { .basketSpark }
     public static var basketballIcon: PulsoIcon { .basketball }
     public static var ballBasketball: PulsoIcon { .basketball }
     public static var ballBasketballIcon: PulsoIcon { .basketball }
@@ -898,6 +911,7 @@ extension PulsoIcon {
     public static var bedDoubleIcon: PulsoIcon { .bedDouble }
     public static var bedFlatIcon: PulsoIcon { .bedFlat }
     public static var bedOffIcon: PulsoIcon { .bedOff }
+    public static var bedPinIcon: PulsoIcon { .bedPin }
     public static var bedReadyIcon: PulsoIcon { .bedReady }
     public static var bedSingleIcon: PulsoIcon { .bedSingle }
     public static var beeIcon: PulsoIcon { .bee }
@@ -923,7 +937,9 @@ extension PulsoIcon {
     public static var bellElectricIcon: PulsoIcon { .bellElectric }
     public static var bellExclamationIcon: PulsoIcon { .bellExclamation }
     public static var bellFilledIcon: PulsoIcon { .bellFilled }
+    public static var bellFlameIcon: PulsoIcon { .bellFlame }
     public static var bellHeartIcon: PulsoIcon { .bellHeart }
+    public static var bellKeyIcon: PulsoIcon { .bellKey }
     public static var bellMinusIcon: PulsoIcon { .bellMinus }
     public static var bellOffIcon: PulsoIcon { .bellOff }
     public static var bellPauseIcon: PulsoIcon { .bellPause }
@@ -942,6 +958,7 @@ extension PulsoIcon {
     public static var bellZIcon: PulsoIcon { .bellSnooze }
     public static var notificationSnooze: PulsoIcon { .bellSnooze }
     public static var notificationSnoozeIcon: PulsoIcon { .bellSnooze }
+    public static var bellSparkIcon: PulsoIcon { .bellSpark }
     public static var bellStarIcon: PulsoIcon { .bellStar }
     public static var bellUpIcon: PulsoIcon { .bellUp }
     public static var bellXIcon: PulsoIcon { .bellX }
@@ -957,6 +974,8 @@ extension PulsoIcon {
     public static var betweenVerticalStartIcon: PulsoIcon { .betweenVerticalStart }
     public static var bibleIcon: PulsoIcon { .bible }
     public static var bicepsFlexedIcon: PulsoIcon { .bicepsFlexed }
+    public static var muscleBicep: PulsoIcon { .bicepsFlexed }
+    public static var muscleBicepIcon: PulsoIcon { .bicepsFlexed }
     public static var bikeIcon: PulsoIcon { .bike }
     public static var bicycle: PulsoIcon { .bike }
     public static var bicycleIcon: PulsoIcon { .bike }
@@ -966,6 +985,7 @@ extension PulsoIcon {
     public static var eBike2: PulsoIcon { .bikeElectric }
     public static var eBike2Icon: PulsoIcon { .bikeElectric }
     public static var bikeOffIcon: PulsoIcon { .bikeOff }
+    public static var bikePinIcon: PulsoIcon { .bikePin }
     public static var binFullIcon: PulsoIcon { .binFull }
     public static var binHalfIcon: PulsoIcon { .binHalf }
     public static var binMinusInIcon: PulsoIcon { .binMinusIn }
@@ -1093,13 +1113,27 @@ extension PulsoIcon {
     public static var bookletIcon: PulsoIcon { .booklet }
     public static var bookmarkIcon: PulsoIcon { .bookmark }
     public static var bookmarkAiIcon: PulsoIcon { .bookmarkAi }
+    public static var bookmarkBoltIcon: PulsoIcon { .bookmarkBolt }
+    public static var bookmarkCancelIcon: PulsoIcon { .bookmarkCancel }
     public static var bookmarkCheckIcon: PulsoIcon { .bookmarkCheck }
     public static var bookmarkCircleIcon: PulsoIcon { .bookmarkCircle }
+    public static var bookmarkCodeIcon: PulsoIcon { .bookmarkCode }
+    public static var bookmarkCogIcon: PulsoIcon { .bookmarkCog }
+    public static var bookmarkDollarIcon: PulsoIcon { .bookmarkDollar }
+    public static var bookmarkDownIcon: PulsoIcon { .bookmarkDown }
     public static var bookmarkEditIcon: PulsoIcon { .bookmarkEdit }
+    public static var bookmarkExclamationIcon: PulsoIcon { .bookmarkExclamation }
+    public static var bookmarkHeartIcon: PulsoIcon { .bookmarkHeart }
     public static var bookmarkMinusIcon: PulsoIcon { .bookmarkMinus }
     public static var bookmarkOffIcon: PulsoIcon { .bookmarkOff }
+    public static var bookmarkPauseIcon: PulsoIcon { .bookmarkPause }
+    public static var bookmarkPinIcon: PulsoIcon { .bookmarkPin }
     public static var bookmarkPlusIcon: PulsoIcon { .bookmarkPlus }
     public static var bookmarkQuestionIcon: PulsoIcon { .bookmarkQuestion }
+    public static var bookmarkSearchIcon: PulsoIcon { .bookmarkSearch }
+    public static var bookmarkShareIcon: PulsoIcon { .bookmarkShare }
+    public static var bookmarkStarIcon: PulsoIcon { .bookmarkStar }
+    public static var bookmarkUpIcon: PulsoIcon { .bookmarkUp }
     public static var bookmarkXIcon: PulsoIcon { .bookmarkX }
     public static var bookmarksIcon: PulsoIcon { .bookmarks }
     public static var bookmarksOffIcon: PulsoIcon { .bookmarksOff }
@@ -1111,6 +1145,12 @@ extension PulsoIcon {
     public static var boomIcon: PulsoIcon { .boom }
     public static var boomBoxIcon: PulsoIcon { .boomBox }
     public static var bootIcon: PulsoIcon { .boot }
+    public static var borderAllOpenBottomIcon: PulsoIcon { .borderAllOpenBottom }
+    public static var borderAllOpenLeftIcon: PulsoIcon { .borderAllOpenLeft }
+    public static var borderAllOpenRightIcon: PulsoIcon { .borderAllOpenRight }
+    public static var borderAllOpenTopIcon: PulsoIcon { .borderAllOpenTop }
+    public static var borderAllSplitHorizontalIcon: PulsoIcon { .borderAllSplitHorizontal }
+    public static var borderAllSplitVerticalIcon: PulsoIcon { .borderAllSplitVertical }
     public static var borderBlIcon: PulsoIcon { .borderBl }
     public static var borderBottomLeft: PulsoIcon { .borderBl }
     public static var borderBottomLeftIcon: PulsoIcon { .borderBl }
@@ -1220,6 +1260,7 @@ extension PulsoIcon {
     public static var boxMultiple9Icon: PulsoIcon { .boxMultiple9 }
     public static var boxOffIcon: PulsoIcon { .boxOff }
     public static var boxPaddingIcon: PulsoIcon { .boxPadding }
+    public static var boxShapesIcon: PulsoIcon { .boxShapes }
     public static var boxesIcon: PulsoIcon { .boxes }
     public static var packages: PulsoIcon { .boxes }
     public static var packagesIcon: PulsoIcon { .boxes }
@@ -1234,6 +1275,7 @@ extension PulsoIcon {
     public static var bracketsCurlyIcon: PulsoIcon { .braces }
     public static var codeBrackets: PulsoIcon { .braces }
     public static var codeBracketsIcon: PulsoIcon { .braces }
+    public static var bracesIfIcon: PulsoIcon { .bracesIf }
     public static var bracesOffIcon: PulsoIcon { .bracesOff }
     public static var bracketsIcon: PulsoIcon { .brackets }
     public static var bracketsSquare: PulsoIcon { .brackets }
@@ -1246,6 +1288,7 @@ extension PulsoIcon {
     public static var bracketsOffIcon: PulsoIcon { .bracketsOff }
     public static var brailleIcon: PulsoIcon { .braille }
     public static var brainIcon: PulsoIcon { .brain }
+    public static var brainAiIcon: PulsoIcon { .brainAi }
     public static var brainCircuitIcon: PulsoIcon { .brainCircuit }
     public static var brainCogIcon: PulsoIcon { .brainCog }
     public static var brainElectricityIcon: PulsoIcon { .brainElectricity }
@@ -1984,6 +2027,7 @@ extension PulsoIcon {
     public static var brandCodingNinjasIcon: PulsoIcon { .brandCodingNinjas }
     public static var brandCodingameIcon: PulsoIcon { .brandCodingame }
     public static var brandCoffeescriptIcon: PulsoIcon { .brandCoffeescript }
+    public static var brandCohereIcon: PulsoIcon { .brandCohere }
     public static var brandCohostIcon: PulsoIcon { .brandCohost }
     public static var cohost: PulsoIcon { .brandCohost }
     public static var cohostIcon: PulsoIcon { .brandCohost }
@@ -2425,6 +2469,7 @@ extension PulsoIcon {
     public static var brandFediverseIcon: PulsoIcon { .brandFediverse }
     public static var fediverse: PulsoIcon { .brandFediverse }
     public static var fediverseIcon: PulsoIcon { .brandFediverse }
+    public static var brandFedoraIcon: PulsoIcon { .brandFedora }
     public static var brandFeedlyIcon: PulsoIcon { .brandFeedly }
     public static var feedly: PulsoIcon { .brandFeedly }
     public static var feedlyIcon: PulsoIcon { .brandFeedly }
@@ -2644,6 +2689,8 @@ extension PulsoIcon {
     public static var brandGnomeIcon: PulsoIcon { .brandGnome }
     public static var brandGnomeTerminalIcon: PulsoIcon { .brandGnomeTerminal }
     public static var brandGnuBashIcon: PulsoIcon { .brandGnuBash }
+    public static var brandBash: PulsoIcon { .brandGnuBash }
+    public static var brandBashIcon: PulsoIcon { .brandGnuBash }
     public static var brandGnuIcecatIcon: PulsoIcon { .brandGnuIcecat }
     public static var brandGocdIcon: PulsoIcon { .brandGocd }
     public static var brandGodaddyIcon: PulsoIcon { .brandGodaddy }
@@ -3609,6 +3656,7 @@ extension PulsoIcon {
     public static var nextjsIcon: PulsoIcon { .brandNextjs }
     public static var brandNextraIcon: PulsoIcon { .brandNextra }
     public static var brandNfCoreIcon: PulsoIcon { .brandNfCore }
+    public static var brandNginxIcon: PulsoIcon { .brandNginx }
     public static var brandNginxProxyManagerIcon: PulsoIcon { .brandNginxProxyManager }
     public static var brandNgrokIcon: PulsoIcon { .brandNgrok }
     public static var brandNhlIcon: PulsoIcon { .brandNhl }
@@ -4496,6 +4544,7 @@ extension PulsoIcon {
     public static var brandSrgSsrIcon: PulsoIcon { .brandSrgSsr }
     public static var brandSsrnIcon: PulsoIcon { .brandSsrn }
     public static var brandSstIcon: PulsoIcon { .brandSst }
+    public static var brandStabilityAiIcon: PulsoIcon { .brandStabilityAi }
     public static var brandStackExchangeIcon: PulsoIcon { .brandStackExchange }
     public static var brandStackbitIcon: PulsoIcon { .brandStackbit }
     public static var brandStackblitzIcon: PulsoIcon { .brandStackblitz }
@@ -4622,6 +4671,7 @@ extension PulsoIcon {
     public static var brandSystem76Icon: PulsoIcon { .brandSystem76 }
     public static var brandTabelogIcon: PulsoIcon { .brandTabelog }
     public static var brandTablecheckIcon: PulsoIcon { .brandTablecheck }
+    public static var brandTablerIcon: PulsoIcon { .brandTabler }
     public static var brandTabnineIcon: PulsoIcon { .brandTabnine }
     public static var tabnine: PulsoIcon { .brandTabnine }
     public static var tabnineIcon: PulsoIcon { .brandTabnine }
@@ -5300,6 +5350,7 @@ extension PulsoIcon {
     public static var firstAidKitIcon: PulsoIcon { .briefcaseMedical }
     public static var briefcaseMetalIcon: PulsoIcon { .briefcaseMetal }
     public static var briefcaseOffIcon: PulsoIcon { .briefcaseOff }
+    public static var briefcasePinIcon: PulsoIcon { .briefcasePin }
     public static var briefcasePlusIcon: PulsoIcon { .briefcasePlus }
     public static var brightCrownIcon: PulsoIcon { .brightCrown }
     public static var brightStarIcon: PulsoIcon { .brightStar }
@@ -5330,6 +5381,7 @@ extension PulsoIcon {
     public static var brushIcon: PulsoIcon { .brush }
     public static var brushCleaningIcon: PulsoIcon { .brushCleaning }
     public static var brushOffIcon: PulsoIcon { .brushOff }
+    public static var brushPaintIcon: PulsoIcon { .brushPaint }
     public static var brushSparkleIcon: PulsoIcon { .brushSparkle }
     public static var brushAi3: PulsoIcon { .brushSparkle }
     public static var brushAi3Icon: PulsoIcon { .brushSparkle }
@@ -5354,13 +5406,17 @@ extension PulsoIcon {
     public static var buildingAirportIcon: PulsoIcon { .buildingAirport }
     public static var buildingApartmentIcon: PulsoIcon { .buildingApartment }
     public static var buildingArchIcon: PulsoIcon { .buildingArch }
+    public static var buildingBoltIcon: PulsoIcon { .buildingBolt }
     public static var buildingBridge2Icon: PulsoIcon { .buildingBridge2 }
     public static var buildingBurjAlArabIcon: PulsoIcon { .buildingBurjAlArab }
+    public static var buildingCancelIcon: PulsoIcon { .buildingCancel }
     public static var buildingCapitolIcon: PulsoIcon { .buildingCapitol }
     public static var government: PulsoIcon { .buildingCapitol }
     public static var governmentIcon: PulsoIcon { .buildingCapitol }
     public static var buildingCarouselIcon: PulsoIcon { .buildingCarousel }
+    public static var buildingCheckIcon: PulsoIcon { .buildingCheck }
     public static var buildingCircusIcon: PulsoIcon { .buildingCircus }
+    public static var buildingCodeIcon: PulsoIcon { .buildingCode }
     public static var buildingCogIcon: PulsoIcon { .buildingCog }
     public static var buildingCommunityIcon: PulsoIcon { .buildingCommunity }
     public static var buildingComplexIcon: PulsoIcon { .buildingComplex }
@@ -5368,28 +5424,44 @@ extension PulsoIcon {
     public static var building2Icon: PulsoIcon { .buildingComplex }
     public static var buildingComplexPlusIcon: PulsoIcon { .buildingComplexPlus }
     public static var buildingCottageIcon: PulsoIcon { .buildingCottage }
+    public static var buildingDollarIcon: PulsoIcon { .buildingDollar }
+    public static var buildingDownIcon: PulsoIcon { .buildingDown }
     public static var buildingEiffelTowerIcon: PulsoIcon { .buildingEiffelTower }
     public static var buildingEstateIcon: PulsoIcon { .buildingEstate }
+    public static var buildingExclamationIcon: PulsoIcon { .buildingExclamation }
     public static var buildingFactory2Icon: PulsoIcon { .buildingFactory2 }
     public static var buildingFortressIcon: PulsoIcon { .buildingFortress }
+    public static var buildingGarageIcon: PulsoIcon { .buildingGarage }
+    public static var buildingHeartIcon: PulsoIcon { .buildingHeart }
+    public static var buildingHospitalPinIcon: PulsoIcon { .buildingHospitalPin }
     public static var buildingMinusIcon: PulsoIcon { .buildingMinus }
     public static var buildingMonumentIcon: PulsoIcon { .buildingMonument }
     public static var buildingOffIcon: PulsoIcon { .buildingOff }
     public static var buildingOfficeIcon: PulsoIcon { .buildingOffice }
+    public static var buildingPauseIcon: PulsoIcon { .buildingPause }
     public static var buildingPavilionIcon: PulsoIcon { .buildingPavilion }
     public static var ancientPavilion: PulsoIcon { .buildingPavilion }
     public static var ancientPavilionIcon: PulsoIcon { .buildingPavilion }
+    public static var buildingPinIcon: PulsoIcon { .buildingPin }
     public static var buildingPlusIcon: PulsoIcon { .buildingPlus }
+    public static var buildingQuestionIcon: PulsoIcon { .buildingQuestion }
+    public static var buildingSearchIcon: PulsoIcon { .buildingSearch }
+    public static var buildingShareIcon: PulsoIcon { .buildingShare }
     public static var buildingSkyscraperIcon: PulsoIcon { .buildingSkyscraper }
     public static var buildingStadiumIcon: PulsoIcon { .buildingStadium }
+    public static var buildingStarIcon: PulsoIcon { .buildingStar }
+    public static var buildingStorePinIcon: PulsoIcon { .buildingStorePin }
     public static var buildingTunnelIcon: PulsoIcon { .buildingTunnel }
+    public static var buildingUpIcon: PulsoIcon { .buildingUp }
     public static var buildingWindTurbineIcon: PulsoIcon { .buildingWindTurbine }
+    public static var buildingXIcon: PulsoIcon { .buildingX }
     public static var buildingsIcon: PulsoIcon { .buildings }
     public static var bulldozerIcon: PulsoIcon { .bulldozer }
     public static var busIcon: PulsoIcon { .bus }
     public static var busFrontIcon: PulsoIcon { .busFront }
     public static var busGreenIcon: PulsoIcon { .busGreen }
     public static var busOffIcon: PulsoIcon { .busOff }
+    public static var busPinIcon: PulsoIcon { .busPin }
     public static var busStopIcon: PulsoIcon { .busStop }
     public static var busWifiIcon: PulsoIcon { .busWifi }
     public static var businessplanIcon: PulsoIcon { .businessplan }
@@ -5412,6 +5484,7 @@ extension PulsoIcon {
     public static var calendarBlank: PulsoIcon { .calendar }
     public static var calendarBlankIcon: PulsoIcon { .calendar }
     public static var calendar1Icon: PulsoIcon { .calendar1 }
+    public static var calendarAiIcon: PulsoIcon { .calendarAi }
     public static var calendarArrowDownIcon: PulsoIcon { .calendarArrowDown }
     public static var calendarArrowLeftIcon: PulsoIcon { .calendarArrowLeft }
     public static var calendarArrowRightIcon: PulsoIcon { .calendarArrowRight }
@@ -5438,8 +5511,10 @@ extension PulsoIcon {
     public static var calendarDueIcon: PulsoIcon { .calendarDue }
     public static var calendarEventIcon: PulsoIcon { .calendarEvent }
     public static var calendarExclamationIcon: PulsoIcon { .calendarExclamation }
+    public static var calendarFlameIcon: PulsoIcon { .calendarFlame }
     public static var calendarFoldIcon: PulsoIcon { .calendarFold }
     public static var calendarHeartIcon: PulsoIcon { .calendarHeart }
+    public static var calendarKeyIcon: PulsoIcon { .calendarKey }
     public static var calendarMinusIcon: PulsoIcon { .calendarMinus }
     public static var calendarMinus2Icon: PulsoIcon { .calendarMinus2 }
     public static var calendarMonthIcon: PulsoIcon { .calendarMonth }
@@ -5454,6 +5529,7 @@ extension PulsoIcon {
     public static var calendarSearchIcon: PulsoIcon { .calendarSearch }
     public static var calendarShareIcon: PulsoIcon { .calendarShare }
     public static var calendarSmileIcon: PulsoIcon { .calendarSmile }
+    public static var calendarSparkIcon: PulsoIcon { .calendarSpark }
     public static var calendarStarIcon: PulsoIcon { .calendarStar }
     public static var calendarStatsIcon: PulsoIcon { .calendarStats }
     public static var calendarSyncIcon: PulsoIcon { .calendarSync }
@@ -5484,7 +5560,9 @@ extension PulsoIcon {
     public static var cameraDollarIcon: PulsoIcon { .cameraDollar }
     public static var cameraDownIcon: PulsoIcon { .cameraDown }
     public static var cameraExclamationIcon: PulsoIcon { .cameraExclamation }
+    public static var cameraFlameIcon: PulsoIcon { .cameraFlame }
     public static var cameraHeartIcon: PulsoIcon { .cameraHeart }
+    public static var cameraKeyIcon: PulsoIcon { .cameraKey }
     public static var cameraMinusIcon: PulsoIcon { .cameraMinus }
     public static var cameraMoonIcon: PulsoIcon { .cameraMoon }
     public static var cameraOffIcon: PulsoIcon { .cameraOff }
@@ -5553,6 +5631,7 @@ extension PulsoIcon {
     public static var carLifterIcon: PulsoIcon { .carLifter }
     public static var carOffIcon: PulsoIcon { .carOff }
     public static var carOffRoadIcon: PulsoIcon { .carOffRoad }
+    public static var carPinIcon: PulsoIcon { .carPin }
     public static var carProfileIcon: PulsoIcon { .carProfile }
     public static var carSuspensionIcon: PulsoIcon { .carSuspension }
     public static var carSuvIcon: PulsoIcon { .carSuv }
@@ -5618,22 +5697,54 @@ extension PulsoIcon {
     public static var caseUpperIcon: PulsoIcon { .caseUpper }
     public static var letterCaseUpper: PulsoIcon { .caseUpper }
     public static var letterCaseUpperIcon: PulsoIcon { .caseUpper }
+    public static var cashBanknoteBoltIcon: PulsoIcon { .cashBanknoteBolt }
+    public static var cashBanknoteCancelIcon: PulsoIcon { .cashBanknoteCancel }
+    public static var cashBanknoteCheckIcon: PulsoIcon { .cashBanknoteCheck }
+    public static var cashBanknoteCodeIcon: PulsoIcon { .cashBanknoteCode }
+    public static var cashBanknoteCogIcon: PulsoIcon { .cashBanknoteCog }
+    public static var cashBanknoteDollarIcon: PulsoIcon { .cashBanknoteDollar }
+    public static var cashBanknoteDownIcon: PulsoIcon { .cashBanknoteDown }
     public static var cashBanknoteEditIcon: PulsoIcon { .cashBanknoteEdit }
+    public static var cashBanknoteExclamationIcon: PulsoIcon { .cashBanknoteExclamation }
     public static var cashBanknoteHeartIcon: PulsoIcon { .cashBanknoteHeart }
     public static var cashBanknoteMinusIcon: PulsoIcon { .cashBanknoteMinus }
     public static var cashBanknoteMoveIcon: PulsoIcon { .cashBanknoteMove }
     public static var cashBanknoteMoveBackIcon: PulsoIcon { .cashBanknoteMoveBack }
     public static var cashBanknoteOffIcon: PulsoIcon { .cashBanknoteOff }
+    public static var cashBanknotePauseIcon: PulsoIcon { .cashBanknotePause }
+    public static var cashBanknotePinIcon: PulsoIcon { .cashBanknotePin }
     public static var cashBanknotePlusIcon: PulsoIcon { .cashBanknotePlus }
+    public static var cashBanknoteQuestionIcon: PulsoIcon { .cashBanknoteQuestion }
+    public static var cashBanknoteSearchIcon: PulsoIcon { .cashBanknoteSearch }
+    public static var cashBanknoteShareIcon: PulsoIcon { .cashBanknoteShare }
+    public static var cashBanknoteStarIcon: PulsoIcon { .cashBanknoteStar }
+    public static var cashBanknoteUpIcon: PulsoIcon { .cashBanknoteUp }
+    public static var cashBanknoteXIcon: PulsoIcon { .cashBanknoteX }
+    public static var cashBoltIcon: PulsoIcon { .cashBolt }
+    public static var cashCancelIcon: PulsoIcon { .cashCancel }
+    public static var cashCheckIcon: PulsoIcon { .cashCheck }
+    public static var cashCodeIcon: PulsoIcon { .cashCode }
+    public static var cashCogIcon: PulsoIcon { .cashCog }
     public static var cashCoinIcon: PulsoIcon { .cashCoin }
+    public static var cashDollarIcon: PulsoIcon { .cashDollar }
+    public static var cashDownIcon: PulsoIcon { .cashDown }
     public static var cashEditIcon: PulsoIcon { .cashEdit }
+    public static var cashExclamationIcon: PulsoIcon { .cashExclamation }
     public static var cashHeartIcon: PulsoIcon { .cashHeart }
     public static var cashMinusIcon: PulsoIcon { .cashMinus }
     public static var cashMoveIcon: PulsoIcon { .cashMove }
     public static var cashMoveBackIcon: PulsoIcon { .cashMoveBack }
     public static var cashOffIcon: PulsoIcon { .cashOff }
+    public static var cashPauseIcon: PulsoIcon { .cashPause }
+    public static var cashPinIcon: PulsoIcon { .cashPin }
     public static var cashPlusIcon: PulsoIcon { .cashPlus }
+    public static var cashQuestionIcon: PulsoIcon { .cashQuestion }
     public static var cashRegisterIcon: PulsoIcon { .cashRegister }
+    public static var cashSearchIcon: PulsoIcon { .cashSearch }
+    public static var cashShareIcon: PulsoIcon { .cashShare }
+    public static var cashStarIcon: PulsoIcon { .cashStar }
+    public static var cashUpIcon: PulsoIcon { .cashUp }
+    public static var cashXIcon: PulsoIcon { .cashX }
     public static var cassetteTapeIcon: PulsoIcon { .cassetteTape }
     public static var deviceAudioTape: PulsoIcon { .cassetteTape }
     public static var deviceAudioTapeIcon: PulsoIcon { .cassetteTape }
@@ -6371,30 +6482,72 @@ extension PulsoIcon {
     public static var circlesIcon: PulsoIcon { .circles }
     public static var circlesThree: PulsoIcon { .circles }
     public static var circlesThreeIcon: PulsoIcon { .circles }
+    public static var circlesDotsIcon: PulsoIcon { .circlesDots }
     public static var circlesRelationIcon: PulsoIcon { .circlesRelation }
     public static var circlesThreePlusIcon: PulsoIcon { .circlesThreePlus }
     public static var circuitAmmeterIcon: PulsoIcon { .circuitAmmeter }
+    public static var circuitAntennaIcon: PulsoIcon { .circuitAntenna }
     public static var circuitBatteryIcon: PulsoIcon { .circuitBattery }
     public static var circuitBoardIcon: PulsoIcon { .circuitBoard }
     public static var circuitry: PulsoIcon { .circuitBoard }
     public static var circuitryIcon: PulsoIcon { .circuitBoard }
+    public static var circuitBreakerIcon: PulsoIcon { .circuitBreaker }
     public static var circuitBulbIcon: PulsoIcon { .circuitBulb }
+    public static var circuitBuzzerIcon: PulsoIcon { .circuitBuzzer }
     public static var circuitCapacitorIcon: PulsoIcon { .circuitCapacitor }
     public static var circuitCapacitorPolarizedIcon: PulsoIcon { .circuitCapacitorPolarized }
+    public static var circuitCapacitorVariableIcon: PulsoIcon { .circuitCapacitorVariable }
     public static var circuitCellIcon: PulsoIcon { .circuitCell }
     public static var circuitCellPlusIcon: PulsoIcon { .circuitCellPlus }
     public static var circuitChangeoverIcon: PulsoIcon { .circuitChangeover }
+    public static var circuitCrystalIcon: PulsoIcon { .circuitCrystal }
     public static var circuitDiodeIcon: PulsoIcon { .circuitDiode }
+    public static var circuitDiodeSchottkyIcon: PulsoIcon { .circuitDiodeSchottky }
     public static var circuitDiodeZenerIcon: PulsoIcon { .circuitDiodeZener }
+    public static var circuitFuseIcon: PulsoIcon { .circuitFuse }
+    public static var circuitGalvanometerIcon: PulsoIcon { .circuitGalvanometer }
+    public static var circuitGeneratorIcon: PulsoIcon { .circuitGenerator }
     public static var circuitGroundIcon: PulsoIcon { .circuitGround }
+    public static var circuitGroundChassisIcon: PulsoIcon { .circuitGroundChassis }
     public static var circuitGroundDigitalIcon: PulsoIcon { .circuitGroundDigital }
+    public static var circuitHeaterIcon: PulsoIcon { .circuitHeater }
     public static var circuitInductorIcon: PulsoIcon { .circuitInductor }
+    public static var circuitInductorCoreIcon: PulsoIcon { .circuitInductorCore }
+    public static var circuitJunctionIcon: PulsoIcon { .circuitJunction }
+    public static var circuitLedIcon: PulsoIcon { .circuitLed }
+    public static var circuitMicrophoneIcon: PulsoIcon { .circuitMicrophone }
+    public static var circuitMosfetNIcon: PulsoIcon { .circuitMosfetN }
+    public static var circuitMosfetPIcon: PulsoIcon { .circuitMosfetP }
     public static var circuitMotorIcon: PulsoIcon { .circuitMotor }
+    public static var circuitOhmmeterIcon: PulsoIcon { .circuitOhmmeter }
+    public static var circuitOpampIcon: PulsoIcon { .circuitOpamp }
+    public static var circuitOscilloscopeIcon: PulsoIcon { .circuitOscilloscope }
+    public static var circuitPhotodiodeIcon: PulsoIcon { .circuitPhotodiode }
+    public static var circuitPhotoresistorIcon: PulsoIcon { .circuitPhotoresistor }
+    public static var circuitPotentiometerIcon: PulsoIcon { .circuitPotentiometer }
     public static var circuitPushbuttonIcon: PulsoIcon { .circuitPushbutton }
+    public static var circuitPushbuttonNcIcon: PulsoIcon { .circuitPushbuttonNc }
+    public static var circuitRelayIcon: PulsoIcon { .circuitRelay }
     public static var circuitResistorIcon: PulsoIcon { .circuitResistor }
+    public static var circuitResistorIecIcon: PulsoIcon { .circuitResistorIec }
+    public static var circuitResistorVariableIcon: PulsoIcon { .circuitResistorVariable }
+    public static var circuitSourceAcIcon: PulsoIcon { .circuitSourceAc }
+    public static var circuitSourceCurrentIcon: PulsoIcon { .circuitSourceCurrent }
+    public static var circuitSourceDcIcon: PulsoIcon { .circuitSourceDc }
+    public static var circuitSpeakerIcon: PulsoIcon { .circuitSpeaker }
     public static var circuitSwitchClosedIcon: PulsoIcon { .circuitSwitchClosed }
+    public static var circuitSwitchDpstIcon: PulsoIcon { .circuitSwitchDpst }
     public static var circuitSwitchOpenIcon: PulsoIcon { .circuitSwitchOpen }
+    public static var circuitTerminalIcon: PulsoIcon { .circuitTerminal }
+    public static var circuitThermistorIcon: PulsoIcon { .circuitThermistor }
+    public static var circuitThyristorIcon: PulsoIcon { .circuitThyristor }
+    public static var circuitTransformerIcon: PulsoIcon { .circuitTransformer }
+    public static var circuitTransistorNpnIcon: PulsoIcon { .circuitTransistorNpn }
+    public static var circuitTransistorPnpIcon: PulsoIcon { .circuitTransistorPnp }
+    public static var circuitTriacIcon: PulsoIcon { .circuitTriac }
     public static var circuitVoltmeterIcon: PulsoIcon { .circuitVoltmeter }
+    public static var circuitWattmeterIcon: PulsoIcon { .circuitWattmeter }
+    public static var circuitWireCrossingIcon: PulsoIcon { .circuitWireCrossing }
     public static var citrusIcon: PulsoIcon { .citrus }
     public static var lemon: PulsoIcon { .citrus }
     public static var lemonIcon: PulsoIcon { .citrus }
@@ -6514,7 +6667,9 @@ extension PulsoIcon {
     public static var clockFadingIcon: PulsoIcon { .clockFading }
     public static var historyToggle: PulsoIcon { .clockFading }
     public static var historyToggleIcon: PulsoIcon { .clockFading }
+    public static var clockFlameIcon: PulsoIcon { .clockFlame }
     public static var clockHeartIcon: PulsoIcon { .clockHeart }
+    public static var clockKeyIcon: PulsoIcon { .clockKey }
     public static var clockMinusIcon: PulsoIcon { .clockMinus }
     public static var clockOffIcon: PulsoIcon { .clockOff }
     public static var clockPauseIcon: PulsoIcon { .clockPause }
@@ -6530,6 +6685,7 @@ extension PulsoIcon {
     public static var clockSleepIcon: PulsoIcon { .clockSleep }
     public static var restTime: PulsoIcon { .clockSleep }
     public static var restTimeIcon: PulsoIcon { .clockSleep }
+    public static var clockSparkIcon: PulsoIcon { .clockSpark }
     public static var clockStarIcon: PulsoIcon { .clockStar }
     public static var clockStopIcon: PulsoIcon { .clockStop }
     public static var clockUserIcon: PulsoIcon { .clockUser }
@@ -6573,6 +6729,7 @@ extension PulsoIcon {
     public static var drizzle: PulsoIcon { .cloudDrizzle }
     public static var drizzleIcon: PulsoIcon { .cloudDrizzle }
     public static var cloudExclamationIcon: PulsoIcon { .cloudExclamation }
+    public static var cloudFlameIcon: PulsoIcon { .cloudFlame }
     public static var cloudFogIcon: PulsoIcon { .cloudFog }
     public static var fog: PulsoIcon { .cloudFog }
     public static var fogIcon: PulsoIcon { .cloudFog }
@@ -6582,6 +6739,7 @@ extension PulsoIcon {
     public static var hail: PulsoIcon { .cloudHail }
     public static var hailIcon: PulsoIcon { .cloudHail }
     public static var cloudHeartIcon: PulsoIcon { .cloudHeart }
+    public static var cloudKeyIcon: PulsoIcon { .cloudKey }
     public static var cloudLightningIcon: PulsoIcon { .cloudLightning }
     public static var cloudStorm: PulsoIcon { .cloudLightning }
     public static var cloudStormIcon: PulsoIcon { .cloudLightning }
@@ -6617,6 +6775,7 @@ extension PulsoIcon {
     public static var snowIcon: PulsoIcon { .cloudSnow }
     public static var snowy: PulsoIcon { .cloudSnow }
     public static var snowyIcon: PulsoIcon { .cloudSnow }
+    public static var cloudSparkIcon: PulsoIcon { .cloudSpark }
     public static var cloudSquareIcon: PulsoIcon { .cloudSquare }
     public static var cloudStarIcon: PulsoIcon { .cloudStar }
     public static var cloudSunIcon: PulsoIcon { .cloudSun }
@@ -6673,6 +6832,7 @@ extension PulsoIcon {
     public static var coffeeCupIcon: PulsoIcon { .coffee }
     public static var coffeeBeanIcon: PulsoIcon { .coffeeBean }
     public static var coffeeOffIcon: PulsoIcon { .coffeeOff }
+    public static var coffeePinIcon: PulsoIcon { .coffeePin }
     public static var coffinIcon: PulsoIcon { .coffin }
     public static var cogIcon: PulsoIcon { .cog }
     public static var gearFine: PulsoIcon { .cog }
@@ -6726,9 +6886,11 @@ extension PulsoIcon {
     public static var tableConfig: PulsoIcon { .columns3Cog }
     public static var tableConfigIcon: PulsoIcon { .columns3Cog }
     public static var columns4Icon: PulsoIcon { .columns4 }
+    public static var columnsBalancedIcon: PulsoIcon { .columnsBalanced }
     public static var columnsOffIcon: PulsoIcon { .columnsOff }
     public static var columnsPlusLeftIcon: PulsoIcon { .columnsPlusLeft }
     public static var columnsPlusRightIcon: PulsoIcon { .columnsPlusRight }
+    public static var columnsUnbalancedIcon: PulsoIcon { .columnsUnbalanced }
     public static var combineIcon: PulsoIcon { .combine }
     public static var cometIcon: PulsoIcon { .comet }
     public static var shootingStar: PulsoIcon { .comet }
@@ -6767,6 +6929,7 @@ extension PulsoIcon {
     public static var confettiOffIcon: PulsoIcon { .confettiOff }
     public static var confuciusIcon: PulsoIcon { .confucius }
     public static var congruentToIcon: PulsoIcon { .congruentTo }
+    public static var conjunctionIcon: PulsoIcon { .conjunction }
     public static var connectIcon: PulsoIcon { .connect }
     public static var connector: PulsoIcon { .connect }
     public static var connectorIcon: PulsoIcon { .connect }
@@ -6904,6 +7067,7 @@ extension PulsoIcon {
     public static var creditCardRefundIcon: PulsoIcon { .creditCardRefund }
     public static var creditCardXIcon: PulsoIcon { .creditCardX }
     public static var creditCardsIcon: PulsoIcon { .creditCards }
+    public static var creditcardNumbersIcon: PulsoIcon { .creditcardNumbers }
     public static var creditsIcon: PulsoIcon { .credits }
     public static var cribIcon: PulsoIcon { .crib }
     public static var cot: PulsoIcon { .crib }
@@ -7069,12 +7233,17 @@ extension PulsoIcon {
     public static var dataTransferUpIcon: PulsoIcon { .dataTransferUp }
     public static var dataTransferWarningIcon: PulsoIcon { .dataTransferWarning }
     public static var databaseIcon: PulsoIcon { .database }
+    public static var databaseAiIcon: PulsoIcon { .databaseAi }
     public static var databaseArrowDownIcon: PulsoIcon { .databaseArrowDown }
     public static var databaseArrowUpIcon: PulsoIcon { .databaseArrowUp }
     public static var databaseBackupIcon: PulsoIcon { .databaseBackup }
+    public static var databaseBoltIcon: PulsoIcon { .databaseBolt }
+    public static var databaseCancelIcon: PulsoIcon { .databaseCancel }
     public static var databaseCheckIcon: PulsoIcon { .databaseCheck }
+    public static var databaseCodeIcon: PulsoIcon { .databaseCode }
     public static var databaseCogIcon: PulsoIcon { .databaseCog }
     public static var databaseDollarIcon: PulsoIcon { .databaseDollar }
+    public static var databaseDownIcon: PulsoIcon { .databaseDown }
     public static var databaseEditIcon: PulsoIcon { .databaseEdit }
     public static var databaseExclamationIcon: PulsoIcon { .databaseExclamation }
     public static var databaseExportIcon: PulsoIcon { .databaseExport }
@@ -7084,7 +7253,10 @@ extension PulsoIcon {
     public static var databaseMinusIcon: PulsoIcon { .databaseMinus }
     public static var databaseMonitorIcon: PulsoIcon { .databaseMonitor }
     public static var databaseOffIcon: PulsoIcon { .databaseOff }
+    public static var databasePauseIcon: PulsoIcon { .databasePause }
+    public static var databasePinIcon: PulsoIcon { .databasePin }
     public static var databasePlusIcon: PulsoIcon { .databasePlus }
+    public static var databaseQuestionIcon: PulsoIcon { .databaseQuestion }
     public static var databaseRestoreIcon: PulsoIcon { .databaseRestore }
     public static var databaseScriptIcon: PulsoIcon { .databaseScript }
     public static var databaseScriptMinusIcon: PulsoIcon { .databaseScriptMinus }
@@ -7096,6 +7268,7 @@ extension PulsoIcon {
     public static var databaseStarIcon: PulsoIcon { .databaseStar }
     public static var databaseStatsIcon: PulsoIcon { .databaseStats }
     public static var databaseTagIcon: PulsoIcon { .databaseTag }
+    public static var databaseUpIcon: PulsoIcon { .databaseUp }
     public static var databaseWarningIcon: PulsoIcon { .databaseWarning }
     public static var databaseAlert: PulsoIcon { .databaseWarning }
     public static var databaseAlertIcon: PulsoIcon { .databaseWarning }
@@ -7141,6 +7314,9 @@ extension PulsoIcon {
     public static var deviceAnalyticsIcon: PulsoIcon { .deviceAnalytics }
     public static var deviceCameraPhoneIcon: PulsoIcon { .deviceCameraPhone }
     public static var deviceComputerCamera2Icon: PulsoIcon { .deviceComputerCamera2 }
+    public static var deviceDesktopFlameIcon: PulsoIcon { .deviceDesktopFlame }
+    public static var deviceDesktopKeyIcon: PulsoIcon { .deviceDesktopKey }
+    public static var deviceDesktopSparkIcon: PulsoIcon { .deviceDesktopSpark }
     public static var deviceHeartMonitorIcon: PulsoIcon { .deviceHeartMonitor }
     public static var deviceImacIcon: PulsoIcon { .deviceImac }
     public static var appleImac2021: PulsoIcon { .deviceImac }
@@ -7155,7 +7331,9 @@ extension PulsoIcon {
     public static var deviceImacDollarIcon: PulsoIcon { .deviceImacDollar }
     public static var deviceImacDownIcon: PulsoIcon { .deviceImacDown }
     public static var deviceImacExclamationIcon: PulsoIcon { .deviceImacExclamation }
+    public static var deviceImacFlameIcon: PulsoIcon { .deviceImacFlame }
     public static var deviceImacHeartIcon: PulsoIcon { .deviceImacHeart }
+    public static var deviceImacKeyIcon: PulsoIcon { .deviceImacKey }
     public static var deviceImacMinusIcon: PulsoIcon { .deviceImacMinus }
     public static var deviceImacOffIcon: PulsoIcon { .deviceImacOff }
     public static var deviceImacPauseIcon: PulsoIcon { .deviceImacPause }
@@ -7164,6 +7342,7 @@ extension PulsoIcon {
     public static var deviceImacQuestionIcon: PulsoIcon { .deviceImacQuestion }
     public static var deviceImacSearchIcon: PulsoIcon { .deviceImacSearch }
     public static var deviceImacShareIcon: PulsoIcon { .deviceImacShare }
+    public static var deviceImacSparkIcon: PulsoIcon { .deviceImacSpark }
     public static var deviceImacStarIcon: PulsoIcon { .deviceImacStar }
     public static var deviceImacUpIcon: PulsoIcon { .deviceImacUp }
     public static var deviceImacXIcon: PulsoIcon { .deviceImacX }
@@ -7175,7 +7354,12 @@ extension PulsoIcon {
     public static var deviceIpadDollarIcon: PulsoIcon { .deviceIpadDollar }
     public static var deviceIpadDownIcon: PulsoIcon { .deviceIpadDown }
     public static var deviceIpadExclamationIcon: PulsoIcon { .deviceIpadExclamation }
+    public static var deviceIpadFlameIcon: PulsoIcon { .deviceIpadFlame }
     public static var deviceIpadHeartIcon: PulsoIcon { .deviceIpadHeart }
+    public static var deviceIpadHorizontalFlameIcon: PulsoIcon { .deviceIpadHorizontalFlame }
+    public static var deviceIpadHorizontalKeyIcon: PulsoIcon { .deviceIpadHorizontalKey }
+    public static var deviceIpadHorizontalSparkIcon: PulsoIcon { .deviceIpadHorizontalSpark }
+    public static var deviceIpadKeyIcon: PulsoIcon { .deviceIpadKey }
     public static var deviceIpadMinusIcon: PulsoIcon { .deviceIpadMinus }
     public static var deviceIpadOffIcon: PulsoIcon { .deviceIpadOff }
     public static var deviceIpadPauseIcon: PulsoIcon { .deviceIpadPause }
@@ -7184,10 +7368,14 @@ extension PulsoIcon {
     public static var deviceIpadQuestionIcon: PulsoIcon { .deviceIpadQuestion }
     public static var deviceIpadSearchIcon: PulsoIcon { .deviceIpadSearch }
     public static var deviceIpadShareIcon: PulsoIcon { .deviceIpadShare }
+    public static var deviceIpadSparkIcon: PulsoIcon { .deviceIpadSpark }
     public static var deviceIpadStarIcon: PulsoIcon { .deviceIpadStar }
     public static var deviceIpadUpIcon: PulsoIcon { .deviceIpadUp }
     public static var deviceIpadXIcon: PulsoIcon { .deviceIpadX }
     public static var deviceLandlinePhoneIcon: PulsoIcon { .deviceLandlinePhone }
+    public static var deviceMobileFlameIcon: PulsoIcon { .deviceMobileFlame }
+    public static var deviceMobileKeyIcon: PulsoIcon { .deviceMobileKey }
+    public static var deviceMobileSparkIcon: PulsoIcon { .deviceMobileSpark }
     public static var deviceNintendoIcon: PulsoIcon { .deviceNintendo }
     public static var deviceNintendoOffIcon: PulsoIcon { .deviceNintendoOff }
     public static var deviceRemoteIcon: PulsoIcon { .deviceRemote }
@@ -7214,7 +7402,9 @@ extension PulsoIcon {
     public static var deviceTabletDollarIcon: PulsoIcon { .deviceTabletDollar }
     public static var deviceTabletDownIcon: PulsoIcon { .deviceTabletDown }
     public static var deviceTabletExclamationIcon: PulsoIcon { .deviceTabletExclamation }
+    public static var deviceTabletFlameIcon: PulsoIcon { .deviceTabletFlame }
     public static var deviceTabletHeartIcon: PulsoIcon { .deviceTabletHeart }
+    public static var deviceTabletKeyIcon: PulsoIcon { .deviceTabletKey }
     public static var deviceTabletMinusIcon: PulsoIcon { .deviceTabletMinus }
     public static var deviceTabletOffIcon: PulsoIcon { .deviceTabletOff }
     public static var deviceTabletPauseIcon: PulsoIcon { .deviceTabletPause }
@@ -7223,6 +7413,7 @@ extension PulsoIcon {
     public static var deviceTabletQuestionIcon: PulsoIcon { .deviceTabletQuestion }
     public static var deviceTabletSearchIcon: PulsoIcon { .deviceTabletSearch }
     public static var deviceTabletShareIcon: PulsoIcon { .deviceTabletShare }
+    public static var deviceTabletSparkIcon: PulsoIcon { .deviceTabletSpark }
     public static var deviceTabletSpeakerIcon: PulsoIcon { .deviceTabletSpeaker }
     public static var deviceTabletStarIcon: PulsoIcon { .deviceTabletStar }
     public static var deviceTabletUpIcon: PulsoIcon { .deviceTabletUp }
@@ -7231,6 +7422,9 @@ extension PulsoIcon {
     public static var deviceUsbIcon: PulsoIcon { .deviceUsb }
     public static var deviceVisionProIcon: PulsoIcon { .deviceVisionPro }
     public static var deviceVisionProWifiIcon: PulsoIcon { .deviceVisionProWifi }
+    public static var deviceWatchFlameIcon: PulsoIcon { .deviceWatchFlame }
+    public static var deviceWatchKeyIcon: PulsoIcon { .deviceWatchKey }
+    public static var deviceWatchSparkIcon: PulsoIcon { .deviceWatchSpark }
     public static var deviceWorkstationIcon: PulsoIcon { .deviceWorkstation }
     public static var devicesIcon: PulsoIcon { .devices }
     public static var device: PulsoIcon { .devices }
@@ -7244,7 +7438,9 @@ extension PulsoIcon {
     public static var devicesDollarIcon: PulsoIcon { .devicesDollar }
     public static var devicesDownIcon: PulsoIcon { .devicesDown }
     public static var devicesExclamationIcon: PulsoIcon { .devicesExclamation }
+    public static var devicesFlameIcon: PulsoIcon { .devicesFlame }
     public static var devicesHeartIcon: PulsoIcon { .devicesHeart }
+    public static var devicesKeyIcon: PulsoIcon { .devicesKey }
     public static var devicesMinusIcon: PulsoIcon { .devicesMinus }
     public static var devicesOffIcon: PulsoIcon { .devicesOff }
     public static var devicesPauseIcon: PulsoIcon { .devicesPause }
@@ -7255,6 +7451,7 @@ extension PulsoIcon {
     public static var devicesQuestionIcon: PulsoIcon { .devicesQuestion }
     public static var devicesSearchIcon: PulsoIcon { .devicesSearch }
     public static var devicesShareIcon: PulsoIcon { .devicesShare }
+    public static var devicesSparkIcon: PulsoIcon { .devicesSpark }
     public static var devicesStarIcon: PulsoIcon { .devicesStar }
     public static var devicesUpIcon: PulsoIcon { .devicesUp }
     public static var devicesXIcon: PulsoIcon { .devicesX }
@@ -7416,6 +7613,7 @@ extension PulsoIcon {
     public static var dramaIcon: PulsoIcon { .drama }
     public static var masksTheater: PulsoIcon { .drama }
     public static var masksTheaterIcon: PulsoIcon { .drama }
+    public static var drawbarTrailerIcon: PulsoIcon { .drawbarTrailer }
     public static var drawerIcon: PulsoIcon { .drawer }
     public static var archiveDrawer: PulsoIcon { .drawer }
     public static var archiveDrawerIcon: PulsoIcon { .drawer }
@@ -7448,6 +7646,7 @@ extension PulsoIcon {
     public static var dropletDollarIcon: PulsoIcon { .dropletDollar }
     public static var dropletDownIcon: PulsoIcon { .dropletDown }
     public static var dropletExclamationIcon: PulsoIcon { .dropletExclamation }
+    public static var dropletFlameIcon: PulsoIcon { .dropletFlame }
     public static var dropletHalfIcon: PulsoIcon { .dropletHalf }
     public static var contrastDrop2: PulsoIcon { .dropletHalf }
     public static var contrastDrop2Icon: PulsoIcon { .dropletHalf }
@@ -7457,6 +7656,7 @@ extension PulsoIcon {
     public static var dropHalfBottom: PulsoIcon { .dropletHalf2 }
     public static var dropHalfBottomIcon: PulsoIcon { .dropletHalf2 }
     public static var dropletHeartIcon: PulsoIcon { .dropletHeart }
+    public static var dropletKeyIcon: PulsoIcon { .dropletKey }
     public static var dropletMinusIcon: PulsoIcon { .dropletMinus }
     public static var dropletOffIcon: PulsoIcon { .dropletOff }
     public static var dropSlash: PulsoIcon { .dropletOff }
@@ -7471,6 +7671,7 @@ extension PulsoIcon {
     public static var dropletSearchIcon: PulsoIcon { .dropletSearch }
     public static var dropletShareIcon: PulsoIcon { .dropletShare }
     public static var dropletSnowFlakeInIcon: PulsoIcon { .dropletSnowFlakeIn }
+    public static var dropletSparkIcon: PulsoIcon { .dropletSpark }
     public static var dropletStarIcon: PulsoIcon { .dropletStar }
     public static var dropletUpIcon: PulsoIcon { .dropletUp }
     public static var dropletXIcon: PulsoIcon { .dropletX }
@@ -7668,7 +7869,10 @@ extension PulsoIcon {
     public static var eyeDownIcon: PulsoIcon { .eyeDown }
     public static var eyeEditIcon: PulsoIcon { .eyeEdit }
     public static var eyeExclamationIcon: PulsoIcon { .eyeExclamation }
+    public static var eyeFileIcon: PulsoIcon { .eyeFile }
+    public static var eyeFlameIcon: PulsoIcon { .eyeFlame }
     public static var eyeHeartIcon: PulsoIcon { .eyeHeart }
+    public static var eyeKeyIcon: PulsoIcon { .eyeKey }
     public static var eyeMinusIcon: PulsoIcon { .eyeMinus }
     public static var eyeOffIcon: PulsoIcon { .eyeOff }
     public static var eyePauseIcon: PulsoIcon { .eyePause }
@@ -8065,6 +8269,7 @@ extension PulsoIcon {
     public static var fileWarningIcon: PulsoIcon { .fileExclamationPoint }
     public static var fileAlert: PulsoIcon { .fileExclamationPoint }
     public static var fileAlertIcon: PulsoIcon { .fileExclamationPoint }
+    public static var fileEyeIcon: PulsoIcon { .fileEye }
     public static var fileFunctionIcon: PulsoIcon { .fileFunction }
     public static var fileGifIcon: PulsoIcon { .fileGif }
     public static var fileHeadphoneIcon: PulsoIcon { .fileHeadphone }
@@ -8195,8 +8400,27 @@ extension PulsoIcon {
     public static var page: PulsoIcon { .fileText }
     public static var pageIcon: PulsoIcon { .fileText }
     public static var fileTextAiIcon: PulsoIcon { .fileTextAi }
+    public static var fileTextBoltIcon: PulsoIcon { .fileTextBolt }
+    public static var fileTextCancelIcon: PulsoIcon { .fileTextCancel }
+    public static var fileTextCheckIcon: PulsoIcon { .fileTextCheck }
+    public static var fileTextCodeIcon: PulsoIcon { .fileTextCode }
+    public static var fileTextCogIcon: PulsoIcon { .fileTextCog }
+    public static var fileTextDollarIcon: PulsoIcon { .fileTextDollar }
+    public static var fileTextDownIcon: PulsoIcon { .fileTextDown }
+    public static var fileTextExclamationIcon: PulsoIcon { .fileTextExclamation }
+    public static var fileTextHeartIcon: PulsoIcon { .fileTextHeart }
+    public static var fileTextMinusIcon: PulsoIcon { .fileTextMinus }
+    public static var fileTextPauseIcon: PulsoIcon { .fileTextPause }
+    public static var fileTextPinIcon: PulsoIcon { .fileTextPin }
+    public static var fileTextPlusIcon: PulsoIcon { .fileTextPlus }
+    public static var fileTextQuestionIcon: PulsoIcon { .fileTextQuestion }
+    public static var fileTextSearchIcon: PulsoIcon { .fileTextSearch }
+    public static var fileTextShareIcon: PulsoIcon { .fileTextShare }
     public static var fileTextShieldIcon: PulsoIcon { .fileTextShield }
     public static var fileTextSparkIcon: PulsoIcon { .fileTextSpark }
+    public static var fileTextStarIcon: PulsoIcon { .fileTextStar }
+    public static var fileTextUpIcon: PulsoIcon { .fileTextUp }
+    public static var fileTextXIcon: PulsoIcon { .fileTextX }
     public static var fileTiffIcon: PulsoIcon { .fileTiff }
     public static var fileTransferIcon: PulsoIcon { .fileTransfer }
     public static var fileTypeIcon: PulsoIcon { .fileType }
@@ -8312,6 +8536,10 @@ extension PulsoIcon {
     public static var filmAiIcon: PulsoIcon { .filmAi }
     public static var filmReelIcon: PulsoIcon { .filmReel }
     public static var filmScriptIcon: PulsoIcon { .filmScript }
+    public static var filter2FlameIcon: PulsoIcon { .filter2Flame }
+    public static var filter2KeyIcon: PulsoIcon { .filter2Key }
+    public static var filterFlameIcon: PulsoIcon { .filterFlame }
+    public static var filterKeyIcon: PulsoIcon { .filterKey }
     public static var filterListCircleIcon: PulsoIcon { .filterListCircle }
     public static var filtersIcon: PulsoIcon { .filters }
     public static var fingerprintCheckIcon: PulsoIcon { .fingerprintCheck }
@@ -8367,7 +8595,9 @@ extension PulsoIcon {
     public static var flagDollarIcon: PulsoIcon { .flagDollar }
     public static var flagDownIcon: PulsoIcon { .flagDown }
     public static var flagExclamationIcon: PulsoIcon { .flagExclamation }
+    public static var flagFlameIcon: PulsoIcon { .flagFlame }
     public static var flagHeartIcon: PulsoIcon { .flagHeart }
+    public static var flagKeyIcon: PulsoIcon { .flagKey }
     public static var flagMinusIcon: PulsoIcon { .flagMinus }
     public static var flagOffIcon: PulsoIcon { .flagOff }
     public static var flagPauseIcon: PulsoIcon { .flagPause }
@@ -8443,6 +8673,7 @@ extension PulsoIcon {
     public static var folderArchiveIcon: PulsoIcon { .folderArchive }
     public static var folderZip: PulsoIcon { .folderArchive }
     public static var folderZipIcon: PulsoIcon { .folderArchive }
+    public static var folderArrowRightIcon: PulsoIcon { .folderArrowRight }
     public static var folderBoltIcon: PulsoIcon { .folderBolt }
     public static var folderBookmarkIcon: PulsoIcon { .folderBookmark }
     public static var folderCancelIcon: PulsoIcon { .folderCancel }
@@ -8469,6 +8700,7 @@ extension PulsoIcon {
     public static var folderExclamationIcon: PulsoIcon { .folderExclamation }
     public static var folderWarning: PulsoIcon { .folderExclamation }
     public static var folderWarningIcon: PulsoIcon { .folderExclamation }
+    public static var folderFlameIcon: PulsoIcon { .folderFlame }
     public static var folderGitIcon: PulsoIcon { .folderGit }
     public static var folderGit2Icon: PulsoIcon { .folderGit2 }
     public static var folderHeartIcon: PulsoIcon { .folderHeart }
@@ -8512,6 +8744,7 @@ extension PulsoIcon {
     public static var folderShieldIcon: PulsoIcon { .folderShield }
     public static var folderShield2: PulsoIcon { .folderShield }
     public static var folderShield2Icon: PulsoIcon { .folderShield }
+    public static var folderSparkIcon: PulsoIcon { .folderSpark }
     public static var folderSparkleIcon: PulsoIcon { .folderSparkle }
     public static var folderStarIcon: PulsoIcon { .folderStar }
     public static var folderStatsIcon: PulsoIcon { .folderStats }
@@ -8762,6 +8995,7 @@ extension PulsoIcon {
     public static var gardenHoseIcon: PulsoIcon { .gardenHose }
     public static var gasIcon: PulsoIcon { .gas }
     public static var gasStationOffIcon: PulsoIcon { .gasStationOff }
+    public static var gasStationPinIcon: PulsoIcon { .gasStationPin }
     public static var gasTankIcon: PulsoIcon { .gasTank }
     public static var gasCan: PulsoIcon { .gasTank }
     public static var gasCanIcon: PulsoIcon { .gasTank }
@@ -8779,6 +9013,7 @@ extension PulsoIcon {
     public static var slowDown: PulsoIcon { .gaugeLow }
     public static var slowDownIcon: PulsoIcon { .gaugeLow }
     public static var gaugeOffIcon: PulsoIcon { .gaugeOff }
+    public static var gaussianDistributionIcon: PulsoIcon { .gaussianDistribution }
     public static var gavelIcon: PulsoIcon { .gavel }
     public static var auction: PulsoIcon { .gavel }
     public static var auctionIcon: PulsoIcon { .gavel }
@@ -8827,6 +9062,7 @@ extension PulsoIcon {
     public static var giftIcon: PulsoIcon { .gift }
     public static var giftCardIcon: PulsoIcon { .giftCard }
     public static var giftOffIcon: PulsoIcon { .giftOff }
+    public static var giftOpenIcon: PulsoIcon { .giftOpen }
     public static var gitBranchIcon: PulsoIcon { .gitBranch }
     public static var gitBranchCheckIcon: PulsoIcon { .gitBranchCheck }
     public static var gitBranchDeletedIcon: PulsoIcon { .gitBranchDeleted }
@@ -9262,8 +9498,10 @@ extension PulsoIcon {
     public static var heartArrowDown: PulsoIcon { .heartDown }
     public static var heartArrowDownIcon: PulsoIcon { .heartDown }
     public static var heartExclamationIcon: PulsoIcon { .heartExclamation }
+    public static var heartFlameIcon: PulsoIcon { .heartFlame }
     public static var heartHalfIcon: PulsoIcon { .heartHalf }
     public static var heartHandshakeIcon: PulsoIcon { .heartHandshake }
+    public static var heartKeyIcon: PulsoIcon { .heartKey }
     public static var heartMinusIcon: PulsoIcon { .heartMinus }
     public static var heartOffIcon: PulsoIcon { .heartOff }
     public static var heartPauseIcon: PulsoIcon { .heartPause }
@@ -9386,7 +9624,10 @@ extension PulsoIcon {
     public static var hockeyStickIcon: PulsoIcon { .hockeyStick }
     public static var homeAltSlimIcon: PulsoIcon { .homeAltSlim }
     public static var homeAltSlimHorizIcon: PulsoIcon { .homeAltSlimHoriz }
+    public static var homeFlameIcon: PulsoIcon { .homeFlame }
     public static var homeHospitalIcon: PulsoIcon { .homeHospital }
+    public static var homeKeyIcon: PulsoIcon { .homeKey }
+    public static var homePinIcon: PulsoIcon { .homePin }
     public static var homeSimpleDoorIcon: PulsoIcon { .homeSimpleDoor }
     public static var homeTableIcon: PulsoIcon { .homeTable }
     public static var homeTemperatureInIcon: PulsoIcon { .homeTemperatureIn }
@@ -9867,6 +10108,7 @@ extension PulsoIcon {
     public static var jpgFormatIcon: PulsoIcon { .jpg }
     public static var jsonIcon: PulsoIcon { .json }
     public static var jumpRopeIcon: PulsoIcon { .jumpRope }
+    public static var jupiterIcon: PulsoIcon { .jupiter }
     public static var kanbanIcon: PulsoIcon { .kanban }
     public static var karateIcon: PulsoIcon { .karate }
     public static var kayakIcon: PulsoIcon { .kayak }
@@ -10273,9 +10515,26 @@ extension PulsoIcon {
     public static var link2OffIcon: PulsoIcon { .link2Off }
     public static var linkOff: PulsoIcon { .link2Off }
     public static var linkOffIcon: PulsoIcon { .link2Off }
+    public static var linkBoltIcon: PulsoIcon { .linkBolt }
+    public static var linkCancelIcon: PulsoIcon { .linkCancel }
+    public static var linkCheckIcon: PulsoIcon { .linkCheck }
+    public static var linkCodeIcon: PulsoIcon { .linkCode }
+    public static var linkCogIcon: PulsoIcon { .linkCog }
+    public static var linkDollarIcon: PulsoIcon { .linkDollar }
+    public static var linkDownIcon: PulsoIcon { .linkDown }
+    public static var linkExclamationIcon: PulsoIcon { .linkExclamation }
+    public static var linkHeartIcon: PulsoIcon { .linkHeart }
     public static var linkMinusIcon: PulsoIcon { .linkMinus }
+    public static var linkPauseIcon: PulsoIcon { .linkPause }
+    public static var linkPinIcon: PulsoIcon { .linkPin }
     public static var linkPlusIcon: PulsoIcon { .linkPlus }
+    public static var linkQuestionIcon: PulsoIcon { .linkQuestion }
+    public static var linkSearchIcon: PulsoIcon { .linkSearch }
+    public static var linkShareIcon: PulsoIcon { .linkShare }
     public static var linkSimpleHorizontalBreakIcon: PulsoIcon { .linkSimpleHorizontalBreak }
+    public static var linkStarIcon: PulsoIcon { .linkStar }
+    public static var linkUpIcon: PulsoIcon { .linkUp }
+    public static var linkXIcon: PulsoIcon { .linkX }
     public static var linkXmarkIcon: PulsoIcon { .linkXmark }
     public static var lionIcon: PulsoIcon { .lion }
     public static var listIcon: PulsoIcon { .list }
@@ -10283,6 +10542,7 @@ extension PulsoIcon {
     public static var listBulletsIcon: PulsoIcon { .list }
     public static var unorderedList: PulsoIcon { .list }
     public static var unorderedListIcon: PulsoIcon { .list }
+    public static var listAiIcon: PulsoIcon { .listAi }
     public static var listCheckIcon: PulsoIcon { .listCheck }
     public static var listChecksIcon: PulsoIcon { .listChecks }
     public static var taskList: PulsoIcon { .listChecks }
@@ -10372,8 +10632,10 @@ extension PulsoIcon {
     public static var loader2Icon: PulsoIcon { .loaderCircle }
     public static var circleNotch: PulsoIcon { .loaderCircle }
     public static var circleNotchIcon: PulsoIcon { .loaderCircle }
+    public static var loaderDenseIcon: PulsoIcon { .loaderDense }
     public static var loaderPinwheelIcon: PulsoIcon { .loaderPinwheel }
     public static var loaderQuarterIcon: PulsoIcon { .loaderQuarter }
+    public static var loaderSlowIcon: PulsoIcon { .loaderSlow }
     public static var locateIcon: PulsoIcon { .locate }
     public static var position: PulsoIcon { .locate }
     public static var positionIcon: PulsoIcon { .locate }
@@ -10396,7 +10658,9 @@ extension PulsoIcon {
     public static var locationDollarIcon: PulsoIcon { .locationDollar }
     public static var locationDownIcon: PulsoIcon { .locationDown }
     public static var locationExclamationIcon: PulsoIcon { .locationExclamation }
+    public static var locationFlameIcon: PulsoIcon { .locationFlame }
     public static var locationHeartIcon: PulsoIcon { .locationHeart }
+    public static var locationKeyIcon: PulsoIcon { .locationKey }
     public static var locationMinusIcon: PulsoIcon { .locationMinus }
     public static var locationPauseIcon: PulsoIcon { .locationPause }
     public static var locationPinIcon: PulsoIcon { .locationPin }
@@ -10404,6 +10668,7 @@ extension PulsoIcon {
     public static var locationQuestionIcon: PulsoIcon { .locationQuestion }
     public static var locationSearchIcon: PulsoIcon { .locationSearch }
     public static var locationShareIcon: PulsoIcon { .locationShare }
+    public static var locationSparkIcon: PulsoIcon { .locationSpark }
     public static var locationStarIcon: PulsoIcon { .locationStar }
     public static var locationUpIcon: PulsoIcon { .locationUp }
     public static var locationXIcon: PulsoIcon { .locationX }
@@ -10419,6 +10684,7 @@ extension PulsoIcon {
     public static var lockDollarIcon: PulsoIcon { .lockDollar }
     public static var lockDownIcon: PulsoIcon { .lockDown }
     public static var lockExclamationIcon: PulsoIcon { .lockExclamation }
+    public static var lockFlameIcon: PulsoIcon { .lockFlame }
     public static var lockHeartIcon: PulsoIcon { .lockHeart }
     public static var lockKeyholeIcon: PulsoIcon { .lockKeyhole }
     public static var lockKey: PulsoIcon { .lockKeyhole }
@@ -10446,6 +10712,7 @@ extension PulsoIcon {
     public static var lockQuestionIcon: PulsoIcon { .lockQuestion }
     public static var lockSearchIcon: PulsoIcon { .lockSearch }
     public static var lockShareIcon: PulsoIcon { .lockShare }
+    public static var lockSparkIcon: PulsoIcon { .lockSpark }
     public static var lockSquareIcon: PulsoIcon { .lockSquare }
     public static var lockSquareRoundedIcon: PulsoIcon { .lockSquareRounded }
     public static var lockStarIcon: PulsoIcon { .lockStar }
@@ -10491,6 +10758,7 @@ extension PulsoIcon {
     public static var luggageDepositIcon: PulsoIcon { .luggageLock }
     public static var luggageOffIcon: PulsoIcon { .luggageOff }
     public static var lullabyIcon: PulsoIcon { .lullaby }
+    public static var lunarNodeIcon: PulsoIcon { .lunarNode }
     public static var lungsIcon: PulsoIcon { .lungs }
     public static var lungsOffIcon: PulsoIcon { .lungsOff }
     public static var macControlKeyIcon: PulsoIcon { .macControlKey }
@@ -10534,11 +10802,13 @@ extension PulsoIcon {
     public static var sendMail: PulsoIcon { .mailFast }
     public static var sendMailIcon: PulsoIcon { .mailFast }
     public static var mailFilledIcon: PulsoIcon { .mailFilled }
+    public static var mailFlameIcon: PulsoIcon { .mailFlame }
     public static var mailForwardIcon: PulsoIcon { .mailForward }
     public static var forwardMessage: PulsoIcon { .mailForward }
     public static var forwardMessageIcon: PulsoIcon { .mailForward }
     public static var mailHeartIcon: PulsoIcon { .mailHeart }
     public static var mailInIcon: PulsoIcon { .mailIn }
+    public static var mailKeyIcon: PulsoIcon { .mailKey }
     public static var mailLockIcon: PulsoIcon { .mailLock }
     public static var mailMinusIcon: PulsoIcon { .mailMinus }
     public static var mailOffIcon: PulsoIcon { .mailOff }
@@ -10594,7 +10864,9 @@ extension PulsoIcon {
     public static var mapDownIcon: PulsoIcon { .mapDown }
     public static var mapEastIcon: PulsoIcon { .mapEast }
     public static var mapExclamationIcon: PulsoIcon { .mapExclamation }
+    public static var mapFlameIcon: PulsoIcon { .mapFlame }
     public static var mapHeartIcon: PulsoIcon { .mapHeart }
+    public static var mapKeyIcon: PulsoIcon { .mapKey }
     public static var mapLockIcon: PulsoIcon { .mapLock }
     public static var mapMinusIcon: PulsoIcon { .mapMinus }
     public static var mapNorthIcon: PulsoIcon { .mapNorth }
@@ -10620,8 +10892,10 @@ extension PulsoIcon {
     public static var mapPinDollarIcon: PulsoIcon { .mapPinDollar }
     public static var mapPinDownIcon: PulsoIcon { .mapPinDown }
     public static var mapPinExclamationIcon: PulsoIcon { .mapPinExclamation }
+    public static var mapPinFlameIcon: PulsoIcon { .mapPinFlame }
     public static var mapPinHeartIcon: PulsoIcon { .mapPinHeart }
     public static var mapPinHouseIcon: PulsoIcon { .mapPinHouse }
+    public static var mapPinKeyIcon: PulsoIcon { .mapPinKey }
     public static var mapPinMinusIcon: PulsoIcon { .mapPinMinus }
     public static var mapPinMinusInsideIcon: PulsoIcon { .mapPinMinusInside }
     public static var mapPinOffIcon: PulsoIcon { .mapPinOff }
@@ -10637,6 +10911,7 @@ extension PulsoIcon {
     public static var mapPinQuestionIcon: PulsoIcon { .mapPinQuestion }
     public static var mapPinSearchIcon: PulsoIcon { .mapPinSearch }
     public static var mapPinShareIcon: PulsoIcon { .mapPinShare }
+    public static var mapPinSparkIcon: PulsoIcon { .mapPinSpark }
     public static var mapPinSquareUserIcon: PulsoIcon { .mapPinSquareUser }
     public static var accountPinBox: PulsoIcon { .mapPinSquareUser }
     public static var accountPinBoxIcon: PulsoIcon { .mapPinSquareUser }
@@ -10659,6 +10934,7 @@ extension PulsoIcon {
     public static var mapShareIcon: PulsoIcon { .mapShare }
     public static var mapShieldIcon: PulsoIcon { .mapShield }
     public static var mapSouthIcon: PulsoIcon { .mapSouth }
+    public static var mapSparkIcon: PulsoIcon { .mapSpark }
     public static var mapStarIcon: PulsoIcon { .mapStar }
     public static var mapUpIcon: PulsoIcon { .mapUp }
     public static var mapWestIcon: PulsoIcon { .mapWest }
@@ -10802,6 +11078,7 @@ extension PulsoIcon {
     public static var menuDeepIcon: PulsoIcon { .menuDeep }
     public static var menuOrderIcon: PulsoIcon { .menuOrder }
     public static var menuScaleIcon: PulsoIcon { .menuScale }
+    public static var mercuryIcon: PulsoIcon { .mercury }
     public static var mergeIcon: PulsoIcon { .merge }
     public static var arrowMerge: PulsoIcon { .merge }
     public static var arrowMergeIcon: PulsoIcon { .merge }
@@ -10818,7 +11095,9 @@ extension PulsoIcon {
     public static var message2DollarIcon: PulsoIcon { .message2Dollar }
     public static var message2DownIcon: PulsoIcon { .message2Down }
     public static var message2ExclamationIcon: PulsoIcon { .message2Exclamation }
+    public static var message2FlameIcon: PulsoIcon { .message2Flame }
     public static var message2HeartIcon: PulsoIcon { .message2Heart }
+    public static var message2KeyIcon: PulsoIcon { .message2Key }
     public static var message2MinusIcon: PulsoIcon { .message2Minus }
     public static var message2OffIcon: PulsoIcon { .message2Off }
     public static var message2PauseIcon: PulsoIcon { .message2Pause }
@@ -10827,6 +11106,7 @@ extension PulsoIcon {
     public static var message2QuestionIcon: PulsoIcon { .message2Question }
     public static var message2SearchIcon: PulsoIcon { .message2Search }
     public static var message2ShareIcon: PulsoIcon { .message2Share }
+    public static var message2SparkIcon: PulsoIcon { .message2Spark }
     public static var message2SparkleIcon: PulsoIcon { .message2Sparkle }
     public static var message2StarIcon: PulsoIcon { .message2Star }
     public static var message2UpIcon: PulsoIcon { .message2Up }
@@ -10858,7 +11138,9 @@ extension PulsoIcon {
     public static var messageCircleExclamationIcon: PulsoIcon { .messageCircleExclamation }
     public static var bubbleWarning: PulsoIcon { .messageCircleExclamation }
     public static var bubbleWarningIcon: PulsoIcon { .messageCircleExclamation }
+    public static var messageCircleFlameIcon: PulsoIcon { .messageCircleFlame }
     public static var messageCircleHeartIcon: PulsoIcon { .messageCircleHeart }
+    public static var messageCircleKeyIcon: PulsoIcon { .messageCircleKey }
     public static var messageCircleMinusIcon: PulsoIcon { .messageCircleMinus }
     public static var chatMinusIn: PulsoIcon { .messageCircleMinus }
     public static var chatMinusInIcon: PulsoIcon { .messageCircleMinus }
@@ -10885,6 +11167,7 @@ extension PulsoIcon {
     public static var bubbleSearch: PulsoIcon { .messageCircleSearch }
     public static var bubbleSearchIcon: PulsoIcon { .messageCircleSearch }
     public static var messageCircleShareIcon: PulsoIcon { .messageCircleShare }
+    public static var messageCircleSparkIcon: PulsoIcon { .messageCircleSpark }
     public static var messageCircleStarIcon: PulsoIcon { .messageCircleStar }
     public static var bubbleStar: PulsoIcon { .messageCircleStar }
     public static var bubbleStarIcon: PulsoIcon { .messageCircleStar }
@@ -10914,10 +11197,12 @@ extension PulsoIcon {
     public static var chatDownload: PulsoIcon { .messageDown }
     public static var chatDownloadIcon: PulsoIcon { .messageDown }
     public static var messageExclamationIcon: PulsoIcon { .messageExclamation }
+    public static var messageFlameIcon: PulsoIcon { .messageFlame }
     public static var messageForwardIcon: PulsoIcon { .messageForward }
     public static var chatForward: PulsoIcon { .messageForward }
     public static var chatForwardIcon: PulsoIcon { .messageForward }
     public static var messageHeartIcon: PulsoIcon { .messageHeart }
+    public static var messageKeyIcon: PulsoIcon { .messageKey }
     public static var messageLanguageIcon: PulsoIcon { .messageLanguage }
     public static var chatBubbleTranslate: PulsoIcon { .messageLanguage }
     public static var chatBubbleTranslateIcon: PulsoIcon { .messageLanguage }
@@ -10932,6 +11217,7 @@ extension PulsoIcon {
     public static var chatSearch: PulsoIcon { .messageSearch }
     public static var chatSearchIcon: PulsoIcon { .messageSearch }
     public static var messageShareIcon: PulsoIcon { .messageShare }
+    public static var messageSparkIcon: PulsoIcon { .messageSpark }
     public static var messageSparkleIcon: PulsoIcon { .messageSparkle }
     public static var messageSquareIcon: PulsoIcon { .messageSquare }
     public static var chat: PulsoIcon { .messageSquare }
@@ -11231,11 +11517,19 @@ extension PulsoIcon {
     public static var moonClear: PulsoIcon { .moon }
     public static var moonClearIcon: PulsoIcon { .moon }
     public static var moon2Icon: PulsoIcon { .moon2 }
+    public static var moonFirstQuarterIcon: PulsoIcon { .moonFirstQuarter }
+    public static var moonFullIcon: PulsoIcon { .moonFull }
+    public static var moonLastQuarterIcon: PulsoIcon { .moonLastQuarter }
+    public static var moonNewIcon: PulsoIcon { .moonNew }
     public static var moonOffIcon: PulsoIcon { .moonOff }
     public static var moonSatIcon: PulsoIcon { .moonSat }
     public static var moonStarIcon: PulsoIcon { .moonStar }
     public static var moonStars: PulsoIcon { .moonStar }
     public static var moonStarsIcon: PulsoIcon { .moonStar }
+    public static var moonWaningCrescentIcon: PulsoIcon { .moonWaningCrescent }
+    public static var moonWaningGibbousIcon: PulsoIcon { .moonWaningGibbous }
+    public static var moonWaxingCrescentIcon: PulsoIcon { .moonWaxingCrescent }
+    public static var moonWaxingGibbousIcon: PulsoIcon { .moonWaxingGibbous }
     public static var mopIcon: PulsoIcon { .mop }
     public static var mopSparklesIcon: PulsoIcon { .mopSparkles }
     public static var mopedIcon: PulsoIcon { .moped }
@@ -11364,7 +11658,9 @@ extension PulsoIcon {
     public static var musicNotesSimpleIcon: PulsoIcon { .musicDoubleNote }
     public static var musicDownIcon: PulsoIcon { .musicDown }
     public static var musicExclamationIcon: PulsoIcon { .musicExclamation }
+    public static var musicFlameIcon: PulsoIcon { .musicFlame }
     public static var musicHeartIcon: PulsoIcon { .musicHeart }
+    public static var musicKeyIcon: PulsoIcon { .musicKey }
     public static var musicMinusIcon: PulsoIcon { .musicMinus }
     public static var musicNoteIcon: PulsoIcon { .musicNote }
     public static var musicNotePlusIcon: PulsoIcon { .musicNotePlus }
@@ -11379,6 +11675,7 @@ extension PulsoIcon {
     public static var musicQuestionIcon: PulsoIcon { .musicQuestion }
     public static var musicSearchIcon: PulsoIcon { .musicSearch }
     public static var musicShareIcon: PulsoIcon { .musicShare }
+    public static var musicSparkIcon: PulsoIcon { .musicSpark }
     public static var musicStarIcon: PulsoIcon { .musicStar }
     public static var musicUpIcon: PulsoIcon { .musicUp }
     public static var musicVideoIcon: PulsoIcon { .musicVideo }
@@ -11408,7 +11705,9 @@ extension PulsoIcon {
     public static var navigationDownIcon: PulsoIcon { .navigationDown }
     public static var navigationEastIcon: PulsoIcon { .navigationEast }
     public static var navigationExclamationIcon: PulsoIcon { .navigationExclamation }
+    public static var navigationFlameIcon: PulsoIcon { .navigationFlame }
     public static var navigationHeartIcon: PulsoIcon { .navigationHeart }
+    public static var navigationKeyIcon: PulsoIcon { .navigationKey }
     public static var navigationMinusIcon: PulsoIcon { .navigationMinus }
     public static var navigationNorthIcon: PulsoIcon { .navigationNorth }
     public static var navigationOffIcon: PulsoIcon { .navigationOff }
@@ -11421,6 +11720,7 @@ extension PulsoIcon {
     public static var navigationSearchIcon: PulsoIcon { .navigationSearch }
     public static var navigationShareIcon: PulsoIcon { .navigationShare }
     public static var navigationSouthIcon: PulsoIcon { .navigationSouth }
+    public static var navigationSparkIcon: PulsoIcon { .navigationSpark }
     public static var navigationStarIcon: PulsoIcon { .navigationStar }
     public static var navigationTopIcon: PulsoIcon { .navigationTop }
     public static var navigationUpIcon: PulsoIcon { .navigationUp }
@@ -11434,6 +11734,7 @@ extension PulsoIcon {
     public static var needleThreadIcon: PulsoIcon { .needleThread }
     public static var neighbourhoodIcon: PulsoIcon { .neighbourhood }
     public static var nepaliRupeeIcon: PulsoIcon { .nepaliRupee }
+    public static var neptuneIcon: PulsoIcon { .neptune }
     public static var networkIcon: PulsoIcon { .network }
     public static var networkAlertIcon: PulsoIcon { .networkAlert }
     public static var networkError: PulsoIcon { .networkAlert }
@@ -11480,6 +11781,7 @@ extension PulsoIcon {
     public static var notepadIcon: PulsoIcon { .notepadText }
     public static var notepadTextDashedIcon: PulsoIcon { .notepadTextDashed }
     public static var notesIcon: PulsoIcon { .notes }
+    public static var notesAiIcon: PulsoIcon { .notesAi }
     public static var notesOffIcon: PulsoIcon { .notesOff }
     public static var notificationIcon: PulsoIcon { .notification }
     public static var notificationBadge: PulsoIcon { .notification }
@@ -11497,6 +11799,7 @@ extension PulsoIcon {
     public static var number1SmallIcon: PulsoIcon { .number1Small }
     public static var number10Icon: PulsoIcon { .number10 }
     public static var number10SmallIcon: PulsoIcon { .number10Small }
+    public static var number100DotsIcon: PulsoIcon { .number100Dots }
     public static var number100SmallIcon: PulsoIcon { .number100Small }
     public static var number11Icon: PulsoIcon { .number11 }
     public static var number11SmallIcon: PulsoIcon { .number11Small }
@@ -11674,6 +11977,7 @@ extension PulsoIcon {
     public static var openInWindowIcon: PulsoIcon { .openInWindow }
     public static var openSelectIcon: PulsoIcon { .openSelect }
     public static var openSelectHandGestureIcon: PulsoIcon { .openSelectHandGesture }
+    public static var oppositionIcon: PulsoIcon { .opposition }
     public static var optionIcon: PulsoIcon { .option }
     public static var orangeIcon: PulsoIcon { .orange }
     public static var orangeHalfIcon: PulsoIcon { .orangeHalf }
@@ -11701,6 +12005,7 @@ extension PulsoIcon {
     public static var packageMinusIcon: PulsoIcon { .packageMinus }
     public static var packageOffIcon: PulsoIcon { .packageOff }
     public static var packageOpenIcon: PulsoIcon { .packageOpen }
+    public static var packagePinIcon: PulsoIcon { .packagePin }
     public static var packagePlusIcon: PulsoIcon { .packagePlus }
     public static var packageSearchIcon: PulsoIcon { .packageSearch }
     public static var packageXIcon: PulsoIcon { .packageX }
@@ -11852,6 +12157,7 @@ extension PulsoIcon {
     public static var parkingBoxIcon: PulsoIcon { .parking }
     public static var parkingMeterIcon: PulsoIcon { .parkingMeter }
     public static var parkingOffIcon: PulsoIcon { .parkingOff }
+    public static var parkingPinIcon: PulsoIcon { .parkingPin }
     public static var partyPopperIcon: PulsoIcon { .partyPopper }
     public static var passportIcon: PulsoIcon { .passport }
     public static var passwordIcon: PulsoIcon { .password }
@@ -11921,7 +12227,9 @@ extension PulsoIcon {
     public static var pencilDollarIcon: PulsoIcon { .pencilDollar }
     public static var pencilDownIcon: PulsoIcon { .pencilDown }
     public static var pencilExclamationIcon: PulsoIcon { .pencilExclamation }
+    public static var pencilFlameIcon: PulsoIcon { .pencilFlame }
     public static var pencilHeartIcon: PulsoIcon { .pencilHeart }
+    public static var pencilKeyIcon: PulsoIcon { .pencilKey }
     public static var pencilLineIcon: PulsoIcon { .pencilLine }
     public static var pencilMinusIcon: PulsoIcon { .pencilMinus }
     public static var pencilOffIcon: PulsoIcon { .pencilOff }
@@ -11935,6 +12243,7 @@ extension PulsoIcon {
     public static var drawIcon: PulsoIcon { .pencilScribble }
     public static var pencilSearchIcon: PulsoIcon { .pencilSearch }
     public static var pencilShareIcon: PulsoIcon { .pencilShare }
+    public static var pencilSparkIcon: PulsoIcon { .pencilSpark }
     public static var pencilSparklesIcon: PulsoIcon { .pencilSparkles }
     public static var pencilStarIcon: PulsoIcon { .pencilStar }
     public static var pencilUpIcon: PulsoIcon { .pencilUp }
@@ -11987,6 +12296,7 @@ extension PulsoIcon {
     public static var personArmsSpreadIcon: PulsoIcon { .personArmsSpread }
     public static var openArm: PulsoIcon { .personArmsSpread }
     public static var openArmIcon: PulsoIcon { .personArmsSpread }
+    public static var personMindBodyIcon: PulsoIcon { .personMindBody }
     public static var personSimpleCircleIcon: PulsoIcon { .personSimpleCircle }
     public static var personSimpleTaiChiIcon: PulsoIcon { .personSimpleTaiChi }
     public static var personSimpleThrowIcon: PulsoIcon { .personSimpleThrow }
@@ -12034,9 +12344,13 @@ extension PulsoIcon {
     public static var phonePauseIcon: PulsoIcon { .phonePause }
     public static var phonePaused: PulsoIcon { .phonePause }
     public static var phonePausedIcon: PulsoIcon { .phonePause }
+    public static var phonePinIcon: PulsoIcon { .phonePin }
     public static var phonePlusIcon: PulsoIcon { .phonePlus }
     public static var phoneSparkIcon: PulsoIcon { .phoneSpark }
     public static var phoneXIcon: PulsoIcon { .phoneX }
+    public static var photoCompareIcon: PulsoIcon { .photoCompare }
+    public static var photoFlameIcon: PulsoIcon { .photoFlame }
+    public static var photoKeyIcon: PulsoIcon { .photoKey }
     public static var physiotherapistIcon: PulsoIcon { .physiotherapist }
     public static var piIcon: PulsoIcon { .pi }
     public static var mathPi: PulsoIcon { .pi }
@@ -12131,6 +12445,7 @@ extension PulsoIcon {
     public static var planeOffIcon: PulsoIcon { .planeOff }
     public static var airplaneOff: PulsoIcon { .planeOff }
     public static var airplaneOffIcon: PulsoIcon { .planeOff }
+    public static var planePinIcon: PulsoIcon { .planePin }
     public static var planeTakeoffIcon: PulsoIcon { .planeTakeoff }
     public static var airplaneTakeoff: PulsoIcon { .planeTakeoff }
     public static var airplaneTakeoffIcon: PulsoIcon { .planeTakeoff }
@@ -12240,6 +12555,7 @@ extension PulsoIcon {
     public static var addLargeIcon: PulsoIcon { .plus }
     public static var plusEqualIcon: PulsoIcon { .plusEqual }
     public static var plusMinusIcon: PulsoIcon { .plusMinus }
+    public static var plutoIcon: PulsoIcon { .pluto }
     public static var pngIcon: PulsoIcon { .png }
     public static var pngFormat: PulsoIcon { .png }
     public static var pngFormatIcon: PulsoIcon { .png }
@@ -12277,7 +12593,9 @@ extension PulsoIcon {
     public static var pointerDollarIcon: PulsoIcon { .pointerDollar }
     public static var pointerDownIcon: PulsoIcon { .pointerDown }
     public static var pointerExclamationIcon: PulsoIcon { .pointerExclamation }
+    public static var pointerFlameIcon: PulsoIcon { .pointerFlame }
     public static var pointerHeartIcon: PulsoIcon { .pointerHeart }
+    public static var pointerKeyIcon: PulsoIcon { .pointerKey }
     public static var pointerMinusIcon: PulsoIcon { .pointerMinus }
     public static var pointerOffIcon: PulsoIcon { .pointerOff }
     public static var pointerPauseIcon: PulsoIcon { .pointerPause }
@@ -12286,6 +12604,7 @@ extension PulsoIcon {
     public static var pointerQuestionIcon: PulsoIcon { .pointerQuestion }
     public static var pointerSearchIcon: PulsoIcon { .pointerSearch }
     public static var pointerShareIcon: PulsoIcon { .pointerShare }
+    public static var pointerSparkIcon: PulsoIcon { .pointerSpark }
     public static var pointerStarIcon: PulsoIcon { .pointerStar }
     public static var pointerUpIcon: PulsoIcon { .pointerUp }
     public static var pointerXIcon: PulsoIcon { .pointerX }
@@ -12389,6 +12708,7 @@ extension PulsoIcon {
     public static var pyramidOffIcon: PulsoIcon { .pyramidOff }
     public static var pyramidPlusIcon: PulsoIcon { .pyramidPlus }
     public static var qrCodeIcon: PulsoIcon { .qrCode }
+    public static var qrCodeFrameIcon: PulsoIcon { .qrCodeFrame }
     public static var qrcodeOffIcon: PulsoIcon { .qrcodeOff }
     public static var questionMarkIcon: PulsoIcon { .questionMark }
     public static var queuePopInIcon: PulsoIcon { .queuePopIn }
@@ -12651,8 +12971,10 @@ extension PulsoIcon {
     public static var trafficSign: PulsoIcon { .roadSign }
     public static var trafficSignIcon: PulsoIcon { .roadSign }
     public static var robotIcon: PulsoIcon { .robot }
+    public static var robotAiIcon: PulsoIcon { .robotAi }
     public static var robotArmIcon: PulsoIcon { .robotArm }
     public static var robotFaceIcon: PulsoIcon { .robotFace }
+    public static var robotUserIcon: PulsoIcon { .robotUser }
     public static var robotVacuumIcon: PulsoIcon { .robotVacuum }
     public static var rocketIcon: PulsoIcon { .rocket }
     public static var rocketLaunch: PulsoIcon { .rocket }
@@ -12729,6 +13051,7 @@ extension PulsoIcon {
     public static var clockwise2: PulsoIcon { .rotateCwSquare }
     public static var clockwise2Icon: PulsoIcon { .rotateCwSquare }
     public static var rotateDotIcon: PulsoIcon { .rotateDot }
+    public static var rotateKeyIcon: PulsoIcon { .rotateKey }
     public static var rotateLockIcon: PulsoIcon { .rotateLock }
     public static var rotateRectangleIcon: PulsoIcon { .rotateRectangle }
     public static var rouletteIcon: PulsoIcon { .roulette }
@@ -12741,6 +13064,7 @@ extension PulsoIcon {
     public static var routeScanIcon: PulsoIcon { .routeScan }
     public static var routeSquareIcon: PulsoIcon { .routeSquare }
     public static var routeSquare2Icon: PulsoIcon { .routeSquare2 }
+    public static var routeTextIcon: PulsoIcon { .routeText }
     public static var routeXIcon: PulsoIcon { .routeX }
     public static var routeX2Icon: PulsoIcon { .routeX2 }
     public static var routerIcon: PulsoIcon { .router }
@@ -12815,6 +13139,7 @@ extension PulsoIcon {
     public static var satelliteIcon: PulsoIcon { .satellite }
     public static var satelliteDishIcon: PulsoIcon { .satelliteDish }
     public static var satelliteOffIcon: PulsoIcon { .satelliteOff }
+    public static var saturnIcon: PulsoIcon { .saturn }
     public static var saudiRiyalIcon: PulsoIcon { .saudiRiyal }
     public static var sausageIcon: PulsoIcon { .sausage }
     public static var saveIcon: PulsoIcon { .save }
@@ -12889,6 +13214,7 @@ extension PulsoIcon {
     public static var schoolIcon: PulsoIcon { .school }
     public static var schoolBellIcon: PulsoIcon { .schoolBell }
     public static var schoolOffIcon: PulsoIcon { .schoolOff }
+    public static var schoolPinIcon: PulsoIcon { .schoolPin }
     public static var scissorsIcon: PulsoIcon { .scissors }
     public static var cut: PulsoIcon { .scissors }
     public static var cutIcon: PulsoIcon { .scissors }
@@ -12982,6 +13308,9 @@ extension PulsoIcon {
     public static var selectionSlashIcon: PulsoIcon { .selectionOff }
     public static var selectionPlusIcon: PulsoIcon { .selectionPlus }
     public static var selectiveToolIcon: PulsoIcon { .selectiveTool }
+    public static var selectorOffIcon: PulsoIcon { .selectorOff }
+    public static var selfHostingIcon: PulsoIcon { .selfHosting }
+    public static var semiTrailerIcon: PulsoIcon { .semiTrailer }
     public static var sendIcon: PulsoIcon { .send }
     public static var paperPlaneTilt: PulsoIcon { .send }
     public static var paperPlaneTiltIcon: PulsoIcon { .send }
@@ -13046,7 +13375,9 @@ extension PulsoIcon {
     public static var settingsDollarIcon: PulsoIcon { .settingsDollar }
     public static var settingsDownIcon: PulsoIcon { .settingsDown }
     public static var settingsExclamationIcon: PulsoIcon { .settingsExclamation }
+    public static var settingsFlameIcon: PulsoIcon { .settingsFlame }
     public static var settingsHeartIcon: PulsoIcon { .settingsHeart }
+    public static var settingsKeyIcon: PulsoIcon { .settingsKey }
     public static var settingsMinusIcon: PulsoIcon { .settingsMinus }
     public static var settingsOffIcon: PulsoIcon { .settingsOff }
     public static var settingsPauseIcon: PulsoIcon { .settingsPause }
@@ -13109,9 +13440,11 @@ extension PulsoIcon {
     public static var shieldDownloadIcon: PulsoIcon { .shieldDownload }
     public static var shieldEllipsisIcon: PulsoIcon { .shieldEllipsis }
     public static var shieldEyeIcon: PulsoIcon { .shieldEye }
+    public static var shieldFlameIcon: PulsoIcon { .shieldFlame }
     public static var shieldHalfIcon: PulsoIcon { .shieldHalf }
     public static var shieldHeartIcon: PulsoIcon { .shieldHeart }
     public static var shieldHouseIcon: PulsoIcon { .shieldHouse }
+    public static var shieldKeyIcon: PulsoIcon { .shieldKey }
     public static var shieldKeyholeIcon: PulsoIcon { .shieldKeyhole }
     public static var shieldLoadingIcon: PulsoIcon { .shieldLoading }
     public static var shieldLockIcon: PulsoIcon { .shieldLock }
@@ -13127,6 +13460,7 @@ extension PulsoIcon {
     public static var shieldQuestionIcon: PulsoIcon { .shieldQuestionMark }
     public static var shieldSearchIcon: PulsoIcon { .shieldSearch }
     public static var shieldShareIcon: PulsoIcon { .shieldShare }
+    public static var shieldSparkIcon: PulsoIcon { .shieldSpark }
     public static var shieldStarIcon: PulsoIcon { .shieldStar }
     public static var shieldUpIcon: PulsoIcon { .shieldUp }
     public static var shieldUploadIcon: PulsoIcon { .shieldUpload }
@@ -13163,16 +13497,28 @@ extension PulsoIcon {
     public static var shoppingBagIcon: PulsoIcon { .shoppingBag }
     public static var shoppingBagArrowDownIcon: PulsoIcon { .shoppingBagArrowDown }
     public static var shoppingBagArrowUpIcon: PulsoIcon { .shoppingBagArrowUp }
+    public static var shoppingBagBoltIcon: PulsoIcon { .shoppingBagBolt }
+    public static var shoppingBagCancelIcon: PulsoIcon { .shoppingBagCancel }
     public static var shoppingBagCheckIcon: PulsoIcon { .shoppingBagCheck }
+    public static var shoppingBagCodeIcon: PulsoIcon { .shoppingBagCode }
+    public static var shoppingBagCogIcon: PulsoIcon { .shoppingBagCog }
     public static var shoppingBagDiscountIcon: PulsoIcon { .shoppingBagDiscount }
+    public static var shoppingBagDollarIcon: PulsoIcon { .shoppingBagDollar }
+    public static var shoppingBagDownIcon: PulsoIcon { .shoppingBagDown }
     public static var shoppingBagEditIcon: PulsoIcon { .shoppingBagEdit }
     public static var shoppingBagExclamationIcon: PulsoIcon { .shoppingBagExclamation }
     public static var shoppingBagHeartIcon: PulsoIcon { .shoppingBagHeart }
     public static var shoppingBagMinusIcon: PulsoIcon { .shoppingBagMinus }
     public static var shoppingBagOpenIcon: PulsoIcon { .shoppingBagOpen }
+    public static var shoppingBagPauseIcon: PulsoIcon { .shoppingBagPause }
+    public static var shoppingBagPinIcon: PulsoIcon { .shoppingBagPin }
     public static var shoppingBagPlusIcon: PulsoIcon { .shoppingBagPlus }
     public static var shoppingBagPocketIcon: PulsoIcon { .shoppingBagPocket }
+    public static var shoppingBagQuestionIcon: PulsoIcon { .shoppingBagQuestion }
     public static var shoppingBagSearchIcon: PulsoIcon { .shoppingBagSearch }
+    public static var shoppingBagShareIcon: PulsoIcon { .shoppingBagShare }
+    public static var shoppingBagStarIcon: PulsoIcon { .shoppingBagStar }
+    public static var shoppingBagUpIcon: PulsoIcon { .shoppingBagUp }
     public static var shoppingBagWarningIcon: PulsoIcon { .shoppingBagWarning }
     public static var shoppingBagXIcon: PulsoIcon { .shoppingBagX }
     public static var shoppingBasketIcon: PulsoIcon { .shoppingBasket }
@@ -13256,7 +13602,9 @@ extension PulsoIcon {
     public static var shoppingCartDollarIcon: PulsoIcon { .shoppingCartDollar }
     public static var shoppingCartDownIcon: PulsoIcon { .shoppingCartDown }
     public static var shoppingCartExclamationIcon: PulsoIcon { .shoppingCartExclamation }
+    public static var shoppingCartFlameIcon: PulsoIcon { .shoppingCartFlame }
     public static var shoppingCartHeartIcon: PulsoIcon { .shoppingCartHeart }
+    public static var shoppingCartKeyIcon: PulsoIcon { .shoppingCartKey }
     public static var shoppingCartMinusIcon: PulsoIcon { .shoppingCartMinus }
     public static var cartMinus: PulsoIcon { .shoppingCartMinus }
     public static var cartMinusIcon: PulsoIcon { .shoppingCartMinus }
@@ -13269,6 +13617,7 @@ extension PulsoIcon {
     public static var shoppingCartQuestionIcon: PulsoIcon { .shoppingCartQuestion }
     public static var shoppingCartSearchIcon: PulsoIcon { .shoppingCartSearch }
     public static var shoppingCartShareIcon: PulsoIcon { .shoppingCartShare }
+    public static var shoppingCartSparkIcon: PulsoIcon { .shoppingCartSpark }
     public static var shoppingCartStarIcon: PulsoIcon { .shoppingCartStar }
     public static var shoppingCartUpIcon: PulsoIcon { .shoppingCartUp }
     public static var shoppingCartXIcon: PulsoIcon { .shoppingCartX }
@@ -13362,7 +13711,9 @@ extension PulsoIcon {
     public static var urgentIcon: PulsoIcon { .siren }
     public static var sirenOffIcon: PulsoIcon { .sirenOff }
     public static var sitemapIcon: PulsoIcon { .sitemap }
+    public static var sitemapMinusIcon: PulsoIcon { .sitemapMinus }
     public static var sitemapOffIcon: PulsoIcon { .sitemapOff }
+    public static var sitemapPlusIcon: PulsoIcon { .sitemapPlus }
     public static var sixteenthNotesIcon: PulsoIcon { .sixteenthNotes }
     public static var music4: PulsoIcon { .sixteenthNotes }
     public static var music4Icon: PulsoIcon { .sixteenthNotes }
@@ -13598,6 +13949,7 @@ extension PulsoIcon {
     public static var personSimpleSnowboardIcon: PulsoIcon { .snowboarding }
     public static var snowflakeIcon: PulsoIcon { .snowflake }
     public static var snowflakeOffIcon: PulsoIcon { .snowflakeOff }
+    public static var snowflakeSunIcon: PulsoIcon { .snowflakeSun }
     public static var snowmanIcon: PulsoIcon { .snowman }
     public static var soapIcon: PulsoIcon { .soap }
     public static var soapDispenserDropletIcon: PulsoIcon { .soapDispenserDroplet }
@@ -13626,11 +13978,14 @@ extension PulsoIcon {
     public static var sort90Icon: PulsoIcon { .sort90 }
     public static var sortAZIcon: PulsoIcon { .sortAZ }
     public static var sortAscending2Icon: PulsoIcon { .sortAscending2 }
+    public static var sortAscendingOffIcon: PulsoIcon { .sortAscendingOff }
     public static var sortAscendingShapesIcon: PulsoIcon { .sortAscendingShapes }
     public static var sortAscendingSmallBigIcon: PulsoIcon { .sortAscendingSmallBig }
     public static var sortDescending2Icon: PulsoIcon { .sortDescending2 }
+    public static var sortDescendingOffIcon: PulsoIcon { .sortDescendingOff }
     public static var sortDescendingShapesIcon: PulsoIcon { .sortDescendingShapes }
     public static var sortDescendingSmallBigIcon: PulsoIcon { .sortDescendingSmallBig }
+    public static var sortOffIcon: PulsoIcon { .sortOff }
     public static var sortZAIcon: PulsoIcon { .sortZA }
     public static var sosIcon: PulsoIcon { .sos }
     public static var soundMinIcon: PulsoIcon { .soundMin }
@@ -13877,6 +14232,10 @@ extension PulsoIcon {
     public static var codeSquareIcon: PulsoIcon { .squareCode }
     public static var codeBox: PulsoIcon { .squareCode }
     public static var codeBoxIcon: PulsoIcon { .squareCode }
+    public static var squareCornerBottomLeftIcon: PulsoIcon { .squareCornerBottomLeft }
+    public static var squareCornerBottomRightIcon: PulsoIcon { .squareCornerBottomRight }
+    public static var squareCornerTopLeftIcon: PulsoIcon { .squareCornerTopLeft }
+    public static var squareCornerTopRightIcon: PulsoIcon { .squareCornerTopRight }
     public static var squareDashedIcon: PulsoIcon { .squareDashed }
     public static var boxSelect: PulsoIcon { .squareDashed }
     public static var boxSelectIcon: PulsoIcon { .squareDashed }
@@ -14335,6 +14694,7 @@ extension PulsoIcon {
     public static var starPlusIcon: PulsoIcon { .starPlus }
     public static var starSmileIcon: PulsoIcon { .starSmile }
     public static var starXIcon: PulsoIcon { .starX }
+    public static var starburstIcon: PulsoIcon { .starburst }
     public static var starfishIcon: PulsoIcon { .starfish }
     public static var starsOffIcon: PulsoIcon { .starsOff }
     public static var statDownIcon: PulsoIcon { .statDown }
@@ -14425,6 +14785,7 @@ extension PulsoIcon {
     public static var sunIcon: PulsoIcon { .sun }
     public static var sunLight: PulsoIcon { .sun }
     public static var sunLightIcon: PulsoIcon { .sun }
+    public static var sunArrowUpIcon: PulsoIcon { .sunArrowUp }
     public static var sunDimIcon: PulsoIcon { .sunDim }
     public static var brightnessDown: PulsoIcon { .sunDim }
     public static var brightnessDownIcon: PulsoIcon { .sunDim }
@@ -14518,13 +14879,21 @@ extension PulsoIcon {
     public static var tableIcon: PulsoIcon { .table }
     public static var table2Icon: PulsoIcon { .table2 }
     public static var table2ColumnsIcon: PulsoIcon { .table2Columns }
+    public static var tableAiIcon: PulsoIcon { .tableAi }
     public static var tableAliasIcon: PulsoIcon { .tableAlias }
+    public static var tableBoltIcon: PulsoIcon { .tableBolt }
+    public static var tableCancelIcon: PulsoIcon { .tableCancel }
     public static var tableCellsMergeIcon: PulsoIcon { .tableCellsMerge }
     public static var tableCellsSplitIcon: PulsoIcon { .tableCellsSplit }
+    public static var tableCheckIcon: PulsoIcon { .tableCheck }
+    public static var tableCodeIcon: PulsoIcon { .tableCode }
+    public static var tableCogIcon: PulsoIcon { .tableCog }
     public static var tableColumnIcon: PulsoIcon { .tableColumn }
     public static var tableColumnsSplitIcon: PulsoIcon { .tableColumnsSplit }
     public static var tableDashedIcon: PulsoIcon { .tableDashed }
+    public static var tableDollarIcon: PulsoIcon { .tableDollar }
     public static var tableDownIcon: PulsoIcon { .tableDown }
+    public static var tableExclamationIcon: PulsoIcon { .tableExclamation }
     public static var tableExportIcon: PulsoIcon { .tableExport }
     public static var tableHeartIcon: PulsoIcon { .tableHeart }
     public static var tableImportIcon: PulsoIcon { .tableImport }
@@ -14532,14 +14901,21 @@ extension PulsoIcon {
     public static var tableOfContentsIcon: PulsoIcon { .tableOfContents }
     public static var tableOffIcon: PulsoIcon { .tableOff }
     public static var tableOptionsIcon: PulsoIcon { .tableOptions }
+    public static var tablePauseIcon: PulsoIcon { .tablePause }
+    public static var tablePinIcon: PulsoIcon { .tablePin }
     public static var tablePlusIcon: PulsoIcon { .tablePlus }
     public static var tablePropertiesIcon: PulsoIcon { .tableProperties }
+    public static var tableQuestionIcon: PulsoIcon { .tableQuestion }
     public static var tableRowIcon: PulsoIcon { .tableRow }
     public static var tableRowsIcon: PulsoIcon { .tableRows }
     public static var tableRowsSplitIcon: PulsoIcon { .tableRowsSplit }
+    public static var tableSearchIcon: PulsoIcon { .tableSearch }
     public static var tableShareIcon: PulsoIcon { .tableShare }
     public static var tableShortcutIcon: PulsoIcon { .tableShortcut }
     public static var tableSparkIcon: PulsoIcon { .tableSpark }
+    public static var tableStarIcon: PulsoIcon { .tableStar }
+    public static var tableUpIcon: PulsoIcon { .tableUp }
+    public static var tableXIcon: PulsoIcon { .tableX }
     public static var tabletIcon: PulsoIcon { .tablet }
     public static var deviceIpad: PulsoIcon { .tablet }
     public static var deviceIpadIcon: PulsoIcon { .tablet }
@@ -14615,11 +14991,27 @@ extension PulsoIcon {
     public static var tagIcon: PulsoIcon { .tag }
     public static var priceTag2: PulsoIcon { .tag }
     public static var priceTag2Icon: PulsoIcon { .tag }
+    public static var tagBoltIcon: PulsoIcon { .tagBolt }
+    public static var tagCancelIcon: PulsoIcon { .tagCancel }
+    public static var tagCheckIcon: PulsoIcon { .tagCheck }
     public static var tagChevronIcon: PulsoIcon { .tagChevron }
+    public static var tagCodeIcon: PulsoIcon { .tagCode }
+    public static var tagCogIcon: PulsoIcon { .tagCog }
+    public static var tagDollarIcon: PulsoIcon { .tagDollar }
+    public static var tagDownIcon: PulsoIcon { .tagDown }
+    public static var tagExclamationIcon: PulsoIcon { .tagExclamation }
+    public static var tagHeartIcon: PulsoIcon { .tagHeart }
     public static var tagMinusIcon: PulsoIcon { .tagMinus }
     public static var tagOffIcon: PulsoIcon { .tagOff }
+    public static var tagPauseIcon: PulsoIcon { .tagPause }
+    public static var tagPinIcon: PulsoIcon { .tagPin }
     public static var tagPlusIcon: PulsoIcon { .tagPlus }
+    public static var tagQuestionIcon: PulsoIcon { .tagQuestion }
+    public static var tagSearchIcon: PulsoIcon { .tagSearch }
+    public static var tagShareIcon: PulsoIcon { .tagShare }
+    public static var tagStarIcon: PulsoIcon { .tagStar }
     public static var tagStarredIcon: PulsoIcon { .tagStarred }
+    public static var tagUpIcon: PulsoIcon { .tagUp }
     public static var tagXIcon: PulsoIcon { .tagX }
     public static var tagsIcon: PulsoIcon { .tags }
     public static var tagsChevronDownIcon: PulsoIcon { .tagsChevronDown }
@@ -14678,6 +15070,7 @@ extension PulsoIcon {
     public static var tipi: PulsoIcon { .tent }
     public static var tipiIcon: PulsoIcon { .tent }
     public static var tentOffIcon: PulsoIcon { .tentOff }
+    public static var tentPinIcon: PulsoIcon { .tentPin }
     public static var tentTreeIcon: PulsoIcon { .tentTree }
     public static var terminalIcon: PulsoIcon { .terminal }
     public static var prompt: PulsoIcon { .terminal }
@@ -14685,6 +15078,7 @@ extension PulsoIcon {
     public static var terminal2Icon: PulsoIcon { .terminal2 }
     public static var terminalTag: PulsoIcon { .terminal2 }
     public static var terminalTagIcon: PulsoIcon { .terminal2 }
+    public static var terminalAiIcon: PulsoIcon { .terminalAi }
     public static var testPipe2Icon: PulsoIcon { .testPipe2 }
     public static var testPipeOffIcon: PulsoIcon { .testPipeOff }
     public static var testTubeIcon: PulsoIcon { .testTube }
@@ -14734,6 +15128,7 @@ extension PulsoIcon {
     public static var inputField: PulsoIcon { .textCursorInput }
     public static var inputFieldIcon: PulsoIcon { .textCursorInput }
     public static var textGrammarIcon: PulsoIcon { .textGrammar }
+    public static var textHeightIcon: PulsoIcon { .textHeight }
     public static var textInitialIcon: PulsoIcon { .textInitial }
     public static var letterText: PulsoIcon { .textInitial }
     public static var letterTextIcon: PulsoIcon { .textInitial }
@@ -14762,6 +15157,7 @@ extension PulsoIcon {
     public static var textTSlash: PulsoIcon { .textTOff }
     public static var textTSlashIcon: PulsoIcon { .textTOff }
     public static var textToSpeechIcon: PulsoIcon { .textToSpeech }
+    public static var textWidthIcon: PulsoIcon { .textWidth }
     public static var textWrapIcon: PulsoIcon { .textWrap }
     public static var wrapText: PulsoIcon { .textWrap }
     public static var wrapTextIcon: PulsoIcon { .textWrap }
@@ -14899,6 +15295,7 @@ extension PulsoIcon {
     public static var toolsKitchenIcon: PulsoIcon { .toolsKitchen }
     public static var toolsKitchen2Icon: PulsoIcon { .toolsKitchen2 }
     public static var toolsKitchen2OffIcon: PulsoIcon { .toolsKitchen2Off }
+    public static var toolsKitchen2PinIcon: PulsoIcon { .toolsKitchen2Pin }
     public static var toolsKitchen3Icon: PulsoIcon { .toolsKitchen3 }
     public static var toolsKitchenOffIcon: PulsoIcon { .toolsKitchenOff }
     public static var toolsOffIcon: PulsoIcon { .toolsOff }
@@ -15004,6 +15401,8 @@ extension PulsoIcon {
     public static var deleteBin2Icon: PulsoIcon { .trash }
     public static var trashOffIcon: PulsoIcon { .trashOff }
     public static var trashXIcon: PulsoIcon { .trashX }
+    public static var trayEmptyIcon: PulsoIcon { .trayEmpty }
+    public static var trayFilledIcon: PulsoIcon { .trayFilled }
     public static var treadmillIcon: PulsoIcon { .treadmill }
     public static var treasureChestIcon: PulsoIcon { .treasureChest }
     public static var treasureMapIcon: PulsoIcon { .treasureMap }
@@ -15058,6 +15457,7 @@ extension PulsoIcon {
     public static var trianglesCenterlineDashedVerticalIcon: PulsoIcon { .trianglesCenterlineDashedVertical }
     public static var flipVertical2: PulsoIcon { .trianglesCenterlineDashedVertical }
     public static var flipVertical2Icon: PulsoIcon { .trianglesCenterlineDashedVertical }
+    public static var triangularDistributionIcon: PulsoIcon { .triangularDistribution }
     public static var tridentIcon: PulsoIcon { .trident }
     public static var trolleyIcon: PulsoIcon { .trolley }
     public static var trolleySuitcaseIcon: PulsoIcon { .trolleySuitcase }
@@ -15068,6 +15468,7 @@ extension PulsoIcon {
     public static var deliveryTruck: PulsoIcon { .truck }
     public static var deliveryTruckIcon: PulsoIcon { .truck }
     public static var truckDeliveryIcon: PulsoIcon { .truckDelivery }
+    public static var truckDeliveryPinIcon: PulsoIcon { .truckDeliveryPin }
     public static var truckElectricIcon: PulsoIcon { .truckElectric }
     public static var truckGreenIcon: PulsoIcon { .truckGreen }
     public static var truckLengthIcon: PulsoIcon { .truckLength }
@@ -15169,6 +15570,7 @@ extension PulsoIcon {
     public static var deCompressIcon: PulsoIcon { .unfoldVertical }
     public static var ungroupIcon: PulsoIcon { .ungroup }
     public static var unicycleIcon: PulsoIcon { .unicycle }
+    public static var uniformDistributionIcon: PulsoIcon { .uniformDistribution }
     public static var uninstallIcon: PulsoIcon { .uninstall }
     public static var unionAltIcon: PulsoIcon { .unionAlt }
     public static var unite: PulsoIcon { .unionAlt }
@@ -15191,6 +15593,7 @@ extension PulsoIcon {
     public static var uploadDataWindowIcon: PulsoIcon { .uploadDataWindow }
     public static var uploadSquareIcon: PulsoIcon { .uploadSquare }
     public static var upvoteIcon: PulsoIcon { .upvote }
+    public static var uranusIcon: PulsoIcon { .uranus }
     public static var usbIcon: PulsoIcon { .usb }
     public static var usbCPortIcon: PulsoIcon { .usbCPort }
     public static var usbDriveIcon: PulsoIcon { .usbDrive }
@@ -15201,6 +15604,7 @@ extension PulsoIcon {
     public static var uDisk: PulsoIcon { .usbDrive }
     public static var uDiskIcon: PulsoIcon { .usbDrive }
     public static var userIcon: PulsoIcon { .user }
+    public static var userAiIcon: PulsoIcon { .userAi }
     public static var userArrowDownLeftIcon: PulsoIcon { .userArrowDownLeft }
     public static var userReceived2: PulsoIcon { .userArrowDownLeft }
     public static var userReceived2Icon: PulsoIcon { .userArrowDownLeft }
@@ -15232,6 +15636,7 @@ extension PulsoIcon {
     public static var userDollarIcon: PulsoIcon { .userDollar }
     public static var userDownIcon: PulsoIcon { .userDown }
     public static var userExclamationIcon: PulsoIcon { .userExclamation }
+    public static var userFlameIcon: PulsoIcon { .userFlame }
     public static var userGroupIcon: PulsoIcon { .userGroup }
     public static var usersGroup: PulsoIcon { .userGroup }
     public static var usersGroupIcon: PulsoIcon { .userGroup }
@@ -15302,22 +15707,41 @@ extension PulsoIcon {
     public static var userSoundIcon: PulsoIcon { .userSound }
     public static var userVoice: PulsoIcon { .userSound }
     public static var userVoiceIcon: PulsoIcon { .userSound }
+    public static var userSparkIcon: PulsoIcon { .userSpark }
     public static var userStarIcon: PulsoIcon { .userStar }
     public static var userSwitchIcon: PulsoIcon { .userSwitch }
     public static var userUpIcon: PulsoIcon { .userUp }
     public static var userXIcon: PulsoIcon { .userX }
     public static var usersIcon: PulsoIcon { .users }
+    public static var usersAiIcon: PulsoIcon { .usersAi }
+    public static var usersBoltIcon: PulsoIcon { .usersBolt }
+    public static var usersCancelIcon: PulsoIcon { .usersCancel }
+    public static var usersCheckIcon: PulsoIcon { .usersCheck }
+    public static var usersCodeIcon: PulsoIcon { .usersCode }
+    public static var usersCogIcon: PulsoIcon { .usersCog }
     public static var usersCollaborationIcon: PulsoIcon { .usersCollaboration }
+    public static var usersDollarIcon: PulsoIcon { .usersDollar }
+    public static var usersDownIcon: PulsoIcon { .usersDown }
+    public static var usersExclamationIcon: PulsoIcon { .usersExclamation }
     public static var usersFourIcon: PulsoIcon { .usersFour }
+    public static var usersHeartIcon: PulsoIcon { .usersHeart }
     public static var usersMinusIcon: PulsoIcon { .usersMinus }
+    public static var usersPauseIcon: PulsoIcon { .usersPause }
+    public static var usersPinIcon: PulsoIcon { .usersPin }
     public static var usersPlusIcon: PulsoIcon { .usersPlus }
+    public static var usersQuestionIcon: PulsoIcon { .usersQuestion }
     public static var usersRoundIcon: PulsoIcon { .usersRound }
     public static var users2: PulsoIcon { .usersRound }
     public static var users2Icon: PulsoIcon { .usersRound }
     public static var usersRoundCollaborationIcon: PulsoIcon { .usersRoundCollaboration }
+    public static var usersSearchIcon: PulsoIcon { .usersSearch }
+    public static var usersShareIcon: PulsoIcon { .usersShare }
+    public static var usersStarIcon: PulsoIcon { .usersStar }
     public static var usersThreeIcon: PulsoIcon { .usersThree }
     public static var team: PulsoIcon { .usersThree }
     public static var teamIcon: PulsoIcon { .usersThree }
+    public static var usersUpIcon: PulsoIcon { .usersUp }
+    public static var usersXIcon: PulsoIcon { .usersX }
     public static var utensilsIcon: PulsoIcon { .utensils }
     public static var forkKnife: PulsoIcon { .utensils }
     public static var forkKnifeIcon: PulsoIcon { .utensils }
@@ -15329,6 +15753,7 @@ extension PulsoIcon {
     public static var restaurant2: PulsoIcon { .utensilsCrossed }
     public static var restaurant2Icon: PulsoIcon { .utensilsCrossed }
     public static var utilityPoleIcon: PulsoIcon { .utilityPole }
+    public static var utilityTrailerIcon: PulsoIcon { .utilityTrailer }
     public static var uvIndexIcon: PulsoIcon { .uvIndex }
     public static var uxCircleIcon: PulsoIcon { .uxCircle }
     public static var vaccineBottleIcon: PulsoIcon { .vaccineBottle }
@@ -15751,6 +16176,10 @@ extension PulsoIcon {
     public static var womenIcon: PulsoIcon { .woman }
     public static var woodIcon: PulsoIcon { .wood }
     public static var workflowIcon: PulsoIcon { .workflow }
+    public static var worldAiIcon: PulsoIcon { .worldAi }
+    public static var worldFlameIcon: PulsoIcon { .worldFlame }
+    public static var worldKeyIcon: PulsoIcon { .worldKey }
+    public static var worldSparkIcon: PulsoIcon { .worldSpark }
     public static var wormIcon: PulsoIcon { .worm }
     public static var wreckingBallIcon: PulsoIcon { .wreckingBall }
     public static var wrenchIcon: PulsoIcon { .wrench }

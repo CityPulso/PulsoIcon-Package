@@ -29,5 +29,5 @@ val PulsoIcons.PlayBug: PulsoIconSpec
         path("M2.5 14.5l1.5 1.5", motion = IconMotion(Recipe.Wobble, d = 0.15f, ox = 6f, oy = 18f), fill = false)
         path("M2.5 21.5l1.5 -1.5", motion = IconMotion(Recipe.Wobble, d = 0.15f, ox = 6f, oy = 18f), fill = false)
         path("M8 20l1.5 1.5", motion = IconMotion(Recipe.Wobble, d = 0.15f, ox = 6f, oy = 18f), fill = false)
-        path("M13 16l8 -5l-13 -8v8", motion = IconMotion(Recipe.Press, ox = 13f, oy = 12f), fill = false)
+        path("M13 16l8 -5l-13 -8v8L13 11Z", motion = IconMotion(Recipe.Press, ox = 13f, oy = 12f))
     }).also { _playBug = it }

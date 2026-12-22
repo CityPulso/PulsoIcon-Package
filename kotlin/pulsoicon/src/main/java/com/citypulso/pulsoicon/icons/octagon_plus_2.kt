@@ -17,7 +17,7 @@ val PulsoIcons.OctagonPlus2: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M21 12v-2.899c0 -.53 -.211 -1.039 -.586 -1.414l-4.1 -4.101c-.375 -.375 -.884 -.586 -1.415 -.586h-5.798c-.53 0 -1.039 .211 -1.414 .586l-4.101 4.101c-.375 .375 -.586 .884 -.586 1.414v5.798c0 .53 .211 1.039 .586 1.415l4.101 4.1c.375 .375 .884 .586 1.414 .586h2.899", fill = false)
+        path("M21 12v-2.899c0 -.53 -.211 -1.039 -.586 -1.414l-4.1 -4.101c-.375 -.375 -.884 -.586 -1.415 -.586h-5.798c-.53 0 -1.039 .211 -1.414 .586l-4.101 4.101c-.375 .375 -.586 .884 -.586 1.414v5.798c0 .53 .211 1.039 .586 1.415l4.101 4.1c.375 .375 .884 .586 1.414 .586h2.899L12 12Z")
         path("M16 19h6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f), fill = false)
     }).also { _octagonPlus2 = it }

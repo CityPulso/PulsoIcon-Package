@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _housePlug: PulsoIconSpec? = null
@@ -18,8 +19,9 @@ val PulsoIcons.HousePlug: PulsoIconSpec
         path("M15 12a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2a1 1 0 0 1 1-1z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = 1f, a = 1.5f, ox = 12f, oy = 12.982f))
         path("M8.5 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2v-2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
     }, solid = {
-        path("M10 12V8.964", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = 1f, a = 1.5f, ox = 12f, oy = 12.982f), fill = false)
-        path("M14 12V8.964", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = 1f, a = 1.5f, ox = 12f, oy = 12.982f), fill = false)
-        path("M15 12a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2a1 1 0 0 1 1-1z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = 1f, a = 1.5f, ox = 12f, oy = 12.982f))
-        path("M8.5 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2v-2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), fill = false)
+        path("M9 13L15 13L15 15.13L14.88 15.5L14.5 15.88L14.13 16L9.88 16L9.5 15.88L9.13 15.5L9 15.13Z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = 1f, a = 1.5f, ox = 12f, oy = 12.982f))
+        path("M10 12V8.964", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = 1f, a = 1.5f, ox = 12f, oy = 12.982f), role = SolidRole.Line)
+        path("M14 12V8.964", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = 1f, a = 1.5f, ox = 12f, oy = 12.982f), role = SolidRole.Line)
+        path("M15 12a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2a1 1 0 0 1 1-1z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = 1f, a = 1.5f, ox = 12f, oy = 12.982f), fill = false)
+        path("M8.5 21H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2h-5a2 2 0 0 1-2-2v-2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), role = SolidRole.Line)
     }).also { _housePlug = it }

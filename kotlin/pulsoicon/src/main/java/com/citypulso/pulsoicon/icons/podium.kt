@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _podium: PulsoIconSpec? = null
@@ -17,7 +18,14 @@ val PulsoIcons.Podium: PulsoIconSpec
         path("M9 15a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
         path("M9 21V11a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v10", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
     }, solid = {
+        path("M10 11L14 11L14 20L10 20Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
+        path("M4 15L8 15L8 20L4 20Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
+        path("M16 17L20 17L20 20L16 20Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
         path("M12 6V2h-1", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1.5f, ox = 11.5f, oy = 4f), fill = false)
         path("M9 15a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), fill = false)
-        path("M9 21V11a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v10", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
+        path("M9 15L8.92 14.62L8.71 14.29", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M15.29 16.29L15.08 16.62L15 17", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M9 21V11a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v10", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), fill = false)
+        path("M9 20.5L9 14", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M15 16L15 20.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), role = SolidRole.Cut)
     }).also { _podium = it }

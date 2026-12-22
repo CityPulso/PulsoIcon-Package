@@ -15,7 +15,7 @@ val PulsoIcons.ElectronicsTransistor: PulsoIconSpec
     get() = _electronicsTransistor ?: icon("ElectronicsTransistor", "electronics-transistor", outline = {
         path("M7 16V3.6C7 3.26863 7.26863 3 7.6 3H16.4C16.7314 3 17 3.26863 17 3.6V16M7 16H9M7 16H5M17 16H15M17 16H19M12 16V22M12 16H9M12 16H15M9 16V22M15 16V22", motion = IconMotion(Recipe.Press, a = 0.1f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M7 16V 3.6 C 7 3.26863 7.26863 3 7.6 3 H 16.4 C 16.7314 3 17 3.26863 17 3.6 V 16", motion = IconMotion(Recipe.Press, a = 0.1f, ox = 12f, oy = 12f))
+        path("M7 16V 3.6 C 7 3.26863 7.26863 3 7.6 3 H 16.4 C 16.7314 3 17 3.26863 17 3.6 V 16Z", motion = IconMotion(Recipe.Press, a = 0.1f, ox = 12f, oy = 12f))
         path("M7 16H 9", motion = IconMotion(Recipe.Press, a = 0.1f, ox = 12f, oy = 12f), fill = false)
         path("M7 16H 5", motion = IconMotion(Recipe.Press, a = 0.1f, ox = 12f, oy = 12f), fill = false)
         path("M17 16H 15", motion = IconMotion(Recipe.Press, a = 0.1f, ox = 12f, oy = 12f), fill = false)

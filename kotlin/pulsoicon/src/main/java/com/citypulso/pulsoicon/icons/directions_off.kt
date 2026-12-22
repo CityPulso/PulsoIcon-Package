@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _directionsOff: PulsoIconSpec? = null
@@ -21,12 +22,14 @@ val PulsoIcons.DirectionsOff: PulsoIconSpec
         path("M14 14v3h-8l-2 -2l2 -2h7", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f, ox = 9f, oy = 15f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M12 21v-4", fill = false)
-        path("M12 13v-1", fill = false)
+        path("M6.38 14L12.63 14L13 14.38L13 16L6.38 16L5.38 15Z", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f, ox = 9f, oy = 15f))
+        path("M12 21v-4", role = SolidRole.Line)
+        path("M12 13v-1", role = SolidRole.Line)
         path("M12 5v-2", fill = false)
         path("M10 21h4", fill = false)
-        path("M8 8v 1 h 1", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 14f, oy = 7f), fill = false)
-        path("M13 9h 6 l 2 -2 l -2 -2 h -10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 14f, oy = 7f), fill = false)
-        path("M14 14v3h-8l-2 -2l2 -2h7", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f, ox = 9f, oy = 15f))
+        path("M8 8v1h1m4 0h6l2 -2l-2 -2h-10", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 14f, oy = 7f), fill = false)
+        path("M14 14v3h-8l-2 -2l2 -2h7", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f, ox = 9f, oy = 15f), fill = false)
+        path("M14 14.75L14 15.75", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f, ox = 9f, oy = 15f), role = SolidRole.Cut)
+        path("M11.25 13L12.25 13", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f, ox = 9f, oy = 15f), role = SolidRole.Cut)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _directionsOff = it }

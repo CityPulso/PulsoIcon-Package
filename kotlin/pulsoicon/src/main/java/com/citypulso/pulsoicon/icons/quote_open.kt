@@ -16,6 +16,8 @@ val PulsoIcons.QuoteOpen: PulsoIconSpec
         path("M14 13h4a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-6q 0 -4 4 -5", motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 16.5f, oy = 14f))
         path("M5 13h4a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-6q 0 -4 4 -5", motion = IconMotion(Recipe.Pop, ox = 7.5f, oy = 14f))
     }, solid = {
+        path("M6 14L9 14L9 17L6 17Z", motion = IconMotion(Recipe.Pop, ox = 7.5f, oy = 14f))
+        path("M15 14L18 14L18 17L15 17Z", motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 16.5f, oy = 14f))
         path("M14 13h4a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-6q 0 -4 4 -5", motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 16.5f, oy = 14f), fill = false)
         path("M5 13h4a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-6q 0 -4 4 -5", motion = IconMotion(Recipe.Pop, ox = 7.5f, oy = 14f), fill = false)
     }).also { _quoteOpen = it }

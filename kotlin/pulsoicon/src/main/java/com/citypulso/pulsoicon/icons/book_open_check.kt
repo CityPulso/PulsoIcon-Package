@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _bookOpenCheck: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.BookOpenCheck: PulsoIconSpec
         path("m16 12 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 19f, oy = 12f))
         path("M22 6V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2h4.001A2 2 0 0022 17v-1.344", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f))
     }, solid = {
-        path("M12 5v16", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f), fill = false)
-        path("m16 12 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 19f, oy = 12f), fill = false)
-        path("M22 6V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2h4.001A2 2 0 0022 17v-1.344", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f), fill = false)
+        path("M12 5v16", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("m16 12 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 19f, oy = 12f), role = SolidRole.Line)
+        path("M22 6V5a2 2 0 00-1.999-2L16 3.002A5 5 0 0012 5a5 5 0 00-4-2H4a2 2 0 00-2 2v12a2 2 0 001.999 2H8a5 5 0 014 2 5 5 0 014-2h4.001A2 2 0 0022 17v-1.344Z", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f))
     }).also { _bookOpenCheck = it }

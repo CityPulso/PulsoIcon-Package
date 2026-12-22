@@ -17,7 +17,7 @@ val PulsoIcons.HexagonPlus2: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M13.092 21.72a2.269 2.269 0 0 1 -2.184 0l-6.75 -4.27a2.225 2.225 0 0 1 -1.158 -1.948v-7.285c0 -.809 .443 -1.554 1.158 -1.947l6.75 -3.98a2.33 2.33 0 0 1 2.25 0l6.75 3.98h-.033c.7 .398 1.13 1.143 1.125 1.948v4.282", fill = false)
+        path("M13.092 21.72a2.269 2.269 0 0 1 -2.184 0l-6.75 -4.27a2.225 2.225 0 0 1 -1.158 -1.948v-7.285c0 -.809 .443 -1.554 1.158 -1.947l6.75 -3.98a2.33 2.33 0 0 1 2.25 0l6.75 3.98h-.033c.7 .398 1.13 1.143 1.125 1.948v4.282L13.092 12.5Z")
         path("M16 19h6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Spin, a = 90f, ox = 19f, oy = 19f), fill = false)
     }).also { _hexagonPlus2 = it }

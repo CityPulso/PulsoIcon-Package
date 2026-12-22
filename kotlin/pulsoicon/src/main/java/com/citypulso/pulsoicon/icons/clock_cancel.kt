@@ -19,8 +19,8 @@ val PulsoIcons.ClockCancel: PulsoIconSpec
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f))
         path("M12 7v5l2 2", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M20.997 12.25a9 9 0 1 0 -8.718 8.745", fill = false)
+        path("M20.997 12.25a9 9 0 1 0 -8.718 8.745L12.279 12.25Z")
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Line)
-        path("M12 7v5l2 2", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), fill = false)
+        path("M12 7v5l2 2", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _clockCancel = it }

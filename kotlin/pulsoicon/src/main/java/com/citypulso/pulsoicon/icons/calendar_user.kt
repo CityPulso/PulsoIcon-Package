@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _calendarUser: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.CalendarUser: PulsoIconSpec
         path("M17 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 17f))
         path("M22 22a2 2 0 0 0 -2 -2h-2a2 2 0 0 0 -2 2", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f))
     }, solid = {
-        path("M12 21h-6a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4.5", fill = false)
-        path("M16 3v4", fill = false)
-        path("M8 3v4", fill = false)
-        path("M4 11h16", fill = false)
+        path("M12 21h-6a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4.5L12 11.5Z")
+        path("M16 3v4", role = SolidRole.Line)
+        path("M8 3v4", role = SolidRole.Line)
+        path("M4 11h16", role = SolidRole.Line)
         path("M17 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 17f))
         path("M22 22a2 2 0 0 0 -2 -2h-2a2 2 0 0 0 -2 2", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f), fill = false)
     }).also { _calendarUser = it }

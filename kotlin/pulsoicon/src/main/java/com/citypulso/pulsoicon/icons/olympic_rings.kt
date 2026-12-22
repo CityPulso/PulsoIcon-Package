@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _olympicRings: PulsoIconSpec? = null
@@ -20,13 +19,9 @@ val PulsoIcons.OlympicRings: PulsoIconSpec
         circle(8.75f, 13.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 8.75f, oy = 13.5f))
         circle(15.25f, 13.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 15.25f, oy = 13.5f))
     }, solid = {
-        circle(5.5f, 10f, 3f, motion = IconMotion(Recipe.Pop, ox = 5.5f, oy = 10f))
-        circle(12f, 10f, 3f, motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 12f, oy = 10f))
-        circle(12f, 10f, 5f, motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 12f, oy = 10f), role = SolidRole.Cut)
-        circle(18.5f, 10f, 3f, motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 18.5f, oy = 10f))
-        circle(18.5f, 10f, 5f, motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 18.5f, oy = 10f), role = SolidRole.Cut)
-        circle(8.75f, 13.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 8.75f, oy = 13.5f))
-        circle(8.75f, 13.5f, 5f, motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 8.75f, oy = 13.5f), role = SolidRole.Cut)
-        circle(15.25f, 13.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 15.25f, oy = 13.5f))
-        circle(15.25f, 13.5f, 5f, motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 15.25f, oy = 13.5f), role = SolidRole.Cut)
+        circle(5.5f, 10f, 3f, motion = IconMotion(Recipe.Pop, ox = 5.5f, oy = 10f), fill = false)
+        circle(12f, 10f, 3f, motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 12f, oy = 10f), fill = false)
+        circle(18.5f, 10f, 3f, motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 18.5f, oy = 10f), fill = false)
+        circle(8.75f, 13.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 8.75f, oy = 13.5f), fill = false)
+        circle(15.25f, 13.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 15.25f, oy = 13.5f), fill = false)
     }).also { _olympicRings = it }

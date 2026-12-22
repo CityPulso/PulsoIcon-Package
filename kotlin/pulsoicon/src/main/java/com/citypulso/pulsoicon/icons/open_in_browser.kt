@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _openInBrowser: PulsoIconSpec? = null
@@ -18,10 +19,10 @@ val PulsoIcons.OpenInBrowser: PulsoIconSpec
         path("M6 6H7")
         path("M3.5 20.5L12 12M12 12V16M12 12H8", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f))
     }, solid = {
-        path("M8 21H20.4C20.7314 21 21 20.7314 21 20.4V3.6C21 3.26863 20.7314 3 20.4 3H3.6C3.26863 3 3 3.26863 3 3.6V16", fill = false)
-        path("M10 6L18 6", fill = false)
-        path("M6 6H7", fill = false)
-        path("M3.5 20.5L 12 12", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)
-        path("M12 12V 16", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)
-        path("M12 12H 8", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)
+        path("M8 21H20.4C20.7314 21 21 20.7314 21 20.4V3.6C21 3.26863 20.7314 3 20.4 3H3.6C3.26863 3 3 3.26863 3 3.6V16L8 16Z")
+        path("M10 6L18 6", role = SolidRole.Line)
+        path("M6 6H7", role = SolidRole.Line)
+        path("M3.5 20.5L 12 12", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), role = SolidRole.Line)
+        path("M12 12V 16", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), role = SolidRole.Line)
+        path("M12 12H 8", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), role = SolidRole.Line)
     }).also { _openInBrowser = it }

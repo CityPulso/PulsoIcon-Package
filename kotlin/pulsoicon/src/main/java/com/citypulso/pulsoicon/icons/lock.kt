@@ -17,5 +17,5 @@ val PulsoIcons.Lock: PulsoIconSpec
         path("M7 11V7a5 5 0 0 1 10 0v4", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 6.5f))
     }, solid = {
         rect(3f, 11f, 18f, 11f, 2f, 2f, motion = IconMotion(Recipe.Shake, d = 0.1f, a = 0.8f, ox = 12f, oy = 16.5f))
-        path("M7 11V7a5 5 0 0 1 10 0v4", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 6.5f))
+        path("M7 11V7a5 5 0 0 1 10 0v4", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 6.5f), fill = false)
     }).also { _lock = it }

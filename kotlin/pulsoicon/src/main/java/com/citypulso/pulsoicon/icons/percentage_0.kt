@@ -15,5 +15,5 @@ val PulsoIcons.Percentage0: PulsoIconSpec
     get() = _percentage0 ?: icon("Percentage0", "percentage-0", outline = {
         path("M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 12f))
+        path("M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 12f), fill = false)
     }).also { _percentage0 = it }

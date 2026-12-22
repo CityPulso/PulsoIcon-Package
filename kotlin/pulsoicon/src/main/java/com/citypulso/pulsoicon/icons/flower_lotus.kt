@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _flowerLotus: PulsoIconSpec? = null
@@ -17,7 +18,14 @@ val PulsoIcons.FlowerLotus: PulsoIconSpec
         path("M12 20c-5 0-8.5-3-10-8 2-.4 4.2 0 6 1", motion = IconMotion(Recipe.Swing, d = 0.1f, a = -6f, ox = 12f, oy = 20f))
         path("M12 20c5 0 8.5-3 10-8-2-.4-4.2 0-6 1", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 6f, ox = 12f, oy = 20f))
     }, solid = {
-        path("M12 20c-2.5-2-4-5-4-8.5S9.5 5 12 3c2.5 2 4 5 4 8.5S14.5 18 12 20Z", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 20f))
+        path("M12 4.38L13 5.38L14.13 7.25L14.75 9.13L14.88 10.63L15 10.75L14.88 13.25L14.13 15.75L13 17.63L12 18.63L11 17.63L9.88 15.75L9.25 13.88L9.13 12.38L9 12.25L9 10.75L9.13 10.63L9.13 9.75L9.25 9.63L9.5 8.25L10.5 6.13L11 5.38Z", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 20f))
+        path("M3.38 12.88L5.13 13L7 13.63L7.25 13.88L7.25 14.38L7.88 16.25L9.25 18.63L8.25 18.25L6.5 17.25L4.63 15.25Z", motion = IconMotion(Recipe.Swing, d = 0.1f, a = -6f, ox = 12f, oy = 20f))
+        path("M19.5 12.88L20.63 12.88L20 14.25L19 15.75L17.5 17.25L16.75 17.75L14.75 18.63L16 16.63L16.75 14.38L16.75 13.88L17 13.63L17.88 13.25L19.38 13Z", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 6f, ox = 12f, oy = 20f))
+        path("M12 20c-2.5-2-4-5-4-8.5S9.5 5 12 3c2.5 2 4 5 4 8.5S14.5 18 12 20Z", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 20f), fill = false)
+        path("M11.47 19.52L10.32 18.32L9.64 17.35L9.06 16.31L8.61 15.2L8.27 14.02L8.03 12.14", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M15.97 12.14L15.73 14.02L15.39 15.2L14.94 16.31L14.36 17.35L13.68 18.32L12.53 19.52", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 20f), role = SolidRole.Cut)
         path("M12 20c-5 0-8.5-3-10-8 2-.4 4.2 0 6 1", motion = IconMotion(Recipe.Swing, d = 0.1f, a = -6f, ox = 12f, oy = 20f), fill = false)
+        path("M7.13 12.58L8 13", motion = IconMotion(Recipe.Swing, d = 0.1f, a = -6f, ox = 12f, oy = 20f), role = SolidRole.Cut)
         path("M12 20c5 0 8.5-3 10-8-2-.4-4.2 0-6 1", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 6f, ox = 12f, oy = 20f), fill = false)
+        path("M16.87 12.58L16 13", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 6f, ox = 12f, oy = 20f), role = SolidRole.Cut)
     }).also { _flowerLotus = it }

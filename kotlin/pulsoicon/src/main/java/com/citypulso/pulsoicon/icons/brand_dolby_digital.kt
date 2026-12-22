@@ -16,6 +16,8 @@ val PulsoIcons.BrandDolbyDigital: PulsoIconSpec
         path("M21 6v12h-.89c-3.34 0 -6.047 -2.686 -6.047 -6s2.707 -6 6.046 -6h.891", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
         path("M3.063 6v12h.891c3.34 0 6.046 -2.686 6.046 -6s-2.707 -6 -6.046 -6h-.89", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f))
     }, solid = {
+        path("M4.13 7L5.88 7.38L7 8L8.13 9.13L8.63 10.13L8.88 11.5L9 11.63L9 12.38L8.88 12.5L8.75 13.5L8.13 14.88L6.63 16.25L5.5 16.75L4.38 16.88L4.25 17L4.13 17Z", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f))
+        path("M19.75 7L20 7L20 17L18.13 16.63L16.63 15.63L15.88 14.75L15.13 13L15.13 11L15.88 9.25L17.25 7.88L17.88 7.63L18.13 7.38L18.5 7.38L19 7.13L19.63 7.13Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
         path("M21 6v12h-.89c-3.34 0 -6.047 -2.686 -6.047 -6s2.707 -6 6.046 -6h.891", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), fill = false)
         path("M3.063 6v12h.891c3.34 0 6.046 -2.686 6.046 -6s-2.707 -6 -6.046 -6h-.89", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f), fill = false)
     }).also { _brandDolbyDigital = it }

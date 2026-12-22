@@ -17,8 +17,7 @@ val PulsoIcons.BrandBehance: PulsoIconSpec
         path("M14 14.5h7a3.5 3.5 0 1 0-1 2.5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 17.5f, oy = 14.5f))
         path("M15 7.5h5", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17.5f, oy = 7.5f))
     }, solid = {
-        path("M3 6h 4.5 a 3 3 0 0 1 0 6 H 3 z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 7f, oy = 12f))
-        path("M3 12h 5 a 3 3 0 0 1 0 6 H 3 z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 7f, oy = 12f), fill = false)
+        path("M3 6h4.5a3 3 0 0 1 0 6H3zm0 6h5a3 3 0 0 1 0 6H3z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 7f, oy = 12f), fill = false)
         path("M14 14.5h7a3.5 3.5 0 1 0-1 2.5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 17.5f, oy = 14.5f), fill = false)
         path("M15 7.5h5", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 17.5f, oy = 7.5f), fill = false)
     }).also { _brandBehance = it }

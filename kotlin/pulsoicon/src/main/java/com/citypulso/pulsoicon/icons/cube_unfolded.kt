@@ -17,6 +17,12 @@ val PulsoIcons.CubeUnfolded: PulsoIconSpec
         path("M2 15h10v5h5v-5h5v-5h-10v-5h-5v5h-5l0 5", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12.5f))
         path("M7 15v-5h5v5h5v-5", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M2 15h10v5h5v-5h5v-5h-10v-5h-5v5h-5l0 5", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12.5f))
-        path("M7 15v-5h5v5h5v-5", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
+        path("M8 6L11 6L11 9L8 9Z", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12.5f))
+        path("M3 11L6 11L6 14L3 14Z", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12.5f))
+        path("M8 11L11 11L11 14L8 14Z", motion = IconMotion(Recipe.Draw, d = 0.1f))
+        path("M13 11L16 11L16 14L13 14Z", motion = IconMotion(Recipe.Draw, d = 0.1f))
+        path("M18 11L21 11L21 14L18 14Z", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12.5f))
+        path("M13 16L16 16L16 19L13 19Z", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12.5f))
+        path("M2 15h10v5h5v-5h5v-5h-10v-5h-5v5h-5l0 5", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12.5f), fill = false)
+        path("M7 15v-5h5v5h5v-5", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Cut)
     }).also { _cubeUnfolded = it }

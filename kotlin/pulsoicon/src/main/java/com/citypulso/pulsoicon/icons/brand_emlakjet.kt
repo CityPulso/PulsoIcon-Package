@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandEmlakjet: PulsoIconSpec? = null
@@ -16,6 +17,9 @@ val PulsoIcons.BrandEmlakjet: PulsoIconSpec
         path("M9 20H4V9.5L12 3l8 6.5V20h-5", motion = IconMotion(Recipe.Draw))
         path("M12 22c-1-1.5-3-3-3-5a3 3 0 0 1 6 0c0 2-2 3.5-3 5z", motion = IconMotion(Recipe.Bounce, d = 0.15f, y = -1f, a = 1.5f))
     }, solid = {
-        path("M9 20H4V9.5L12 3l8 6.5V20h-5", motion = IconMotion(Recipe.Draw))
-        path("M12 22c-1-1.5-3-3-3-5a3 3 0 0 1 6 0c0 2-2 3.5-3 5z", motion = IconMotion(Recipe.Bounce, d = 0.15f, y = -1f, a = 1.5f))
+        path("M12 4.25L13.38 5.5L14 5.88L19 10L19 19L15.5 19L16 17.75L16 16.5L15.88 16.38L15.75 15.5L15.25 14.63L14.38 13.75L13.5 13.25L12.63 13.13L12.5 13L11.5 13L11.38 13.13L10.5 13.25L9.63 13.75L8.75 14.63L8.25 15.5L8.13 16.38L8 16.5L8 17.75L8.5 19L5 19L5 10L8.75 6.88L10.63 5.5Z", motion = IconMotion(Recipe.Draw))
+        path("M12 15L13.13 15.38L13.63 15.88L14 17L13.88 17.75L13.38 18.75L12 20.38L10.63 18.75L10 17.25L10.13 16.38L10.38 15.88L10.88 15.38Z", motion = IconMotion(Recipe.Bounce, d = 0.15f, y = -1f, a = 1.5f))
+        path("M9 20H4V9.5L12 3l8 6.5V20h-5", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M12 22c-1-1.5-3-3-3-5a3 3 0 0 1 6 0c0 2-2 3.5-3 5z", motion = IconMotion(Recipe.Bounce, d = 0.15f, y = -1f, a = 1.5f), fill = false)
+        path("M10.02 19.53L9.33 18.41L9.09 17.73L9 17L9.23 15.85L9.88 14.88L10.85 14.23L12 14L13.15 14.23L14.12 14.88L14.77 15.85L15 17L14.91 17.73L14.67 18.41L13.98 19.53", motion = IconMotion(Recipe.Bounce, d = 0.15f, y = -1f, a = 1.5f), role = SolidRole.Cut)
     }).also { _brandEmlakjet = it }

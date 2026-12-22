@@ -19,8 +19,8 @@ val PulsoIcons.FileClock: PulsoIconSpec
         path("M8 14v2.2l1.6 1", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 8f, oy = 16f))
         circle(8f, 16f, 6f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.06f, ox = 8f, oy = 16f))
     }, solid = {
-        path("M16 22h2a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v2.85", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
+        path("M16 22h2a2 2 0 0 0 2-2V8a2.4 2.4 0 0 0-.706-1.706l-3.588-3.588A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v2.85L16 6.85Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
         path("M8 14v2.2l1.6 1", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 8f, oy = 16f), role = SolidRole.Line)
         circle(8f, 16f, 6f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.06f, ox = 8f, oy = 16f))
     }).also { _fileClock = it }

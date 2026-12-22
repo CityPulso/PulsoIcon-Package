@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandMaserati: PulsoIconSpec? = null
@@ -19,10 +18,8 @@ val PulsoIcons.BrandMaserati: PulsoIconSpec
         path("M6 4.5c0 3.5 1.5 6 6 6.5s6-3 6-6.5", motion = IconMotion(Recipe.Rise, a = 2f))
         path("M4.5 6L6 4l1.5 2M16.5 6L18 4l1.5 2", motion = IconMotion(Recipe.Rise, a = 2f))
     }, solid = {
-        path("M12 3v 17", motion = IconMotion(Recipe.Rise, a = 2f), role = SolidRole.Line)
-        path("M9.5 20.5h 5", motion = IconMotion(Recipe.Rise, a = 2f), fill = false)
+        path("M12 3v17M9.5 20.5h5", motion = IconMotion(Recipe.Rise, a = 2f), fill = false)
         path("M10.5 5L12 3l1.5 2", motion = IconMotion(Recipe.Rise, a = 2f), fill = false)
-        path("M6 4.5c0 3.5 1.5 6 6 6.5s6-3 6-6.5", motion = IconMotion(Recipe.Rise, a = 2f))
-        path("M4.5 6L 6 4 l 1.5 2", motion = IconMotion(Recipe.Rise, a = 2f), role = SolidRole.Line)
-        path("M16.5 6L 18 4 l 1.5 2", motion = IconMotion(Recipe.Rise, a = 2f), role = SolidRole.Line)
+        path("M6 4.5c0 3.5 1.5 6 6 6.5s6-3 6-6.5", motion = IconMotion(Recipe.Rise, a = 2f), fill = false)
+        path("M4.5 6L6 4l1.5 2M16.5 6L18 4l1.5 2", motion = IconMotion(Recipe.Rise, a = 2f), fill = false)
     }).also { _brandMaserati = it }

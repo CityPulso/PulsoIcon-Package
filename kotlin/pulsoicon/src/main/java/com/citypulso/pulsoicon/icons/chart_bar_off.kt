@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _chartBarOff: PulsoIconSpec? = null
@@ -20,10 +21,8 @@ val PulsoIcons.ChartBarOff: PulsoIconSpec
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
         path("M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6", motion = IconMotion(Recipe.Grow, ox = 6f, oy = 20f))
-        path("M12 8h 2 a 1 1 0 0 1 1 1 v 2", motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 12f, oy = 20f), fill = false)
-        path("M15 15v 4 a 1 1 0 0 1 -1 1 h -4 a 1 1 0 0 1 -1 -1 v -10", motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 12f, oy = 20f))
-        path("M15 11v -6 a 1 1 0 0 1 1 -1 h 4 a 1 1 0 0 1 1 1 v 12", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 18f, oy = 20f), fill = false)
-        path("M20 20h -4 a 1 1 0 0 1 -1 -1 v -4", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 18f, oy = 20f), fill = false)
+        path("M12 8h 2 a 1 1 0 0 1 1 1 v 2L15 15v 4 a 1 1 0 0 1 -1 1 h -4 a 1 1 0 0 1 -1 -1 v -10Z", motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 12f, oy = 20f))
+        path("M15 11v -6 a 1 1 0 0 1 1 -1 h 4 a 1 1 0 0 1 1 1 v 12L20 20h -4 a 1 1 0 0 1 -1 -1 v -4Z", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 18f, oy = 20f))
         path("M4 20h14", fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _chartBarOff = it }

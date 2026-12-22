@@ -15,5 +15,5 @@ val PulsoIcons.PaperclipHorizontal: PulsoIconSpec
     get() = _paperclipHorizontal ?: icon("PaperclipHorizontal", "paperclip-horizontal", outline = {
         path("M17 8H6a4 4 0 0 0 0 8h12.5a2.5 2.5 0 0 0 0-5H8", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f))
     }, solid = {
-        path("M12 2.25A9.75 9.75 0 1 0 21.75 12 9.76 9.76 0 0 0 12 2.25Zm3.75 13.5H6.75a2.25 2.25 0 0 1 0-4.5h9a0.75 0.75 0 0 1 0 1.5H6.75a0.75 0.75 0 0 0 0 1.5h9a2.25 2.25 0 0 0 0-4.5H9a0.75 0.75 0 0 1 0-1.5h6.75a3.75 3.75 0 0 1 0 7.5Z", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f), stroke = false)
+        path("M17 8H6a4 4 0 0 0 0 8h12.5a2.5 2.5 0 0 0 0-5H8", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f), fill = false)
     }).also { _paperclipHorizontal = it }

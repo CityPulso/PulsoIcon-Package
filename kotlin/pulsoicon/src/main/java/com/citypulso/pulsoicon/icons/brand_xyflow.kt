@@ -19,11 +19,13 @@ val PulsoIcons.BrandXyflow: PulsoIconSpec
         rect(14f, 14f, 7f, 7f, 2f, 2f, motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 17.5f, oy = 17.5f))
         path("M10 6.5h4M17.5 10v4M10 17.5h4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M4 4L9 4L9 9L4 9Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 6.5f, oy = 6.5f))
+        path("M15 4L20 4L20 9L15 9Z", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.08f, ox = 17.5f, oy = 6.5f))
+        path("M4 15L9 15L9 20L4 20Z", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.08f, ox = 6.5f, oy = 17.5f))
+        path("M15 15L20 15L20 20L15 20Z", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 17.5f, oy = 17.5f))
         rect(3f, 3f, 7f, 7f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.08f, ox = 6.5f, oy = 6.5f), fill = false)
         rect(14f, 3f, 7f, 7f, 2f, 2f, motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.08f, ox = 17.5f, oy = 6.5f), fill = false)
         rect(3f, 14f, 7f, 7f, 2f, 2f, motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.08f, ox = 6.5f, oy = 17.5f), fill = false)
         rect(14f, 14f, 7f, 7f, 2f, 2f, motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 17.5f, oy = 17.5f), fill = false)
-        path("M10 6.5h 4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), fill = false)
-        path("M17.5 10v 4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), fill = false)
-        path("M10 17.5h 4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), fill = false)
+        path("M10 6.5h4M17.5 10v4M10 17.5h4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), fill = false)
     }).also { _brandXyflow = it }

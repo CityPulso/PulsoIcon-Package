@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandJustEat: PulsoIconSpec? = null
@@ -17,9 +18,10 @@ val PulsoIcons.BrandJustEat: PulsoIconSpec
         path("M8.5 10.5v3a1.5 1.5 0 0 0 3 0v-3 M10 14.5V19", motion = IconMotion(Recipe.Wobble, ox = 10f, oy = 19f))
         path("M15 19v-8.5c1.5 1 2 3.5 1.5 5.5H15", motion = IconMotion(Recipe.Wobble, d = 0.1f, ox = 15f, oy = 19f))
     }, solid = {
-        path("M2.5 11L 12 3 l 9.5 8", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
-        path("M5 9v 12 h 14 V 9", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
-        path("M8.5 10.5v 3 a 1.5 1.5 0 0 0 3 0 v -3", motion = IconMotion(Recipe.Wobble, ox = 10f, oy = 19f), fill = false)
-        path("M10 14.5V 19", motion = IconMotion(Recipe.Wobble, ox = 10f, oy = 19f), fill = false)
-        path("M15 19v-8.5c1.5 1 2 3.5 1.5 5.5H15", motion = IconMotion(Recipe.Wobble, d = 0.1f, ox = 15f, oy = 19f), fill = false)
+        path("M12 4.25L12.88 5.13L14.38 6.25L15.25 7.13L18 9.38L18 20L6 20L6 9.38L8.75 7.13L9.63 6.25L11.13 5.13Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f))
+        path("M2.5 11L12 3l9.5 8 M5 9v12h14V9", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
+        path("M5 9.75L5 10.25", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M19 10.25L19 9.75", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M8.5 10.5v3a1.5 1.5 0 0 0 3 0v-3 M10 14.5V19", motion = IconMotion(Recipe.Wobble, ox = 10f, oy = 19f), role = SolidRole.Cut)
+        path("M15 19v-8.5c1.5 1 2 3.5 1.5 5.5H15", motion = IconMotion(Recipe.Wobble, d = 0.1f, ox = 15f, oy = 19f), role = SolidRole.Cut)
     }).also { _brandJustEat = it }

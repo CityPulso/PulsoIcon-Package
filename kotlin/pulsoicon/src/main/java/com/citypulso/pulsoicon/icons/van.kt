@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _van: PulsoIconSpec? = null
@@ -19,9 +20,12 @@ val PulsoIcons.Van: PulsoIconSpec
         circle(16f, 18f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 16f, oy = 18f))
         circle(7f, 18f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 7f, oy = 18f))
     }, solid = {
+        path("M3.88 7L12 7L12 11.5L12.38 12.25L12.75 12.63L13.5 13L20.13 13L21 13.88L21 17L18.88 17L18.38 16.13L17.88 15.63L17 15.13L16.63 15.13L16.5 15L15.5 15L14.5 15.38L13.63 16.13L13.13 17L9.88 17L9.38 16.13L8.88 15.63L8 15.13L7.63 15.13L7.5 15L6 15.13L5.13 15.63L4.63 16.13L4.13 17L3 17L3 7.88L3.13 7.5L3.5 7.13Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 12f))
+        path("M14 7L16.25 7L17 7.38L17.38 7.88L18.25 11L14 11Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 12f))
         path("M13 6v5a1 1 0 0 0 1 1h6.102a1 1 0 0 1 .712.298l.898.91a1 1 0 0 1 .288.702V17a1 1 0 0 1-1 1h-3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 12f), fill = false)
+        path("M13 6.5L13 11L13.08 11.38L13.29 11.71L13.62 11.92L14 12L19.37 12", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M5 18H3a1 1 0 0 1-1-1V8a2 2 0 0 1 2-2h12c1.1 0 2.1.8 2.4 1.8l1.176 4.2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 12f), fill = false)
         path("M9 18h5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 12f, oy = 12f), fill = false)
-        circle(16f, 18f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 16f, oy = 18f))
-        circle(7f, 18f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 7f, oy = 18f))
+        circle(16f, 18f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 16f, oy = 18f), fill = false)
+        circle(7f, 18f, 2f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 7f, oy = 18f), fill = false)
     }).also { _van = it }

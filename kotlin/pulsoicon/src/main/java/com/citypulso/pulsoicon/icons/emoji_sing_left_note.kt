@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _emojiSingLeftNote: PulsoIconSpec? = null
@@ -23,8 +24,8 @@ val PulsoIcons.EmojiSingLeftNote: PulsoIconSpec
         path("M1.9 8.1h.01", motion = IconMotion(Recipe.Float, a = 2f, ox = 1.9f, oy = 8f), fill = false)
         path("M2.8 8.1C 2.8 8.59706 2.39706 9 1.9 9 C 1.40294 9 1 8.59706 1 8.1 C 1 7.60294 1.40294 7.2 1.9 7.2 C 2.39706 7.2 2.8 7.60294 2.8 8.1 Z", motion = IconMotion(Recipe.Float, a = 2f, ox = 1.9f, oy = 8f))
         path("M2.8 8.1V 3.6 C 2.8 3.26863 3.06863 3 3.4 3 H 5", motion = IconMotion(Recipe.Float, a = 2f, ox = 1.9f, oy = 8f), fill = false)
-        path("M8 17C9.10457 17 10 16.1046 10 15C10 13.8954 9.10457 13 8 13C6.89543 13 6 13.8954 6 15C6 16.1046 6.89543 17 8 17Z", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.3f, ox = 8f, oy = 15f))
-        path("M2.04938 13C2.5511 18.0533 6.81465 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C10.5778 2 9.22492 2.2969 8 2.83209", fill = false)
-        path("M15.5 8.5h.01", fill = false)
+        path("M8 17C9.10457 17 10 16.1046 10 15C10 13.8954 9.10457 13 8 13C6.89543 13 6 13.8954 6 15C6 16.1046 6.89543 17 8 17Z", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.3f, ox = 8f, oy = 15f), role = SolidRole.Cut)
+        path("M2.04938 13C2.5511 18.0533 6.81465 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C10.5778 2 9.22492 2.2969 8 2.83209L8 13Z")
+        path("M15.5 8.5h.01", role = SolidRole.Line)
         path("M8.5 8.5h.01", fill = false)
     }).also { _emojiSingLeftNote = it }

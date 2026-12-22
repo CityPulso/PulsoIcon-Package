@@ -18,6 +18,8 @@ val PulsoIcons.CookingPot: PulsoIconSpec
         path("m4 8 16-4", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 12f, oy = 6f))
         path("m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1f, ox = 11.514f, oy = 4.39f))
     }, solid = {
+        path("M12 3L12.75 3.13L13.13 3.5L13.5 4.63L9.63 5.5L9.38 4.75L9.5 4L10.13 3.5L11.5 3.25Z", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1f, ox = 11.514f, oy = 4.39f))
+        path("M5 13L19 13L19 20.13L18.88 20.5L18.5 20.88L18.13 21L5.88 21L5.5 20.88L5.13 20.5L5 20.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         path("M2 12h20", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("m4 8 16-4", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 12f, oy = 6f), fill = false)

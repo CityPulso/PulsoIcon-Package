@@ -16,6 +16,8 @@ val PulsoIcons.BrandMetabrainz: PulsoIconSpec
         path("M3 7v10l7 4v-18l-7 4", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f))
         path("M21 7v10l-7 4v-18l7 4", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
     }, solid = {
+        path("M8.88 4.75L9 4.75L9 19.25L4 16.38L4 7.63Z", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f))
+        path("M15 4.75L20 7.63L20 16.38L15.13 19.25L15 19.25Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
         path("M3 7v10l7 4v-18l-7 4", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f), fill = false)
         path("M21 7v10l-7 4v-18l7 4", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), fill = false)
     }).also { _brandMetabrainz = it }

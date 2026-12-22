@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _heater: PulsoIconSpec? = null
@@ -24,14 +25,14 @@ val PulsoIcons.Heater: PulsoIconSpec
         path("M5 20v2", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 21f))
         path("M19 20v2", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 21f))
     }, solid = {
-        path("M11 8c2-3-2-3 0-6", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 13.25f, oy = 5f), fill = false)
-        path("M15.5 8c2-3-2-3 0-6", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1.5f, ox = 13.25f, oy = 5f), fill = false)
-        path("M6 10h.01", motion = IconMotion(Recipe.Flicker, d = 0.2f, ox = 6.005f, oy = 12f), fill = false)
-        path("M6 14h.01", motion = IconMotion(Recipe.Flicker, d = 0.26f, ox = 6.005f, oy = 12f), fill = false)
-        path("M10 16v-4", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 10f, oy = 14f), fill = false)
-        path("M14 16v-4", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 14f, oy = 14f), fill = false)
-        path("M18 16v-4", motion = IconMotion(Recipe.Grow, d = 0.22f, ox = 18f, oy = 14f), fill = false)
-        path("M20 6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f), fill = false)
+        path("M11 8c2-3-2-3 0-6", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 13.25f, oy = 5f), role = SolidRole.Line)
+        path("M15.5 8c2-3-2-3 0-6", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1.5f, ox = 13.25f, oy = 5f), role = SolidRole.Line)
+        path("M6 10h.01", motion = IconMotion(Recipe.Flicker, d = 0.2f, ox = 6.005f, oy = 12f), role = SolidRole.Line)
+        path("M6 14h.01", motion = IconMotion(Recipe.Flicker, d = 0.26f, ox = 6.005f, oy = 12f), role = SolidRole.Line)
+        path("M10 16v-4", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 10f, oy = 14f), role = SolidRole.Line)
+        path("M14 16v-4", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 14f, oy = 14f), role = SolidRole.Line)
+        path("M18 16v-4", motion = IconMotion(Recipe.Grow, d = 0.22f, ox = 18f, oy = 14f), role = SolidRole.Line)
+        path("M20 6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f))
         path("M5 20v2", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 21f), fill = false)
         path("M19 20v2", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 21f), fill = false)
     }).also { _heater = it }

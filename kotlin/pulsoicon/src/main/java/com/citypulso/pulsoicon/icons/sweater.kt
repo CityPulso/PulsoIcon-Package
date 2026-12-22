@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _sweater: PulsoIconSpec? = null
@@ -19,9 +20,9 @@ val PulsoIcons.Sweater: PulsoIconSpec
         path("M2.1 17H6", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f))
         path("M18 17h3.9", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f))
     }, solid = {
-        path("M8.5 3 4.7 4.3a3 3 0 0 0-2 2.7L2 19a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-8 10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V11v8a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1l-.7-12a3 3 0 0 0-2-2.7L15.5 3", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f), fill = false)
-        path("M8.5 3a3.5 2.5 0 0 0 7 0", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f), fill = false)
-        path("M6 19h12", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f), fill = false)
-        path("M2.1 17H6", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f), fill = false)
-        path("M18 17h3.9", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f), fill = false)
+        path("M8.5 3 4.7 4.3a3 3 0 0 0-2 2.7L2 19a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1v-8 10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V11v8a1 1 0 0 0 1 1h2a1 1 0 0 0 1-1l-.7-12a3 3 0 0 0-2-2.7L15.5 3Z", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f))
+        path("M8.5 3a3.5 2.5 0 0 0 7 0", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f), role = SolidRole.Line)
+        path("M6 19h12", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f), role = SolidRole.Line)
+        path("M2.1 17H6", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f), role = SolidRole.Line)
+        path("M18 17h3.9", motion = IconMotion(Recipe.Swing, a = 5f, ox = 12f, oy = 3f), role = SolidRole.Line)
     }).also { _sweater = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _spool: PulsoIconSpec? = null
@@ -16,6 +17,11 @@ val PulsoIcons.Spool: PulsoIconSpec
         path("M17 13.44 4.442 17.082A2 2 0 0 0 4.982 21H19a2 2 0 0 0 .558-3.921l-1.115-.32A2 2 0 0 1 17 14.837V7.66", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
         path("m7 10.56 12.558-3.642A2 2 0 0 0 19.018 3H5a2 2 0 0 0-.558 3.921l1.115.32A2 2 0 0 1 7 9.163v7.178", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M5 4L19 4L19.75 4.38L20 5.13L19.75 5.63L19.13 6L18 6.25L17.5 6.5L16.63 6.63L16.25 6.88L15.88 6.88L15.38 7.13L13.63 7.5L11.88 8.13L11 8.25L10.63 8.5L8.88 8.88L8 9.25L7.88 8.13L7.38 7.25L7 6.88L6.25 6.38L4.5 5.88L4.13 5.5L4 4.88L4.25 4.38L4.5 4.13L4.88 4.13Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
+        path("M16 9L16 12.63L8 15L8 11.38Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
+        path("M16 14.75L16.13 15.88L16.63 16.75L17 17.13L17.75 17.63L19.5 18.13L19.88 18.5L20 19.13L19.5 19.88L19.13 19.88L19 20L5 20L4.38 19.75L4.13 19.38L4 18.88L4.25 18.38L4.88 18L6 17.75L6.5 17.5L7.38 17.38L7.75 17.13L8.13 17.13L8.63 16.88L10.38 16.5L12.13 15.88L13 15.75L13.38 15.5L15.13 15.13Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
         path("M17 13.44 4.442 17.082A2 2 0 0 0 4.982 21H19a2 2 0 0 0 .558-3.921l-1.115-.32A2 2 0 0 1 17 14.837V7.66", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("M16.53 13.58L7.29 16.26", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("m7 10.56 12.558-3.642A2 2 0 0 0 19.018 3H5a2 2 0 0 0-.558 3.921l1.115.32A2 2 0 0 1 7 9.163v7.178", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("M7.47 10.42L16.71 7.74", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _spool = it }

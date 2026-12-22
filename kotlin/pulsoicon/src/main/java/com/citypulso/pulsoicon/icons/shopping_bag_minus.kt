@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _shoppingBagMinus: PulsoIconSpec? = null
@@ -18,8 +19,10 @@ val PulsoIcons.ShoppingBagMinus: PulsoIconSpec
         path("M13 22H5a2 2 0 0 1-2-2V6.667a2 2 0 0 1 .4-1.2l2-2.667A2 2 0 0 1 7 2h10a2 2 0 0 1 1.6.8l2 2.667a2 2 0 0 1 .4 1.2V13", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f))
         path("M16 18h6", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 19f, oy = 18f))
     }, solid = {
-        path("M16 10a4 4 0 0 1-8 0", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 12f))
-        path("M3.103 6.034h17.794", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f), fill = false)
+        path("M6.75 3L17.25 3L18 3.63L19 5L5 5L6 3.63Z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f))
+        path("M4 7L20 7L20 13.25L20.5 13.88L20.88 14L20.88 14.88L16.25 14.88L16.25 12.5L16.75 11.75L16.88 10.63L17 10.5L17 9.75L16.25 9L15.75 9L15.13 9.5L14.88 10.13L14.75 11.13L14.13 12.13L13.13 12.75L12.13 12.88L12 13L11.88 12.88L10.88 12.75L9.88 12.13L9.25 11.13L9.13 10.13L8.88 9.5L8.25 9L7.75 9L7 9.75L7.13 11.25L7.38 12L8.63 13.75L9 13.88L10.25 14.75L11.38 14.88L11.5 15L12.5 15L12.63 14.88L13.25 14.88L14 14.63L15 13.88L15.38 13.75L15.75 13.38L15.88 13L15.88 14.88L15 14.88L13.88 15.25L13.25 15.88L13 16.38L13 16.88L12.88 17L12.88 19L13.25 20.13L13.75 20.63L13.38 21.13L13.25 21L4.88 21L4.5 20.88L4.13 20.5L4 20.13Z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f))
+        path("M16 10a4 4 0 0 1-8 0", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M3.103 6.034h17.794", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f), role = SolidRole.Cut)
         path("M13 22H5a2 2 0 0 1-2-2V6.667a2 2 0 0 1 .4-1.2l2-2.667A2 2 0 0 1 7 2h10a2 2 0 0 1 1.6.8l2 2.667a2 2 0 0 1 .4 1.2V13", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f), fill = false)
         path("M16 18h6", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 19f, oy = 18f), fill = false)
     }).also { _shoppingBagMinus = it }

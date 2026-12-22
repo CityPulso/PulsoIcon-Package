@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandHaxe: PulsoIconSpec? = null
@@ -16,6 +17,15 @@ val PulsoIcons.BrandHaxe: PulsoIconSpec
         rect(3f, 3f, 18f, 18f, 0f, 0f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M12 3l9 9-9 9-9-9z", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f))
     }, solid = {
-        rect(3f, 3f, 18f, 18f, 0f, 0f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
-        path("M12 3l9 9-9 9-9-9z", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f))
+        path("M4 4L9.63 4L4 9.63Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M14.38 4L20 4L20 9.63Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M12 4.38L19.63 12L12 19.63L4.38 12Z", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f))
+        path("M4 14.38L9.63 20L4 20Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M20 14.38L20 20L14.38 20Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        rect(3f, 3f, 18f, 18f, 0f, 0f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M12 3l9 9-9 9-9-9z", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), fill = false)
+        path("M12.53 3.53L20.47 11.47", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M20.47 12.53L12.53 20.47", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M11.47 20.47L3.53 12.53", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M3.53 11.47L11.47 3.53", motion = IconMotion(Recipe.Turn, a = 45f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _brandHaxe = it }

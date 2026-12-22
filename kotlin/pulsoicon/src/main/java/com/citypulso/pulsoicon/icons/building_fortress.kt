@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _buildingFortress: PulsoIconSpec? = null
@@ -21,13 +22,12 @@ val PulsoIcons.BuildingFortress: PulsoIconSpec
         path("M17 10v.01", motion = IconMotion(Recipe.Flicker, d = 0.15f))
         path("M17 13v.01", motion = IconMotion(Recipe.Flicker, d = 0.25f))
     }, solid = {
-        path("M7 21h 1 a 1 1 0 0 0 1 -1 v -1 a 3 3 0 0 1 6 0", fill = false)
-        path("M18 21h 1 a 1 1 0 0 0 1 -1 v -15 l -3 -2 l -3 2 v 6 h -4 v -6 l -3 -2 l -3 2 v 15 a 1 1 0 0 0 1 1 h 2", fill = false)
-        path("M15 19v 1 a 1 1 0 0 0 1 1 h 2", fill = false)
-        path("M7 7v.01", motion = IconMotion(Recipe.Flicker), fill = false)
-        path("M7 10v.01", motion = IconMotion(Recipe.Flicker, d = 0.1f), fill = false)
-        path("M7 13v.01", motion = IconMotion(Recipe.Flicker, d = 0.2f), fill = false)
-        path("M17 7v.01", motion = IconMotion(Recipe.Flicker, d = 0.05f), fill = false)
-        path("M17 10v.01", motion = IconMotion(Recipe.Flicker, d = 0.15f), fill = false)
-        path("M17 13v.01", motion = IconMotion(Recipe.Flicker, d = 0.25f), fill = false)
+        path("M6.88 4.25L7.13 4.25L7.5 4.63L9 5.5L9 11.25L9.75 12L14.25 12L14.5 11.88L15 11.25L15 5.5L15.38 5.38L16.88 4.25L17.13 4.25L17.5 4.63L19 5.5L19 20L16 20L15.88 17.88L15.25 16.63L14 15.5L12.5 15L11.5 15L11.38 15.13L10.5 15.25L9.63 15.75L8.75 16.63L8.13 17.88L8 20L5 20L5 5.5L5.38 5.38Z")
+        path("M7 21h1a1 1 0 0 0 1 -1v-1a3 3 0 0 1 6 0m3 2h1a1 1 0 0 0 1 -1v-15l-3 -2l-3 2v6h-4v-6l-3 -2l-3 2v15a1 1 0 0 0 1 1h2m8 -2v1a1 1 0 0 0 1 1h2", fill = false)
+        path("M7 7v.01", motion = IconMotion(Recipe.Flicker), role = SolidRole.Cut)
+        path("M7 10v.01", motion = IconMotion(Recipe.Flicker, d = 0.1f), role = SolidRole.Cut)
+        path("M7 13v.01", motion = IconMotion(Recipe.Flicker, d = 0.2f), role = SolidRole.Cut)
+        path("M17 7v.01", motion = IconMotion(Recipe.Flicker, d = 0.05f), role = SolidRole.Cut)
+        path("M17 10v.01", motion = IconMotion(Recipe.Flicker, d = 0.15f), role = SolidRole.Cut)
+        path("M17 13v.01", motion = IconMotion(Recipe.Flicker, d = 0.25f), role = SolidRole.Cut)
     }).also { _buildingFortress = it }

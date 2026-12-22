@@ -16,6 +16,8 @@ val PulsoIcons.BrandTuxedoComputers: PulsoIconSpec
         path("M3 4h15L8 20h13", motion = IconMotion(Recipe.Draw))
         path("M7.5 4 17.5 20", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
+        path("M9.25 5L16.25 5L15.88 5.38L15 7L14.63 7.38L14 8.63L13.63 9L12.75 10.5L12.13 9.38L11.5 8.63L10.88 7.38L10.5 7L9.63 5.38Z", motion = IconMotion(Recipe.Draw))
+        path("M12.75 14.25L15.38 18.63L15.75 19L9.75 19L10.13 18.63Z", motion = IconMotion(Recipe.Draw))
         path("M3 4h15L8 20h13", motion = IconMotion(Recipe.Draw), fill = false)
         path("M7.5 4 17.5 20", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _brandTuxedoComputers = it }

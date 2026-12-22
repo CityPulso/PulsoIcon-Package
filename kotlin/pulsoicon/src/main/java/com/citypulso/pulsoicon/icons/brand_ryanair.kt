@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandRyanair: PulsoIconSpec? = null
@@ -20,10 +21,13 @@ val PulsoIcons.BrandRyanair: PulsoIconSpec
         path("M14 8.2v6.8", motion = IconMotion(Recipe.Shake, d = 0.12f, a = 0.6f))
         path("M17 8.5v3.2", motion = IconMotion(Recipe.Shake, d = 0.19f, a = 0.6f))
     }, solid = {
+        path("M5.88 5.13L6.25 5.13L7.88 5.63L10 6.75L10 18L9.13 18.88L8.38 17.88L7.38 15.88L7.38 15.63L6.88 14.75L6.88 14.38L6.25 12.63L6.25 12.13L5.88 10.75L5.88 9.63L5.75 9.5L5.75 6L5.88 5.88Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f))
+        path("M12 7.88L12.63 8.25L13 8.25L13 14.75L12 15.75Z", motion = IconMotion(Recipe.Shake, d = 0.05f, a = 0.6f))
         path("M5 4c-1 6.5.5 12 4 16.5", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
         path("M5 4c4 0 6 3 9 3.5s5 0 6.5.5", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
         path("M9 20.5 20.5 8", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
-        path("M11 7v11", motion = IconMotion(Recipe.Shake, d = 0.05f, a = 0.6f), fill = false)
+        path("M11 7v11", motion = IconMotion(Recipe.Shake, d = 0.05f, a = 0.6f), role = SolidRole.Cut)
         path("M14 8.2v6.8", motion = IconMotion(Recipe.Shake, d = 0.12f, a = 0.6f), fill = false)
+        path("M14 13.06L14 14.27", motion = IconMotion(Recipe.Shake, d = 0.12f, a = 0.6f), role = SolidRole.Cut)
         path("M17 8.5v3.2", motion = IconMotion(Recipe.Shake, d = 0.19f, a = 0.6f), fill = false)
     }).also { _brandRyanair = it }

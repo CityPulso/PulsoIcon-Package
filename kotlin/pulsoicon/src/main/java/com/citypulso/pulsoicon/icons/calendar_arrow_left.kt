@@ -23,7 +23,7 @@ val PulsoIcons.CalendarArrowLeft: PulsoIconSpec
     }, solid = {
         path("M16 2v3", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 3.5f), role = SolidRole.Line)
         path("M21 9H3", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M3 12.34V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2h-7.35", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
+        path("M3 12.34V5a2 2 0 012-2h14a2 2 0 012 2v14a2 2 0 01-2 2h-7.35L11.65 12.34Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
         path("M3 18h6", motion = IconMotion(Recipe.Bounce, d = 0.15f, x = -1f, a = 2f, ox = 6f, oy = 18f), fill = false)
         path("m6 21-3-3 3-3", motion = IconMotion(Recipe.Bounce, d = 0.15f, x = -1f, a = 2f, ox = 6f, oy = 18f), fill = false)
         path("M8 2v3", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3.5f), role = SolidRole.Line)

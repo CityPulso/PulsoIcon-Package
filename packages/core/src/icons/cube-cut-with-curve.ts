@@ -16,4 +16,24 @@ export const CubeCutWithCurve = icon("CubeCutWithCurve", "cube-cut-with-curve", 
     ["path", { d: "M12 21L12 12" }],
     ["path", { d: "M15 13.5L15 4" }],
   ],
+  // Solid drawn from the regions the outline encloses (scripts/solid-regions.ts): fills first, then the strokes.
+  solid: [
+    ["path", { d: "M12 3.13L13.38 4L12.38 5.13L11.5 6.88L11.13 8.25L11.13 8.88L11 9L11 10.25L7.25 8.25L6.13 7.5L5 7L7.25 5.88L9 4.75L10.63 4Z" }],
+    ["path", { d: "M14 6.38L14 13.25L13 14.38L13 9.5L13.13 9.38L13.25 8.13Z" }],
+    ["path", { d: "M4 8.75L11 12.63L11 20.25L9.5 19.38L9 19.25L8.75 19L4 16.38Z" }],
+    ["path", { d: "M3.52844 7.29346L9 10.3332" }, undefined, "cut"],
+    ["path", { d: "M22 2L20 2M12 12L12 10C12 6.45478 14.3061 3.44817 17.5 2.39838" }, { r: "draw", d: 0, o: [17, 7] }, "line"],
+    ["path", { d: "M22 12L20 12M12 22L12 20C12 16.4548 14.3061 13.4482 17.5 12.3984", fill: "none" }, { r: "draw", d: 0.15, o: [17, 17] }],
+    [
+      "path",
+      {
+        d: "M12 22L3.30861 17.1715C3.11813 17.0656 3 16.8649 3 16.647L2.99998 7.35304C2.99998 7.13514 3.11812 6.93437 3.3086 6.82855L11.7086 2.16188C11.8898 2.06121 12.1102 2.06121 12.2914 2.16188L15 3.66667",
+        fill: "none",
+      },
+    ],
+    ["path", { d: "M12 11.9999L3.52842 7.29346" }, undefined, "cut"],
+    ["path", { d: "M12 21L12 12", fill: "none" }],
+    ["path", { d: "M12 17.25L12 12" }, undefined, "cut"],
+    ["path", { d: "M15 13.5L15 4", fill: "none" }],
+  ],
 });

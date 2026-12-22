@@ -24,5 +24,5 @@ val PulsoIcons.BrandTails: PulsoIconSpec
         path("M6.5 7.5v 2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 10f, oy = 20f), role = SolidRole.Line)
         path("M6.5 12v 2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 10f, oy = 20f), role = SolidRole.Line)
         rect(13f, 11.5f, 7f, 5f, 1f, 1f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 16.5f, oy = 14f))
-        path("M14.5 11.5v-2a2 2 0 0 1 4 0v2", motion = IconMotion(Recipe.Lift, d = 0.15f, a = 1.5f))
+        path("M14.5 11.5v-2a2 2 0 0 1 4 0v2", motion = IconMotion(Recipe.Lift, d = 0.15f, a = 1.5f), fill = false)
     }).also { _brandTails = it }

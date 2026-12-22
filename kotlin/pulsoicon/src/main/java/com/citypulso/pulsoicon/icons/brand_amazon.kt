@@ -18,7 +18,7 @@ val PulsoIcons.BrandAmazon: PulsoIconSpec
         path("M3.5 16c5 3.3 11.5 3.3 16 0", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 11.75f, oy = 17f))
         path("M17 15.2l3-.2.2 3", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 19.5f, oy = 16f))
     }, solid = {
-        circle(11f, 9.5f, 3f, motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 9.5f))
+        circle(11f, 9.5f, 3f, motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 9.5f), fill = false)
         path("M14 6.5v6", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 9.5f), fill = false)
         path("M3.5 16c5 3.3 11.5 3.3 16 0", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 11.75f, oy = 17f), fill = false)
         path("M17 15.2l3-.2.2 3", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 19.5f, oy = 16f), fill = false)

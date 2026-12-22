@@ -21,7 +21,7 @@ val PulsoIcons.Potion: PulsoIconSpec
         path("M14 18h.01", motion = IconMotion(Recipe.Float, d = 0.3f, a = 2f, ox = 14f, oy = 18f))
     }, solid = {
         rect(9f, 2f, 6f, 3f, 1f, 1f, motion = IconMotion(Recipe.Lift, d = 0.05f, y = -1f, a = 1.5f, ox = 12f, oy = 3.5f))
-        path("M10 5v3.29a7 7 0 1 0 4 0V5", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 15f))
+        path("M10 5v3.29a7 7 0 1 0 4 0V5Z", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12f, oy = 15f))
         path("M5.2 14.5c2.27 1 4.53 1 6.8 0s4.53-1 6.8 0", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 6f, ox = 12f, oy = 15f), role = SolidRole.Line)
         path("M10 18.5h.01", motion = IconMotion(Recipe.Float, d = 0.15f, a = 2f, ox = 10f, oy = 18.5f), role = SolidRole.Line)
         path("M14 18h.01", motion = IconMotion(Recipe.Float, d = 0.3f, a = 2f, ox = 14f, oy = 18f), role = SolidRole.Line)

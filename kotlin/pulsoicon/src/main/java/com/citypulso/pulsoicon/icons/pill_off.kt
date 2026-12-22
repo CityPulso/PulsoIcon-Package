@@ -18,6 +18,7 @@ val PulsoIcons.PillOff: PulsoIconSpec
         path("M8.5 8.5l7 7", motion = IconMotion(Recipe.Turn, a = 30f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M20.207 3.793a5.95 5.95 0 0 1 0 8.414l-8 8a5.95 5.95 0 0 1 -8.414 -8.414l8 -8a5.95 5.95 0 0 1 8.414 0m-7 1.414l-4.294 4.293l5.586 5.586l4.294 -4.292a3.95 3.95 0 1 0 -5.586 -5.586", motion = IconMotion(Recipe.Turn, a = 30f, ox = 12f, oy = 12f), stroke = false)
+        path("M10.495 6.505l 2 -2 a 4.95 4.95 0 0 1 7 7 l -2 2L15.495 15.505l -4 4 a 4.95 4.95 0 0 1 -7 -7 l 4 -4Z", motion = IconMotion(Recipe.Turn, a = 30f, ox = 12f, oy = 12f))
+        path("M8.5 8.5l7 7", motion = IconMotion(Recipe.Turn, a = 30f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _pillOff = it }

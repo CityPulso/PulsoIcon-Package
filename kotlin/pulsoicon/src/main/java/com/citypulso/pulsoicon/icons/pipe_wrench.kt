@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _pipeWrench: PulsoIconSpec? = null
@@ -16,5 +17,9 @@ val PulsoIcons.PipeWrench: PulsoIconSpec
         path("M14.97 7.7 L11.79 4.51 L13.56 2.75 A1 1 0 0 1 14.97 2.75 L19.57 7.34 A1 1 0 0 1 19.57 8.76 L8.26 20.07 A2 2 0 0 1 5.43 17.24 L11.09 11.59 L7.9 8.4 L9.67 6.64 L12.85 9.82Z", motion = IconMotion(Recipe.Turn, a = -18f, ox = 12f, oy = 7f))
         path("M9.67 13 L8.26 11.59 L6.49 13.35 L7.9 14.77", motion = IconMotion(Recipe.Turn, a = -18f, ox = 12f, oy = 7f))
     }, solid = {
-        path("M20.651 5.156l-0.016-0.016-4.209-3.964a1.5 1.5 0 0 0-2.109 0.007L10.141 5.332l-0.144-0.146A2.344 2.344 0 0 0 6.682 8.492l0.137 0.139L4.94 10.5a1.5 1.5 0 0 0 0 2.122l1.189 1.189a1.5 1.5 0 0 0 2.118 0l1.868-1.842L11.25 13.125h0l0 0L5.185 19.253a2.344 2.344 0 1 0 3.313 3.308l8.313-8.377a1.5 1.5 0 0 0 0-2.119L13.465 8.687 14.678 7.5l0.009 0.008L18.188 10.819a1.5 1.5 0 0 0 2.112-0.008l0.348-0.348a3.75 3.75 0 0 0 0-5.303ZM7.19 12.75 6 11.562l1.875-1.864 1.19 1.206ZM19.594 9.401 19.242 9.75a0.113 0.113 0 0 0-0.015-0.015L15.721 6.422a1.505 1.505 0 0 0-2.099 0.011L12.41 7.621 11.197 6.397 15.375 2.25l0.016 0.015 4.208 3.962a2.25 2.25 0 0 1-0.007 3.174Z", motion = IconMotion(Recipe.Turn, a = -18f, ox = 12f, oy = 7f), stroke = false)
+        path("M14.25 3.5L18.88 8L7.38 19.5L6.63 19.63L6.13 19.38L5.88 18.88L6 18.13L12.13 11.88L12 11.13L9.38 8.38L9.75 8.13L12.38 10.75L13.13 10.88L16 8L15.88 7.25L13.25 4.5Z", motion = IconMotion(Recipe.Turn, a = -18f, ox = 12f, oy = 7f))
+        path("M14.97 7.7 L11.79 4.51 L13.56 2.75 A1 1 0 0 1 14.97 2.75 L19.57 7.34 A1 1 0 0 1 19.57 8.76 L8.26 20.07 A2 2 0 0 1 5.43 17.24 L11.09 11.59 L7.9 8.4 L9.67 6.64 L12.85 9.82Z", motion = IconMotion(Recipe.Turn, a = -18f, ox = 12f, oy = 7f), fill = false)
+        path("M8.44 14.24L9.32 13.36", motion = IconMotion(Recipe.Turn, a = -18f, ox = 12f, oy = 7f), role = SolidRole.Cut)
+        path("M9.85 12.83L11.09 11.59", motion = IconMotion(Recipe.Turn, a = -18f, ox = 12f, oy = 7f), role = SolidRole.Cut)
+        path("M9.67 13 L8.26 11.59 L6.49 13.35 L7.9 14.77", motion = IconMotion(Recipe.Turn, a = -18f, ox = 12f, oy = 7f), fill = false)
     }).also { _pipeWrench = it }

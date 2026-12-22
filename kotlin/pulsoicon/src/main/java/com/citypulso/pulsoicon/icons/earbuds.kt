@@ -16,6 +16,8 @@ val PulsoIcons.Earbuds: PulsoIconSpec
         path("M18 3a4 4 90 00-4 4v12a2 2 90 004 0v-8a5 5 90 003.75-1.693 1 1 90 00.25-.661V5.354a1 1 90 00-.25-.661A5 5 90 0018 3", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 18f, oy = 12f))
         path("M6 3a4 4 0 014 4v12a2 2 0 01-4 0v-8a5 5 0 01-3.75-1.693A1 1 0 012 8.646V5.354a1 1 0 01.25-.661A5 5 0 016 3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 6f, oy = 12f))
     }, solid = {
+        path("M5.5 4L6.88 4.13L8 4.75L8.75 5.75L8.88 6.63L9 6.75L9 19L8.75 19.63L8 20L7.38 19.75L7 19L7 10.75L6.5 10.13L6.25 10L5.5 10L4 9.5L3 8.63L3 5.38L4 4.5Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 6f, oy = 12f))
+        path("M17.75 4L18.5 4L20 4.5L21 5.38L21 8.63L20 9.5L19 9.88L17.5 10.13L17 10.75L17 19L16.75 19.63L16 20L15.38 19.75L15 19L15 6.75L15.13 6.63L15.25 5.75L15.75 5L16.75 4.25L17.63 4.13Z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 18f, oy = 12f))
         path("M18 3a4 4 90 00-4 4v12a2 2 90 004 0v-8a5 5 90 003.75-1.693 1 1 90 00.25-.661V5.354a1 1 90 00-.25-.661A5 5 90 0018 3", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 18f, oy = 12f), fill = false)
         path("M6 3a4 4 0 014 4v12a2 2 0 01-4 0v-8a5 5 0 01-3.75-1.693A1 1 0 012 8.646V5.354a1 1 0 01.25-.661A5 5 0 016 3", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 6f, oy = 12f), fill = false)
     }).also { _earbuds = it }

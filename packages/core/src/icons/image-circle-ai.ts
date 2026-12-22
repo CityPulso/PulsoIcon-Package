@@ -1,7 +1,6 @@
 import { icon } from "../icon.js";
 
 export const ImageCircleAi = icon("ImageCircleAi", "image-circle-ai", {
-  text: true,
   nodes: [
     ["path", { d: "M10.5 20.9A9 9 0 1 1 20.9 10.5" }, { r: "press", a: 0.04, o: [12, 12] }],
     ["path", { d: "M14.5 8h.01" }, { r: "rise", d: 0.05, a: 2, o: [14.5, 8] }],

@@ -20,7 +20,8 @@ val PulsoIcons.EyePin: PulsoIconSpec
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 19f, oy = 19f))
     }, solid = {
         path("M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0")
-        path("M12 18c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.362 0 6.202 1.745 8.517 5.234", fill = false)
+        circle(12f, 12f, 4f, role = SolidRole.Cut)
+        path("M12 18c-3.6 0 -6.6 -2 -9 -6c2.4 -4 5.4 -6 9 -6c3.362 0 6.202 1.745 8.517 5.234L12 11.234Z")
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 19f, oy = 19f), role = SolidRole.Line)
     }).also { _eyePin = it }

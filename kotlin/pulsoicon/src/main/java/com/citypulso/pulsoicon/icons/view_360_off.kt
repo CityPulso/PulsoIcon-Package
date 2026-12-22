@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _view360Off: PulsoIconSpec? = null
@@ -18,11 +19,8 @@ val PulsoIcons.View360Off: PulsoIconSpec
         path("M8.32 8.349c-3.136 .625 -5.32 2.025 -5.32 3.651c0 2.21 4.03 4 9 4c1.286 0 2.51 -.12 3.616 -.336m3.059 -.98c1.445 -.711 2.325 -1.653 2.325 -2.684c0 -2.21 -4.03 -4 -9 -4", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M8.335 8.388a 19 19 0 0 0 -0.335 3.612 c 0 4.97 1.79 9 4 9 c 1.622 0 3.018 -2.172 3.646 -5.294", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), fill = false)
-        path("M16 12c 0 -4.97 -1.79 -9 -4 -9 c -1.035 0 -1.979 0.885 -2.689 2.337", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), fill = false)
-        path("M5.65 5.623a 9 9 0 1 0 12.71 12.745", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), fill = false)
-        path("M20.044 16.04a 9 9 0 0 0 -12.094 -12.08", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), fill = false)
-        path("M8.32 8.349c -3.136 0.625 -5.32 2.025 -5.32 3.651 c 0 2.21 4.03 4 9 4 c 1.286 0 2.51 -0.12 3.616 -0.336", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), fill = false)
-        path("M18.675 14.684c 1.445 -0.711 2.325 -1.653 2.325 -2.684 c 0 -2.21 -4.03 -4 -9 -4", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
+        path("M8.335 8.388a 19 19 0 0 0 -0.335 3.612 c 0 4.97 1.79 9 4 9 c 1.622 0 3.018 -2.172 3.646 -5.294L16 12c 0 -4.97 -1.79 -9 -4 -9 c -1.035 0 -1.979 0.885 -2.689 2.337Z", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M5.65 5.623a 9 9 0 1 0 12.71 12.745L20.044 16.04a 9 9 0 0 0 -12.094 -12.08Z", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f))
+        path("M8.32 8.349c -3.136 0.625 -5.32 2.025 -5.32 3.651 c 0 2.21 4.03 4 9 4 c 1.286 0 2.51 -0.12 3.616 -0.336L18.675 14.684c 1.445 -0.711 2.325 -1.653 2.325 -2.684 c 0 -2.21 -4.03 -4 -9 -4Z", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _view360Off = it }

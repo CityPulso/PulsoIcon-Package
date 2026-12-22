@@ -1,7 +1,6 @@
 import { icon } from "../icon.js";
 
 export const ApertureAi = icon("ApertureAi", "aperture-ai", {
-  text: true,
   nodes: [
     ["circle", { cx: "10", cy: "10", r: "8" }, { r: "press", a: 0.04, o: [10, 10] }],
     ["path", { d: "m11.85 6.8 4.59 7.95" }, { r: "spin", a: 60, o: [10, 10] }],

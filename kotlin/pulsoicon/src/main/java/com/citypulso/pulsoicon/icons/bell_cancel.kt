@@ -19,7 +19,7 @@ val PulsoIcons.BellCancel: PulsoIconSpec
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
-        path("M12.5 17h-8.5a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6a2 2 0 1 1 4 0a7 7 0 0 1 4 6v1", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f), fill = false)
+        path("M12.5 17h-8.5a4 4 0 0 0 2 -3v-3a7 7 0 0 1 4 -6a2 2 0 1 1 4 0a7 7 0 0 1 4 6v1L12.5 12Z", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f))
         path("M9 17v1a3 3 0 0 0 3 3", motion = IconMotion(Recipe.Ring, a = 8f, ox = 12f, oy = 3f), fill = false)
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Line)

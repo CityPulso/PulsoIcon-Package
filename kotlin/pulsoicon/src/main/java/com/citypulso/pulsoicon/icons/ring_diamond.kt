@@ -18,7 +18,7 @@ val PulsoIcons.RingDiamond: PulsoIconSpec
         path("M10 3h4l2 3-4 4-4-4z", motion = IconMotion(Recipe.Twinkle, d = 0.1f, a = 12f, ox = 12f, oy = 6.5f))
         path("M8 6h8", motion = IconMotion(Recipe.Twinkle, d = 0.1f, a = 12f, ox = 12f, oy = 6.5f))
     }, solid = {
-        circle(12f, 15.5f, 5.5f, motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 15.5f))
+        circle(12f, 15.5f, 5.5f, motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 15.5f), fill = false)
         path("M10 3h4l2 3-4 4-4-4z", motion = IconMotion(Recipe.Twinkle, d = 0.1f, a = 12f, ox = 12f, oy = 6.5f))
-        path("M8 6h8", motion = IconMotion(Recipe.Twinkle, d = 0.1f, a = 12f, ox = 12f, oy = 6.5f), role = SolidRole.Line)
+        path("M8 6h8", motion = IconMotion(Recipe.Twinkle, d = 0.1f, a = 12f, ox = 12f, oy = 6.5f), role = SolidRole.Cut)
     }).also { _ringDiamond = it }

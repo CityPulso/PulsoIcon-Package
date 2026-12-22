@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _podiumOff: PulsoIconSpec? = null
@@ -20,12 +21,15 @@ val PulsoIcons.PodiumOff: PulsoIconSpec
         path("M7 21h10", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M12 8h 7 l -0.621 2.485 a 2 2 0 0 1 -1.94 1.515 h -0.439", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f), fill = false)
-        path("M12 12h -4.439 a 2 2 0 0 1 -1.94 -1.515 l -0.621 -2.485 h 3", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f))
-        path("M7 8v -1", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f), fill = false)
-        path("M7.864 3.894a 2.99 2.99 0 0 1 2.136 -0.894", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f), fill = false)
+        path("M6.38 9L7.63 9L9.63 11L7.38 11L6.88 10.75L6.5 10Z", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f))
+        path("M9.13 13L11.63 13L14.5 15.88L14.13 20L9.88 20L9.88 19.13L9.75 19L9.75 18L9.63 17.88L9.63 16.88L9.5 16.75L9.5 15.75L9.38 15.63L9.38 14.63L9.25 14.5Z", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f))
+        path("M12 8h7l-.621 2.485a2 2 0 0 1 -1.94 1.515h-.439m-4 0h-4.439a2 2 0 0 1 -1.94 -1.515l-.621 -2.485h3", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f), fill = false)
+        path("M11.26 12L8.05 12", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M6.25 8L7.25 8", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M7 8v-1m.864 -3.106a2.99 2.99 0 0 1 2.136 -.894", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M8 12l1 9", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f), fill = false)
         path("M15.599 15.613l-.599 5.387", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f), fill = false)
+        path("M15.52 16.35L15.44 17.08", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f), role = SolidRole.Cut)
         path("M7 21h10", motion = IconMotion(Recipe.Rise, a = 2f, ox = 12f, oy = 21f), fill = false)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _podiumOff = it }

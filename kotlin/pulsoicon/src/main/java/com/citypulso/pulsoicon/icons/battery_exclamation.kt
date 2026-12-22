@@ -17,7 +17,7 @@ val PulsoIcons.BatteryExclamation: PulsoIconSpec
         path("M5 16v3", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M5 22v.01", motion = IconMotion(Recipe.Pop, d = 0.4f, ox = 5f, oy = 22f))
     }, solid = {
-        path("M9 17h8c1.105 0 2 -.895 2 -2v-.5c0 -.276 .224 -.5 .5 -.5s.5 -.224 .5 -.5v-3c0 -.276 -.224 -.5 -.5 -.5s-.5 -.224 -.5 -.5v-.5c0 -1.105 -.895 -2 -2 -2h-11c-1.105 0 -2 .895 -2 2v3", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M9 17h8c1.105 0 2 -.895 2 -2v-.5c0 -.276 .224 -.5 .5 -.5s.5 -.224 .5 -.5v-3c0 -.276 -.224 -.5 -.5 -.5s-.5 -.224 -.5 -.5v-.5c0 -1.105 -.895 -2 -2 -2h-11c-1.105 0 -2 .895 -2 2v3L9 12Z", motion = IconMotion(Recipe.Draw))
         path("M5 16v3", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
         path("M5 22v.01", motion = IconMotion(Recipe.Pop, d = 0.4f, ox = 5f, oy = 22f), fill = false)
     }).also { _batteryExclamation = it }

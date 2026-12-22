@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cameraMoon: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.CameraMoon: PulsoIconSpec
         path("M14.815 11.96a3.001 3.001 0 1 0 -3.398 3.983")
         path("M18.62 22c-2 0 -3.62 -1.58 -3.62 -3.53c0 -1.727 1.273 -3.165 2.954 -3.47a3.4 3.4 0 0 0 -.24 1.264c0 1.95 1.621 3.53 3.62 3.53q .342 0 .666 -.06c-.521 1.326 -1.838 2.266 -3.38 2.266", motion = IconMotion(Recipe.Sway, a = 12f, ox = 18.5f, oy = 18.5f))
     }, solid = {
-        path("M11.5 20h-6.5a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v3.5", fill = false)
-        path("M14.815 11.96a3.001 3.001 0 1 0 -3.398 3.983", fill = false)
+        path("M11.5 20h-6.5a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v3.5L11.5 12.5Z")
+        path("M14.815 11.96a3.001 3.001 0 1 0 -3.398 3.983", role = SolidRole.Line)
         path("M18.62 22c-2 0 -3.62 -1.58 -3.62 -3.53c0 -1.727 1.273 -3.165 2.954 -3.47a3.4 3.4 0 0 0 -.24 1.264c0 1.95 1.621 3.53 3.62 3.53q .342 0 .666 -.06c-.521 1.326 -1.838 2.266 -3.38 2.266", motion = IconMotion(Recipe.Sway, a = 12f, ox = 18.5f, oy = 18.5f))
     }).also { _cameraMoon = it }

@@ -20,10 +20,10 @@ val PulsoIcons.LogicNot: PulsoIconSpec
         path("M5 5l10 7l-10 7l0 -14", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f))
         path("M15 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17f, oy = 12f))
     }, solid = {
+        path("M6 7L6.38 7.13L8.13 8.5L8.5 8.63L9.75 9.63L10.13 9.75L11 10.5L11.38 10.63L13.25 12L6.13 17L6 17Z", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f))
         path("M22 12h-3", motion = IconMotion(Recipe.Draw, d = 0.4f), fill = false)
-        path("M2 9h3", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M2 15h3", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M5 5l10 7l-10 7l0 -14", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f))
-        path("M15 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17f, oy = 12f))
-        circle(17f, 12f, 4f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17f, oy = 12f), role = SolidRole.Cut)
+        path("M2 9h3", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M2 15h3", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M5 5l10 7l-10 7l0 -14", motion = IconMotion(Recipe.Press, d = 0.15f, a = 0.08f, ox = 12f, oy = 12f), fill = false)
+        path("M15 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 17f, oy = 12f), fill = false)
     }).also { _logicNot = it }

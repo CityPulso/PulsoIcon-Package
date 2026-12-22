@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandLocalsend: PulsoIconSpec? = null
@@ -17,6 +16,6 @@ val PulsoIcons.BrandLocalsend: PulsoIconSpec
         circle(12f, 12f, 9.5f, motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), dash = floatArrayOf(4.5f, 3f))
         circle(12f, 12f, 4f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        circle(12f, 12f, 9.5f, motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), dash = floatArrayOf(4.5f, 3f))
-        circle(12f, 12f, 4f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        circle(12f, 12f, 9.5f, motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false, dash = floatArrayOf(4.5f, 3f))
+        circle(12f, 12f, 4f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _brandLocalsend = it }

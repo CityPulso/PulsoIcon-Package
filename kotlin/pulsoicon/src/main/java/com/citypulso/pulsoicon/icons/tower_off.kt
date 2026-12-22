@@ -18,10 +18,11 @@ val PulsoIcons.TowerOff: PulsoIconSpec
         path("M10 21v-5a2 2 0 1 1 4 0v5", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M5 8V3h2.5v2H10V3h4v2h2.5V3H19v5Z", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f))
-        path("M7 8v 13", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f), fill = false)
-        path("M17 8v 13", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f), fill = false)
-        path("M4 21h16", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f), fill = false)
-        path("M10 21v-3a2 2 0 0 1 4 0v3", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f))
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M5 6.38L11.63 13L11 13.13L10.13 13.63L9.63 14.13L9.13 15L9.13 15.38L9 15.5L9 20L7 20L7 11.88L6.63 11L6.25 10.63L6.13 10.25L5.13 8.88L5 8.5Z", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f))
+        path("M12 15L12.63 15.25L13 16L13 20L11 20L11 16L11.25 15.38Z", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f))
+        path("M15 16.38L17 18.38L17 20L15 20Z", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f))
+        path("M10 6v-2a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v2h3v-2a1 1 0 0 1 1 -1h1a1 1 0 0 1 1 1v4.394a2 2 0 0 1 -.336 1.11l-1.328 1.992a2 2 0 0 0 -.336 1.11v1.394m0 4v2a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1v-7.394a2 2 0 0 0 -.336 -1.11l-1.328 -1.992a2 2 0 0 1 -.336 -1.11v-4.394", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f), fill = false)
+        path("M18 18.75L18 19.5", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M10 21v-5a2 2 0 1 1 4 0v5", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _towerOff = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandFirefish: PulsoIconSpec? = null
@@ -20,10 +21,11 @@ val PulsoIcons.BrandFirefish: PulsoIconSpec
         path("M6 16.5h.01", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 7.5f, oy = 16.5f))
         path("M9 16.5h.01", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 7.5f, oy = 16.5f))
     }, solid = {
+        path("M4 13L11 13L11 20L4 20Z")
         polygon(floatArrayOf(6f, 3f, 6f, 9f, 12f, 9f), motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 8f, oy = 7f), fill = false)
         polygon(floatArrayOf(15f, 3f, 15f, 9f, 21f, 9f), motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 17f, oy = 7f), fill = false)
         polygon(floatArrayOf(15f, 13f, 15f, 19f, 21f, 19f), motion = IconMotion(Recipe.Pop, d = 0.19f, ox = 17f, oy = 17f), fill = false)
         rect(3f, 12f, 9f, 9f, 2f, 2f, fill = false)
-        path("M6 16.5h.01", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 7.5f, oy = 16.5f), fill = false)
-        path("M9 16.5h.01", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 7.5f, oy = 16.5f), fill = false)
+        path("M6 16.5h.01", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 7.5f, oy = 16.5f), role = SolidRole.Cut)
+        path("M9 16.5h.01", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 7.5f, oy = 16.5f), role = SolidRole.Cut)
     }).also { _brandFirefish = it }

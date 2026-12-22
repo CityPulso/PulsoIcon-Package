@@ -20,8 +20,14 @@ val PulsoIcons.MegaphoneOff: PulsoIconSpec
         path("M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f))
         path("M8 8v6", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f))
     }, solid = {
-        path("M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f))
+        path("M4.88 7L5.63 7L7 8.38L7 13L4.88 13L4.5 12.88L4.13 12.5L4 12.13L4 7.88L4.13 7.5L4.5 7.13Z", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f))
+        path("M9 10.38L11.63 13L9 13Z", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
+        path("M7.13 15L9 15L9.13 15.88L9.63 17.5L11 19.88L11 20.13L10.63 20.75L10.13 21L9.38 20.75L8.5 19.63L7.88 18.38L7.38 16.88L7.25 15.88L7.13 15.75Z", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f))
+        path("M11.636 6A13 13 0 0 0 19.4 3.2 1 1 0 0 1 21 4v11.344", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f), fill = false)
+        path("M14.378 14.357A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h1", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f), fill = false)
+        path("M10.25 14L6 14", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f), role = SolidRole.Cut)
+        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
         path("M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f), fill = false)
-        path("M8 6v8", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f), role = SolidRole.Line)
-        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M8 8v6", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f), fill = false)
+        path("M8 8.75L8 14", motion = IconMotion(Recipe.Ring, a = 8f, ox = 6f, oy = 10f), role = SolidRole.Cut)
     }).also { _megaphoneOff = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandRay: PulsoIconSpec? = null
@@ -21,13 +22,17 @@ val PulsoIcons.BrandRay: PulsoIconSpec
         circle(12f, 5f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 5f))
         circle(12f, 19f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 19f))
     }, solid = {
-        path("M6.75 12h 3.5", motion = IconMotion(Recipe.Draw, d = 0.05f), fill = false)
-        path("M13.75 12h 3.5", motion = IconMotion(Recipe.Draw, d = 0.05f), fill = false)
-        path("M13.24 6.24l 4.52 4.52", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
-        path("M17.76 13.24l -4.52 4.52", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
+        path("M12 4.25L12.38 4.38L12.75 5L12.63 5.38L12 5.75L11.63 5.63L11.25 5L11.38 4.63Z", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 5f))
+        path("M5 11.25L5.38 11.38L5.75 12L5.63 12.38L5 12.75L4.63 12.63L4.25 12L4.38 11.63Z", motion = IconMotion(Recipe.Pop, ox = 5f, oy = 12f))
+        path("M12 11.25L12.38 11.38L12.75 12L12.63 12.38L12 12.75L11.63 12.63L11.25 12L11.38 11.63Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 12f))
+        path("M19 11.25L19.38 11.38L19.75 12L19.63 12.38L19 12.75L18.63 12.63L18.25 12L18.38 11.63Z", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 12f))
+        path("M12 18.25L12.38 18.38L12.75 19L12.63 19.38L12 19.75L11.63 19.63L11.25 19L11.38 18.63Z", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 19f))
+        path("M6.75 12h3.5M13.75 12h3.5", motion = IconMotion(Recipe.Draw, d = 0.05f), fill = false)
+        path("M13.24 6.24l4.52 4.52M17.76 13.24l-4.52 4.52", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
         circle(5f, 12f, 1.75f, motion = IconMotion(Recipe.Pop, ox = 5f, oy = 12f), fill = false)
         circle(12f, 12f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 12f), fill = false)
         circle(19f, 12f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 12f), fill = false)
-        circle(12f, 5f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 5f))
-        circle(12f, 19f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 19f))
+        path("M17.29 12.22L17.29 11.78", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 12f), role = SolidRole.Cut)
+        circle(12f, 5f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 5f), fill = false)
+        circle(12f, 19f, 1.75f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 19f), fill = false)
     }).also { _brandRay = it }

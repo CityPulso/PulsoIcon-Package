@@ -16,5 +16,6 @@ val PulsoIcons.Redo: PulsoIconSpec
         path("M21 7v6h-6", motion = IconMotion(Recipe.Spin, a = 40f, ox = 12f, oy = 12f))
         path("M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3l3 2.7", motion = IconMotion(Recipe.Spin, a = 40f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M22.5 8.25v6a0.75 0.75 0 0 1-0.75 0.75H15.75a0.75 0.75 0 0 1-0.531-1.281l2.455-2.454A8.25 8.25 0 0 0 3.75 17.25a0.75 0.75 0 0 1-1.5 0 9.75 9.75 0 0 1 16.487-7.048l2.482-2.482A0.75 0.75 0 0 1 22.5 8.25Z", motion = IconMotion(Recipe.Spin, a = 40f, ox = 12f, oy = 12f), stroke = false)
+        path("M21 7v6h-6", motion = IconMotion(Recipe.Spin, a = 40f, ox = 12f, oy = 12f), fill = false)
+        path("M3 17a9 9 0 0 1 9-9 9 9 0 0 1 6 2.3l3 2.7", motion = IconMotion(Recipe.Spin, a = 40f, ox = 12f, oy = 12f), fill = false)
     }).also { _redo = it }

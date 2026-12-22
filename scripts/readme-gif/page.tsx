@@ -2,7 +2,7 @@
 import type { PulsoIcon } from "pulsoicon-react";
 
 import { useState } from "react";
-import { frame, frameData, MotionGlobalConfig } from "motion/react";
+import { frame, frameData, MotionGlobalConfig } from "motion";
 import { Bell } from "pulsoicon-react/icons/bell.js";
 import { Calendar } from "pulsoicon-react/icons/calendar.js";
 import { Clock } from "pulsoicon-react/icons/clock.js";

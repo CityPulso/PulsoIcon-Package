@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandSignalMessenger: PulsoIconSpec? = null
@@ -17,6 +16,6 @@ val PulsoIcons.BrandSignalMessenger: PulsoIconSpec
         circle(12f, 12f, 10f, motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), dash = floatArrayOf(3.5f, 2.25f))
         path("M6.4 14.1A6 6 0 1 1 9.9 17.6L6.5 18z", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        circle(12f, 12f, 10f, motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), dash = floatArrayOf(3.5f, 2.25f))
-        path("M6.4 14.1A6 6 0 1 1 9.9 17.6L6.5 18z", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        circle(12f, 12f, 10f, motion = IconMotion(Recipe.Spin, a = 60f, ox = 12f, oy = 12f), fill = false, dash = floatArrayOf(3.5f, 2.25f))
+        path("M6.4 14.1A6 6 0 1 1 9.9 17.6L6.5 18z", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _brandSignalMessenger = it }

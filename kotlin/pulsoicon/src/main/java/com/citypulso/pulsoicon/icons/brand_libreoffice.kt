@@ -16,6 +16,6 @@ val PulsoIcons.BrandLibreoffice: PulsoIconSpec
         path("M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f))
         path("M16.5 3H20v3.5z", motion = IconMotion(Recipe.Lift, x = 1f, y = -1f, a = 10f, ox = 18f, oy = 5f))
     }, solid = {
-        path("M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
+        path("M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8L14 8Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f))
         path("M16.5 3H20v3.5z", motion = IconMotion(Recipe.Lift, x = 1f, y = -1f, a = 10f, ox = 18f, oy = 5f))
     }).also { _brandLibreoffice = it }

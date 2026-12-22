@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _earthLock: PulsoIconSpec? = null
@@ -20,10 +21,15 @@ val PulsoIcons.EarthLock: PulsoIconSpec
         path("M20 6V4a2 2 0 1 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.1f, ox = 18f, oy = 4f))
         rect(14f, 6f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.2f, a = 0.8f, ox = 18f, oy = 8.5f))
     }, solid = {
+        path("M18 3L18.75 3.38L19 4L19 5L17 5L17 4L17.13 3.63L17.38 3.25Z", motion = IconMotion(Recipe.Lift, d = 0.1f, ox = 18f, oy = 4f))
+        path("M15 7L21 7L21 10L15 10Z", motion = IconMotion(Recipe.Shake, d = 0.2f, a = 0.8f, ox = 18f, oy = 8.5f))
+        path("M3.25 12L5.13 12L5.5 12.13L5.88 12.5L6 12.88L6 14.63L6.63 15.88L7.5 16.63L8.38 17L9.5 17.13L9.88 17.5L10 17.88L10 20.38L8.5 20.25L4.75 17.25L3.88 14.63L3.5 14L3.13 12.88Z", motion = IconMotion(Recipe.Spin, a = 45f, ox = 10f, oy = 12f))
+        path("M16.88 16L19.63 16L19.63 16.13L17.75 18.88L17.5 18.88L16 19.63L16 16.88L16.13 16.5L16.5 16.13Z", motion = IconMotion(Recipe.Fade, ox = 18.27f, oy = 18.27f))
         path("M7 3.34V5a3 3 0 0 0 3 3", motion = IconMotion(Recipe.Spin, a = 45f, ox = 10f, oy = 12f), fill = false)
         path("M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05", motion = IconMotion(Recipe.Spin, a = 45f, ox = 10f, oy = 12f), fill = false)
         path("M21.54 15H17a2 2 0 0 0-2 2v4.54", motion = IconMotion(Recipe.Fade, ox = 18.27f, oy = 18.27f), fill = false)
         path("M12 2a10 10 0 1 0 9.54 13", motion = IconMotion(Recipe.Spin, a = 45f, ox = 10f, oy = 12f), fill = false)
-        path("M20 6V4a2 2 0 1 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.1f, ox = 18f, oy = 4f))
-        rect(14f, 6f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.2f, a = 0.8f, ox = 18f, oy = 8.5f))
+        path("M20 6V4a2 2 0 1 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.1f, ox = 18f, oy = 4f), fill = false)
+        rect(14f, 6f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.2f, a = 0.8f, ox = 18f, oy = 8.5f), fill = false)
+        path("M16 6L20 6", motion = IconMotion(Recipe.Shake, d = 0.2f, a = 0.8f, ox = 18f, oy = 8.5f), role = SolidRole.Cut)
     }).also { _earthLock = it }

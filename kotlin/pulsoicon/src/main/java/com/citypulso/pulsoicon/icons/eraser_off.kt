@@ -18,7 +18,10 @@ val PulsoIcons.EraserOff: PulsoIconSpec
         path("M19 20h-10.5l-4.21 -4.3a1 1 0 0 1 0 -1.41l5 -4.993m2.009 -2.01l3 -3a1 1 0 0 1 1.41 0l5 5a1 1 0 0 1 0 1.41c-1.417 1.431 -2.406 2.432 -2.97 3m-2.02 2.043l-4.211 4.256", motion = IconMotion(Recipe.Shake, a = 1f))
         path("M18 13.3l-6.3 -6.3", motion = IconMotion(Recipe.Shake, a = 1f))
     }, solid = {
-        path("M21 21H8a2 2 0 0 1-1.42-.587l-3.994-3.999a2 2 0 0 1 0-2.828l10-10a2 2 0 0 1 2.829 0l5.999 6a2 2 0 0 1 0 2.828L12.834 21", motion = IconMotion(Recipe.Shake, a = 1f), fill = false)
-        path("m5.082 11.09 8.828 8.828", motion = IconMotion(Recipe.Shake, a = 1f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M15 5L20 10L18.13 11.88L13.13 7Z", motion = IconMotion(Recipe.Shake, a = 1f))
+        path("M9.25 10.75L14.25 15.63L13.75 16.38L11.13 19L9 19L5 15Z", motion = IconMotion(Recipe.Shake, a = 1f))
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
+        path("M19 20h-10.5l-4.21 -4.3a1 1 0 0 1 0 -1.41l5 -4.993m2.009 -2.01l3 -3a1 1 0 0 1 1.41 0l5 5a1 1 0 0 1 0 1.41c-1.417 1.431 -2.406 2.432 -2.97 3m-2.02 2.043l-4.211 4.256", motion = IconMotion(Recipe.Shake, a = 1f), fill = false)
+        path("M12.39 19.11L12.03 19.46", motion = IconMotion(Recipe.Shake, a = 1f), role = SolidRole.Cut)
+        path("M18 13.3l-6.3 -6.3", motion = IconMotion(Recipe.Shake, a = 1f), fill = false)
     }).also { _eraserOff = it }

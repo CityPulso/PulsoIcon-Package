@@ -19,8 +19,11 @@ val PulsoIcons.BrandStackshare: PulsoIconSpec
         path("M7 12h3l3.5 6h3.5", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M17 6h-3.5l-3.5 6", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
+        path("M19 5L19.63 5.25L20 6L19.75 6.63L19 7L18.38 6.75L18 6L18.25 5.38Z", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 6f))
+        path("M5 11L5.63 11.25L6 12L5.75 12.63L5 13L4.38 12.75L4 12L4.25 11.38Z", motion = IconMotion(Recipe.Pop, ox = 5f, oy = 12f))
+        path("M19 17L19.63 17.25L20 18L19.75 18.63L19 19L18.38 18.75L18 18L18.25 17.38Z", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 18f))
         path("M17 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 6f), fill = false)
-        path("M17 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 18f))
+        path("M17 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 18f), fill = false)
         path("M3 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, ox = 5f, oy = 12f), fill = false)
         path("M7 12h3l3.5 6h3.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M17 6h-3.5l-3.5 6", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)

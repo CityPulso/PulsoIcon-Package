@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _lockers: PulsoIconSpec? = null
@@ -21,11 +22,11 @@ val PulsoIcons.Lockers: PulsoIconSpec
         path("M15 6h3", motion = IconMotion(Recipe.GrowX, d = 0.22f, ox = 15f, oy = 6f))
         path("M15 9h3", motion = IconMotion(Recipe.GrowX, d = 0.28f, ox = 15f, oy = 9f))
     }, solid = {
-        path("M3 22V3a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v19", motion = IconMotion(Recipe.Shake, a = 0.5f, ox = 12f, oy = 12f), fill = false)
-        path("M3 18h18", motion = IconMotion(Recipe.Shake, a = 0.5f, ox = 12f, oy = 12f), fill = false)
-        path("M12 2v16", motion = IconMotion(Recipe.Shake, a = 0.5f, ox = 12f, oy = 12f), fill = false)
-        path("M6 6h3", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 6f, oy = 6f), fill = false)
-        path("M6 9h3", motion = IconMotion(Recipe.GrowX, d = 0.16f, ox = 6f, oy = 9f), fill = false)
-        path("M15 6h3", motion = IconMotion(Recipe.GrowX, d = 0.22f, ox = 15f, oy = 6f), fill = false)
-        path("M15 9h3", motion = IconMotion(Recipe.GrowX, d = 0.28f, ox = 15f, oy = 9f), fill = false)
+        path("M3 22V3a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v19Z", motion = IconMotion(Recipe.Shake, a = 0.5f, ox = 12f, oy = 12f))
+        path("M3 18h18", motion = IconMotion(Recipe.Shake, a = 0.5f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 2v16", motion = IconMotion(Recipe.Shake, a = 0.5f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M6 6h3", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 6f, oy = 6f), role = SolidRole.Line)
+        path("M6 9h3", motion = IconMotion(Recipe.GrowX, d = 0.16f, ox = 6f, oy = 9f), role = SolidRole.Line)
+        path("M15 6h3", motion = IconMotion(Recipe.GrowX, d = 0.22f, ox = 15f, oy = 6f), role = SolidRole.Line)
+        path("M15 9h3", motion = IconMotion(Recipe.GrowX, d = 0.28f, ox = 15f, oy = 9f), role = SolidRole.Line)
     }).also { _lockers = it }

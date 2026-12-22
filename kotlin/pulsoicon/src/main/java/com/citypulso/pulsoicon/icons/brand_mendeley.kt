@@ -18,9 +18,11 @@ val PulsoIcons.BrandMendeley: PulsoIconSpec
         path("M4.5 15c0-4.5 2-8 4.5-8S12 9 12 10.5M19.5 15c0-4.5-2-8-4.5-8S12 9 12 10.5")
         circle(12f, 14.5f, 2.5f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f))
     }, solid = {
+        path("M12 13L13 13.38L13.5 14.5L13.13 15.5L12 16L11 15.63L10.5 14.5L10.88 13.5Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f))
+        path("M4.5 16L5.13 16.25L5.5 17L5.25 17.63L4.5 18L3.88 17.75L3.5 17L3.75 16.38Z")
+        path("M19.5 16L20.13 16.25L20.5 17L20.25 17.63L19.5 18L18.88 17.75L18.5 17L18.75 16.38Z")
         circle(4.5f, 17f, 2f, fill = false)
         circle(19.5f, 17f, 2f, fill = false)
-        path("M4.5 15c 0 -4.5 2 -8 4.5 -8 S 12 9 12 10.5", fill = false)
-        path("M19.5 15c 0 -4.5 -2 -8 -4.5 -8 S 12 9 12 10.5", fill = false)
+        path("M4.5 15c0-4.5 2-8 4.5-8S12 9 12 10.5M19.5 15c0-4.5-2-8-4.5-8S12 9 12 10.5", fill = false)
         circle(12f, 14.5f, 2.5f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f), fill = false)
     }).also { _brandMendeley = it }

@@ -20,5 +20,5 @@ val PulsoIcons.Houses: PulsoIconSpec
     }, solid = {
         path("m12.681 4.24.834-.715a1.45 1.45 0 011.88 0l5.09 4.364A1.45 1.45 0 0121 9v6.546a1.45 1.45 0 01-1 1.381", motion = IconMotion(Recipe.Float, a = 1f, ox = 16.841f, oy = 10.053f), fill = false)
         path("M15.485 11.889A1.45 1.45 0 0116 13v6.546A1.454 1.454 0 0114.546 21H4.364a1.454 1.454 0 01-1.454-1.454V13a1.45 1.45 0 01.515-1.111l5.09-4.364a1.45 1.45 0 011.88 0z", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.04f, ox = 9f, oy = 21f))
-        path("M7.41 20.546v-4a1 1 0 011-1h2a1 1 0 011 1v4", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.04f, ox = 9f, oy = 21f), role = SolidRole.Cut)
+        path("M7.41 20.546v-4a1 1 0 011-1h2a1 1 0 011 1v4", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.04f, ox = 9f, oy = 21f), role = SolidRole.Line)
     }).also { _houses = it }

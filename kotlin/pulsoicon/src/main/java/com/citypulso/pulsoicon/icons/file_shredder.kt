@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _fileShredder: PulsoIconSpec? = null
@@ -21,7 +22,10 @@ val PulsoIcons.FileShredder: PulsoIconSpec
         path("M14 16l0 2", motion = IconMotion(Recipe.Grow, d = 0.31f, ox = 14f, oy = 16f))
         path("M18 16l0 4", motion = IconMotion(Recipe.Grow, d = 0.39f, ox = 18f, oy = 16f))
     }, solid = {
+        path("M6.88 4L13 4L13 7.5L13.38 8.25L13.75 8.63L14.5 9L18 9L18 11L6 11L6 4.88L6.13 4.5L6.5 4.13Z")
         path("M14 3v4a1 1 0 0 0 1 1h4", fill = false)
+        path("M14 3.75L14 4.75", role = SolidRole.Cut)
+        path("M17.25 8L18.25 8", role = SolidRole.Cut)
         path("M5 12v-7a2 2 0 0 1 2 -2h7l5 5v4", fill = false)
         path("M3 12l18 0", motion = IconMotion(Recipe.GrowX, ox = 12f, oy = 12f), fill = false)
         path("M6 16l0 2", motion = IconMotion(Recipe.Grow, d = 0.15f, ox = 6f, oy = 16f), fill = false)

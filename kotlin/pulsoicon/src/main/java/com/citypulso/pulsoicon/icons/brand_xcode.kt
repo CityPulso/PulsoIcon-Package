@@ -22,5 +22,5 @@ val PulsoIcons.BrandXcode: PulsoIconSpec
         path("M7 17l 3.5 -7.5 3.5 7.5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 10.5f, oy = 13f), role = SolidRole.Line)
         path("M8.5 14h 4", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 10.5f, oy = 13f), role = SolidRole.Line)
         path("M10 20L18.5 6.5", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = -12f, ox = 10f, oy = 20f), role = SolidRole.Line)
-        path("M15.5 4.5l 2.5 -1.5 3.5 2.5 -1.25 1.75 -2.25 -1", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = -12f, ox = 10f, oy = 20f))
+        path("M15.5 4.5l 2.5 -1.5 3.5 2.5 -1.25 1.75 -2.25 -1", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = -12f, ox = 10f, oy = 20f), fill = false)
     }).also { _brandXcode = it }

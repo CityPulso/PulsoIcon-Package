@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _walletMinimal: PulsoIconSpec? = null
@@ -16,6 +17,8 @@ val PulsoIcons.WalletMinimal: PulsoIconSpec
         path("M17 14h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 17.005f, oy = 14f))
         path("M7 7h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M17 14h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 17.005f, oy = 14f), fill = false)
+        path("M4.88 4L15.75 4L9.75 6L6.75 6L6.13 6.5L6 7.25L6.75 8L19.13 8L19.5 8.13L19.88 8.5L20 8.88L20 19.13L19.88 19.5L19.5 19.88L19.13 20L4.88 20L4.5 19.88L4.13 19.5L4 19.13L4 4.88L4.13 4.5L4.5 4.13Z", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f))
+        path("M17 14h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 17.005f, oy = 14f), role = SolidRole.Cut)
         path("M7 7h12a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f), fill = false)
+        path("M7 7L10.5 7", motion = IconMotion(Recipe.Jelly, a = 0.06f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _walletMinimal = it }

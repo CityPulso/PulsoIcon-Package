@@ -17,6 +17,8 @@ val PulsoIcons.BrandMixpanel: PulsoIconSpec
         path("M19 12a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 20.5f, oy = 12f))
         path("M11 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 13f, oy = 12f))
     }, solid = {
+        path("M4.5 10.5L5.5 10.88L6 12L5.63 13L4.5 13.5L3.5 13.13L3 12L3.38 11Z", motion = IconMotion(Recipe.Pop, ox = 4.5f, oy = 12f))
+        path("M13 11L13.63 11.25L14 12L13.75 12.63L13 13L12.38 12.75L12 12L12.25 11.38Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 13f, oy = 12f))
         path("M2 12a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Pop, ox = 4.5f, oy = 12f), fill = false)
         path("M19 12a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 20.5f, oy = 12f), fill = false)
         path("M11 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 13f, oy = 12f), fill = false)

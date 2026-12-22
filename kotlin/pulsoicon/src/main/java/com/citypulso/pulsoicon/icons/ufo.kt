@@ -20,7 +20,7 @@ val PulsoIcons.Ufo: PulsoIconSpec
         path("M9 19 7.5 21M15 19l1.5 2", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12f, oy = 20f))
     }, solid = {
         ellipse(12f, 13f, 10f, 3.5f, motion = IconMotion(Recipe.Float, a = 1.5f, ox = 12f, oy = 12f))
-        path("M7 10a5 5 0 0 1 10 0", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 12f, oy = 12f))
+        path("M7 10a5 5 0 0 1 10 0", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 12f, oy = 12f), fill = false)
         path("M7 13h 0.01", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 13f), role = SolidRole.Line)
         path("M12 13.5h 0.01", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 13f), role = SolidRole.Line)
         path("M17 13h 0.01", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 13f), role = SolidRole.Line)

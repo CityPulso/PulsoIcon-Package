@@ -19,7 +19,7 @@ val PulsoIcons.BrandVikunja: PulsoIconSpec
         path("M10.8 12.5h.01M13.2 12.5h.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 12.5f))
     }, solid = {
         circle(12f, 12f, 10f)
-        path("M9 21v-8.5c0-1 .4-2 1-2.6L9.5 5l2 3.5h1l2-3.5-.5 4.9c.6.6 1 1.6 1 2.6V21", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M9 21v-8.5c0-1 .4-2 1-2.6L9.5 5l2 3.5h1l2-3.5-.5 4.9c.6.6 1 1.6 1 2.6V21", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M10.8 12.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 12.5f), role = SolidRole.Line)
         path("M13.2 12.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 12.5f), role = SolidRole.Line)
     }).also { _brandVikunja = it }

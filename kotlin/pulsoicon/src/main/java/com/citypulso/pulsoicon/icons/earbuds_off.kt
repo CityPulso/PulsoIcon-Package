@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _earbudsOff: PulsoIconSpec? = null
@@ -19,7 +18,8 @@ val PulsoIcons.EarbudsOff: PulsoIconSpec
         path("M18 12.343V11a5 5 90 003.75-1.693 1 1 90 00.25-.661V5.354a1 1 90 00-.25-.661A5 5 90 0018 3a4 4 90 00-4 4v1.343", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 12f))
         path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M18 3a4 4 90 00-4 4v12a2 2 90 004 0v-8a5 5 90 003.75-1.693 1 1 90 00.25-.661V5.354a1 1 90 00-.25-.661A5 5 90 0018 3", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 12f), fill = false)
-        path("M6 3a4 4 0 014 4v12a2 2 0 01-4 0v-8a5 5 0 01-3.75-1.693A1 1 0 012 8.646V5.354a1 1 0 01.25-.661A5 5 0 016 3", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 12f), fill = false)
-        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M10 10v9a2 2 0 01-4 0v-8a5 5 0 01-3.75-1.693A1 1 0 012 8.646V5.354a1 1 0 01.25-.661 5 5 0 011.359-1.084", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 12f))
+        path("M14 14v5a2 2 90 004 0v-1", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 12f), fill = false)
+        path("M18 12.343V11a5 5 90 003.75-1.693 1 1 90 00.25-.661V5.354a1 1 90 00-.25-.661A5 5 90 0018 3a4 4 90 00-4 4v1.343L18 8.343Z", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 12f))
+        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _earbudsOff = it }

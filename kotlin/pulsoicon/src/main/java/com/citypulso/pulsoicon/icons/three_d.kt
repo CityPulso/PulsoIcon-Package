@@ -21,5 +21,5 @@ val PulsoIcons.ThreeD: PulsoIconSpec
         path("M4 4h16", motion = IconMotion(Recipe.GrowX, ox = 12f, oy = 4f), fill = false)
         path("M4 20h16", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 12f, oy = 20f), fill = false)
         path("M4 8h5l-2.5 3.5a2.5 2.5 0 1 1-2.17 3.75", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 6.5f, oy = 12f), fill = false)
-        path("M12 8v8h3.5a4 4 0 0 0 0-8Z", motion = IconMotion(Recipe.Draw, d = 0.25f, ox = 15.5f, oy = 12f))
+        path("M12 8v8h3.5a4 4 0 0 0 0-8Z", motion = IconMotion(Recipe.Draw, d = 0.25f, ox = 15.5f, oy = 12f), fill = false)
     }).also { _threeD = it }

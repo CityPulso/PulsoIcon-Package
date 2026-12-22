@@ -19,7 +19,7 @@ val PulsoIcons.BrandLefthook: PulsoIconSpec
     }, solid = {
         rect(8f, 5f, 9f, 14f, 2.5f, 2.5f, motion = IconMotion(Recipe.Slide, x = -1f, a = 2f, ox = 12f, oy = 12f))
         path("M8 6h -2 a 2 2 0 0 0 0 4 h 2", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
-        path("M8 10h -2 a 2 2 0 0 0 0 4 h 2", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f, ox = 12f, oy = 12f))
+        path("M8 10h -2 a 2 2 0 0 0 0 4 h 2", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
         path("M8 14h -2 a 2 2 0 0 0 0 4 h 2", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
         path("M17 8.5h 4", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
         path("M17 15.5h 4", motion = IconMotion(Recipe.Slide, x = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)

@@ -16,6 +16,6 @@ val PulsoIcons.HalfNote: PulsoIconSpec
         circle(12f, 18f, 4f, motion = IconMotion(Recipe.Jelly, a = 0.15f, ox = 12f, oy = 18f))
         path("M16 18V2", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 16f, oy = 18f))
     }, solid = {
-        circle(12f, 18f, 4f, motion = IconMotion(Recipe.Jelly, a = 0.15f, ox = 12f, oy = 18f))
+        circle(12f, 18f, 4f, motion = IconMotion(Recipe.Jelly, a = 0.15f, ox = 12f, oy = 18f), fill = false)
         path("M16 18V2", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 16f, oy = 18f), fill = false)
     }).also { _halfNote = it }

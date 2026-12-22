@@ -17,6 +17,6 @@ val PulsoIcons.FolderBookmark: PulsoIconSpec
         path("M12 6v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V6", motion = IconMotion(Recipe.Drop, d = 0.1f, a = 3f, ox = 15f, oy = 10.001f))
         path("M20 20a2 2 0 002-2V8a2 2 0 00-2-2h-7.9a2 2 0 01-1.69-.9L9.6 3.9A2 2 0 007.93 3H4a2 2 0 00-2 2v13a2 2 0 002 2z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
     }, solid = {
-        path("M12 6v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V6", motion = IconMotion(Recipe.Drop, d = 0.1f, a = 3f, ox = 15f, oy = 10.001f), role = SolidRole.Cut)
+        path("M12 6v7.751a.25.25 0 00.407.195l2.28-1.834a.5.5 0 01.627 0l2.28 1.834a.25.25 0 00.406-.195V6", motion = IconMotion(Recipe.Drop, d = 0.1f, a = 3f, ox = 15f, oy = 10.001f), role = SolidRole.Line)
         path("M20 20a2 2 0 002-2V8a2 2 0 00-2-2h-7.9a2 2 0 01-1.69-.9L9.6 3.9A2 2 0 007.93 3H4a2 2 0 00-2 2v13a2 2 0 002 2z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
     }).also { _folderBookmark = it }

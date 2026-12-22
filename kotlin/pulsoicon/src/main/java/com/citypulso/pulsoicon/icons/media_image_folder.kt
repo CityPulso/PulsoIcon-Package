@@ -19,10 +19,11 @@ val PulsoIcons.MediaImageFolder: PulsoIconSpec
         path("M13 18.2L16.5 17L22 19", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 17.5f, oy = 17f))
         path("M2 10V3.6C2 3.26863 2.26863 3 2.6 3H8.77805C8.92127 3 9.05977 3.05124 9.16852 3.14445L12.3315 5.85555C12.4402 5.94876 12.5787 6 12.722 6H21.4C21.7314 6 22 6.26863 22 6.6V9M2 10V18.4C2 18.7314 2.26863 19 2.6 19H10M2 10H10")
     }, solid = {
-        path("M22 12.6V20.4C22 20.7314 21.7314 21 21.4 21H13.6C13.2686 21 13 20.7314 13 20.4V12.6C13 12.2686 13.2686 12 13.6 12H21.4C21.7314 12 22 12.2686 22 12.6Z", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 17.5f, oy = 17f))
-        path("M19.5 14.51L19.51 14.4989", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f, ox = 19.5f, oy = 14.5f), role = SolidRole.Line)
-        path("M13 18.2L16.5 17L22 19", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 17.5f, oy = 17f), role = SolidRole.Line)
-        path("M2 10V 3.6 C 2 3.26863 2.26863 3 2.6 3 H 8.77805 C 8.92127 3 9.05977 3.05124 9.16852 3.14445 L 12.3315 5.85555 C 12.4402 5.94876 12.5787 6 12.722 6 H 21.4 C 21.7314 6 22 6.26863 22 6.6 V 9", fill = false)
-        path("M2 10V 18.4 C 2 18.7314 2.26863 19 2.6 19 H 10", fill = false)
-        path("M2 10H 10", fill = false)
+        path("M14 13L21 13L21 17.5L20 17.25L19.38 16.88L18 16.5L16.88 16L16.13 16L15 16.5L14.63 16.5L14 16.75Z", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 17.5f, oy = 17f))
+        path("M16.25 18.13L16.75 18.13L17.13 18.38L18.5 18.75L19.13 19.13L20.5 19.5L21 19.75L21 20L14 20L14 19L14.13 18.88L15.88 18.38Z", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 17.5f, oy = 17f))
+        path("M22 12.6V20.4C22 20.7314 21.7314 21 21.4 21H13.6C13.2686 21 13 20.7314 13 20.4V12.6C13 12.2686 13.2686 12 13.6 12H21.4C21.7314 12 22 12.2686 22 12.6Z", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 17.5f, oy = 17f), fill = false)
+        path("M19.5 14.51L19.51 14.4989", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 2f, ox = 19.5f, oy = 14.5f), role = SolidRole.Cut)
+        path("M13 18.2L16.5 17L22 19", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 17.5f, oy = 17f), fill = false)
+        path("M13.47 18.04L16.5 17L21.31 18.75", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 17.5f, oy = 17f), role = SolidRole.Cut)
+        path("M2 10V3.6C2 3.26863 2.26863 3 2.6 3H8.77805C8.92127 3 9.05977 3.05124 9.16852 3.14445L12.3315 5.85555C12.4402 5.94876 12.5787 6 12.722 6H21.4C21.7314 6 22 6.26863 22 6.6V9M2 10V18.4C2 18.7314 2.26863 19 2.6 19H10M2 10H10", fill = false)
     }).also { _mediaImageFolder = it }

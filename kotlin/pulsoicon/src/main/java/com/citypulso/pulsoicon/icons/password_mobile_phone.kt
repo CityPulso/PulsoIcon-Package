@@ -35,7 +35,7 @@ val PulsoIcons.PasswordMobilePhone: PulsoIconSpec
         path("M19 17v4", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 19f), fill = false)
         path("M17 20l4 -2", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 19f), fill = false)
         path("M17 18l4 2", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 19f, oy = 19f), fill = false)
-        path("M7 14v-8a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v8", fill = false)
+        path("M7 14v-8a2 2 0 0 1 2 -2h6a2 2 0 0 1 2 2v8Z")
         path("M11 5h2", fill = false)
         path("M12 17v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 17f), fill = false)
     }).also { _passwordMobilePhone = it }

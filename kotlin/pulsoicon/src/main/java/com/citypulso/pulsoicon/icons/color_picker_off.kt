@@ -18,8 +18,7 @@ val PulsoIcons.ColorPickerOff: PulsoIconSpec
         path("M12 8l3.699 -3.699a1 1 0 0 1 1.4 0l2.6 2.6a1 1 0 0 1 0 1.4l-3.702 3.702m-2 2l-6 6h-4v-4l6 -6", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("m12 9-8.414 8.414A2 2 0 0 0 3 18.828v1.344a2 2 0 0 1-.586 1.414A2 2 0 0 1 3.828 21h1.344a2 2 0 0 0 1.414-.586L15 12", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f))
-        path("m18 9 .4.4a1 1 0 1 1-3 3l-3.8-3.8a1 1 0 1 1 3-3l.4.4 3.4-3.4a1 1 0 1 1 3 3z", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f))
-        path("m2 22 .414-.414", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f), fill = false)
+        path("M11 7l6 6", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f), role = SolidRole.Line)
+        path("M12 8l 3.699 -3.699 a 1 1 0 0 1 1.4 0 l 2.6 2.6 a 1 1 0 0 1 0 1.4 l -3.702 3.702L13.997 14.003l -6 6 h -4 v -4 l 6 -6Z", motion = IconMotion(Recipe.Tilt, ox = 5f, oy = 19f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _colorPickerOff = it }

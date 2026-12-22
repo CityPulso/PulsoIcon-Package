@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _seedlingOff: PulsoIconSpec? = null
@@ -19,8 +18,9 @@ val PulsoIcons.SeedlingOff: PulsoIconSpec
         path("M12 20v-8", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3", motion = IconMotion(Recipe.Sway, a = 6f, ox = 12f, oy = 20f), fill = false)
-        path("M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4", motion = IconMotion(Recipe.Sway, a = 6f, ox = 12f, oy = 20f))
-        path("M5 21h14", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M4 5.38L9.63 11L7.88 10.88L7.13 10.63L6 10L5 9L4.38 7.88L4.13 7.13L4.13 6.5L4 6.38Z", motion = IconMotion(Recipe.Sway, a = 6f, ox = 12f, oy = 20f))
+        path("M11.412 7.407a6.025 6.025 0 0 0 -2.82 -2.82m-4.592 -.587h-1v2a6 6 0 0 0 6 6h3", motion = IconMotion(Recipe.Sway, a = 6f, ox = 12f, oy = 20f), fill = false)
+        path("M12 14a6 6 0 0 1 .255 -1.736m1.51 -2.514a5.981 5.981 0 0 1 4.235 -1.75h3v1c0 2.158 -1.14 4.05 -2.85 5.107m-3.15 .893h-3", motion = IconMotion(Recipe.Sway, a = 6f, ox = 12f, oy = 20f), fill = false)
+        path("M12 20v-8", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _seedlingOff = it }

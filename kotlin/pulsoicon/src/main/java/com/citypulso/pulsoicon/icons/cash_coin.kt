@@ -21,7 +21,7 @@ val PulsoIcons.CashCoin: PulsoIconSpec
         path("M14 15v3c0 1.105 1.79 2 4 2s4 -.895 4 -2v-3", motion = IconMotion(Recipe.Drop, y = -1f, a = 4f))
     }, solid = {
         path("M14.273 10.042a3 3 0 1 0 -3.282 4.784", role = SolidRole.Line)
-        path("M11 18h-6a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v2.5")
+        path("M11 18h-6a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v2.5L11 10.5Z")
         path("M6 12h.01", role = SolidRole.Line)
         path("M14 15c0 1.105 1.79 2 4 2s4 -.895 4 -2s-1.79 -2 -4 -2s-4 .895 -4 2", motion = IconMotion(Recipe.Drop, y = -1f, a = 4f))
         path("M14 15v3c0 1.105 1.79 2 4 2s4 -.895 4 -2v-3", motion = IconMotion(Recipe.Drop, y = -1f, a = 4f), fill = false)

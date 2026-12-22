@@ -18,7 +18,7 @@ val PulsoIcons.VideoLive: PulsoIconSpec
         rect(2f, 6f, 14f, 12f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 12f))
         circle(9f, 12f, 2f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.3f, ox = 9f, oy = 12f))
     }, solid = {
-        path("m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 19f, oy = 12f))
+        path("m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, a = 1f, ox = 19f, oy = 12f), fill = false)
         rect(2f, 6f, 14f, 12f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 12f))
         circle(9f, 12f, 2f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.3f, ox = 9f, oy = 12f), role = SolidRole.Cut)
     }).also { _videoLive = it }

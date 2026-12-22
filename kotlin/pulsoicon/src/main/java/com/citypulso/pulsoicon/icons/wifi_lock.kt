@@ -20,7 +20,7 @@ val PulsoIcons.WifiLock: PulsoIconSpec
         rect(14f, 16f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.25f, a = 0.8f, ox = 18f, oy = 18.5f))
     }, solid = {
         path("M2 8.82a15 15 0 0120 0", motion = IconMotion(Recipe.Draw, d = 0.16f, ox = 12f, oy = 6.91f), fill = false)
-        path("M20 16v-2a2 2 0 00-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.2f, ox = 18f, oy = 14f))
+        path("M20 16v-2a2 2 0 00-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.2f, ox = 18f, oy = 14f), fill = false)
         path("M5 12.859a10 10 0 018.436-2.756", motion = IconMotion(Recipe.Draw, d = 0.08f, ox = 9.218f, oy = 11.429f), fill = false)
         path("M8.5 16.429a5 5 0 011.794-1.13", motion = IconMotion(Recipe.Pop, ox = 9.397f, oy = 15.864f), fill = false)
         rect(14f, 16f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.25f, a = 0.8f, ox = 18f, oy = 18.5f))

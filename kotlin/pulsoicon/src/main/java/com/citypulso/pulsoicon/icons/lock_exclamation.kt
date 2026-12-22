@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _lockExclamation: PulsoIconSpec? = null
@@ -19,9 +20,9 @@ val PulsoIcons.LockExclamation: PulsoIconSpec
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.05f))
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f))
     }, solid = {
-        path("M15 21h-8a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2h10a2 2 0 0 1 1.734 1.002", fill = false)
-        path("M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0", fill = false)
-        path("M8 11v-4a4 4 0 1 1 8 0v4")
+        path("M15 21h-8a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2h10a2 2 0 0 1 1.734 1.002L15 12.002Z")
+        path("M11 16a1 1 0 1 0 2 0a1 1 0 0 0 -2 0", role = SolidRole.Line)
+        path("M8 11v-4a4 4 0 1 1 8 0v4", fill = false)
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.05f), fill = false)
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f), fill = false)
     }).also { _lockExclamation = it }

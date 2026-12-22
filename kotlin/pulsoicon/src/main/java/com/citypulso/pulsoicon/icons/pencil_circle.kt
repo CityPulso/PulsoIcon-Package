@@ -21,7 +21,7 @@ val PulsoIcons.PencilCircle: PulsoIconSpec
         path("M10 9h4", motion = IconMotion(Recipe.Tilt, d = 0.05f, a = 8f, ox = 12f, oy = 21f))
     }, solid = {
         circle(12f, 12f, 10f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
-        path("M8 21.2V13l4-8 4 8v8.2", motion = IconMotion(Recipe.Tilt, d = 0.05f, a = 8f, ox = 12f, oy = 21f), role = SolidRole.Cut)
+        path("M8 21.2V13l4-8 4 8v8.2", motion = IconMotion(Recipe.Tilt, d = 0.05f, a = 8f, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M8 13a2 2 0 0 0 4 0 2 2 0 0 0 4 0", motion = IconMotion(Recipe.Tilt, d = 0.05f, a = 8f, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M12 15v7", motion = IconMotion(Recipe.Tilt, d = 0.05f, a = 8f, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M10 9h4", motion = IconMotion(Recipe.Tilt, d = 0.05f, a = 8f, ox = 12f, oy = 21f), role = SolidRole.Line)

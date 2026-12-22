@@ -20,9 +20,9 @@ val PulsoIcons.Clock24: PulsoIconSpec
         path("M18 15v2a1 1 0 0 0 1 1h1", motion = IconMotion(Recipe.Draw, d = 0.25f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
-        path("M3 12a 9 9 0 0 0 5.998 8.485", fill = false)
-        path("M21 12a 9 9 0 1 0 -18 0")
-        path("M12 7v5", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 4L12.13 4.13L15 4.63L16.25 5.38L17 6L17.38 6.13L17.88 6.63L18 7L18.63 7.75L19.38 9L19.88 11.88L13 11.88L13 6.75L12.25 6L11.5 6.13L11 6.75L11 11.88L9.88 12.25L9.25 12.88L9 13.38L9 13.88L8.88 14L8.88 19.25L8.63 19.25L7 18.25L5.88 17.13L5.13 16.13L4.63 15.13L4.63 14.88L4.38 14.5L4.38 14L4.13 13.5L4.13 12.63L4 12.5L4.5 9.5L4.63 9.38L4.63 9L5.13 8.13L5.75 7.38L6.13 6.63L6.63 6.13L7 6L7.75 5.38L9 4.63L11.88 4.13Z")
+        path("M3 12a9 9 0 0 0 5.998 8.485m12.002 -8.485a9 9 0 1 0 -18 0", fill = false)
+        path("M12 7v5", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M12 15h2a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-1a1 1 0 0 0 -1 1v1a1 1 0 0 0 1 1h2", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
         path("M18 15v2a1 1 0 0 0 1 1h1", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)

@@ -19,6 +19,6 @@ val PulsoIcons.Globe: PulsoIconSpec
         path("M2 12h20", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 12f, oy = 12f))
     }, solid = {
         circle(12f, 12f, 10f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
-        path("M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M2 12h20", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _globe = it }

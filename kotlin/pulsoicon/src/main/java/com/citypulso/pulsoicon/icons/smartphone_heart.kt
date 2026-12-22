@@ -17,7 +17,7 @@ val PulsoIcons.SmartphoneHeart: PulsoIconSpec
         path("M11 4h2")
         path("M18 22l3.35 -3.284a2.143 2.143 0 0 0 .005 -3.071a2.242 2.242 0 0 0 -3.129 -.006l-.224 .22l-.223 -.22a2.242 2.242 0 0 0 -3.128 -.006a2.143 2.143 0 0 0 -.006 3.071l3.355 3.296", motion = IconMotion(Recipe.Beat, d = 0.1f, ox = 18.5f, oy = 18.5f))
     }, solid = {
-        path("M11.5 21h-3.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v6", fill = false)
+        path("M11.5 21h-3.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v6L11.5 11Z")
         path("M11 4h2", fill = false)
         path("M18 22l3.35 -3.284a2.143 2.143 0 0 0 .005 -3.071a2.242 2.242 0 0 0 -3.129 -.006l-.224 .22l-.223 -.22a2.242 2.242 0 0 0 -3.128 -.006a2.143 2.143 0 0 0 -.006 3.071l3.355 3.296", motion = IconMotion(Recipe.Beat, d = 0.1f, ox = 18.5f, oy = 18.5f))
     }).also { _smartphoneHeart = it }

@@ -39,5 +39,5 @@ val PulsoIcons.TimeDuration0: PulsoIconSpec
         path("M19.8 16.5v.01", motion = IconMotion(Recipe.Pop, d = 0.27f, a = 0.6f, ox = 19.8f, oy = 16.5f), fill = false)
         path("M19.8 7.5v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, a = 0.6f, ox = 19.8f, oy = 7.5f), fill = false)
         path("M4.2 7.5v.01", motion = IconMotion(Recipe.Pop, d = 0.33f, a = 0.6f, ox = 4.2f, oy = 7.5f), fill = false)
-        path("M10 11v2a2 2 0 1 0 4 0v-2a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Draw, d = 0.15f))
+        path("M10 11v2a2 2 0 1 0 4 0v-2a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _timeDuration0 = it }

@@ -18,6 +18,8 @@ val PulsoIcons.BrandAudacity: PulsoIconSpec
         path("M12 12v9", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 16.5f))
         path("M14 14v5", motion = IconMotion(Recipe.Grow, d = 0.15f, ox = 14f, oy = 16.5f))
     }, solid = {
+        path("M4 15L5.13 15L5.5 15.38L5.5 19.63L5.13 20L4.38 20L4 19.63Z")
+        path("M18.88 15L20 15L20 19.63L19.63 20L18.88 20L18.5 19.63L18.5 15.38Z")
         path("M3 14h2a1.5 1.5 0 0 1 1.5 1.5v4A1.5 1.5 0 0 1 5 21H4.5A1.5 1.5 0 0 1 3 19.5V12a9 9 0 0 1 18 0v7.5a1.5 1.5 0 0 1-1.5 1.5H19a1.5 1.5 0 0 1-1.5-1.5v-4A1.5 1.5 0 0 1 19 14h2", fill = false)
         path("M10 15v3", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 10f, oy = 16.5f), fill = false)
         path("M12 12v9", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 16.5f), fill = false)

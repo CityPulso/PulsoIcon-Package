@@ -20,7 +20,7 @@ val PulsoIcons.BrandBlibli: PulsoIconSpec
         path("M12 3h.01", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 12f, oy = 3f))
     }, solid = {
         path("M4.5 8.5h15l-1 11a2 2 0 0 1-2 1.5h-9a2 2 0 0 1-2-1.5z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f))
-        path("M9 14.5a3 3 0 0 0 6 0", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Cut)
+        path("M9 14.5a3 3 0 0 0 6 0", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
         path("M9 8.5 10 6h4l1 2.5", fill = false)
         path("M12 3h.01", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 12f, oy = 3f), fill = false)
     }).also { _brandBlibli = it }

@@ -23,6 +23,7 @@ val PulsoIcons.ToothbrushSparkles: PulsoIconSpec
         path("M6 7H2", motion = IconMotion(Recipe.Twinkle, d = 0.26f, ox = 4f, oy = 7f))
         path("M9 2v2", motion = IconMotion(Recipe.Twinkle, d = 0.3f, ox = 9f, oy = 3f))
     }, solid = {
+        path("M17.88 3L18.5 3.13L20 4.63L14.63 10L13.13 8.5L13 8.13L13.13 7.5L13.5 7.13L14.5 6.88L15 6.25L15.13 5.5L15.5 5.13L16.5 4.88L17 4.25L17.13 3.5Z", motion = IconMotion(Recipe.Shake, a = 1.5f, ox = 12f, oy = 12f))
         path("M10 3H8", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 9f, oy = 3f), fill = false)
         path("M14.586 11.414 22 4", motion = IconMotion(Recipe.Shake, a = 1.5f, ox = 12f, oy = 12f), fill = false)
         path("M15 11a8 8 0 01-.429.4", motion = IconMotion(Recipe.Fade, ox = 14.786f, oy = 11.2f), fill = false)

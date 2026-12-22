@@ -20,7 +20,7 @@ val PulsoIcons.SmartphonePin: PulsoIconSpec
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f))
         path("M12 17v.01")
     }, solid = {
-        path("M12.5 21h-4.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v6", fill = false)
+        path("M12.5 21h-4.5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v6L12.5 11Z")
         path("M11 4h2", fill = false)
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f), role = SolidRole.Line)

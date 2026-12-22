@@ -21,5 +21,5 @@ val PulsoIcons.RotateLock: PulsoIconSpec
         path("M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
         path("M21 3v5h-5", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
         rect(9f, 11f, 6f, 5f, 1f, 1f, motion = IconMotion(Recipe.Press, d = 0.2f, a = 0.1f, ox = 12f, oy = 13.5f))
-        path("M10 11V9.5a2 2 0 0 1 4 0V11", motion = IconMotion(Recipe.Press, d = 0.2f, a = 0.1f, ox = 12f, oy = 13.5f))
+        path("M10 11V9.5a2 2 0 0 1 4 0V11", motion = IconMotion(Recipe.Press, d = 0.2f, a = 0.1f, ox = 12f, oy = 13.5f), fill = false)
     }).also { _rotateLock = it }

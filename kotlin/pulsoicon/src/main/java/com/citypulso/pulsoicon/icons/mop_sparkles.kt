@@ -33,6 +33,6 @@ val PulsoIcons.MopSparkles: PulsoIconSpec
         path("M22 15h-4", motion = IconMotion(Recipe.Twinkle, d = 0.28f, ox = 20f, oy = 15f), fill = false)
         path("M4 5v4", motion = IconMotion(Recipe.Twinkle, d = 0.32f, ox = 4f, oy = 7f), fill = false)
         path("M6 7H2", motion = IconMotion(Recipe.Twinkle, d = 0.36f, ox = 4f, oy = 7f), fill = false)
-        path("m6.98 13.02 2.665-2.664a1.21 1.21 0 011.71 0l2.29 2.288a1.21 1.21 0 010 1.712l-2.088 2.087", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 17f, oy = 7f))
+        path("m6.98 13.02 2.665-2.664a1.21 1.21 0 011.71 0l2.29 2.288a1.21 1.21 0 010 1.712l-2.088 2.087", motion = IconMotion(Recipe.Tilt, a = 12f, ox = 17f, oy = 7f), fill = false)
         path("M9 2v2", motion = IconMotion(Recipe.Twinkle, d = 0.4f, ox = 9f, oy = 3f), fill = false)
     }).also { _mopSparkles = it }

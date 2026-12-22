@@ -22,6 +22,9 @@ val PulsoIcons.GitPullRequestLockedAi: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.4f))
     }, solid = {
+        path("M6 5L6.63 5.25L7 6L6.75 6.63L6 7L5.38 6.75L5 6L5.25 5.38Z")
+        path("M16 16L16.75 16.38L17 17L17 18L15 18L15 17L15.13 16.63L15.38 16.25Z", motion = IconMotion(Recipe.Draw, d = 0.3f))
+        path("M6 17L6.63 17.25L7 18L6.75 18.63L6 19L5.38 18.75L5 18L5.25 17.38Z")
         path("M4 18a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", fill = false)
         path("M4 6a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", fill = false)
         path("M6 8v8", fill = false)

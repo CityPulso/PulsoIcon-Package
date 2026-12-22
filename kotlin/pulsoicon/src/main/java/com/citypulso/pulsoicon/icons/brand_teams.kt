@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandTeams: PulsoIconSpec? = null
@@ -18,9 +19,12 @@ val PulsoIcons.BrandTeams: PulsoIconSpec
         circle(18.5f, 6f, 2f, motion = IconMotion(Recipe.Rise, d = 0.12f, a = 2f, ox = 18.5f, oy = 6f))
         path("M14 10h6.5a1.5 1.5 0 0 1 1.5 1.5V15a3.5 3.5 0 0 1-6.5 1.8", motion = IconMotion(Recipe.Rise, d = 0.12f, a = 2f, ox = 18f, oy = 13f))
     }, solid = {
+        path("M3 8L13 8L13 18L3 18Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 8f, oy = 13f))
+        path("M15 11L20.63 11L21 11.38L21 15.13L20.88 15.25L20.88 15.75L20.5 16.5L20 17L19.25 17.38L18.63 17.38L18.5 17.5L17.75 17.38L17 17L16 15.88L15.75 15.75L15 15.88Z", motion = IconMotion(Recipe.Rise, d = 0.12f, a = 2f, ox = 18f, oy = 13f))
         rect(2f, 7f, 12f, 12f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 8f, oy = 13f), fill = false)
-        path("M5 10.5h 6", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 8f, oy = 13f), fill = false)
-        path("M8 10.5v 5", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 8f, oy = 13f), fill = false)
-        circle(18.5f, 6f, 2f, motion = IconMotion(Recipe.Rise, d = 0.12f, a = 2f, ox = 18.5f, oy = 6f))
+        path("M14 10L14 17", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 8f, oy = 13f), role = SolidRole.Cut)
+        path("M5 10.5h6M8 10.5v5", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 8f, oy = 13f), role = SolidRole.Cut)
+        circle(18.5f, 6f, 2f, motion = IconMotion(Recipe.Rise, d = 0.12f, a = 2f, ox = 18.5f, oy = 6f), fill = false)
         path("M14 10h6.5a1.5 1.5 0 0 1 1.5 1.5V15a3.5 3.5 0 0 1-6.5 1.8", motion = IconMotion(Recipe.Rise, d = 0.12f, a = 2f, ox = 18f, oy = 13f), fill = false)
+        path("M18.25 10L18.75 10", motion = IconMotion(Recipe.Rise, d = 0.12f, a = 2f, ox = 18f, oy = 13f), role = SolidRole.Cut)
     }).also { _brandTeams = it }

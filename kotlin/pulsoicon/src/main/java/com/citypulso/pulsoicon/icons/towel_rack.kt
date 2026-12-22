@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _towelRack: PulsoIconSpec? = null
@@ -17,7 +18,10 @@ val PulsoIcons.TowelRack: PulsoIconSpec
         path("M6.5 3h11A2.5 2.5 0 0 1 20 5.5V20a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1V5.5a1 1 0 0 0-5 0V17a1 1 0 0 0 1 1h4", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f))
         path("M9 7H2", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 7f))
     }, solid = {
+        path("M9.63 4L17.75 4L18.38 4.25L18.75 4.63L19 5.25L19 20L10 20L10 5L9.88 4.88L9.88 4.38Z", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f))
+        path("M5 8L8 8L8 17L5 17Z", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f))
         path("M22 7h-2", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 7f), fill = false)
         path("M6.5 3h11A2.5 2.5 0 0 1 20 5.5V20a1 1 0 0 1-1 1h-9a1 1 0 0 1-1-1V5.5a1 1 0 0 0-5 0V17a1 1 0 0 0 1 1h4", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f), fill = false)
+        path("M9 18L9 7", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f), role = SolidRole.Cut)
         path("M9 7H2", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 7f), fill = false)
     }).also { _towelRack = it }

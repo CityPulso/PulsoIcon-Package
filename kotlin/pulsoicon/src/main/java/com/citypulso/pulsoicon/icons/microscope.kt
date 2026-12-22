@@ -25,5 +25,5 @@ val PulsoIcons.Microscope: PulsoIconSpec
         path("M14 22a7 7 0 1 0 0-14h-1", motion = IconMotion(Recipe.Fade, ox = 17f, oy = 15f), fill = false)
         path("M9 14h2", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 22f), fill = false)
         path("M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z", motion = IconMotion(Recipe.Turn, a = -10f, ox = 10f, oy = 14f))
-        path("M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3", motion = IconMotion(Recipe.Turn, a = -10f, ox = 10f, oy = 14f))
+        path("M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3", motion = IconMotion(Recipe.Turn, a = -10f, ox = 10f, oy = 14f), fill = false)
     }).also { _microscope = it }

@@ -25,7 +25,7 @@ val PulsoIcons.DeviceLandlinePhone: PulsoIconSpec
         path("M6 17v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 6f, oy = 17f))
     }, solid = {
         path("M20 3h-2a2 2 0 0 0 -2 2v14a2 2 0 0 0 2 2h2a2 2 0 0 0 2 -2v-14a2 2 0 0 0 -2 -2", motion = IconMotion(Recipe.Lift, y = -1f, a = -8f, ox = 19f, oy = 12f))
-        path("M16 4h-11a3 3 0 0 0 -3 3v10a3 3 0 0 0 3 3h11")
+        path("M16 4h-11a3 3 0 0 0 -3 3v10a3 3 0 0 0 3 3h11Z")
         path("M12 8h-6v3h6l0 -3", role = SolidRole.Cut)
         path("M12 14v.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Line)
         path("M9 14v.01", motion = IconMotion(Recipe.Pop, d = 0.14f, ox = 9f, oy = 14f), role = SolidRole.Line)

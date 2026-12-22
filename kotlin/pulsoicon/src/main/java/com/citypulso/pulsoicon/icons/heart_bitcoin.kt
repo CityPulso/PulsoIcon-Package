@@ -22,5 +22,5 @@ val PulsoIcons.HeartBitcoin: PulsoIconSpec
         path("M17 18h 3", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18.5f, oy = 18f), fill = false)
         path("M19 18h 0.5 a 1.5 1.5 0 0 1 0 3 h -3.5", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18.5f, oy = 18f), fill = false)
         path("M19 18h 0.5 a 1.5 1.5 0 0 0 0 -3 h -3.5", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18.5f, oy = 18f), fill = false)
-        path("M13 19l-1 1l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 0 1 8.785 4.444", motion = IconMotion(Recipe.Beat, ox = 12f, oy = 12f), fill = false)
+        path("M13 19l-1 1l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 0 1 8.785 4.444L13 10.45Z", motion = IconMotion(Recipe.Beat, ox = 12f, oy = 12f))
     }).also { _heartBitcoin = it }

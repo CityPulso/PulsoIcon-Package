@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _badgeOff: PulsoIconSpec? = null
@@ -16,7 +17,6 @@ val PulsoIcons.BadgeOff: PulsoIconSpec
         path("M7 7v10l5 3l5 -3m0 -4v-9l-5 3l-2.496 -1.497", motion = IconMotion(Recipe.Float, ox = 12f, oy = 13f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M7 7v 10 l 5 3 l 5 -3", motion = IconMotion(Recipe.Float, ox = 12f, oy = 13f), fill = false)
-        path("M17 13v -9 l -5 3 l -2.496 -1.497", motion = IconMotion(Recipe.Float, ox = 12f, oy = 13f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
+        path("M7 7v 10 l 5 3 l 5 -3L17 13v -9 l -5 3 l -2.496 -1.497Z", motion = IconMotion(Recipe.Float, ox = 12f, oy = 13f))
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _badgeOff = it }

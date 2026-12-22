@@ -18,7 +18,12 @@ val PulsoIcons.BrandTrillertv: PulsoIconSpec
         path("M10 3 6 21", motion = IconMotion(Recipe.Draw, d = 0.05f))
         path("M14.5 6.5 12 17.5", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M6 4.5v15L20 12z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 12f))
+        path("M7 6.25L8.13 6.75L7.75 8.13L7.63 9.25L7.38 9.75L7 12Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 12f))
+        path("M10 7.75L12.13 9L12.88 9.25L12.63 9.88L12.63 10.38L12.38 11L12.38 11.5L12.13 12L12.13 12.5L12 12.63L11.88 13.63L11.38 15.5L7.88 17.38Z", motion = IconMotion(Recipe.Draw, d = 0.05f))
+        path("M14.63 10.38L14.88 10.38L17.88 12L13.88 14.13L13.88 13.63L14.13 13L14.13 12.5L14.38 12Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 12f))
+        path("M6 4.5v15L20 12z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 12f), fill = false)
+        path("M13.88 8.72L13.44 8.48", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M10 3 6 21", motion = IconMotion(Recipe.Draw, d = 0.05f), role = SolidRole.Line)
-        path("M14.5 6.5 12 17.5", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M14.5 6.5 12 17.5", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
+        path("M13.9 9.13L12.43 15.59", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Cut)
     }).also { _brandTrillertv = it }

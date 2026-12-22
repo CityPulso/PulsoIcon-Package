@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandPhpmyadmin: PulsoIconSpec? = null
@@ -18,8 +19,12 @@ val PulsoIcons.BrandPhpmyadmin: PulsoIconSpec
         path("M3 17c5 1.5 12 1.5 19-1", motion = IconMotion(Recipe.Float, a = 1f))
         path("M6 20.5c4 .5 8 .2 12.5-1", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
+        path("M13.5 5.88L14.88 8L16.38 11L17.13 13L13.5 13Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 15f))
+        path("M9.5 8.88L9.5 13L7.75 13L8.38 11Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 15f))
         path("M12.5 3c3 3.5 5 7.5 6 11h-6z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 15f), fill = false)
+        path("M12.5 13.25L12.5 6.25", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 15f), role = SolidRole.Cut)
         path("M10.5 6c-2.5 2.5-3.5 5.5-4 8h4z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 15f), fill = false)
+        path("M10.5 13.25L10.5 8.5", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 15f), role = SolidRole.Cut)
         path("M3 17c5 1.5 12 1.5 19-1", motion = IconMotion(Recipe.Float, a = 1f), fill = false)
         path("M6 20.5c4 .5 8 .2 12.5-1", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _brandPhpmyadmin = it }

@@ -16,6 +16,8 @@ val PulsoIcons.BrandEraser: PulsoIconSpec
         path("M6 7h6l-2 10H4z", motion = IconMotion(Recipe.Shake, a = 1.2f))
         path("M15 7h6l-2 10h-6z", motion = IconMotion(Recipe.Shake, d = 0.05f, a = 1.2f))
     }, solid = {
+        path("M6.88 8L10.75 8L9.13 16L5.25 16Z", motion = IconMotion(Recipe.Shake, a = 1.2f))
+        path("M15.88 8L19.75 8L18.13 16L14.25 16Z", motion = IconMotion(Recipe.Shake, d = 0.05f, a = 1.2f))
         path("M6 7h6l-2 10H4z", motion = IconMotion(Recipe.Shake, a = 1.2f), fill = false)
         path("M15 7h6l-2 10h-6z", motion = IconMotion(Recipe.Shake, d = 0.05f, a = 1.2f), fill = false)
     }).also { _brandEraser = it }

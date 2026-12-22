@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _racquet: PulsoIconSpec? = null
@@ -18,5 +19,11 @@ val PulsoIcons.Racquet: PulsoIconSpec
         path("M10.4 13.6 8 16", motion = IconMotion(Recipe.Swing, a = 14f, ox = 4f, oy = 20f))
         path("M7.29 15.29 3.29 19.29a1 1 0 0 0 1.42 1.42L8.71 16.71z", motion = IconMotion(Recipe.Swing, a = 14f, ox = 4f, oy = 20f))
     }, solid = {
-        path("M21.563 2.442C18.938-0.176 14.206 0.296 11.006 3.497c-2.98 2.98-3.593 7.291-1.548 9.983L6.687 16.252l-0.064-0.064a1.5 1.5 0 0 0-2.123 0L1.94 18.75a1.5 1.5 0 0 0 0 2.123l1.19 1.19a1.5 1.5 0 0 0 2.122 0h0L7.813 19.5a1.5 1.5 0 0 0 0-2.122l-0.065-0.065 2.771-2.771c1.058 0.804 2.366 1.199 3.75 1.199 2.13 0 4.43-0.938 6.238-2.747C23.703 9.794 24.176 5.063 21.563 2.442ZM21.022 9.75H18.756v-3h3A6.792 6.792 0 0 1 21.022 9.75ZM12.75 14.026A4.139 4.139 0 0 1 9.974 11.25H12.75ZM9.75 9.75a6.772 6.772 0 0 1 0.737-3H12.75v3Zm4.5-3h3v3h-3Zm7.282-1.5H18.756V2.464a4.147 4.147 0 0 1 2.781 2.781Zm-4.296-3h0.015v3h-3V2.978A6.794 6.794 0 0 1 17.241 2.241ZM12.75 3.943V5.244H11.453a8.411 8.411 0 0 1 0.615-0.686A8.735 8.735 0 0 1 12.75 3.943Zm1.5 10.305V11.25h3v2.265A6.772 6.772 0 0 1 14.255 14.25Zm4.5-1.701V11.25H20.063a8.589 8.589 0 0 1-0.615 0.686A8.404 8.404 0 0 1 18.756 12.547Z", motion = IconMotion(Recipe.Swing, a = 14f, ox = 4f, oy = 20f), stroke = false)
+        circle(15f, 9f, 6.5f, motion = IconMotion(Recipe.Swing, a = 14f, ox = 4f, oy = 20f))
+        path("M12.5 3v 12", motion = IconMotion(Recipe.Swing, a = 14f, ox = 4f, oy = 20f), role = SolidRole.Line)
+        path("M17.5 3v 12", motion = IconMotion(Recipe.Swing, a = 14f, ox = 4f, oy = 20f), role = SolidRole.Line)
+        path("M9 6.5h 12", motion = IconMotion(Recipe.Swing, a = 14f, ox = 4f, oy = 20f), role = SolidRole.Line)
+        path("M9 11.5h 12", motion = IconMotion(Recipe.Swing, a = 14f, ox = 4f, oy = 20f), role = SolidRole.Line)
+        path("M10.4 13.6 8 16", motion = IconMotion(Recipe.Swing, a = 14f, ox = 4f, oy = 20f), fill = false)
+        path("M7.29 15.29 3.29 19.29a1 1 0 0 0 1.42 1.42L8.71 16.71z", motion = IconMotion(Recipe.Swing, a = 14f, ox = 4f, oy = 20f))
     }).also { _racquet = it }

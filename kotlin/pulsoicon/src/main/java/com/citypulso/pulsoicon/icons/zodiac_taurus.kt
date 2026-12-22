@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _zodiacTaurus: PulsoIconSpec? = null
@@ -16,6 +17,9 @@ val PulsoIcons.ZodiacTaurus: PulsoIconSpec
         circle(12f, 15f, 6f, motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 15f))
         path("M18 3A6 6 0 0 1 6 3", motion = IconMotion(Recipe.Swing, a = 12f, ox = 12f, oy = 9f))
     }, solid = {
-        circle(12f, 15f, 6f, motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 15f))
-        path("M18 3A6 6 0 0 1 6 3", motion = IconMotion(Recipe.Swing, a = 12f, ox = 12f, oy = 9f))
+        path("M12 10L12.13 10.13L13.88 10.38L14.88 11.13L15.25 11.25L15.75 11.75L15.88 12.13L16.63 13.13L16.75 14.25L17 15L16.88 15.13L16.63 16.88L15.88 17.88L15.75 18.25L15.25 18.75L14.88 18.88L13.88 19.63L12.75 19.75L12 20L11.88 19.88L10.13 19.63L9.13 18.88L8.75 18.75L8.25 18.25L8.13 17.88L7.38 16.88L7.25 15.75L7 15L7.13 14.88L7.38 13.13L8.13 12.13L8.25 11.75L8.75 11.25L9.13 11.13L10.13 10.38L11.25 10.25Z", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 15f))
+        circle(12f, 15f, 6f, motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 15f), fill = false)
+        path("M9.7 9.46L10.85 9.23", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 15f), role = SolidRole.Cut)
+        path("M13.15 9.23L14.3 9.46", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 15f), role = SolidRole.Cut)
+        path("M18 3A6 6 0 0 1 6 3", motion = IconMotion(Recipe.Swing, a = 12f, ox = 12f, oy = 9f), fill = false)
     }).also { _zodiacTaurus = it }

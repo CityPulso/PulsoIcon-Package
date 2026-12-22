@@ -24,9 +24,9 @@ val PulsoIcons.BrickWallFire: PulsoIconSpec
     }, solid = {
         path("M16 3v2.107", motion = IconMotion(Recipe.Flicker, ox = 16f, oy = 4.053f), role = SolidRole.Line)
         path("M17 9c1 3 2.5 3.5 3.5 4.5A5 5 0 0 1 22 17a5 5 0 0 1-10 0c0-.3 0-.6.1-.9a2 2 0 1 0 3.3-2C13 11.5 16 9 17 9", motion = IconMotion(Recipe.Sway, a = 8f, ox = 17f, oy = 22f))
-        path("M21 8.274V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.938", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f))
+        path("M21 8.274V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h3.938L8.938 8.274Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f))
         path("M3 15h5.253", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M3 9h8.228", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Line)
-        path("M8 15v6", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M8 15v6", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), fill = false)
         path("M8 3v6", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 21f), role = SolidRole.Line)
     }).also { _brickWallFire = it }

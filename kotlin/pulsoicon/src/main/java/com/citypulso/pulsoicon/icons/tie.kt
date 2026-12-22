@@ -16,6 +16,7 @@ val PulsoIcons.Tie: PulsoIconSpec
         path("M10 2h4l-.8 3h-2.4z")
         path("M10.8 5 8.5 16.5 12 21l3.5-4.5L13.2 5", motion = IconMotion(Recipe.Swing, a = 12f, ox = 12f, oy = 5f))
     }, solid = {
-        path("M10 2h4l-.8 3h-2.4z")
-        path("M10.8 5 8.5 16.5 12 21l3.5-4.5L13.2 5", motion = IconMotion(Recipe.Swing, a = 12f, ox = 12f, oy = 5f))
+        path("M11.63 6L12.38 6L13.13 10.13L13.25 10.25L13.25 10.75L13.38 10.88L13.38 11.38L13.5 11.5L13.5 12L13.63 12.13L13.63 12.63L13.75 12.75L13.75 13.25L13.88 13.38L13.88 13.88L14 14L14 14.5L14.13 14.63L14.13 15.13L14.25 15.25L14.25 15.75L14.38 15.88L14.38 16.38L12 19.38L9.63 16.38L9.63 15.88L9.75 15.75L9.75 15.25L9.88 15.13L9.88 14.63L10 14.5L10 14L10.13 13.88L10.13 13.38L10.25 13.25L10.25 12.75L10.38 12.63L10.38 12.13L10.5 12L10.5 11.5L10.63 11.38L10.63 10.88L10.75 10.75L10.75 10.25L10.88 10.13Z", motion = IconMotion(Recipe.Swing, a = 12f, ox = 12f, oy = 5f))
+        path("M10 2h4l-.8 3h-2.4z", fill = false)
+        path("M10.8 5 8.5 16.5 12 21l3.5-4.5L13.2 5", motion = IconMotion(Recipe.Swing, a = 12f, ox = 12f, oy = 5f), fill = false)
     }).also { _tie = it }

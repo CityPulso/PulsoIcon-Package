@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _colorFilter: PulsoIconSpec? = null
@@ -17,7 +18,12 @@ val PulsoIcons.ColorFilter: PulsoIconSpec
         path("M17.58 10.21c2.54 .69 4.42 3.03 4.42 5.79c0 3.31 -2.69 6 -6 6a5.93 5.93 0 0 1 -4 -1.54", motion = IconMotion(Recipe.Pulse, d = 0.2f, a = 0.1f, ox = 16f, oy = 16f))
         path("M6 8a6 6 0 1 0 12 0a6 6 0 1 0 -12 0", motion = IconMotion(Recipe.Pulse, a = 0.1f, ox = 12f, oy = 8f))
     }, solid = {
+        path("M12 3L12.13 3.13L13.88 3.38L14.88 4.13L15.25 4.25L15.75 4.75L15.88 5.13L16.63 6.13L16.75 7.25L17 8L16.88 8.13L16.63 9.88L15.88 10.88L15.75 11.25L15.25 11.75L14.88 11.88L13.88 12.63L12.75 12.75L12 13L11.88 12.88L10.13 12.63L9.13 11.88L8.75 11.75L8.25 11.25L8.13 10.88L7.38 9.88L7.25 8.75L7 8L7.13 7.88L7.38 6.13L8.13 5.13L8.25 4.75L8.75 4.25L9.13 4.13L10.13 3.38L11.25 3.25Z", motion = IconMotion(Recipe.Pulse, a = 0.1f, ox = 12f, oy = 8f))
+        path("M5.75 11.5L6 11.5L6.25 11.75L6.5 12.25L7.25 13.13L9.63 14.63L10.75 14.75L11.5 15L12.5 15L12.88 14.88L13 16.5L12.5 18.25L12.13 18.88L10.63 20.25L9.88 20.63L8.5 21L7 20.88L6.13 20.63L5.13 20.13L3.88 18.88L3.38 17.88L3.13 16.5L3 16.38L3 15.63L3.13 15.5L3.25 14.38L3.88 13.13L5 12Z", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.1f, ox = 8f, oy = 16f))
+        path("M18 11.5L18.25 11.5L19 12L20.13 13.13L20.75 14.38L20.88 15.5L21 15.63L21 16.38L20.88 16.5L20.63 17.88L20.13 18.88L19.63 19.5L18.88 20.13L17.88 20.63L16.5 20.88L16.38 21L15.5 21L14.13 20.63L13.5 20.25L14.25 19.25L14.88 17.63L14.88 17.13L15 17L15 14.88L14.88 14.75L14.88 14.38L16.75 13.13Z", motion = IconMotion(Recipe.Pulse, d = 0.2f, a = 0.1f, ox = 16f, oy = 16f))
         path("M13.58 13.79c.27 .68 .42 1.43 .42 2.21c0 1.77 -.77 3.37 -2 4.46a5.93 5.93 0 0 1 -4 1.54c-3.31 0 -6 -2.69 -6 -6c0 -2.76 1.88 -5.1 4.42 -5.79", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.1f, ox = 8f, oy = 16f), fill = false)
+        path("M13.58 13.79L13.83 14.58L13.97 15.42L13.96 16.66L13.86 17.29L13.69 17.9L13.17 19.04L12.29 20.17", motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.1f, ox = 8f, oy = 16f), role = SolidRole.Cut)
         path("M17.58 10.21c2.54 .69 4.42 3.03 4.42 5.79c0 3.31 -2.69 6 -6 6a5.93 5.93 0 0 1 -4 -1.54", motion = IconMotion(Recipe.Pulse, d = 0.2f, a = 0.1f, ox = 16f, oy = 16f), fill = false)
-        path("M6 8a6 6 0 1 0 12 0a6 6 0 1 0 -12 0", motion = IconMotion(Recipe.Pulse, a = 0.1f, ox = 12f, oy = 8f))
+        path("M6 8a6 6 0 1 0 12 0a6 6 0 1 0 -12 0", motion = IconMotion(Recipe.Pulse, a = 0.1f, ox = 12f, oy = 8f), fill = false)
+        path("M6.46 10.3L7.76 12.24L8.54 12.76L9.7 13.54L12 14L14.3 13.54L16.24 12.24L17.54 10.3", motion = IconMotion(Recipe.Pulse, a = 0.1f, ox = 12f, oy = 8f), role = SolidRole.Cut)
     }).also { _colorFilter = it }

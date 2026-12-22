@@ -2,6 +2,7 @@ import { icon } from "../icon.js";
 
 // Adapted from Iconoir "dogecoin-rotate-out" (MIT, Copyright (c) 2021 Luca Burgio).
 export const DogecoinRotateOut = icon("DogecoinRotateOut", "dogecoin-rotate-out", {
+  text: true,
   nodes: [
     ["path", { d: "M21.1679 8C19.6247 4.46819 16.1006 2 11.9999 2C6.81459 2 2.55104 5.94668 2.04932 11" }, { r: "spin", a: 180, o: [12, 12] }],
     ["path", { d: "M18 8H21.4C21.7314 8 22 7.73137 22 7.4V4" }, { r: "spin", a: 180, o: [12, 12] }],

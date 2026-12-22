@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _squareShareForward: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.SquareShareForward: PulsoIconSpec
         path("M8 15v-1a6 6 0 0 1 6-6h7", motion = IconMotion(Recipe.Draw, d = 0.05f, ox = 14.5f, oy = 11.5f))
         path("m17 4 4 4-4 4", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f, ox = 19f, oy = 8f))
     }, solid = {
-        path("M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M8 15v-1a6 6 0 0 1 6-6h7", motion = IconMotion(Recipe.Draw, d = 0.05f, ox = 14.5f, oy = 11.5f), fill = false)
+        path("M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6L11 14Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M8 15v-1a6 6 0 0 1 6-6h7", motion = IconMotion(Recipe.Draw, d = 0.05f, ox = 14.5f, oy = 11.5f), role = SolidRole.Line)
         path("m17 4 4 4-4 4", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f, ox = 19f, oy = 8f), fill = false)
     }).also { _squareShareForward = it }

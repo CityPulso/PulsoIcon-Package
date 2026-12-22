@@ -28,7 +28,7 @@ val PulsoIcons.City: PulsoIconSpec
         path("M11 13.01L11.01 12.9989", motion = IconMotion(Recipe.Flicker, d = 0.07f), role = SolidRole.Line)
         path("M7 17.01L7.01 16.9989", motion = IconMotion(Recipe.Flicker, d = 0.14f), role = SolidRole.Line)
         path("M11 17.01L11.01 16.9989", motion = IconMotion(Recipe.Flicker, d = 0.28f), role = SolidRole.Line)
-        path("M15 21H 3.6 C 3.26863 21 3 20.7314 3 20.4 V 5.6 C 3 5.26863 3.26863 5 3.6 5 H 9 V 3.6 C 9 3.26863 9.26863 3 9.6 3 H 14.4 C 14.7314 3 15 3.26863 15 3.6 V 9")
+        path("M15 21H 3.6 C 3.26863 21 3 20.7314 3 20.4 V 5.6 C 3 5.26863 3.26863 5 3.6 5 H 9 V 3.6 C 9 3.26863 9.26863 3 9.6 3 H 14.4 C 14.7314 3 15 3.26863 15 3.6 V 9Z")
         path("M15 21H 20.4 C 20.7314 21 21 20.7314 21 20.4 V 9.6 C 21 9.26863 20.7314 9 20.4 9 H 15", fill = false)
         path("M15 21V 17", fill = false)
         path("M15 9V 13", fill = false)

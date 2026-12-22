@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandAndroid: PulsoIconSpec? = null
@@ -21,11 +22,14 @@ val PulsoIcons.BrandAndroid: PulsoIconSpec
         path("M9 18l0 3")
         path("M15 18l0 3")
     }, solid = {
+        path("M12 5L12.13 5.13L13.63 5.38L14.75 6.13L15.63 7.38L15.75 8L8.25 8L8.38 7.38L9.25 6.13L10.38 5.38L11.88 5.13Z")
+        path("M8 10L16 10L16 17L8 17Z")
         path("M4 10l0 6", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 20f, ox = 4f, oy = 10f), fill = false)
         path("M20 10l0 6", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = -20f, ox = 20f, oy = 10f), fill = false)
         path("M7 9h10v8a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-8a5 5 0 0 1 10 0", fill = false)
+        path("M7.5 9L16.5 9", role = SolidRole.Cut)
         path("M8 3l1 2", motion = IconMotion(Recipe.Swing, a = 20f, ox = 9f, oy = 5f), fill = false)
         path("M16 3l-1 2", motion = IconMotion(Recipe.Swing, a = -20f, ox = 15f, oy = 5f), fill = false)
-        path("M9 18l0 3", fill = false)
-        path("M15 18l0 3", fill = false)
+        path("M9 18l0 3", role = SolidRole.Line)
+        path("M15 18l0 3", role = SolidRole.Line)
     }).also { _brandAndroid = it }

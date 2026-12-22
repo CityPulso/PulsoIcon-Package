@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brainWarning: PulsoIconSpec? = null
@@ -26,16 +27,27 @@ val PulsoIcons.BrainWarning: PulsoIconSpec
         path("M12 8L12 12", motion = IconMotion(Recipe.Draw))
         path("M12 16.01L12.01 15.9989", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 16f))
     }, solid = {
+        path("M9.25 3L9.75 3L10.38 3.25L10.88 3.88L11.13 5L11.75 5.5L12.25 5.5L12.88 5L13.13 3.88L13.63 3.25L14.25 3L15.13 3.13L15.88 3.88L16 4.75L15.75 5.25L15.75 5.88L16.25 6.5L17 6.63L17.63 6.38L17.88 6.13L18.75 6L19.38 6.25L19.75 6.63L20 7.25L19.88 8.13L19.63 8.5L19.63 9.25L20.63 10.5L21 11.63L21 12.38L20.5 13.63L19.88 14.25L19.38 13.75L18.25 13.13L17.88 13L16.75 13L16 13.75L16 14.25L16.5 14.88L17.38 15L17.75 15.25L18 15.25L18.75 16L18.75 16.25L19 16.63L19 17.38L18.75 17.75L18.75 18L18.38 18.5L17.38 19L16.75 19L16.63 18.88L15.75 18.88L15.5 19L15 19.63L14.88 20.5L14.5 20.88L14.13 21L13.5 20.88L13.13 20.5L12.88 19.5L12.25 19L11.5 19.13L11 19.75L10.88 20.5L10.5 20.88L9.88 21L9.5 20.88L9.13 20.5L9 19.63L8.5 19L8.25 18.88L6.63 19L5.63 18.5L5 17.38L5 16.63L5.25 16.25L5.25 16L6 15.25L6.25 15.25L6.63 15L7.5 14.88L8 14.25L8 13.75L7.25 13L6.13 13L5 13.5L4 14.25L3.13 12.88L3 11.63L3.25 10.75L4.38 9.25L4.38 8.5L4 7.63L4 7.25L4.25 6.63L4.63 6.25L5.25 6L6.13 6.13L6.38 6.38L7 6.63L7.75 6.5L8.25 5.88L8.25 5.25L8 4.75L8.13 3.88L8.63 3.25Z")
         path("M7 14C5.34315 14 4 15.3431 4 17C4 18.6569 5.34315 20 7 20C7.35064 20 7.68722 19.9398 8 19.8293", fill = false)
+        path("M7 14L6.4 14.06L5.83 14.24L5.32 14.51L4.88 14.88L4.33 15.66", role = SolidRole.Cut)
         path("M4.26392 15.6046C2.9243 14.9582 2.00004 13.587 2.00004 12C2.00004 10.7883 2.53877 9.70251 3.38978 8.96898", fill = false)
         path("M3.42053 8.8882C3.1549 8.49109 3 8.01363 3 7.5C3 6.11929 4.11929 5 5.5 5C6.06291 5 6.58237 5.18604 7.00024 5.5", fill = false)
+        path("M6.67 5.29L7 5.5", role = SolidRole.Cut)
         path("M12 4.5C12 3.11929 10.8807 2 9.5 2C8.11929 2 7 3.11929 7 4.5C7 4.88103 7.08524 5.24215 7.23769 5.56533", fill = false)
+        path("M12 4.5L11.8 3.53", role = SolidRole.Cut)
+        path("M7.02 4.78L7.24 5.57", role = SolidRole.Cut)
         path("M8 20C8 21.1046 8.89543 22 10 22C11.1046 22 12 21.1046 12 20", fill = false)
+        path("M11.75 20.95L11.96 20.4L12 20", role = SolidRole.Cut)
         path("M17 14C18.6569 14 20 15.3431 20 17C20 18.6569 18.6569 20 17 20C16.6494 20 16.3128 19.9398 16 19.8293", fill = false)
+        path("M17 14L17.6 14.06L18.17 14.24L18.68 14.51L19.12 14.88L19.67 15.66", role = SolidRole.Cut)
         path("M19.7361 15.6046C21.0757 14.9582 22 13.587 22 12C22 10.7883 21.4612 9.70251 20.6102 8.96898", fill = false)
         path("M20.5795 8.8882C20.8451 8.49109 21 8.01363 21 7.5C21 6.11929 19.8807 5 18.5 5C17.9371 5 17.4176 5.18604 16.9998 5.5", fill = false)
+        path("M17.33 5.29L17 5.5", role = SolidRole.Cut)
         path("M12 4.5C12 3.11929 13.1193 2 14.5 2C15.8807 2 17 3.11929 17 4.5C17 4.88103 16.9148 5.24215 16.7623 5.56533", fill = false)
+        path("M12 4.5L12.2 3.53", role = SolidRole.Cut)
+        path("M16.98 4.78L16.76 5.57", role = SolidRole.Cut)
         path("M16 20C16 21.1046 15.1046 22 14 22C12.8954 22 12 21.1046 12 20", fill = false)
-        path("M12 8L12 12", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M12 16.01L12.01 15.9989", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 16f), fill = false)
+        path("M12.25 20.95L12.04 20.4L12 20", role = SolidRole.Cut)
+        path("M12 8L12 12", motion = IconMotion(Recipe.Draw), role = SolidRole.Cut)
+        path("M12 16.01L12.01 15.9989", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 16f), role = SolidRole.Cut)
     }).also { _brainWarning = it }

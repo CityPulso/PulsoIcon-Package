@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _faceEdit: PulsoIconSpec? = null
@@ -19,9 +20,9 @@ val PulsoIcons.FaceEdit: PulsoIconSpec
         path("M9.5 15c.658 .672 1.56 1 2.5 1c.126 0 .251 -.006 .376 -.018")
         path("M18.42 15.61a2.1 2.1 0 0 1 2.97 2.97l-3.39 3.42h-3v-3l3.42 -3.39", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 15.5f, oy = 21.5f))
     }, solid = {
-        path("M20.955 11.104a9 9 0 1 0 -9.895 9.847", fill = false)
-        path("M9 10h.01", fill = false)
+        path("M20.955 11.104a9 9 0 1 0 -9.895 9.847L11.06 11.104Z")
+        path("M9 10h.01", role = SolidRole.Line)
         path("M15 10h.01", fill = false)
-        path("M9.5 15c.658 .672 1.56 1 2.5 1c.126 0 .251 -.006 .376 -.018", fill = false)
+        path("M9.5 15c.658 .672 1.56 1 2.5 1c.126 0 .251 -.006 .376 -.018", role = SolidRole.Line)
         path("M18.42 15.61a2.1 2.1 0 0 1 2.97 2.97l-3.39 3.42h-3v-3l3.42 -3.39", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 15.5f, oy = 21.5f))
     }).also { _faceEdit = it }

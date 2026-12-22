@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _variableOff: PulsoIconSpec? = null
@@ -20,9 +19,11 @@ val PulsoIcons.VariableOff: PulsoIconSpec
         path("M8 16c1.5 0 3 -2 4 -3.5m2.022 -2.514c.629 -.582 1.304 -.986 1.978 -.986", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M8 21s-4-3-4-9 4-9 4-9", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 4f, oy = 12f), fill = false)
-        path("M16 3s4 3 4 9-4 9-4 9", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 20f, oy = 12f), fill = false)
-        line(15f, 9f, 9f, 15f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 12f), fill = false)
-        line(9f, 9f, 15f, 15f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M4.675 4.68c-2.17 4.776 -2.062 9.592 .325 15.32", motion = IconMotion(Recipe.Slide, x = -1f, a = 1f, ox = 4f, oy = 12f), fill = false)
+        path("M19 4c 1.959 3.917 2.383 7.834 1.272 12.232", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 20f, oy = 12f), fill = false)
+        path("M19.289 19.283c -0.093 0.238 -0.189 0.477 -0.289 0.717", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f, ox = 20f, oy = 12f), fill = false)
+        path("M11.696 11.696c.095 .257 .2 .533 .32 .831c.984 2.473 .984 3.473 1.984 3.473h1", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 12f), fill = false)
+        path("M8 16c 1.5 0 3 -2 4 -3.5", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 12f), fill = false)
+        path("M14.022 9.986c 0.629 -0.582 1.304 -0.986 1.978 -0.986", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 12f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _variableOff = it }

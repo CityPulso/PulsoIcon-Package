@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _magnetOff: PulsoIconSpec? = null
@@ -18,11 +19,12 @@ val PulsoIcons.MagnetOff: PulsoIconSpec
         path("M15 8h4", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M7 3a 2 2 0 0 1 2 2", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f), fill = false)
-        path("M9 9v 4 a 3 3 0 0 0 5.552 1.578", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f), fill = false)
-        path("M15 11v -6 a 2 2 0 0 1 2 -2 h 1 a 2 2 0 0 1 2 2 v 8 a 7.99 7.99 0 0 1 -0.424 2.577", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f), fill = false)
-        path("M18.113 18.161a 8 8 0 0 1 -14.113 -5.161 v -8 c 0 -0.297 0.065 -0.58 0.181 -0.833", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f), fill = false)
+        path("M16.88 4L18.13 4L18.5 4.13L18.88 4.5L19 4.88L19 7L16 7L16 4.88L16.13 4.5L16.5 4.13Z", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f))
+        path("M5 9L7.63 9L8 9.38L8 13.63L8.13 13.75L8.13 14.25L8.63 15.25L9.75 16.38L11.38 17L12.63 17L12.75 16.88L13.25 16.88L14.63 16L16.63 18.13L15.75 18.88L14.13 19.63L13.13 19.75L13 19.88L12 19.88L11.88 20L9.5 19.5L7.88 18.63L6.25 17L5.75 16L5.75 15.75L5.38 15.25L5.38 14.75L5.13 14L5.13 13.25L5 13.13Z", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f))
+        path("M7 3a2 2 0 0 1 2 2m0 4v4a3 3 0 0 0 5.552 1.578m.448 -3.578v-6a2 2 0 0 1 2 -2h1a2 2 0 0 1 2 2v8a7.99 7.99 0 0 1 -.424 2.577m-1.463 2.584a8 8 0 0 1 -14.113 -5.161v-8c0 -.297 .065 -.58 .181 -.833", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f), fill = false)
+        path("M9 9.75L9 10.75", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M4 8h4", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f), fill = false)
+        path("M6.25 8L7.25 8", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M15 8h4", motion = IconMotion(Recipe.Shake, a = 2f, ox = 12f, oy = 12f), fill = false)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _magnetOff = it }

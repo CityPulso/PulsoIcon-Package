@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _boxMultiple8: PulsoIconSpec? = null
@@ -18,8 +19,13 @@ val PulsoIcons.BoxMultiple8: PulsoIconSpec
         path("M12 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Draw, d = 0.25f))
         path("M17 17v2a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h2", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f, ox = 10f, oy = 14f))
     }, solid = {
+        path("M8.88 4L19.13 4L19.5 4.13L19.88 4.5L20 4.88L20 15.13L19.88 15.5L19.5 15.88L19.13 16L8.88 16L8.5 15.88L8.13 15.5L8 15.13L8 4.88L8.13 4.5L8.5 4.13Z")
+        path("M14 7L14.63 7.25L15 8L14.75 8.63L14 9L13.38 8.75L13 8L13.25 7.38Z", motion = IconMotion(Recipe.Draw, d = 0.15f))
+        path("M4.88 8L6 8L6 15.63L6.63 16.88L7.5 17.63L8.38 18L16 18L16 19.13L15.88 19.5L15.5 19.88L15.13 20L4.88 20L4.5 19.88L4.13 19.5L4 19.13L4 8.88L4.13 8.5L4.5 8.13Z", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f, ox = 10f, oy = 14f))
+        path("M14 11L14.63 11.25L15 12L14.75 12.63L14 13L13.38 12.75L13 12L13.25 11.38Z", motion = IconMotion(Recipe.Draw, d = 0.25f))
         path("M7 5a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -10", fill = false)
-        path("M12 8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
-        path("M12 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
+        path("M17 17L9 17L8.23 16.85L7.59 16.41L7.15 15.77L7 15L7 7", role = SolidRole.Cut)
+        path("M12 8a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Cut)
+        path("M12 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Cut)
         path("M17 17v2a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h2", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f, ox = 10f, oy = 14f), fill = false)
     }).also { _boxMultiple8 = it }

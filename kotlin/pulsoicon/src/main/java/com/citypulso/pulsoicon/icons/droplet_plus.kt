@@ -17,7 +17,7 @@ val PulsoIcons.DropletPlus: PulsoIconSpec
         path("M16 19h6", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 19f, oy = 19f))
         path("M19 16v6", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M18.602 12.004a6.66 6.66 0 0 0 -.538 -1.127l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546a7.16 7.16 0 0 0 5.033 1.56", fill = false)
+        path("M18.602 12.004a6.66 6.66 0 0 0 -.538 -1.127l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546a7.16 7.16 0 0 0 5.033 1.56L12.535 12.004Z")
         path("M16 19h6", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 19f, oy = 19f), fill = false)
     }).also { _dropletPlus = it }

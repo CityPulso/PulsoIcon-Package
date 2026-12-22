@@ -20,6 +20,12 @@ val PulsoIcons.BrandOpenverse: PulsoIconSpec
         path("M11 13.75a3.25 3.25 0 0 0 0 6.5z", motion = IconMotion(Recipe.Pop, d = 0.32f, ox = 11f, oy = 17f))
         circle(17.5f, 17f, 3.25f, motion = IconMotion(Recipe.Pop, d = 0.4f, ox = 17.5f, oy = 17f))
     }, solid = {
+        path("M17.5 4.75L17.63 4.88L18.13 4.88L19 5.38L19.63 6.38L19.63 6.88L19.75 7L19.63 7.13L19.63 7.63L19.13 8.5L18.13 9.13L17.63 9.13L17.5 9.25L17.38 9.13L16.88 9.13L16 8.63L15.38 7.63L15.38 7.13L15.25 7L15.38 6.88L15.38 6.38L15.88 5.5L16.88 4.88L17.38 4.88Z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 17.5f, oy = 7f))
+        path("M4.38 5.13L4.5 5.13L4.5 8.88L3.88 8.5L3.38 7.63L3.38 7.13L3.25 7L3.63 5.88Z", motion = IconMotion(Recipe.Pop, ox = 5.5f, oy = 7f))
+        path("M9.88 5.13L10 5.13L10 8.88L9.38 8.5L8.88 7.63L8.88 7.13L8.75 7L9.13 5.88Z", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 11f, oy = 7f))
+        path("M17.5 14.75L17.63 14.88L18.13 14.88L19 15.38L19.63 16.38L19.63 16.88L19.75 17L19.63 17.13L19.63 17.63L19.13 18.5L18.13 19.13L17.63 19.13L17.5 19.25L17.38 19.13L16.88 19.13L16 18.63L15.38 17.63L15.38 17.13L15.25 17L15.38 16.88L15.38 16.38L15.88 15.5L16.88 14.88L17.38 14.88Z", motion = IconMotion(Recipe.Pop, d = 0.4f, ox = 17.5f, oy = 17f))
+        path("M4.38 15.13L4.5 15.13L4.5 18.88L3.88 18.5L3.38 17.63L3.38 17.13L3.25 17L3.63 15.88Z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 5.5f, oy = 17f))
+        path("M9.88 15.13L10 15.13L10 18.88L9.38 18.5L8.88 17.63L8.88 17.13L8.75 17L9.13 15.88Z", motion = IconMotion(Recipe.Pop, d = 0.32f, ox = 11f, oy = 17f))
         path("M5.5 3.75a3.25 3.25 0 0 0 0 6.5z", motion = IconMotion(Recipe.Pop, ox = 5.5f, oy = 7f), fill = false)
         path("M11 3.75a3.25 3.25 0 0 0 0 6.5z", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 11f, oy = 7f), fill = false)
         circle(17.5f, 7f, 3.25f, motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 17.5f, oy = 7f), fill = false)

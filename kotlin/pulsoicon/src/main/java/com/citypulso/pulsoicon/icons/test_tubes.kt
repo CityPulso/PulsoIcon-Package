@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _testTubes: PulsoIconSpec? = null
@@ -20,10 +21,16 @@ val PulsoIcons.TestTubes: PulsoIconSpec
         path("M9 16H4", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 6.5f, oy = 16f))
         path("M20 16h-5", motion = IconMotion(Recipe.Redraw, d = 0.18f, ox = 17.5f, oy = 16f))
     }, solid = {
+        path("M5 3L8 3L8 15L5 15Z", motion = IconMotion(Recipe.Sway, a = 8f, ox = 6.5f, oy = 2f))
+        path("M16 3L19 3L19 15L16 15Z", motion = IconMotion(Recipe.Sway, d = 0.08f, a = -8f, ox = 17.5f, oy = 2f))
+        path("M5 17L8 17L8 19.75L7.75 20.38L7.38 20.75L6.75 21L6.25 21L5.63 20.75L5.25 20.38L5 19.75Z", motion = IconMotion(Recipe.Sway, a = 8f, ox = 6.5f, oy = 2f))
+        path("M16 17L19 17L19 19.75L18.75 20.38L18.38 20.75L17.75 21L17.25 21L16.63 20.75L16.25 20.38L16 19.75Z", motion = IconMotion(Recipe.Sway, d = 0.08f, a = -8f, ox = 17.5f, oy = 2f))
         path("M9 2v17.5A2.5 2.5 0 0 1 6.5 22A2.5 2.5 0 0 1 4 19.5V2", motion = IconMotion(Recipe.Sway, a = 8f, ox = 6.5f, oy = 2f), fill = false)
         path("M20 2v17.5a2.5 2.5 0 0 1-2.5 2.5a2.5 2.5 0 0 1-2.5-2.5V2", motion = IconMotion(Recipe.Sway, d = 0.08f, a = -8f, ox = 17.5f, oy = 2f), fill = false)
         path("M3 2h7", motion = IconMotion(Recipe.Sway, a = 8f, ox = 6.5f, oy = 2f), fill = false)
         path("M14 2h7", motion = IconMotion(Recipe.Sway, d = 0.08f, a = -8f, ox = 17.5f, oy = 2f), fill = false)
         path("M9 16H4", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 6.5f, oy = 16f), fill = false)
+        path("M8.5 16L4.5 16", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 6.5f, oy = 16f), role = SolidRole.Cut)
         path("M20 16h-5", motion = IconMotion(Recipe.Redraw, d = 0.18f, ox = 17.5f, oy = 16f), fill = false)
+        path("M19.5 16L15.5 16", motion = IconMotion(Recipe.Redraw, d = 0.18f, ox = 17.5f, oy = 16f), role = SolidRole.Cut)
     }).also { _testTubes = it }

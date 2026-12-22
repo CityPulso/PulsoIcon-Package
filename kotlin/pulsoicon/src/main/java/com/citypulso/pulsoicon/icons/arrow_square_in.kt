@@ -17,6 +17,7 @@ val PulsoIcons.ArrowSquareIn: PulsoIconSpec
         path("M3 21l9-9", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 2f, ox = 7.5f, oy = 16.5f))
         path("M7 12h5v5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 2f, ox = 7.5f, oy = 16.5f))
     }, solid = {
+        path("M4.88 4L19.13 4L19.5 4.13L19.88 4.5L20 4.88L20 19.13L19.88 19.5L19.5 19.88L19.13 20L15.13 20L15.13 11L14.75 9.88L14.13 9.25L13 8.88L4 8.88L4 4.88L4.13 4.5L4.5 4.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M13 21h6a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
         path("M3 21l9-9", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 2f, ox = 7.5f, oy = 16.5f), fill = false)
         path("M7 12h5v5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 2f, ox = 7.5f, oy = 16.5f), fill = false)

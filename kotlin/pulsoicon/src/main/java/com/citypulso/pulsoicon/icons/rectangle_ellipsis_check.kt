@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _rectangleEllipsisCheck: PulsoIconSpec? = null
@@ -19,9 +20,10 @@ val PulsoIcons.RectangleEllipsisCheck: PulsoIconSpec
         path("M17 12h.01", motion = IconMotion(Recipe.Bounce, d = 0.21f, y = -1f, a = 1.5f, ox = 17.005f, oy = 12f))
         path("m15 19 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 18f, oy = 19f))
     }, solid = {
+        path("M3.88 7L20.13 7L20.5 7.13L20.88 7.5L21 7.88L21 12.25L21.5 12.88L21.88 13L21.88 13.88L17.25 13.88L17.25 13L17.88 12.5L18 11.75L17.5 11.13L16.75 11L16.13 11.5L16 12.25L16.5 12.88L16.88 13L16.88 13.88L14 13.88L13.88 14L13.25 14L12.63 12.75L13 12.25L13 11.75L12.5 11.13L11.75 11L11.13 11.5L11 12.25L11.5 12.88L12.25 13L12.88 14.13L12 15.38L11.88 17L3.88 17L3.5 16.88L3.13 16.5L3 16.13L3 7.88L3.13 7.5L3.5 7.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M12 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M7 12h.01", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1.5f, ox = 7.005f, oy = 12f), fill = false)
-        path("M12 12h.01", motion = IconMotion(Recipe.Bounce, d = 0.13f, y = -1f, a = 1.5f, ox = 12.005f, oy = 12f), fill = false)
-        path("M17 12h.01", motion = IconMotion(Recipe.Bounce, d = 0.21f, y = -1f, a = 1.5f, ox = 17.005f, oy = 12f), fill = false)
+        path("M7 12h.01", motion = IconMotion(Recipe.Bounce, d = 0.05f, y = -1f, a = 1.5f, ox = 7.005f, oy = 12f), role = SolidRole.Cut)
+        path("M12 12h.01", motion = IconMotion(Recipe.Bounce, d = 0.13f, y = -1f, a = 1.5f, ox = 12.005f, oy = 12f), role = SolidRole.Cut)
+        path("M17 12h.01", motion = IconMotion(Recipe.Bounce, d = 0.21f, y = -1f, a = 1.5f, ox = 17.005f, oy = 12f), role = SolidRole.Cut)
         path("m15 19 2 2 4-4", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 18f, oy = 19f), fill = false)
     }).also { _rectangleEllipsisCheck = it }

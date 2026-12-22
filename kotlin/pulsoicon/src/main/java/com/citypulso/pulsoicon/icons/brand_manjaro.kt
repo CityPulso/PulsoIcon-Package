@@ -18,8 +18,12 @@ val PulsoIcons.BrandManjaro: PulsoIconSpec
         rect(10f, 10f, 3.5f, 11f, 1f, 1f, motion = IconMotion(Recipe.Grow, d = 0.18f, ox = 11.75f, oy = 21f))
         rect(17f, 10f, 4f, 11f, 1f, 1f, motion = IconMotion(Recipe.Grow, d = 0.26f, ox = 19f, oy = 21f))
     }, solid = {
-        rect(3f, 3f, 4f, 18f, 1f, 1f, motion = IconMotion(Recipe.Grow, ox = 5f, oy = 21f))
-        rect(10f, 3f, 11f, 4f, 1f, 1f, motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 10f, oy = 5f))
+        path("M4 4L6 4L6 20L4 20Z", motion = IconMotion(Recipe.Grow, ox = 5f, oy = 21f))
+        path("M11 4L20 4L20 6L11 6Z", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 10f, oy = 5f))
+        path("M11 11L12.5 11L12.5 20L11 20Z", motion = IconMotion(Recipe.Grow, d = 0.18f, ox = 11.75f, oy = 21f))
+        path("M18 11L20 11L20 20L18 20Z", motion = IconMotion(Recipe.Grow, d = 0.26f, ox = 19f, oy = 21f))
+        rect(3f, 3f, 4f, 18f, 1f, 1f, motion = IconMotion(Recipe.Grow, ox = 5f, oy = 21f), fill = false)
+        rect(10f, 3f, 11f, 4f, 1f, 1f, motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 10f, oy = 5f), fill = false)
         rect(10f, 10f, 3.5f, 11f, 1f, 1f, motion = IconMotion(Recipe.Grow, d = 0.18f, ox = 11.75f, oy = 21f), fill = false)
         rect(17f, 10f, 4f, 11f, 1f, 1f, motion = IconMotion(Recipe.Grow, d = 0.26f, ox = 19f, oy = 21f), fill = false)
     }).also { _brandManjaro = it }

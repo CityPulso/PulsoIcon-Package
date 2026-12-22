@@ -23,7 +23,7 @@ val PulsoIcons.BuildingSkyscraper: PulsoIconSpec
         path("M9 18l0 .01", motion = IconMotion(Recipe.Pop, ox = 9f, oy = 18f))
     }, solid = {
         path("M3 21l18 0", fill = false)
-        path("M5 21v-14l8 -4v18")
+        path("M5 21v-14l8 -4v18Z")
         path("M19 21v-10l-6 -4", fill = false)
         path("M9 9l0 .01", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 9f, oy = 9f), role = SolidRole.Line)
         path("M9 12l0 .01", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 9f, oy = 12f), role = SolidRole.Line)

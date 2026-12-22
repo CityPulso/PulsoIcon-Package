@@ -19,10 +19,14 @@ val PulsoIcons.BrandEnvoyProxy: PulsoIconSpec
         path("M8 11.5 5 13.2v3.5L8 18.5l3-1.7", motion = IconMotion(Recipe.Slide, d = 0.08f, x = 1f, a = 1f))
         path("M4 15.5 2.5 16.5v2", motion = IconMotion(Recipe.Slide, d = 0.14f, x = 1f, a = 0.6f))
     }, solid = {
-        polygon(floatArrayOf(15f, 4.5f, 20.63f, 7.75f, 20.63f, 14.25f, 15f, 17.5f, 9.37f, 14.25f, 9.37f, 7.75f), motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
-        path("M15 11v 6.5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), role = SolidRole.Line)
-        path("M15 11L9.4 7.75", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), role = SolidRole.Line)
-        path("M15 11l 5.6 -3.25", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), role = SolidRole.Line)
+        path("M15 5.63L18.63 7.75L15 9.88L11.38 7.75Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
+        path("M10.38 9.5L14 11.63L14 15.75L10.38 13.63Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
+        path("M19.63 9.5L19.63 13.63L16 15.75L16 11.63Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
+        path("M8.38 12.38L8.38 14.5L8.5 14.75L8.88 15.13L10.38 16L8.5 17.13L7.88 17.25L6 16.13L6 13.75L6.63 13.5Z", motion = IconMotion(Recipe.Slide, d = 0.08f, x = 1f, a = 1f))
+        polygon(floatArrayOf(15f, 4.5f, 20.63f, 7.75f, 20.63f, 14.25f, 15f, 17.5f, 9.37f, 14.25f, 9.37f, 7.75f), motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), fill = false)
+        path("M11.66 15.57L9.37 14.25L9.37 11.5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), role = SolidRole.Cut)
+        path("M15 11v6.5M15 11 9.4 7.75M15 11l5.6-3.25", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), role = SolidRole.Line)
         path("M8 11.5 5 13.2v3.5L8 18.5l3-1.7", motion = IconMotion(Recipe.Slide, d = 0.08f, x = 1f, a = 1f), fill = false)
+        path("M5 15.45L5 15.95", motion = IconMotion(Recipe.Slide, d = 0.08f, x = 1f, a = 1f), role = SolidRole.Cut)
         path("M4 15.5 2.5 16.5v2", motion = IconMotion(Recipe.Slide, d = 0.14f, x = 1f, a = 0.6f), fill = false)
     }).also { _brandEnvoyProxy = it }

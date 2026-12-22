@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _chalkboardTeacher: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.ChalkboardTeacher: PulsoIconSpec
         path("M12 14a2 2 0 1 0 4.001 -.001a2 2 0 0 0 -4.001 .001", motion = IconMotion(Recipe.Float, a = 1f, ox = 14f, oy = 14f))
         path("M17 19a2 2 0 0 0 -2 -2h-2a2 2 0 0 0 -2 2", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 19f))
     }, solid = {
-        path("M8 19h-3a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v11a1 1 0 0 1 -1 1", fill = false)
-        path("M12 14a2 2 0 1 0 4.001 -.001a2 2 0 0 0 -4.001 .001", motion = IconMotion(Recipe.Float, a = 1f, ox = 14f, oy = 14f))
-        path("M17 19a2 2 0 0 0 -2 -2h-2a2 2 0 0 0 -2 2", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 19f), fill = false)
+        path("M8 19h-3a2 2 0 0 1 -2 -2v-10a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v11a1 1 0 0 1 -1 1Z")
+        path("M12 14a2 2 0 1 0 4.001 -.001a2 2 0 0 0 -4.001 .001", motion = IconMotion(Recipe.Float, a = 1f, ox = 14f, oy = 14f), role = SolidRole.Cut)
+        path("M17 19a2 2 0 0 0 -2 -2h-2a2 2 0 0 0 -2 2", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 19f), role = SolidRole.Line)
     }).also { _chalkboardTeacher = it }

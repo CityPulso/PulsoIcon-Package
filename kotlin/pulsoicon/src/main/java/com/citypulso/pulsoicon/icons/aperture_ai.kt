@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _apertureAi: PulsoIconSpec? = null
@@ -22,12 +23,12 @@ val PulsoIcons.ApertureAi: PulsoIconSpec
         path("m13.7 10-4.6 7.95", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f))
         path("M19 22a4 4 0 0 1 3-3 4 4 0 0 1-3-3 4 4 0 0 1-3 3 4 4 0 0 1 3 3", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 19f, oy = 19f))
     }, solid = {
-        circle(10f, 10f, 8f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 10f, oy = 10f), fill = false)
-        path("m11.85 6.8 4.59 7.95", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), fill = false)
-        path("M8.15 6.8h9.19", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), fill = false)
-        path("m6.3 10 4.6-7.95", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), fill = false)
-        path("M8.15 13.2 3.56 5.25", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), fill = false)
-        path("M11.85 13.2H2.66", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), fill = false)
-        path("m13.7 10-4.6 7.95", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), fill = false)
-        path("M19 22a4 4 0 0 1 3-3 4 4 0 0 1-3-3 4 4 0 0 1-3 3 4 4 0 0 1 3 3", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 19f, oy = 19f), fill = false)
+        circle(10f, 10f, 8f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 10f, oy = 10f))
+        path("m11.85 6.8 4.59 7.95", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), role = SolidRole.Line)
+        path("M8.15 6.8h9.19", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), role = SolidRole.Line)
+        path("m6.3 10 4.6-7.95", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), role = SolidRole.Line)
+        path("M8.15 13.2 3.56 5.25", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), role = SolidRole.Line)
+        path("M11.85 13.2H2.66", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), role = SolidRole.Line)
+        path("m13.7 10-4.6 7.95", motion = IconMotion(Recipe.Spin, a = 60f, ox = 10f, oy = 10f), role = SolidRole.Line)
+        path("M19 22a4 4 0 0 1 3-3 4 4 0 0 1-3-3 4 4 0 0 1-3 3 4 4 0 0 1 3 3", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 19f, oy = 19f))
     }).also { _apertureAi = it }

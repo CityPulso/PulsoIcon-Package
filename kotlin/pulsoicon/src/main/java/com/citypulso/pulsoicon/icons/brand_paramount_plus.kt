@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandParamountPlus: PulsoIconSpec? = null
@@ -18,11 +17,11 @@ val PulsoIcons.BrandParamountPlus: PulsoIconSpec
         path("M5.9 15.5h.01M8.5 12.9h.01M12 12h.01M15.5 12.9h.01M18.1 15.5h.01", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 15f))
         path("M8 19l3.5-3.5 1 .8 1-1.3L17 19", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 12f, oy = 19f))
     }, solid = {
-        path("M2.5 19a9.5 9.5 0 0 1 19 0", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 19f))
-        path("M5.9 15.5h 0.01", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 15f), role = SolidRole.Line)
-        path("M8.5 12.9h 0.01", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 15f), role = SolidRole.Line)
-        path("M12 12h 0.01", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 15f), role = SolidRole.Line)
-        path("M15.5 12.9h 0.01", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 15f), role = SolidRole.Line)
-        path("M18.1 15.5h 0.01", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 15f), role = SolidRole.Line)
-        path("M8 19l3.5-3.5 1 .8 1-1.3L17 19", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 12f, oy = 19f), role = SolidRole.Line)
+        path("M2.5 19a9.5 9.5 0 0 1 19 0", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 19f), fill = false)
+        path("M5.9 15.5h 0.01", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 15f), fill = false)
+        path("M8.5 12.9h 0.01", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 15f), fill = false)
+        path("M12 12h 0.01", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 15f), fill = false)
+        path("M15.5 12.9h 0.01", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 15f), fill = false)
+        path("M18.1 15.5h 0.01", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 12f, oy = 15f), fill = false)
+        path("M8 19l3.5-3.5 1 .8 1-1.3L17 19", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 12f, oy = 19f), fill = false)
     }).also { _brandParamountPlus = it }

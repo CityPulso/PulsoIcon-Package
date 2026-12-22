@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _coinsSwap: PulsoIconSpec? = null
@@ -18,12 +19,13 @@ val PulsoIcons.CoinsSwap: PulsoIconSpec
         path("M22 17C22 18.6569 20.6569 20 19 20H17M17 20L19 18M17 20L19 22", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f))
         path("M2 7C2 5.34315 3.34315 4 5 4H7M7 4L5 6M7 4L5 2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f))
     }, solid = {
+        path("M15.13 3L15.88 3L16 3.13L17.13 3.25L18.5 3.88L19 4.25L20.13 5.5L20.75 6.88L20.88 8L21 8.13L21 8.88L20.88 9L20.75 10.13L20.13 11.5L19.75 12L18.5 13.13L17.13 13.75L16 13.88L15.88 14L15.25 12.13L14 10.38L12.88 9.38L11.88 8.75L10 8.13L10.13 8L10.25 6.88L10.88 5.5L11.25 5L12.5 3.88L13.88 3.25L15 3.13Z", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f))
+        path("M8.13 10L8.88 10L9 10.13L10.13 10.25L11.5 10.88L12 11.25L13.13 12.5L13.75 13.88L13.88 15L14 15.13L14 15.88L13.88 16L13.75 17.13L13.13 18.5L12.75 19L11.5 20.13L10.13 20.75L9 20.88L8.88 21L8.13 21L8 20.88L6.88 20.75L5.5 20.13L5 19.75L3.88 18.5L3.25 17.13L3.13 16L3 15.88L3 15.13L3.13 15L3.25 13.88L3.88 12.5L4.25 12L5.5 10.88L6.88 10.25L8 10.13Z", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1f))
         path("M9.01894 9C9.00639 8.83498 9 8.66824 9 8.5C9 4.91015 11.9101 2 15.5 2C19.0899 2 22 4.91015 22 8.5C22 12.0899 19.0899 15 15.5 15C15.3318 15 15.165 14.9936 15 14.9811", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f), fill = false)
-        path("M8.5 22C4.91015 22 2 19.0899 2 15.5C2 11.9101 4.91015 9 8.5 9C12.0899 9 15 11.9101 15 15.5C15 19.0899 12.0899 22 8.5 22Z", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1f))
-        path("M22 17C 22 18.6569 20.6569 20 19 20 H 17", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f), fill = false)
-        path("M17 20L 19 18", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f), fill = false)
-        path("M17 20L 19 22", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f), fill = false)
-        path("M2 7C 2 5.34315 3.34315 4 5 4 H 7", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f), fill = false)
-        path("M7 4L 5 6", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f), fill = false)
-        path("M7 4L 5 2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f), fill = false)
+        path("M9.02 9L9.01 8.81", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f), role = SolidRole.Cut)
+        path("M15.19 14.99L15 14.98", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1f), role = SolidRole.Cut)
+        path("M8.5 22C4.91015 22 2 19.0899 2 15.5C2 11.9101 4.91015 9 8.5 9C12.0899 9 15 11.9101 15 15.5C15 19.0899 12.0899 22 8.5 22Z", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1f), fill = false)
+        path("M8.94 9.04L9.81 9.13L11.03 9.51L12.13 10.11L13.1 10.9L13.89 11.87L14.49 12.97L14.87 14.19L14.96 15.06", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1f), role = SolidRole.Cut)
+        path("M22 17C22 18.6569 20.6569 20 19 20H17M17 20L19 18M17 20L19 22", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -1f, a = 1.5f), fill = false)
+        path("M2 7C2 5.34315 3.34315 4 5 4H7M7 4L5 6M7 4L5 2", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f), fill = false)
     }).also { _coinsSwap = it }

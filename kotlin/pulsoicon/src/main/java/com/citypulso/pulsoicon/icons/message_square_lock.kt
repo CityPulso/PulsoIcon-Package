@@ -17,7 +17,7 @@ val PulsoIcons.MessageSquareLock: PulsoIconSpec
         path("M20 15v-2a2 2 0 0 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.1f, ox = 18f, oy = 13f))
         rect(14f, 15f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.2f, a = 0.8f, ox = 18f, oy = 17.5f))
     }, solid = {
-        path("M22 8.5V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v16.286a.71.71 0 0 0 1.212.502l2.202-2.202A2 2 0 0 1 6.828 19H10", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12.498f), fill = false)
-        path("M20 15v-2a2 2 0 0 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.1f, ox = 18f, oy = 13f))
+        path("M22 8.5V5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v16.286a.71.71 0 0 0 1.212.502l2.202-2.202A2 2 0 0 1 6.828 19H10L10 8.5Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12.498f))
+        path("M20 15v-2a2 2 0 0 0-4 0v2", motion = IconMotion(Recipe.Lift, d = 0.1f, ox = 18f, oy = 13f), fill = false)
         rect(14f, 15f, 8f, 5f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.2f, a = 0.8f, ox = 18f, oy = 17.5f))
     }).also { _messageSquareLock = it }

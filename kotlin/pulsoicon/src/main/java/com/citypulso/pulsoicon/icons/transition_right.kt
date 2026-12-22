@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _transitionRight: PulsoIconSpec? = null
@@ -18,8 +19,9 @@ val PulsoIcons.TransitionRight: PulsoIconSpec
         path("M9 12h8", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 2f))
         path("M14 15l3 -3l-3 -3", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 2f))
     }, solid = {
+        path("M6 4L7.13 4.38L7.63 4.88L8 6L8 18L7.63 19.13L7.13 19.63L6 20L4.88 19.63L4.38 19.13L4 18L4 6L4.38 4.88L4.88 4.38Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 6f, oy = 12f))
         path("M18 3a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3", fill = false)
         path("M3 18v-12a3 3 0 1 1 6 0v12a3 3 0 0 1 -6 0", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 6f, oy = 12f), fill = false)
-        path("M9 12h8", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 2f), fill = false)
+        path("M9 12h8", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 2f), role = SolidRole.Line)
         path("M14 15l3 -3l-3 -3", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 2f), fill = false)
     }).also { _transitionRight = it }

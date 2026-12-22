@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _basketball: PulsoIconSpec? = null
@@ -19,5 +20,9 @@ val PulsoIcons.Basketball: PulsoIconSpec
         path("M5 5a10 10 0 0 1 0 14", motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 12f, oy = 12f))
         path("M19 5a10 10 0 0 0 0 14", motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M5.963 4.349a9.701 9.701 0 0 1 4.875-2.03 0.375 0.375 0 0 1 0.417 0.375V11.25H8.972A9.728 9.728 0 0 0 5.942 4.916 0.375 0.375 0 0 1 5.963 4.349ZM4.313 6.007a9.704 9.704 0 0 0-1.996 4.824 0.375 0.375 0 0 0 0.375 0.419H7.465A8.237 8.237 0 0 0 4.865 5.962 0.375 0.375 0 0 0 4.313 6.007ZM18.038 4.349a9.701 9.701 0 0 0-4.875-2.03 0.375 0.375 0 0 0-0.417 0.375V11.25h2.278a9.728 9.728 0 0 1 3.03-6.334A0.375 0.375 0 0 0 18.038 4.349Zm3.643 6.482A9.704 9.704 0 0 0 19.688 6.007a0.375 0.375 0 0 0-0.549-0.045A8.237 8.237 0 0 0 16.535 11.25h4.773A0.375 0.375 0 0 0 21.681 10.831ZM2.319 13.169A9.704 9.704 0 0 0 4.313 17.993a0.375 0.375 0 0 0 0.549 0.045A8.237 8.237 0 0 0 7.465 12.75H2.692A0.375 0.375 0 0 0 2.319 13.169ZM19.688 17.993a9.704 9.704 0 0 0 1.996-4.824 0.375 0.375 0 0 0-0.375-0.419H16.535a8.237 8.237 0 0 0 2.601 5.288A0.375 0.375 0 0 0 19.688 17.993ZM5.963 19.651a9.701 9.701 0 0 0 4.875 2.03 0.375 0.375 0 0 0 0.417-0.375V12.75H8.972a9.728 9.728 0 0 1-3.03 6.334A0.375 0.375 0 0 0 5.963 19.651ZM15.028 12.75H12.75v8.558a0.375 0.375 0 0 0 0.417 0.375 9.701 9.701 0 0 0 4.875-2.03 0.375 0.375 0 0 0 0.021-0.567A9.728 9.728 0 0 1 15.028 12.75Z", motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 12f, oy = 12f), stroke = false)
+        circle(12f, 12f, 10f, motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 12f, oy = 12f))
+        path("M12 2v20", motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M2 12h20", motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M5 5a10 10 0 0 1 0 14", motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M19 5a10 10 0 0 0 0 14", motion = IconMotion(Recipe.Roll, x = 1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _basketball = it }

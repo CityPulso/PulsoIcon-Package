@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandPython: PulsoIconSpec? = null
@@ -19,8 +18,8 @@ val PulsoIcons.BrandPython: PulsoIconSpec
         path("M12 22c3.5 0 5-1 5-3v-3h-5v-1h7c2 0 3-1.5 3-4s-1-4-3-4h-2v3a3 3 0 0 1-3 3h-4a3 3 0 0 0-3 3v3c0 2 1.5 3 5 3z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 14.5f, oy = 14.5f))
         path("M14.5 19h.01", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 14.5f, oy = 14.5f))
     }, solid = {
-        path("M12 2c-3.5 0-5 1-5 3v3h5v1H5c-2 0-3 1.5-3 4s1 4 3 4h2v-3a3 3 0 0 1 3-3h4a3 3 0 0 0 3-3V5c0-2-1.5-3-5-3z", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 9.5f, oy = 9.5f))
-        path("M9.5 5h.01", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 9.5f, oy = 9.5f), role = SolidRole.Line)
-        path("M12 22c3.5 0 5-1 5-3v-3h-5v-1h7c2 0 3-1.5 3-4s-1-4-3-4h-2v3a3 3 0 0 1-3 3h-4a3 3 0 0 0-3 3v3c0 2 1.5 3 5 3z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 14.5f, oy = 14.5f))
-        path("M14.5 19h.01", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 14.5f, oy = 14.5f), role = SolidRole.Line)
+        path("M12 2c-3.5 0-5 1-5 3v3h5v1H5c-2 0-3 1.5-3 4s1 4 3 4h2v-3a3 3 0 0 1 3-3h4a3 3 0 0 0 3-3V5c0-2-1.5-3-5-3z", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 9.5f, oy = 9.5f), fill = false)
+        path("M9.5 5h.01", motion = IconMotion(Recipe.Slide, x = -1f, y = -1f, a = 1f, ox = 9.5f, oy = 9.5f), fill = false)
+        path("M12 22c3.5 0 5-1 5-3v-3h-5v-1h7c2 0 3-1.5 3-4s-1-4-3-4h-2v3a3 3 0 0 1-3 3h-4a3 3 0 0 0-3 3v3c0 2 1.5 3 5 3z", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 14.5f, oy = 14.5f), fill = false)
+        path("M14.5 19h.01", motion = IconMotion(Recipe.Slide, x = 1f, y = 1f, a = 1f, ox = 14.5f, oy = 14.5f), fill = false)
     }).also { _brandPython = it }

@@ -22,6 +22,6 @@ val PulsoIcons.MopedFront: PulsoIconSpec
         circle(12f, 5f, 2f, motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 12f, oy = 5f))
         path("M4 5h6", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 12f), fill = false)
         path("M14 5h6", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 12f), fill = false)
-        path("M8 18v-6a4 4 0 0 1 8 0v6", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 12f), fill = false)
+        path("M8 18v-6a4 4 0 0 1 8 0v6Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 12f))
         rect(10f, 13f, 4f, 8f, 2f, 2f, motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.1f, ox = 12f, oy = 21f))
     }).also { _mopedFront = it }

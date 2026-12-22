@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _handPinch: PulsoIconSpec? = null
@@ -19,9 +18,8 @@ val PulsoIcons.HandPinch: PulsoIconSpec
         path("M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2a7 7 0 0 1-7-7", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 16f))
         circle(7f, 11f, 3f, motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.3f, ox = 7f, oy = 11f))
     }, solid = {
-        path("M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 16f), role = SolidRole.Line)
+        path("M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 16f), fill = false)
         path("M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v6", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 16f), fill = false)
-        path("M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2a7 7 0 0 1-7-7", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 16f))
+        path("M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2a7 7 0 0 1-7-7L18 15Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 14f, oy = 16f))
         circle(7f, 11f, 3f, motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.3f, ox = 7f, oy = 11f))
-        circle(7f, 11f, 5f, motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.3f, ox = 7f, oy = 11f), role = SolidRole.Cut)
     }).also { _handPinch = it }

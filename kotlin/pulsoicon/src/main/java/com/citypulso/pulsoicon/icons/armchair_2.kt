@@ -20,7 +20,7 @@ val PulsoIcons.Armchair2: PulsoIconSpec
         path("M17 19v2")
     }, solid = {
         path("M5 10v-4a3 3 0 0 1 3 -3h8a3 3 0 0 1 3 3v4", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 19f), fill = false)
-        path("M16 15v-2a3 3 0 1 1 3 3v3h-14v-3a3 3 0 1 1 3 -3v2", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 19f), fill = false)
+        path("M16 15v-2a3 3 0 1 1 3 3v3h-14v-3a3 3 0 1 1 3 -3v2Z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 19f))
         path("M8 12h8", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 19f), fill = false)
         path("M7 19v2", fill = false)
         path("M17 19v2", fill = false)

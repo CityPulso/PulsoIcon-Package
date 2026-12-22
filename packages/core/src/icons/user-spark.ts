@@ -1,0 +1,10 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "user-spark" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const UserSpark = icon("UserSpark", "user-spark", {
+  nodes: [
+    ["path", { d: "M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" }],
+    ["path", { d: "M6 21v-2c0 -2.209 1.791 -4 4 -4h4c.241 0 .477 .021 .706 .062" }],
+    ["path", { d: "M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5" }, { r: "twinkle", o: [19, 19] }],
+  ],
+});

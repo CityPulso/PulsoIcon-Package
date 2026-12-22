@@ -16,6 +16,8 @@ val PulsoIcons.CaretLeftRight: PulsoIconSpec
         path("M14 18l6 -6l-6 -6v12", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 17f, oy = 12f))
         path("M10 18l-6 -6l6 -6v12", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f, ox = 7f, oy = 12f))
     }, solid = {
+        path("M9 8.38L9 15.63L5.38 12Z", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f, ox = 7f, oy = 12f))
+        path("M15 8.38L18.63 12L15 15.63Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 17f, oy = 12f))
         path("M14 18l6 -6l-6 -6v12", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 17f, oy = 12f), fill = false)
         path("M10 18l-6 -6l6 -6v12", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f, ox = 7f, oy = 12f), fill = false)
     }).also { _caretLeftRight = it }

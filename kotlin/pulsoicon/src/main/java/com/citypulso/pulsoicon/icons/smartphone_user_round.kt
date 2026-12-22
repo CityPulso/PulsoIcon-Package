@@ -19,8 +19,9 @@ val PulsoIcons.SmartphoneUserRound: PulsoIconSpec
         path("M22 22a4 4 0 00-8 0", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 1f, ox = 18f, oy = 20f))
         circle(18f, 15f, 3f, motion = IconMotion(Recipe.Float, d = 0.05f, a = 1.5f, ox = 18f, oy = 15f))
     }, solid = {
+        path("M5.88 3L16.13 3L16.5 3.13L16.88 3.5L17 3.88L17 8.25L17.63 8.88L13 8.88L12.88 9L12.38 9L11.88 9.25L11.25 9.88L11 10.38L11 10.88L10.88 11L10.88 17L10.5 17.13L10 17.75L10.13 18.5L10.5 18.88L10.88 19L10.88 21.63L10.25 21L5.88 21L5.5 20.88L5.13 20.5L5 20.13L5 3.88L5.13 3.5L5.5 3.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 11f, oy = 12f))
         path("M10 22H6a2 2 0 01-2-2V4a2 2 0 012-2h10a2 2 0 012 2v4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 11f, oy = 12f), fill = false)
-        path("M11 18h.01", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 11f, oy = 12f), fill = false)
+        path("M11 18h.01", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 11f, oy = 12f), role = SolidRole.Cut)
         path("M22 22a4 4 0 00-8 0", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 1f, ox = 18f, oy = 20f))
         circle(18f, 15f, 3f, motion = IconMotion(Recipe.Float, d = 0.05f, a = 1.5f, ox = 18f, oy = 15f))
         circle(18f, 15f, 5f, motion = IconMotion(Recipe.Float, d = 0.05f, a = 1.5f, ox = 18f, oy = 15f), role = SolidRole.Cut)

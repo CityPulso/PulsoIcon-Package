@@ -21,9 +21,11 @@ val PulsoIcons.PackageOff: PulsoIconSpec
         path("M16 5.25l-4.35 2.447m-2.564 1.442l-1.086 .611", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f))
-        path("M12 22V12", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        polyline(floatArrayOf(3.29f, 7f, 12f, 12f, 20.71f, 7f), motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("m7.5 4.27 9 5.15", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M8.812 4.793l 3.188 -1.793 l 8 4.5 v 8.5L17.718 17.784l -5.718 3.216 l -8 -4.5 v -9 l 2.223 -1.25Z", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f))
+        path("M14.543 10.57l5.457 -3.07", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 12v9", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 12l-8 -4.5", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M16 5.25l -4.35 2.447", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M9.086 9.139l -1.086 0.611", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _packageOff = it }

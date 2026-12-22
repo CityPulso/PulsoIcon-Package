@@ -23,7 +23,7 @@ val PulsoIcons.Syringe: PulsoIconSpec
     }, solid = {
         path("m18 2 4 4", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1.5f, ox = 18f, oy = 6f), fill = false)
         path("m17 7 3-3", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1.5f, ox = 18f, oy = 6f), fill = false)
-        path("M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.04f, ox = 10.5f, oy = 13.5f))
+        path("M19 9 8.7 19.3c-1 1-2.5 1-3.4 0l-.6-.6c-1-1-1-2.5 0-3.4L15 5L15 9Z", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.04f, ox = 10.5f, oy = 13.5f))
         path("m9 11 4 4", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.04f, ox = 10.5f, oy = 13.5f), role = SolidRole.Line)
         path("m5 19-3 3", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.04f, ox = 10.5f, oy = 13.5f), fill = false)
         path("m14 4 6 6", motion = IconMotion(Recipe.Slide, x = -1f, y = 1f, a = 1.5f, ox = 18f, oy = 6f), fill = false)

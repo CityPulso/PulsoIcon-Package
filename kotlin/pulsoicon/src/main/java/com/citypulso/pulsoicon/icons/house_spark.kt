@@ -18,8 +18,9 @@ val PulsoIcons.HouseSpark: PulsoIconSpec
         path("M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2")
         path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 19f))
     }, solid = {
+        path("M19 17.75L20.25 19L19 20.25L17.75 19Z", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 19f))
         path("M5 12h-2l9 -9l9 9h-2", fill = false)
         path("M5 12v7a2 2 0 0 0 2 2h5", fill = false)
         path("M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2", fill = false)
-        path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 19f))
+        path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 19f), fill = false)
     }).also { _houseSpark = it }

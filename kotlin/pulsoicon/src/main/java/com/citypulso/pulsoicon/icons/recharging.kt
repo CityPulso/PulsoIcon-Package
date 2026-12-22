@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _recharging: PulsoIconSpec? = null
@@ -33,6 +32,6 @@ val PulsoIcons.Recharging: PulsoIconSpec
         path("M20.814 13.791a9 9 0 0 0 0 -3.508", fill = false)
         path("M19.5 7.038a9 9 0 0 0 -2.47 -2.495", fill = false)
         path("M13.791 3.186a9 9 0 0 0 -3.508 -.02", fill = false)
-        path("M12 8l-2 4h4l-2 4", motion = IconMotion(Recipe.Flicker, d = 0.3f), role = SolidRole.Line)
-        path("M12 21a9 9 0 0 0 0 -18", motion = IconMotion(Recipe.Draw))
+        path("M12 8l-2 4h4l-2 4", motion = IconMotion(Recipe.Flicker, d = 0.3f), fill = false)
+        path("M12 21a9 9 0 0 0 0 -18", motion = IconMotion(Recipe.Draw), fill = false)
     }).also { _recharging = it }

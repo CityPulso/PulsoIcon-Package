@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _chartBarPopular: PulsoIconSpec? = null
@@ -18,8 +19,15 @@ val PulsoIcons.ChartBarPopular: PulsoIconSpec
         path("M15 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 18f, oy = 20f))
         path("M4 20h14")
     }, solid = {
-        path("M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6", motion = IconMotion(Recipe.Grow, ox = 6f, oy = 20f))
-        path("M9 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 20f))
-        path("M15 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 18f, oy = 20f))
+        path("M16 5L20 5L20 19L16 19Z", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 18f, oy = 20f))
+        path("M10 9L14 9L14 19L10 19Z", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 20f))
+        path("M4 13L8 13L8 19L4 19Z", motion = IconMotion(Recipe.Grow, ox = 6f, oy = 20f))
+        path("M3 13a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -6", motion = IconMotion(Recipe.Grow, ox = 6f, oy = 20f), fill = false)
+        path("M8.71 12.29L8.92 12.62L9 13L9 19L8.92 19.38", motion = IconMotion(Recipe.Grow, ox = 6f, oy = 20f), role = SolidRole.Cut)
+        path("M9 9a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -10", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 20f), fill = false)
+        path("M14.71 8.29L14.92 8.62L15 9L15 19L14.92 19.38", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M9.08 19.38L9 19L9 12", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M15 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v14a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -14", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 18f, oy = 20f), fill = false)
+        path("M15.08 19.38L15 19L15 8", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 18f, oy = 20f), role = SolidRole.Cut)
         path("M4 20h14", fill = false)
     }).also { _chartBarPopular = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _gamepadButtonX: PulsoIconSpec? = null
@@ -20,10 +21,11 @@ val PulsoIcons.GamepadButtonX: PulsoIconSpec
         path("m6.5 9.5 4 5", motion = IconMotion(Recipe.Press, a = 0.12f, ox = 8.5f, oy = 12f))
         path("m10.5 9.5-4 5", motion = IconMotion(Recipe.Press, a = 0.12f, ox = 8.5f, oy = 12f))
     }, solid = {
+        path("M8.5 7L8.63 7.13L10.38 7.38L11.38 8.13L11.75 8.25L12.25 8.75L12.38 9.13L13.13 10.13L13.25 11.25L13.5 12L13.38 12.13L13.13 13.88L12.38 14.88L12.25 15.25L11.75 15.75L11.38 15.88L10.38 16.63L9.25 16.75L8.5 17L8.38 16.88L6.63 16.63L5.63 15.88L5.25 15.75L4.75 15.25L4.63 14.88L3.88 13.88L3.75 12.75L3.5 12L3.63 11.88L3.88 10.13L4.63 9.13L4.75 8.75L5.25 8.25L5.63 8.13L6.63 7.38L7.75 7.25Z", motion = IconMotion(Recipe.Press, a = 0.12f, ox = 8.5f, oy = 12f))
         circle(20.5f, 12f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 20.5f, oy = 12f), fill = false)
-        circle(15f, 4f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.21f, ox = 15f, oy = 4f))
-        circle(15f, 20f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.27f, ox = 15f, oy = 20f))
+        circle(15f, 4f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.21f, ox = 15f, oy = 4f), fill = false)
+        circle(15f, 20f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.27f, ox = 15f, oy = 20f), fill = false)
         circle(8.5f, 12f, 6f, motion = IconMotion(Recipe.Press, a = 0.12f, ox = 8.5f, oy = 12f), fill = false)
-        path("m6.5 9.5 4 5", motion = IconMotion(Recipe.Press, a = 0.12f, ox = 8.5f, oy = 12f), fill = false)
-        path("m10.5 9.5-4 5", motion = IconMotion(Recipe.Press, a = 0.12f, ox = 8.5f, oy = 12f), fill = false)
+        path("m6.5 9.5 4 5", motion = IconMotion(Recipe.Press, a = 0.12f, ox = 8.5f, oy = 12f), role = SolidRole.Cut)
+        path("m10.5 9.5-4 5", motion = IconMotion(Recipe.Press, a = 0.12f, ox = 8.5f, oy = 12f), role = SolidRole.Cut)
     }).also { _gamepadButtonX = it }

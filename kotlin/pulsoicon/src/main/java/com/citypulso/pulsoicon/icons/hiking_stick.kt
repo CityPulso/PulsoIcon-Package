@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _hikingStick: PulsoIconSpec? = null
@@ -17,7 +18,11 @@ val PulsoIcons.HikingStick: PulsoIconSpec
         path("M16.352 11.648a1.205 1.205 0 01-1.704 0l-2.296-2.296a1.205 1.205 0 010-1.704l.72-.72a2 2 0 011.022-.546l.599-.12a2 2 0 001.569-1.57l.12-.598a2 2 0 01.546-1.022l.72-.72a1.205 1.205 0 011.704 0l2.296 2.296a1.205 1.205 0 010 1.704l-6.02 6.02a1 1 0 103 3l.201-.201A7.4 7.4 0 0021 9.93V7")
         path("m6 21-3-3", motion = IconMotion(Recipe.Fade, d = 0.15f, ox = 4.5f, oy = 19.5f))
     }, solid = {
+        path("M18.5 3L21 5.5L15.5 11L13 8.5L13.75 7.63L14.25 7.38L15.5 7.13L16.13 6.75L17 5.75L17.63 3.75Z")
+        path("M20 9.38L19.88 11.25L19.13 13.25L18.25 14.38L17.63 14.88L17.25 14.88L17.13 15L17 14.88L16.63 14.88L16.13 14.38L16.13 14L16 13.88L16.13 13.75L16.13 13.38Z")
         path("M13.5 10.5 2 22", fill = false)
         path("M16.352 11.648a1.205 1.205 0 01-1.704 0l-2.296-2.296a1.205 1.205 0 010-1.704l.72-.72a2 2 0 011.022-.546l.599-.12a2 2 0 001.569-1.57l.12-.598a2 2 0 01.546-1.022l.72-.72a1.205 1.205 0 011.704 0l2.296 2.296a1.205 1.205 0 010 1.704l-6.02 6.02a1 1 0 103 3l.201-.201A7.4 7.4 0 0021 9.93V7", fill = false)
+        path("M16.35 11.65L15.96 11.91L15.5 12", role = SolidRole.Cut)
+        path("M20.44 7.56L15.63 12.37", role = SolidRole.Cut)
         path("m6 21-3-3", motion = IconMotion(Recipe.Fade, d = 0.15f, ox = 4.5f, oy = 19.5f), fill = false)
     }).also { _hikingStick = it }

@@ -7,7 +7,7 @@
 <p align="center"><a href="https://pulsoicon.com"><strong>pulsoicon.com</strong></a>: browse all icons, try them live and copy the code</p>
 
 <p align="center">
-  <strong>9955 animated icons. Every one has its own motion.</strong><br />
+  <strong>10380 animated icons. Every one has its own motion.</strong><br />
   React icons that come alive on hover, with the names and everyday props of lucide-react.
 </p>
 
@@ -27,16 +27,16 @@ A bell rings. A calendar lifts its rings. A trash can opens its lid. A clock's h
 
 PulsoIcon gives every icon a motion written for that icon, not one effect stamped on all of them. At rest each icon is a clean 24×24 icon; it plays when someone hovers or focuses the button, link or tab it sits in.
 
-Every one of the 9955 motions is written for this set. About 3,700 icons are drawn here, including the line-art brand logos; the rest build on the shapes of [Lucide](https://lucide.dev), [Tabler Icons](https://tabler.io/icons) and [Iconoir](https://iconoir.com), which are credited in [LICENSE](https://github.com/CityPulso/PulsoIcon-Package/blob/main/LICENSE).
+Every one of the 10380 motions is written for this set. About 3,700 icons are drawn here, including the line-art brand logos; the rest build on the shapes of [Lucide](https://lucide.dev), [Tabler Icons](https://tabler.io/icons) and [Iconoir](https://iconoir.com), which are credited in [LICENSE](https://github.com/CityPulso/PulsoIcon-Package/blob/main/LICENSE).
 
 ## Why PulsoIcon
 
-- **9955 icons, each with its own motion**:
+- **10380 icons, each with its own motion**:
   - **About 3,700 drawn for this set**: about 2,770 line-art brand logos (CityPulso, GitHub, Slack, Spotify, OpenAI, Claude, TikTok, VS Code, Google Drive, …, most drawn after the logos collected by [Simple Icons](https://simpleicons.org)) and around 900 other icons, including lowercase a–z, animals, sports, 3D tools and icons drawn after [Phosphor](https://phosphoricons.com).
-  - **Built on open icon sets**: all 2020 [Lucide](https://lucide.dev) icons (as of 1.68), plus the shapes of [Tabler Icons](https://tabler.io/icons) (3.50, including 264 brand logos) and [Iconoir](https://iconoir.com) (7.12).
-  - **3042 brand logos** in all.
+  - **Built on open icon sets**: all 2020 [Lucide](https://lucide.dev) icons (as of 1.68), plus the shapes of [Tabler Icons](https://tabler.io/icons) (3.61, including 269 brand logos) and [Iconoir](https://iconoir.com) (7.12).
+  - **3047 brand logos** in all.
 - **Switch in one line**: the component names of lucide-react up to 1.68 (`Calendar`, `CalendarIcon`, aliases such as `AlertCircle`) and its everyday props (`size`, `color`, `strokeWidth`, `absoluteStrokeWidth`, `className`). Usually you only change the import; `ref` gives the animation handle, not the `<svg>` element.
-- **Ships only what you use**: every icon is its own module and the package is side-effect free, so bundlers keep the icons you import and drop the rest. Three React icons add about 16 kB minified (7 kB gzipped). They run on [Motion](https://motion.dev), which adds about 160 kB minified (57 kB gzipped) to an app that does not use it yet.
+- **Ships only what you use**: every icon is its own module and the package is side-effect free, so bundlers keep the icons you import and drop the rest. Three React icons add about 25 kB minified (10 kB gzipped). They are played by `animate()` from [Motion](https://motion.dev), which adds about 81 kB minified (31 kB gzipped) to an app that does not use it yet.
 - **Plays where people point**: hover or focus anywhere on a button, link, label, tab or menu item and its icon plays.
 - **Respects reduced motion**: nothing moves when the system asks for less motion.
 - **Two dependencies**: React and [Motion](https://motion.dev), plus `pulsoicon-core`, the icon data every PulsoIcon package shares.
@@ -47,7 +47,7 @@ Every one of the 9955 motions is written for this set. About 3,700 icons are dra
 npm install pulsoicon-react
 ```
 
-Works with React 18 or newer. [Motion](https://motion.dev) (12 or newer) is installed for you; if your app already uses Motion, PulsoIcon shares that copy.
+Works with React 18 and 19. Icons use hooks, so in the Next.js App Router import them in a Client Component (a file that starts with `"use client"`). [Motion](https://motion.dev) (12.0.8 or newer) plays the icons; it is a peer dependency that npm, pnpm and Bun install for you (with Yarn, add `motion` yourself), and an app that already uses Motion shares its copy.
 
 The same icons, props and motion are also available for [Vue, Svelte, Solid, Preact, Angular, Astro, Android and iOS](https://github.com/CityPulso/PulsoIcon-Package#packages).
 
@@ -86,7 +86,6 @@ Component names (up to Lucide 1.68) and the everyday props (`size`, `color`, `st
 
 - `ref` gives the icon's handle (`startAnimation()`, `stopAnimation()`), not the `<svg>` element.
 - `nonScalingStroke` is not supported; use `absoluteStrokeWidth`.
-- The `onAnimationStart`, `onAnimationEnd`, `onAnimationIteration`, `onDrag`, `onDragStart` and `onDragEnd` props are not accepted.
 - The `Lucide`-prefixed names (`LucideBell`) and the icons Lucide added after 1.68 are not included.
 - Lucide's helpers (`createLucideIcon`, `LucideProvider`, the `icons` object) are not included.
 
@@ -168,7 +167,7 @@ Or drive it from state with `play`. The motion starts when `play` turns `true` a
 <Heart solid color="crimson" />
 ```
 
-About 1,700 icons have a filled drawing taken from the [Tabler](https://tabler.io/icons) filled set or the [Phosphor](https://phosphoricons.com) fill weight. Their source file has a `solid` list and a "Solid from …" comment. The other icons fill their closed outline shapes and cut their inner lines out of the fill, so the details stay visible. Motions that draw a stroke on (`draw`, `redraw`, …) pop in instead on filled shapes.
+Most solid drawings are derived from the outline: closed shapes are filled, a body opened for a badge is filled with a bite taken out where the badge sits, an "-off" icon is its whole shape with the slash cut through it, and inner lines are cut out of the fill so the details stay visible. Letters, digits and plain lines stay strokes. About 1,550 icons have a `solid` list of their own in their source file: about 980 drawn from the regions their outline encloses (`npx tsx scripts/solid-regions.ts`, for bodies made of several strokes), and about 500 taken from the [Tabler](https://tabler.io/icons) filled set or the [Phosphor](https://phosphoricons.com) fill weight (marked with a "Solid from …" comment where the licence asks for it). `preview/shared/solid-review.json` records which solids have been checked. Motions that draw a stroke on (`draw`, `redraw`, …) pop in instead on filled shapes.
 
 ## Finding icons
 
@@ -184,7 +183,7 @@ All product names, logos and brands are the property of their respective owners 
 
 ### All icons at once
 
-For icon pickers and galleries, `pulsoicon-react/all` exports every icon by its kebab-case name. It pulls in all 9955 icons, so use it only where you need the full set:
+For icon pickers and galleries, `pulsoicon-react/all` exports every icon by its kebab-case name. It pulls in all 10380 icons, so use it only where you need the full set:
 
 ```tsx
 import { ICON_NAMES, ICONS } from "pulsoicon-react/all";

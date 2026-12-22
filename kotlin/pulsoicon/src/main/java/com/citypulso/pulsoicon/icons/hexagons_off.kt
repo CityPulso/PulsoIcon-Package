@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _hexagonsOff: PulsoIconSpec? = null
@@ -19,11 +20,12 @@ val PulsoIcons.HexagonsOff: PulsoIconSpec
         path("M15.345 11.328l.655 -.328l4 2v3m-1.334 2.667l-2.666 1.333l-4 -2", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 16f, oy = 15f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M4 18v-5l4 -2l4 2v5l-4 2l-4 -2", motion = IconMotion(Recipe.Pop, ox = 8f, oy = 15f))
-        path("M8 11v -3", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 12f, oy = 8f), fill = false)
-        path("M9.332 5.334l 2.668 -1.334 l 4 2 v 5", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 12f, oy = 8f), fill = false)
-        path("M12 13l.661 -.331", fill = false)
-        path("M15.345 11.328l 0.655 -0.328 l 4 2 v 3", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 16f, oy = 15f), fill = false)
-        path("M18.666 18.667l -2.666 1.333 l -4 -2", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 16f, oy = 15f), fill = false)
+        path("M8 12.13L11 13.63L11 17.38L8 18.88L5 17.38L5 13.63Z", motion = IconMotion(Recipe.Pop, ox = 8f, oy = 15f))
+        path("M13 14.38L17 18.38L16.88 18.5L16.63 18.5L16 18.88L13 17.38Z", motion = IconMotion(Recipe.Draw, d = 0.2f))
+        path("M4 18v-5l4 -2l4 2v5l-4 2l-4 -2", motion = IconMotion(Recipe.Pop, ox = 8f, oy = 15f), fill = false)
+        path("M8.44 11.22L12 13L12 17.5", motion = IconMotion(Recipe.Pop, ox = 8f, oy = 15f), role = SolidRole.Cut)
+        path("M8 11v-3m1.332 -2.666l2.668 -1.334l4 2v5", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 12f, oy = 8f), fill = false)
+        path("M12 13l.661 -.331", role = SolidRole.Line)
+        path("M15.345 11.328l.655 -.328l4 2v3m-1.334 2.667l-2.666 1.333l-4 -2", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 16f, oy = 15f), fill = false)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _hexagonsOff = it }

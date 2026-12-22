@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _clipboardPenLine: PulsoIconSpec? = null
@@ -19,9 +20,11 @@ val PulsoIcons.ClipboardPenLine: PulsoIconSpec
         path("M8 18h1", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f))
         path("M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 14f, oy = 17f))
     }, solid = {
-        rect(8f, 2f, 8f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f))
-        path("M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f), fill = false)
-        path("M16 4h2a2 2 0 0 1 1.73 1", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f), fill = false)
+        path("M9 3L15 3L15 5L9 5Z", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f))
+        path("M19.88 10L20 10.13L20.38 10.13L20.88 10.63L20.88 11L21 11.13L20.63 12L16.75 15.88L16.38 16.13L14.25 16.75L14.88 14.63L15.13 14.25L19 10.38Z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 14f, oy = 17f))
+        rect(8f, 2f, 8f, 4f, 1f, 1f, motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4f), fill = false)
+        path("M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f), role = SolidRole.Line)
+        path("M16 4h2a2 2 0 0 1 1.73 1", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f), role = SolidRole.Line)
         path("M8 18h1", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 13f), fill = false)
-        path("M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 14f, oy = 17f))
+        path("M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 14f, oy = 17f), fill = false)
     }).also { _clipboardPenLine = it }

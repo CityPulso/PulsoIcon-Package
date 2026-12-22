@@ -20,6 +20,7 @@ val PulsoIcons.NuclearPlant: PulsoIconSpec
         path("M8.5 6c0-1.5 2-1.5 2-3", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1.5f, ox = 9.5f, oy = 4.5f))
         path("M13 6c0-1.5 2-1.5 2-3", motion = IconMotion(Recipe.Float, d = 0.25f, a = 1.5f, ox = 14f, oy = 4.5f))
     }, solid = {
+        path("M9 9L13 9L13.25 11.88L13.38 12L13.5 13.13L13.88 14L13.88 14.38L14.5 16L15 16.88L15 17.13L16.13 19L5.88 19L6.88 17.38L7.5 15.75L8 14.88L8 14.5L8.5 13.13L8.5 12.63L8.75 11.88Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 11f, oy = 20f))
         path("M8 8h6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 11f, oy = 20f), fill = false)
         path("M8 8c0 5-1.5 8.5-4 12", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 11f, oy = 20f), fill = false)
         path("M14 8c0 5 1.5 8.5 4 12", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 11f, oy = 20f), fill = false)

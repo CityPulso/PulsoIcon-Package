@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandLit: PulsoIconSpec? = null
@@ -17,7 +18,12 @@ val PulsoIcons.BrandLit: PulsoIconSpec
         polygon(floatArrayOf(13f, 8f, 18f, 13f, 18f, 19f, 13f, 14f), motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f))
         polygon(floatArrayOf(6f, 12f, 11f, 17f, 11f, 21f, 6f, 16f), motion = IconMotion(Recipe.Rise, d = 0.2f, a = 2f))
     }, solid = {
+        path("M7 5.38L10 8.38L10 11.63L7 8.63Z", motion = IconMotion(Recipe.Rise, a = 2f))
+        path("M14 10.38L17 13.38L17 16.63L14 13.63Z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f))
+        path("M7 14.38L10 17.38L10 18.63L7 15.63Z", motion = IconMotion(Recipe.Rise, d = 0.2f, a = 2f))
         polygon(floatArrayOf(6f, 3f, 11f, 8f, 11f, 14f, 6f, 9f), motion = IconMotion(Recipe.Rise, a = 2f), fill = false)
+        path("M11 8.75L11 12", motion = IconMotion(Recipe.Rise, a = 2f), role = SolidRole.Cut)
         polygon(floatArrayOf(13f, 8f, 18f, 13f, 18f, 19f, 13f, 14f), motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f), fill = false)
+        path("M13 13.25L13 10", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f), role = SolidRole.Cut)
         polygon(floatArrayOf(6f, 12f, 11f, 17f, 11f, 21f, 6f, 16f), motion = IconMotion(Recipe.Rise, d = 0.2f, a = 2f), fill = false)
     }).also { _brandLit = it }

@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _wheelchairOff: PulsoIconSpec? = null
@@ -22,13 +21,12 @@ val PulsoIcons.WheelchairOff: PulsoIconSpec
         path("M15 8v3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M6 8h9v6h-9z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
-        path("M3 3h1a2 2 0 0 1 2 2v6", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
-        path("M6 8h11", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
-        path("M19 17a3 3 0 0 0 -3 -3h-3.4", motion = IconMotion(Recipe.Spin, ox = 19f, oy = 19f), fill = false)
-        circle(8f, 16f, 7f, motion = IconMotion(Recipe.Spin, ox = 8f, oy = 16f), role = SolidRole.Cut)
         path("M3 16a5 5 0 1 0 10 0a5 5 0 1 0 -10 0", motion = IconMotion(Recipe.Spin, ox = 8f, oy = 16f))
-        path("M8 13.5v5M5.5 16h5", motion = IconMotion(Recipe.Spin, ox = 8f, oy = 16f), role = SolidRole.Cut)
-        path("M17 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 19f, oy = 19f))
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M17.582 17.59a2 2 0 0 0 2.833 2.824", motion = IconMotion(Recipe.Spin, ox = 19f, oy = 19f), fill = false)
+        path("M14 14h-1.4", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
+        path("M6 6v5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
+        path("M6 8h 2", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
+        path("M12 8h 5", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
+        path("M15 8v3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _wheelchairOff = it }

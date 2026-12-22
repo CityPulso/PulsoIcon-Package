@@ -15,5 +15,5 @@ val PulsoIcons.BrandAdroll: PulsoIconSpec
     get() = _brandAdroll ?: icon("BrandAdroll", "brand-adroll", outline = {
         path("M4 20.5V11a8 8 0 0 1 16 0a5 5 0 0 1-5 5h-2.5", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 12f))
     }, solid = {
-        path("M4 20.5V11a8 8 0 0 1 16 0a5 5 0 0 1-5 5h-2.5", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 12f), fill = false)
+        path("M4 20.5V11a8 8 0 0 1 16 0a5 5 0 0 1-5 5h-2.5L12.5 20.5Z", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 12f))
     }).also { _brandAdroll = it }

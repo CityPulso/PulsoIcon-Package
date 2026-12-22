@@ -18,7 +18,7 @@ val PulsoIcons.MonitorSmartphone: PulsoIconSpec
         path("M7 19h5", motion = IconMotion(Recipe.Fade, ox = 9.5f, oy = 17.02f))
         rect(16f, 12f, 6f, 10f, 2f, 2f, motion = IconMotion(Recipe.Float, d = 0.05f, a = 1.5f, ox = 19f, oy = 17f))
     }, solid = {
-        path("M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 10f, oy = 9.5f), fill = false)
+        path("M18 8V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h8L12 8Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 10f, oy = 9.5f))
         path("M10 19v-3.96 3.15", motion = IconMotion(Recipe.Fade, ox = 9.5f, oy = 17.02f), fill = false)
         path("M7 19h5", motion = IconMotion(Recipe.Fade, ox = 9.5f, oy = 17.02f), fill = false)
         rect(16f, 12f, 6f, 10f, 2f, 2f, motion = IconMotion(Recipe.Float, d = 0.05f, a = 1.5f, ox = 19f, oy = 17f))

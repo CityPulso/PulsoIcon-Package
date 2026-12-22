@@ -18,7 +18,7 @@ val PulsoIcons.QueuePopIn: PulsoIconSpec
         path("M13.5 10.5l-5.5 5.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = -1f, y = 1f, a = 1.5f, ox = 10.5f, oy = 13.5f))
         path("M8 11v5h5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = -1f, y = 1f, a = 1.5f, ox = 10.5f, oy = 13.5f))
     }, solid = {
-        path("M8 6h-3a2 2 0 0 0 -2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2 -2v-3.357", fill = false)
+        path("M8 6h-3a2 2 0 0 0 -2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2 -2v-3.357L8 15.643Z")
         path("M13 5a2 2 0 0 1 2 -2h4a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-4a2 2 0 0 1 -2 -2v-4", motion = IconMotion(Recipe.Pop, a = 0.15f, ox = 17f, oy = 7f))
         path("M13.5 10.5l-5.5 5.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = -1f, y = 1f, a = 1.5f, ox = 10.5f, oy = 13.5f), fill = false)
         path("M8 11v5h5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = -1f, y = 1f, a = 1.5f, ox = 10.5f, oy = 13.5f), fill = false)

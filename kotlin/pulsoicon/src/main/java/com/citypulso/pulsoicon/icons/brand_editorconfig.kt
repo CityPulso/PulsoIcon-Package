@@ -18,10 +18,11 @@ val PulsoIcons.BrandEditorconfig: PulsoIconSpec
         path("M7.5 9.5C7 15 9 19.5 12 21c3-1.5 5-6 4.5-11.5", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 14f))
         path("M9.5 11.5a1.75 1.75 0 1 0 0 3.5a1.75 1.75 0 1 0 0-3.5M14.5 11.5a1.75 1.75 0 1 0 0 3.5a1.75 1.75 0 1 0 0-3.5M11.25 13h1.5", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 14f))
     }, solid = {
-        circle(6f, 6.5f, 3f)
-        circle(18f, 6.5f, 3f)
+        path("M6 4.5L7.13 4.88L7.63 5.38L8 6.5L7.63 7.63L7.13 8.13L6 8.5L4.88 8.13L4.38 7.63L4 6.5L4.38 5.38L4.88 4.88Z")
+        path("M18 4.5L19.13 4.88L19.63 5.38L20 6.5L19.63 7.63L19.13 8.13L18 8.5L16.88 8.13L16.38 7.63L16 6.5L16.38 5.38L16.88 4.88Z")
+        path("M12 14.25L12.38 15L13.13 15.63L14 16L14.75 16L14.63 16.13L14.63 16.5L14.38 16.75L14.25 17.25L13.63 18.25L12.5 19.5L12 19.75L11.5 19.5L10.38 18.25L9.75 17.25L9.75 17L9.25 16L10 16L10.88 15.63L11.63 15Z", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 14f))
+        circle(6f, 6.5f, 3f, fill = false)
+        circle(18f, 6.5f, 3f, fill = false)
         path("M7.5 9.5C7 15 9 19.5 12 21c3-1.5 5-6 4.5-11.5", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 14f), fill = false)
-        path("M9.5 11.5a 1.75 1.75 0 1 0 0 3.5 a 1.75 1.75 0 1 0 0 -3.5", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 14f), fill = false)
-        path("M14.5 11.5a 1.75 1.75 0 1 0 0 3.5 a 1.75 1.75 0 1 0 0 -3.5", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 14f), fill = false)
-        path("M11.25 13h 1.5", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 14f), fill = false)
+        path("M9.5 11.5a1.75 1.75 0 1 0 0 3.5a1.75 1.75 0 1 0 0-3.5M14.5 11.5a1.75 1.75 0 1 0 0 3.5a1.75 1.75 0 1 0 0-3.5M11.25 13h1.5", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 14f), fill = false)
     }).also { _brandEditorconfig = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _imageCircleAi: PulsoIconSpec? = null
@@ -20,9 +21,9 @@ val PulsoIcons.ImageCircleAi: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.45f, ox = 21f, oy = 18f))
     }, solid = {
-        path("M10.5 20.9A9 9 0 1 1 20.9 10.5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M14.5 8h.01", motion = IconMotion(Recipe.Rise, d = 0.05f, a = 2f, ox = 14.5f, oy = 8f), fill = false)
-        path("m4 15 4.3-4.3a1 1 0 0 1 1.4 0L12 13", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 8f, oy = 12f), fill = false)
+        path("M10.5 20.9A9 9 0 1 1 20.9 10.5L10.5 10.5Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M14.5 8h.01", motion = IconMotion(Recipe.Rise, d = 0.05f, a = 2f, ox = 14.5f, oy = 8f), role = SolidRole.Line)
+        path("m4 15 4.3-4.3a1 1 0 0 1 1.4 0L12 13", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 8f, oy = 12f), role = SolidRole.Line)
         path("M14 21v-4a2 2 0 1 1 4 0v4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 19f), fill = false)
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f), fill = false)
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.45f, ox = 21f, oy = 18f), fill = false)

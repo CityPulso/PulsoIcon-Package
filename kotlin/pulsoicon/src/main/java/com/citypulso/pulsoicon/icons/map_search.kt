@@ -19,9 +19,11 @@ val PulsoIcons.MapSearch: PulsoIconSpec
         path("M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 18f, oy = 18f))
         path("M20.2 20.2l1.8 1.8", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 18f, oy = 18f))
     }, solid = {
+        path("M8 5.63L8 16.38L4 18.38L4 7.63Z")
+        path("M18 16L19.13 16.38L19.63 16.88L20 18L19.63 19.13L19.13 19.63L18 20L16.88 19.63L16.38 19.13L16 18L16.38 16.88L16.88 16.38Z", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 18f, oy = 18f))
         path("M11 18l-2 -1l-6 3v-13l6 -3l6 3l6 -3v7.5", fill = false)
         path("M9 4v13", fill = false)
         path("M15 7v5", fill = false)
-        path("M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 18f, oy = 18f))
+        path("M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 18f, oy = 18f), fill = false)
         path("M20.2 20.2l1.8 1.8", motion = IconMotion(Recipe.Tilt, d = 0.1f, a = 14f, ox = 18f, oy = 18f), fill = false)
     }).also { _mapSearch = it }

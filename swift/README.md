@@ -2,7 +2,7 @@
 
 [← All platforms](../README.md) · [pulsoicon.com](https://pulsoicon.com): browse all icons, try them live and copy the code
 
-The 9955 PulsoIcon icons for SwiftUI, with the same props and motion as [`pulsoicon-react`](../packages/react). iOS 17, macOS 14, tvOS 17, watchOS 10, visionOS 1 or newer.
+The 10380 PulsoIcon icons for SwiftUI, with the same props and motion as [`pulsoicon-react`](../packages/react). iOS 17, macOS 14, tvOS 17, watchOS 10, visionOS 1 or newer.
 
 ## Install
 

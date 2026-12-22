@@ -29,10 +29,10 @@ val PulsoIcons.Cow: PulsoIconSpec
         path("M15.5 6.4c1-.8 1.5-1.9 1.5-3.4", motion = IconMotion(Recipe.Tilt, a = 6f, ox = 12f, oy = 21f), fill = false)
         path("M7 8H4.5a1.5 1.5 0 0 0 0 3H7", motion = IconMotion(Recipe.Tilt, a = 6f, ox = 12f, oy = 21f))
         path("M17 8h2.5a1.5 1.5 0 0 1 0 3H17", motion = IconMotion(Recipe.Tilt, a = 6f, ox = 12f, oy = 21f))
-        path("M7 13.5V9a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v4.5", motion = IconMotion(Recipe.Tilt, a = 6f, ox = 12f, oy = 21f))
+        path("M7 13.5V9a3 3 0 0 1 3-3h4a3 3 0 0 1 3 3v4.5", motion = IconMotion(Recipe.Tilt, a = 6f, ox = 12f, oy = 21f), fill = false)
         rect(6f, 13f, 12f, 8f, 4f, 4f, motion = IconMotion(Recipe.Tilt, a = 6f, ox = 12f, oy = 21f))
-        path("M10 10h.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 10.005f, oy = 10f), role = SolidRole.Line)
-        path("M14 10h.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 14.005f, oy = 10f), role = SolidRole.Line)
+        path("M10 10h.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 10.005f, oy = 10f), fill = false)
+        path("M14 10h.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 14.005f, oy = 10f), fill = false)
         path("M10 17h.01", motion = IconMotion(Recipe.Pulse, d = 0.1f, ox = 12f, oy = 17f), role = SolidRole.Line)
         path("M14 17h.01", motion = IconMotion(Recipe.Pulse, d = 0.1f, ox = 12f, oy = 17f), role = SolidRole.Line)
     }).also { _cow = it }

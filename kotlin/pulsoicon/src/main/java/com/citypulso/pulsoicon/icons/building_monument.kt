@@ -17,7 +17,7 @@ val PulsoIcons.BuildingMonument: PulsoIconSpec
         path("M5 21v-3h14v3")
         path("M3 21l18 0")
     }, solid = {
-        path("M8 18l2 -13l2 -2l2 2l2 13", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 18f))
+        path("M8 18l2 -13l2 -2l2 2l2 13Z", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 18f))
         path("M5 21v-3h14v3", fill = false)
         path("M3 21l18 0", fill = false)
     }).also { _buildingMonument = it }

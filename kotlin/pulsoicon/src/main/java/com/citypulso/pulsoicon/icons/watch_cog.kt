@@ -24,7 +24,7 @@ val PulsoIcons.WatchCog: PulsoIconSpec
         path("M15.97 17.25l1.3 .75", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 19.001f, oy = 19f))
         path("M20.733 20l1.3 .75", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 19.001f, oy = 19f))
     }, solid = {
-        path("M12 18h-3a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v2.5", fill = false)
+        path("M12 18h-3a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v2.5L12 11.5Z")
         path("M9 18v3h3", fill = false)
         path("M9 6v-3h6v3", fill = false)
         path("M17.001 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 19.001f, oy = 19f))

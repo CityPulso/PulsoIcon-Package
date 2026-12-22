@@ -8,10 +8,4 @@ export const CurrencyEuroOff = icon("CurrencyEuroOff", "currency-euro-off", {
     ["path", { d: "M10 10h-5m0 4h8" }, { r: "flip", o: [12, 12] }],
     ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15 }],
   ],
-  solid: [
-    ["path", { d: "M4 10h12", fill: "none" }, { r: "flip", o: [12, 12] }],
-    ["path", { d: "M4 14h9", fill: "none" }, { r: "flip", o: [12, 12] }],
-    ["path", { d: "M19 6a7.7 7.7 0 0 0-5.2-2A7.9 7.9 0 0 0 6 12c0 4.4 3.5 8 7.8 8 2 0 3.8-.8 5.2-2", fill: "none" }, { r: "flip", o: [12, 12] }],
-    ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15 }, "line"],
-  ],
 });

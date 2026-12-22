@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandAmongUs: PulsoIconSpec? = null
@@ -17,7 +18,13 @@ val PulsoIcons.BrandAmongUs: PulsoIconSpec
         path("M5.84 7.132c.083 -.564 .214 -1.12 .392 -1.661c.456 -.936 1.095 -2.068 3.985 -2.456a22.464 22.464 0 0 1 2.867 .08c1.776 .14 2.643 1.234 3.287 3.368c.339 1.157 .46 2.342 .629 3.537v11l-12.704 -.019c-.552 -2.386 -.262 -5.894 .204 -8.481", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f))
         path("M17 10c.991 .163 2.105 .383 3.069 .67c.255 .13 .52 .275 .534 .505c.264 3.434 .57 7.448 .278 9.825h-3.881", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f))
     }, solid = {
-        path("M10.646 12.774c-1.939 .396 -4.467 .317 -6.234 -.601c-2.454 -1.263 -1.537 -4.66 1.423 -4.982c2.254 -.224 3.814 -.354 5.65 .214c.835 .256 1.93 .569 1.355 3.281c-.191 1.067 -1.07 1.904 -2.194 2.088", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 7.5f, oy = 10f))
+        path("M10.25 4L12.38 4L12.5 4.13L13.75 4.25L14.38 4.63L15.13 5.88L15.63 7.5L15.75 8.75L15.88 8.88L15.88 9.75L16 9.88L16 20L5.13 20L5.13 19.25L5 19.13L5 16.38L5.13 16.25L5.13 15L5.25 14.88L5.38 13.63L6.13 13.88L6.88 13.88L7 14L9.75 14L9.88 13.88L11.25 13.75L12.25 13.25L13.38 12.13L13.88 11L14 8.63L13.63 7.63L12.88 6.88L10.88 6.13L10.13 6.13L10 6L7.13 6L7.5 5.25L8 4.75L8.75 4.38L10.13 4.13Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f))
+        path("M7.63 8L9.5 8L9.63 8.13L10.38 8.13L10.88 8.38L11.63 8.5L12 9.13L12 9.75L11.88 9.88L11.88 10.5L11.5 11.25L11 11.63L10.13 11.75L10 11.88L7.5 12L7.38 11.88L6.13 11.75L4.63 11.13L4.13 10.5L4 10.13L4.25 9.13L4.75 8.63L5.25 8.38L6.13 8.25L6.25 8.13L7.5 8.13Z", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 7.5f, oy = 10f))
+        path("M18 11.25L19.63 11.63L19.75 14.25L19.88 14.38L19.88 16.38L20 16.5L20 20L18 20Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f))
+        path("M10.646 12.774c-1.939 .396 -4.467 .317 -6.234 -.601c-2.454 -1.263 -1.537 -4.66 1.423 -4.982c2.254 -.224 3.814 -.354 5.65 .214c.835 .256 1.93 .569 1.355 3.281c-.191 1.067 -1.07 1.904 -2.194 2.088", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 7.5f, oy = 10f), fill = false)
+        path("M10.65 12.77L9.1 12.98L7.46 12.97L5.86 12.71L4.76 12.33", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 7.5f, oy = 10f), role = SolidRole.Cut)
+        path("M5.84 7.19L8.13 7.01L10.14 7.1L11.81 7.51L12.43 7.84L12.69 8.12L12.88 8.52L12.99 9.07L12.98 9.78L12.74 11.07L12.36 11.77L11.78 12.31L11.06 12.68L10.65 12.77", motion = IconMotion(Recipe.Blink, d = 0.3f, ox = 7.5f, oy = 10f), role = SolidRole.Cut)
         path("M5.84 7.132c.083 -.564 .214 -1.12 .392 -1.661c.456 -.936 1.095 -2.068 3.985 -2.456a22.464 22.464 0 0 1 2.867 .08c1.776 .14 2.643 1.234 3.287 3.368c.339 1.157 .46 2.342 .629 3.537v11l-12.704 -.019c-.552 -2.386 -.262 -5.894 .204 -8.481", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f), fill = false)
+        path("M17 10L17 20.5", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f), role = SolidRole.Cut)
         path("M17 10c.991 .163 2.105 .383 3.069 .67c.255 .13 .52 .275 .534 .505c.264 3.434 .57 7.448 .278 9.825h-3.881", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f), fill = false)
     }).also { _brandAmongUs = it }

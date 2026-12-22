@@ -19,8 +19,8 @@ val PulsoIcons.TabletHorizontalPin: PulsoIconSpec
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M12 20h-7a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v5", fill = false)
-        path("M9 17h3", fill = false)
+        path("M12 20h-7a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v5L12 11Z")
+        path("M9 17h3", role = SolidRole.Line)
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 2f, ox = 19f, oy = 19f), role = SolidRole.Line)
     }).also { _tabletHorizontalPin = it }

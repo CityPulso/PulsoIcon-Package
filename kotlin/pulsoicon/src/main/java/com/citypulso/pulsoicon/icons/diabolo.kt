@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _diabolo: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.Diabolo: PulsoIconSpec
         path("M4 6v.143a1 1 0 0 0 .048 .307l1.952 5.55l-1.964 5.67a1 1 0 0 0 -.036 .265v.065c0 1.657 3.582 3 8 3s8 -1.343 8 -3v-.065a1 1 0 0 0 -.036 -.265l-1.964 -5.67l1.952 -5.55a1 1 0 0 0 .048 -.307v-.143", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f))
         path("M6 12c0 1.105 2.686 2 6 2s6 -.895 6 -2", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f))
     }, solid = {
-        path("M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 6f))
-        path("M4 6v.143a1 1 0 0 0 .048 .307l1.952 5.55l-1.964 5.67a1 1 0 0 0 -.036 .265v.065c0 1.657 3.582 3 8 3s8 -1.343 8 -3v-.065a1 1 0 0 0 -.036 -.265l-1.964 -5.67l1.952 -5.55a1 1 0 0 0 .048 -.307v-.143", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
-        path("M6 12c0 1.105 2.686 2 6 2s6 -.895 6 -2", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), fill = false)
+        path("M4 6a8 3 0 1 0 16 0a8 3 0 1 0 -16 0", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 6f), role = SolidRole.Line)
+        path("M4 6v.143a1 1 0 0 0 .048 .307l1.952 5.55l-1.964 5.67a1 1 0 0 0 -.036 .265v.065c0 1.657 3.582 3 8 3s8 -1.343 8 -3v-.065a1 1 0 0 0 -.036 -.265l-1.964 -5.67l1.952 -5.55a1 1 0 0 0 .048 -.307v-.143Z", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f))
+        path("M6 12c0 1.105 2.686 2 6 2s6 -.895 6 -2", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _diabolo = it }

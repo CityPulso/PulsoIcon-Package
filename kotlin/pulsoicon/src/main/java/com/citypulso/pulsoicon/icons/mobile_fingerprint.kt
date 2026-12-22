@@ -24,5 +24,5 @@ val PulsoIcons.MobileFingerprint: PulsoIconSpec
         path("M15 12V 9.82353", motion = IconMotion(Recipe.Draw, d = 0.12f), fill = false)
         path("M19 12V 6.85294 C 19 5.82959 18.1046 5 17 5 C 15.8954 5 15 5.82959 15 6.85294 V 7.64706", motion = IconMotion(Recipe.Draw, d = 0.12f), fill = false)
         path("M8 17.01L8.01 16.9989", fill = false)
-        path("M8 5H3.6C3.26863 5 3 5.26863 3 5.6V20.4C3 20.7314 3.26863 21 3.6 21H12.4C12.7314 21 13 20.7314 13 20.4V16", fill = false)
+        path("M8 5H3.6C3.26863 5 3 5.26863 3 5.6V20.4C3 20.7314 3.26863 21 3.6 21H12.4C12.7314 21 13 20.7314 13 20.4V16L8 16Z")
     }).also { _mobileFingerprint = it }

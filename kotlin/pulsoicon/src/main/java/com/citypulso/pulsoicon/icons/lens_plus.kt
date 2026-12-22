@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _lensPlus: PulsoIconSpec? = null
@@ -22,7 +23,7 @@ val PulsoIcons.LensPlus: PulsoIconSpec
         path("M8.992 6H 5.99219", motion = IconMotion(Recipe.Spin, a = 90f, ox = 6f, oy = 6f), fill = false)
         path("M5.992 6V 3", motion = IconMotion(Recipe.Spin, a = 90f, ox = 6f, oy = 6f), fill = false)
         path("M5.992 6V 9", motion = IconMotion(Recipe.Spin, a = 90f, ox = 6f, oy = 6f), fill = false)
-        path("M2.11169 13.5C2.83542 18.3113 6.98691 22 11.9999 22C17.5228 22 21.9999 17.5229 21.9999 12C21.9999 6.98697 18.3112 2.83548 13.4999 2.11176", fill = false)
-        path("M17.1973 9C17.0976 8.82774 16.9896 8.66089 16.8739 8.5", motion = IconMotion(Recipe.Fade, d = 0.2f), fill = false)
-        path("M17.811 13.5C17.2683 15.6084 15.6084 17.2683 13.5 17.811", motion = IconMotion(Recipe.Fade, d = 0.2f), fill = false)
+        path("M2.11169 13.5C2.83542 18.3113 6.98691 22 11.9999 22C17.5228 22 21.9999 17.5229 21.9999 12C21.9999 6.98697 18.3112 2.83548 13.4999 2.11176L13.5 13.5Z")
+        path("M17.1973 9C17.0976 8.82774 16.9896 8.66089 16.8739 8.5", motion = IconMotion(Recipe.Fade, d = 0.2f), role = SolidRole.Line)
+        path("M17.811 13.5C17.2683 15.6084 15.6084 17.2683 13.5 17.811", motion = IconMotion(Recipe.Fade, d = 0.2f), role = SolidRole.Line)
     }).also { _lensPlus = it }

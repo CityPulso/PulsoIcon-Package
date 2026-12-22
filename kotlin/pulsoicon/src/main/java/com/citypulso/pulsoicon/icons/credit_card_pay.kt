@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _creditCardPay: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.CreditCardPay: PulsoIconSpec
         path("M7.005 15h.005")
         path("M11 15h2")
     }, solid = {
-        path("M12 19h-6a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v4.5", fill = false)
-        path("M3 10h18", fill = false)
+        path("M12 19h-6a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v4.5L12 12.5Z")
+        path("M3 10h18", role = SolidRole.Line)
         path("M16 19h6", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f), fill = false)
         path("M19 16l3 3l-3 3", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f), fill = false)
-        path("M7.005 15h.005", fill = false)
+        path("M7.005 15h.005", role = SolidRole.Line)
         path("M11 15h2", fill = false)
     }).also { _creditCardPay = it }

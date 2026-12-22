@@ -21,7 +21,7 @@ val PulsoIcons.Windsock: PulsoIconSpec
         path("M4 21h4")
     }, solid = {
         path("M6 3v18", fill = false)
-        path("M6 11l12 -1v-4l-12 -1", motion = IconMotion(Recipe.Swing, a = 8f, ox = 6f, oy = 8f))
+        path("M6 11l12 -1v-4l-12 -1Z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 6f, oy = 8f))
         path("M10 5.5v5", motion = IconMotion(Recipe.Swing, a = 8f, ox = 6f, oy = 8f), role = SolidRole.Line)
         path("M14 6v4", motion = IconMotion(Recipe.Swing, a = 8f, ox = 6f, oy = 8f), role = SolidRole.Line)
         path("M4 21h4", fill = false)

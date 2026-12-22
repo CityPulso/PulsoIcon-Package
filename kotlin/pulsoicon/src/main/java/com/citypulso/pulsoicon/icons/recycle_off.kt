@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _recycleOff: PulsoIconSpec? = null
@@ -19,6 +18,12 @@ val PulsoIcons.RecycleOff: PulsoIconSpec
         path("M15.464 11l2.732 .732l.732 -2.732m-.732 2.732l-4.5 -7.794a2 2 0 0 0 -3.256 -.14l-.591 .976", motion = IconMotion(Recipe.Spin, a = 120f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M9 19.5a0.75 0.75 0 0 1-0.75 0.75H3.75a2.25 2.25 0 0 1-1.947-3.375l2.625-4.528-1.296-0.75A0.75 0.75 0 0 1 3.312 10.219l3.072-0.822a0.75 0.75 0 0 1 0.919 0.531l0.824 3.072a0.75 0.75 0 0 1-1.1 0.844l-1.301-0.75L3.104 17.625A0.75 0.75 0 0 0 3.75 18.75H8.25A0.75 0.75 0 0 1 9 19.5ZM12 3a0.736 0.736 0 0 1 0.649 0.375l2.625 4.528-1.296 0.75A0.75 0.75 0 0 0 14.156 10.024l3.073 0.824a0.772 0.772 0 0 0 0.194 0.025 0.75 0.75 0 0 0 0.724-0.556l0.824-3.074a0.75 0.75 0 0 0-1.099-0.844l-1.302 0.75L13.947 2.625a2.25 2.25 0 0 0-3.894 0L7.882 6.375a0.75 0.75 0 0 0 1.298 0.75l2.171-3.75A0.736 0.736 0 0 1 12 3ZM22.193 16.875l-2.169-3.75a0.75 0.75 0 0 0-1.297 0.75l2.169 3.75A0.75 0.75 0 0 1 20.25 18.75H15V17.25a0.75 0.75 0 0 0-1.281-0.531l-2.25 2.25a0.75 0.75 0 0 0 0 1.061l2.25 2.25A0.75 0.75 0 0 0 15 21.75V20.25h5.25a2.25 2.25 0 0 0 1.947-3.375Z", motion = IconMotion(Recipe.Spin, a = 120f, ox = 12f, oy = 12f), stroke = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M12 17l -2 2 l 2 2", motion = IconMotion(Recipe.Spin, a = 120f, ox = 12f, oy = 12f), fill = false)
+        path("M10 19h 9", motion = IconMotion(Recipe.Spin, a = 120f, ox = 12f, oy = 12f), fill = false)
+        path("M20.896 16.929a 2 2 0 0 0 -0.146 -0.679 l -0.55 -1", motion = IconMotion(Recipe.Spin, a = 120f, ox = 12f, oy = 12f), fill = false)
+        path("M8.536 11l -0.732 -2.732 l -2.732 0.732", motion = IconMotion(Recipe.Spin, a = 120f, ox = 12f, oy = 12f), fill = false)
+        path("M7.804 8.268l -4.5 7.794 a 2 2 0 0 0 1.506 2.89 l 1.141 0.024", motion = IconMotion(Recipe.Spin, a = 120f, ox = 12f, oy = 12f), fill = false)
+        path("M15.464 11l 2.732 0.732 l 0.732 -2.732", motion = IconMotion(Recipe.Spin, a = 120f, ox = 12f, oy = 12f), fill = false)
+        path("M18.196 11.732l -4.5 -7.794 a 2 2 0 0 0 -3.256 -0.14 l -0.591 0.976", motion = IconMotion(Recipe.Spin, a = 120f, ox = 12f, oy = 12f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _recycleOff = it }

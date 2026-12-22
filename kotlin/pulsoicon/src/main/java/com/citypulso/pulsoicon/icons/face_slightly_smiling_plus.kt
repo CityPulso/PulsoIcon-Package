@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _faceSlightlySmilingPlus: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.FaceSlightlySmilingPlus: PulsoIconSpec
         path("M19 2v6", motion = IconMotion(Recipe.Spin, d = 0.2f, a = 90f, ox = 19f, oy = 5f))
         path("M9 10V9", motion = IconMotion(Recipe.Blink, d = 0.05f, ox = 12f, oy = 9.5f))
     }, solid = {
-        path("M13.267 2.08a10 10 0 108.653 8.653", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12.001f, oy = 11.999f), fill = false)
+        path("M13.267 2.08a10 10 0 108.653 8.653L13.267 10.733Z", motion = IconMotion(Recipe.Wobble, a = 5f, ox = 12.001f, oy = 11.999f))
         path("M15 10V9", motion = IconMotion(Recipe.Blink, d = 0.05f, ox = 12f, oy = 9.5f), fill = false)
         path("M16 5h6", motion = IconMotion(Recipe.Spin, d = 0.2f, a = 90f, ox = 19f, oy = 5f), fill = false)
-        path("M16.472 15a6 6 0 01-8.943 0", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 12.001f, oy = 16f), fill = false)
+        path("M16.472 15a6 6 0 01-8.943 0", motion = IconMotion(Recipe.Draw, d = 0.12f, ox = 12.001f, oy = 16f), role = SolidRole.Line)
         path("M19 2v6", motion = IconMotion(Recipe.Spin, d = 0.2f, a = 90f, ox = 19f, oy = 5f), fill = false)
-        path("M9 10V9", motion = IconMotion(Recipe.Blink, d = 0.05f, ox = 12f, oy = 9.5f), fill = false)
+        path("M9 10V9", motion = IconMotion(Recipe.Blink, d = 0.05f, ox = 12f, oy = 9.5f), role = SolidRole.Line)
     }).also { _faceSlightlySmilingPlus = it }

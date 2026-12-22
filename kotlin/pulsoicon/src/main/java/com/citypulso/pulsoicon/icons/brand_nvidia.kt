@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandNvidia: PulsoIconSpec? = null
@@ -18,8 +19,10 @@ val PulsoIcons.BrandNvidia: PulsoIconSpec
         path("M12 9c-2.5 0-4.5 1.3-5.5 3 1 1.7 3 3 5.5 3", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 9f, oy = 12f))
         path("M12 8.5c3 0 5 1.5 6 3.5-1.5 2.5-3.5 4-6 4", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 15f, oy = 12f))
     }, solid = {
+        path("M11.5 6.5L20 6.5L20 17.5L11.5 17.5L11.38 17.38L9.75 17.25L7.5 16.5L6.25 15.75L4.25 13.88L3.13 12L4.25 10.13L5.75 8.63L7.5 7.5L7.75 7.5L8.75 7L10.25 6.75L10.38 6.63L11.38 6.63Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 16.5f, oy = 12f))
+        path("M12.75 9.63L13.38 9.63L14.88 10.13L15.63 10.63L16.75 11.88L16.75 12.13L16.5 12.5L15.13 13.88L13.88 14.63L13 14.88L12.88 14.5L12.25 14L11.38 14L11.25 13.88L9.88 13.63L8.88 13.13L7.75 12L8.88 10.88L9.88 10.38L11.25 10.13L11.38 10L12.25 10Z", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 9f, oy = 12f))
         path("M12 5.5h9v13h-9", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 16.5f, oy = 12f), fill = false)
         path("M12 5.5C7 5.5 3.5 8.5 2 12c1.5 3.5 5 6.5 10 6.5", motion = IconMotion(Recipe.Draw, ox = 7f, oy = 12f), fill = false)
-        path("M12 9c-2.5 0-4.5 1.3-5.5 3 1 1.7 3 3 5.5 3", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 9f, oy = 12f), fill = false)
-        path("M12 8.5c3 0 5 1.5 6 3.5-1.5 2.5-3.5 4-6 4", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 15f, oy = 12f), fill = false)
+        path("M12 9c-2.5 0-4.5 1.3-5.5 3 1 1.7 3 3 5.5 3", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 9f, oy = 12f), role = SolidRole.Cut)
+        path("M12 8.5c3 0 5 1.5 6 3.5-1.5 2.5-3.5 4-6 4", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 15f, oy = 12f), role = SolidRole.Cut)
     }).also { _brandNvidia = it }

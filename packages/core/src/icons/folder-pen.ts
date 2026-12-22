@@ -9,4 +9,23 @@ export const FolderPen = icon("FolderPen", "folder-pen", {
       { r: "tilt", d: 0.1, a: 14, o: [3, 19] },
     ],
   ],
+  // Solid drawn from the regions the outline encloses (scripts/solid-regions.ts): fills first, then the strokes.
+  solid: [
+    ["path", { d: "M3.88 4L8.13 4L8.5 4.13L9.5 5.63L10.5 6.63L11.25 6.88L3 6.88L3 4.88L3.13 4.5L3.5 4.13Z" }, { r: "press", a: 0.04, o: [12, 20] }],
+    [
+      "path",
+      { d: "M13.13 7L20.13 7L20.5 7.13L20.88 7.5L21 7.88L21 18.13L20.88 18.5L20.5 18.88L20.13 19L15.13 19L15.13 9L14.75 7.88L14.13 7.25L13.63 7Z" },
+      { r: "press", a: 0.04, o: [12, 20] },
+    ],
+    [
+      "path",
+      { d: "M2 11.5V5a2 2 0 0 1 2-2h3.9c.7 0 1.3.3 1.7.9l.8 1.2c.4.6 1 .9 1.7.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9.5", fill: "none" },
+      { r: "press", a: 0.04, o: [12, 20] },
+    ],
+    [
+      "path",
+      { d: "M11.378 13.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" },
+      { r: "tilt", d: 0.1, a: 14, o: [3, 19] },
+    ],
+  ],
 });

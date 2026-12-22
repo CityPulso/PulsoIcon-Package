@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _macroOff: PulsoIconSpec? = null
@@ -21,10 +20,10 @@ val PulsoIcons.MacroOff: PulsoIconSpec
         path("M10.866 10.87a5.007 5.007 0 0 1 -3.734 -3.723m-.132 -4.147l3 2l2 -2l2 2l3 -2v3a5 5 0 0 1 -2.604 4.389", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 8f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M6 15a6 6 0 1 0 12 0", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f))
-        path("M18 15a6 6 0 0 0 -6 6", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f), role = SolidRole.Line)
-        path("M12 21a6 6 0 0 0 -6 -6", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f), role = SolidRole.Line)
-        path("M12 21v-10", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 21f), role = SolidRole.Line)
-        path("M12 11a5 5 0 0 1 -5 -5v-3l3 2l2 -2l2 2l3 -2v3a5 5 0 0 1 -5 5", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 8f))
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M6 15a6 6 0 0 0 11.47 2.467", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f), fill = false)
+        path("M15.53 15.53a6 6 0 0 0 -3.53 5.47", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f), fill = false)
+        path("M12 21a6 6 0 0 0 -6 -6", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f), fill = false)
+        path("M12 21v-10", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 21f), fill = false)
+        path("M10.866 10.87a 5.007 5.007 0 0 1 -3.734 -3.723L7 3l 3 2 l 2 -2 l 2 2 l 3 -2 v 3 a 5 5 0 0 1 -2.604 4.389Z", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 8f))
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _macroOff = it }

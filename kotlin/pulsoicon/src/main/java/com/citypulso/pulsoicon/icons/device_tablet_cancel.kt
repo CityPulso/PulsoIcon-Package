@@ -19,8 +19,9 @@ val PulsoIcons.DeviceTabletCancel: PulsoIconSpec
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f))
         path("M11 17a1 1 0 1 0 2 0a1 1 0 0 0 -2 0")
     }, solid = {
+        path("M6 4L18 4L18 12.25L18.63 12.88L15 12.88L14.88 13L14.38 13L13.88 13.25L13.25 13.88L13 14.38L12.88 15.25L12.5 15L11.5 15L10.75 15.38L10.38 15.75L10 16.5L10 17.5L10.38 18.25L10.75 18.63L11.5 19L12.5 19L12.88 18.75L12.88 20.13L12.75 20L6 20Z")
         path("M12.5 21h-6.5a1 1 0 0 1 -1 -1v-16a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v8", fill = false)
+        path("M11 17a1 1 0 1 0 2 0a1 1 0 0 0 -2 0", role = SolidRole.Cut)
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Line)
-        path("M11 17a1 1 0 1 0 2 0a1 1 0 0 0 -2 0", fill = false)
     }).also { _deviceTabletCancel = it }

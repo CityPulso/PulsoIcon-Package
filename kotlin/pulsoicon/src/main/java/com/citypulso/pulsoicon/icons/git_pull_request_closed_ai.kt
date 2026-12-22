@@ -23,8 +23,8 @@ val PulsoIcons.GitPullRequestClosedAi: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.4f))
     }, solid = {
-        path("M4 18a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", fill = false)
-        path("M4 6a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", fill = false)
+        path("M4 18a2 2 0 1 0 4 0a2 2 0 0 0 -4 0")
+        path("M4 6a2 2 0 1 0 4 0a2 2 0 0 0 -4 0")
         path("M6 8v8", fill = false)
         path("M18 11v1", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
         path("M16 4l4 4", motion = IconMotion(Recipe.Draw), fill = false)

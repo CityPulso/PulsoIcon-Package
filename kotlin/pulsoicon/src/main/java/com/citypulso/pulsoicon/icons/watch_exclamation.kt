@@ -19,7 +19,7 @@ val PulsoIcons.WatchExclamation: PulsoIconSpec
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 19f, oy = 22f))
     }, solid = {
-        path("M15 18h-6a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v3", fill = false)
+        path("M15 18h-6a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3h6a3 3 0 0 1 3 3v3L15 12Z")
         path("M9 18v3h6v-3", fill = false)
         path("M9 6v-3h6v3", fill = false)
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)

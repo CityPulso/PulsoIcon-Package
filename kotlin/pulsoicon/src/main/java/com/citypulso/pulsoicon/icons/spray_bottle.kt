@@ -21,7 +21,7 @@ val PulsoIcons.SprayBottle: PulsoIconSpec
     }, solid = {
         path("M6 3h9a3 3 0 0 1 3 3v1h-6V3", motion = IconMotion(Recipe.Press, a = 0.1f, ox = 12f, oy = 7f), fill = false)
         path("M12 7 9.5 10.5", motion = IconMotion(Recipe.Tilt, a = 15f, ox = 12f, oy = 7f), fill = false)
-        path("M12 7v2l-3 3.5V20a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-6.5L17 9.5V7")
+        path("M12 7v2l-3 3.5V20a2 2 0 0 0 2 2h7a2 2 0 0 0 2-2v-6.5L17 9.5V7Z")
         path("M3 6h.01", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 3f, oy = 6f), fill = false)
         path("M3.5 9.5h.01", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 3.5f, oy = 9.5f), fill = false)
     }).also { _sprayBottle = it }

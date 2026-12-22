@@ -1,0 +1,12 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "table-search" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const TableSearch = icon("TableSearch", "table-search", {
+  nodes: [
+    ["path", { d: "M11.674 21h-6.674c-1.105 0 -2 -.895 -2 -2v-14c0 -1.105 .895 -2 2 -2h14c1.105 0 2 .895 2 2v6.674" }],
+    ["path", { d: "M3 10h18" }],
+    ["path", { d: "M10 3v18" }],
+    ["path", { d: "M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" }, { r: "tilt", o: [18, 18] }],
+    ["path", { d: "M20.2 20.2l1.8 1.8" }, { r: "tilt", o: [18, 18] }],
+  ],
+});

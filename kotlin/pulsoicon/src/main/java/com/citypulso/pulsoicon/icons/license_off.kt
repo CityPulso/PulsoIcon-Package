@@ -19,9 +19,13 @@ val PulsoIcons.LicenseOff: PulsoIconSpec
         path("M9 11h2", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M15 21h -9 a 3 3 0 0 1 -3 -3 v -1 h 10 v 2 a 2 2 0 0 0 4 0 v -14 a 2 2 0 1 1 2 2 h -2", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f), fill = false)
-        path("M19 3h -11 a 3 3 0 0 0 -3 3 v 11", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f), fill = false)
-        path("M9 7l4 0", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), fill = false)
-        path("M9 11l4 0", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M6 7.38L8.63 10L8 10.75L8.13 11.5L8.75 12L10.63 12L16 17.38L16 19L15.63 19.75L15 20L14.25 19.63L14 19L14 16.75L13.25 16L6 16Z", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f))
+        path("M4 18L12 18L12 19.5L12.13 19.63L12.13 20L5.63 20L4.5 19.38L4 18.38Z", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f))
+        path("M15 21h-9a3 3 0 0 1 -3 -3v-1h10v2a2 2 0 1 0 4 0v-2m0 -4v-8a2 2 0 1 1 2 2h-2m2 -4h-11a3 3 0 0 0 -.864 .126m-2.014 2.025a3 3 0 0 0 -.122 .849v11", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f), fill = false)
+        path("M5 17L13 17L13 19L13.15 19.77L13.59 20.41L13.75 20.52", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M17 18.75L17 17.75", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M11 7h2", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), fill = false)
+        path("M9 11h2", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 12f, oy = 12f), fill = false)
+        path("M9 11L10.25 11", motion = IconMotion(Recipe.Draw, d = 0.3f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _licenseOff = it }

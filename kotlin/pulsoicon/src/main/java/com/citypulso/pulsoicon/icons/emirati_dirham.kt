@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _emiratiDirham: PulsoIconSpec? = null
@@ -18,7 +17,7 @@ val PulsoIcons.EmiratiDirham: PulsoIconSpec
         path("M4 10h17", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 12.5f, oy = 10f))
         path("M4 14h17", motion = IconMotion(Recipe.GrowX, d = 0.28f, ox = 12.5f, oy = 14f))
     }, solid = {
-        path("M11 4a8 8 0 0 1 0 16H6.406A.4.4 0 0 1 6 19.594V4.406A.4.4 0 0 1 6.406 4z", motion = IconMotion(Recipe.Redraw, ox = 12.5f, oy = 12f))
-        path("M4 10h17", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 12.5f, oy = 10f), role = SolidRole.Line)
-        path("M4 14h17", motion = IconMotion(Recipe.GrowX, d = 0.28f, ox = 12.5f, oy = 14f), role = SolidRole.Line)
+        path("M11 4a8 8 0 0 1 0 16H6.406A.4.4 0 0 1 6 19.594V4.406A.4.4 0 0 1 6.406 4z", motion = IconMotion(Recipe.Redraw, ox = 12.5f, oy = 12f), fill = false)
+        path("M4 10h17", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 12.5f, oy = 10f), fill = false)
+        path("M4 14h17", motion = IconMotion(Recipe.GrowX, d = 0.28f, ox = 12.5f, oy = 14f), fill = false)
     }).also { _emiratiDirham = it }

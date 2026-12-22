@@ -20,11 +20,11 @@ val PulsoIcons.Affiliate: PulsoIconSpec
         path("M17 18.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 18.5f, oy = 18.5f))
         path("M4 15.5a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0", motion = IconMotion(Recipe.Pulse, ox = 8.5f, oy = 15.5f))
     }, solid = {
-        path("M5.931 6.936l 1.275 4.249", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M12.813 16.794l 4.251 1.275", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
+        path("M8.5 12L8.63 12.13L9.75 12.25L10.63 12.75L11.25 13.38L11.63 14L11.88 15.38L12 15.5L11.88 15.63L11.75 16.75L11.25 17.63L10.63 18.25L10 18.63L8.63 18.88L8.5 19L8.38 18.88L7.25 18.75L6.38 18.25L5.75 17.63L5.38 17L5.13 15.63L5 15.5L5.13 15.38L5.25 14.25L5.75 13.38L6.38 12.75L7 12.38L8.38 12.13Z", motion = IconMotion(Recipe.Pulse, ox = 8.5f, oy = 15.5f))
+        path("M5.931 6.936l1.275 4.249m5.607 5.609l4.251 1.275", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M11.683 12.317l5.759 -5.759", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
         path("M4 5.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5.5f, oy = 5.5f), fill = false)
         path("M17 5.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 18.5f, oy = 5.5f), fill = false)
         path("M17 18.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 18.5f, oy = 18.5f), fill = false)
-        path("M4 15.5a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0", motion = IconMotion(Recipe.Pulse, ox = 8.5f, oy = 15.5f))
+        path("M4 15.5a4.5 4.5 0 1 0 9 0a4.5 4.5 0 1 0 -9 0", motion = IconMotion(Recipe.Pulse, ox = 8.5f, oy = 15.5f), fill = false)
     }).also { _affiliate = it }

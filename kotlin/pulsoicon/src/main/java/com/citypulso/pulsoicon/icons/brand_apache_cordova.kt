@@ -19,7 +19,7 @@ val PulsoIcons.BrandApacheCordova: PulsoIconSpec
         path("M9.5 11v2.5M14.5 11v2.5", motion = IconMotion(Recipe.Blink, d = 0.15f, ox = 12f, oy = 12.25f))
     }, solid = {
         path("M7 3h10l4 6-2.5 12h-3l-.5-2.5h-6L8.5 21h-3L3 9z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
-        path("M10 3v2.5h4V3", role = SolidRole.Cut)
+        path("M10 3v2.5h4V3", role = SolidRole.Line)
         path("M9.5 11v 2.5", motion = IconMotion(Recipe.Blink, d = 0.15f, ox = 12f, oy = 12.25f), role = SolidRole.Line)
         path("M14.5 11v 2.5", motion = IconMotion(Recipe.Blink, d = 0.15f, ox = 12f, oy = 12.25f), role = SolidRole.Line)
     }).also { _brandApacheCordova = it }

@@ -20,6 +20,11 @@ val PulsoIcons.DiscOff: PulsoIconSpec
         path("M12 17a4.985 4.985 0 0 0 3.551 -1.48m1.362 -2.587c.057 -.302 .087 -.614 .087 -.933", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M17 3.34a10 10 0 1 1 -15 8.66l.005 -.324a10 10 0 0 1 14.995 -8.336m0 7.66a1 1 0 0 0 -1 1a4 4 0 0 1 -4 4a1 1 0 0 0 0 2a6 6 0 0 0 6 -6a1 1 0 0 0 -1 -1m-5 -1a2 2 0 0 0 -1.995 1.85l-.005 .15a2 2 0 1 0 2 -2m0 -4a6 6 0 0 0 -6 6a1 1 0 0 0 2 0a4 4 0 0 1 4 -4a1 1 0 0 0 0 -2", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), stroke = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M5.75 7.13L7.13 8.5L6.25 10L6.25 10.38L6 11L6 12.25L6.13 12.5L6.75 13L7.5 12.88L8 12.25L8.13 11L8.5 10L8.63 10L10 11.38L10 12.5L10.38 13.25L10.75 13.63L11.5 14L12.63 14L14 15.38L14 15.5L13.13 15.88L11.5 16.13L11 16.75L11.13 17.5L11.75 18L13 18L13.13 17.88L14 17.75L15.5 16.88L16.88 18.25L16.5 18.63L14.88 19.5L14.5 19.5L13.5 19.88L11.88 20L11.75 19.88L9.63 19.63L8.5 19L8.25 19L7.5 18.63L5.75 17L4.63 15.13L4.63 14.75L4.13 13.13L4.13 10.5L4.88 8.5Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
+        path("M20.044 16.04a9 9 0 0 0 -12.082 -12.085m-2.333 1.688a9 9 0 0 0 6.371 15.357c2.491 0 4.73 -1 6.36 -2.631", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("M11.298 11.288a1 1 0 1 0 1.402 1.427", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
+        path("M11.04 11.8L11 11.99L11.07 12.38L11.29 12.7L11.61 12.92L11.99 13L12.18 12.97", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M7 12c0 -1.38 .559 -2.629 1.462 -3.534m2.607 -1.38c.302 -.056 .613 -.086 .931 -.086", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 17a4.985 4.985 0 0 0 3.551 -1.48m1.362 -2.587c.057 -.302 .087 -.614 .087 -.933", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _discOff = it }

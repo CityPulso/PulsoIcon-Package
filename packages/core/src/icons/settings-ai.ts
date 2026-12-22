@@ -2,7 +2,6 @@ import { icon } from "../icon.js";
 
 // Adapted from Tabler Icons "settings-ai" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
 export const SettingsAi = icon("SettingsAi", "settings-ai", {
-  text: true,
   nodes: [
     [
       "path",

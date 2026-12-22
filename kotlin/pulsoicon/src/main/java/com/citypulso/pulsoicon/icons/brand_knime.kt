@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandKnime: PulsoIconSpec? = null
@@ -18,7 +17,7 @@ val PulsoIcons.BrandKnime: PulsoIconSpec
         path("M15.32 8.95L14.85 20L5.82 14.05z", motion = IconMotion(Recipe.Draw, d = 0.05f))
         path("M15.16 12.82L11.69 17.92L9.15 12.27z", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M12 3L21.5 20L2.5 20z")
-        path("M15.32 8.95L14.85 20L5.82 14.05z", motion = IconMotion(Recipe.Draw, d = 0.05f), role = SolidRole.Cut)
-        path("M15.16 12.82L11.69 17.92L9.15 12.27z", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Cut)
+        path("M12 3L21.5 20L2.5 20z", fill = false)
+        path("M15.32 8.95L14.85 20L5.82 14.05z", motion = IconMotion(Recipe.Draw, d = 0.05f), fill = false)
+        path("M15.16 12.82L11.69 17.92L9.15 12.27z", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _brandKnime = it }

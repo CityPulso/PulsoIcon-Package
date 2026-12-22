@@ -19,6 +19,7 @@ val PulsoIcons.SquareToggleHorizontal: PulsoIconSpec
         path("M4 18a2 2 0 0 0 2 2", motion = IconMotion(Recipe.Fade))
         path("M14 20l-4 0", motion = IconMotion(Recipe.Fade))
     }, solid = {
+        path("M5.88 5L18.13 5L18.5 5.13L18.88 5.5L19 5.88L19 11L5 11L5 5.88L5.13 5.5L5.5 5.13Z", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f))
         path("M22 12h-20", fill = false)
         path("M4 14v-8a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v8", motion = IconMotion(Recipe.Fold, ox = 12f, oy = 12f), fill = false)
         path("M18 20a2 2 0 0 0 2 -2", motion = IconMotion(Recipe.Fade), fill = false)

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _boules: PulsoIconSpec? = null
@@ -18,5 +19,8 @@ val PulsoIcons.Boules: PulsoIconSpec
         path("M5.78 18.22 18.22 5.78", motion = IconMotion(Recipe.Roll, x = 1f, a = 1f, ox = 12f, oy = 12f))
         path("M8.7 20.25 20.25 8.7", motion = IconMotion(Recipe.Roll, x = 1f, a = 1f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M21.75 12c0 5.309-4.442 9.75-9.75 9.75a9.719 9.719 0 0 1-2.955-0.458 0.375 0.375 0 0 1-0.152-0.623L20.668 8.892a0.375 0.375 0 0 1 0.623 0.152A9.721 9.721 0 0 1 21.75 12ZM20.235 6.787a9.671 9.671 0 0 0-0.568-0.802 0.375 0.375 0 0 0-0.563-0.031L5.953 19.108a0.375 0.375 0 0 0 0.031 0.563 9.671 9.671 0 0 0 0.802 0.568 0.375 0.375 0 0 0 0.469-0.051L20.184 7.255A0.375 0.375 0 0 0 20.235 6.787ZM18.016 4.333a9.671 9.671 0 0 0-0.802-0.568 0.375 0.375 0 0 0-0.469 0.051L3.816 16.746a0.375 0.375 0 0 0-0.051 0.469 9.671 9.671 0 0 0 0.568 0.802 0.375 0.375 0 0 0 0.563 0.031L18.047 4.892A0.375 0.375 0 0 0 18.016 4.333ZM14.956 2.708A9.719 9.719 0 0 0 12 2.25C6.692 2.25 2.25 6.691 2.25 12a9.721 9.721 0 0 0 0.458 2.956 0.375 0.375 0 0 0 0.623 0.152L15.108 3.332A0.375 0.375 0 0 0 14.956 2.708Z", motion = IconMotion(Recipe.Roll, x = 1f, a = 1f, ox = 12f, oy = 12f), stroke = false)
+        circle(12f, 12f, 10f, motion = IconMotion(Recipe.Roll, x = 1f, a = 1f, ox = 12f, oy = 12f))
+        path("M3.75 15.3 15.3 3.75", motion = IconMotion(Recipe.Roll, x = 1f, a = 1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M5.78 18.22 18.22 5.78", motion = IconMotion(Recipe.Roll, x = 1f, a = 1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M8.7 20.25 20.25 8.7", motion = IconMotion(Recipe.Roll, x = 1f, a = 1f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _boules = it }

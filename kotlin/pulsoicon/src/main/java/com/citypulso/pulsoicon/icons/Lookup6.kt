@@ -7,6 +7,49 @@ import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 
 internal fun chunk6(key: String): PulsoIconSpec? = when (key) {
+    "brand-ltspice" -> PulsoIcons.BrandLtspice
+    "brand-lua" -> PulsoIcons.BrandLua
+    "brand-luau" -> PulsoIcons.BrandLuau
+    "brand-lubuntu" -> PulsoIcons.BrandLubuntu
+    "brand-lucia" -> PulsoIcons.BrandLucia
+    "brand-lucid" -> PulsoIcons.BrandLucid
+    "brand-lucide" -> PulsoIcons.BrandLucide
+    "brand-ludwig" -> PulsoIcons.BrandLudwig
+    "brand-lufthansa" -> PulsoIcons.BrandLufthansa
+    "brand-lumen" -> PulsoIcons.BrandLumen
+    "brand-lunacy" -> PulsoIcons.BrandLunacy
+    "brand-luogu" -> PulsoIcons.BrandLuogu
+    "brand-lutris" -> PulsoIcons.BrandLutris
+    "brand-lvgl" -> PulsoIcons.BrandLvgl
+    "brand-lydia" -> PulsoIcons.BrandLydia
+    "brand-lyft" -> PulsoIcons.BrandLyft
+    "brand-m5stack" -> PulsoIcons.BrandM5stack
+    "brand-macos" -> PulsoIcons.BrandMacos
+    "brand-macpaw" -> PulsoIcons.BrandMacpaw
+    "brand-macports" -> PulsoIcons.BrandMacports
+    "brand-macy-s" -> PulsoIcons.BrandMacyS
+    "brand-magic" -> PulsoIcons.BrandMagic
+    "brand-magisk" -> PulsoIcons.BrandMagisk
+    "brand-mail-ru" -> PulsoIcons.BrandMailRu
+    "brand-mailbox" -> PulsoIcons.BrandMailbox
+    "brand-mailchimp" -> PulsoIcons.BrandMailchimp
+    "brand-mailgun" -> PulsoIcons.BrandMailgun
+    "brand-mainwp" -> PulsoIcons.BrandMainwp
+    "brand-major-league-hacking" -> PulsoIcons.BrandMajorLeagueHacking
+    "brand-make" -> PulsoIcons.BrandMake
+    "brand-malt" -> PulsoIcons.BrandMalt
+    "brand-mamba-ui" -> PulsoIcons.BrandMambaUi
+    "brand-mamp" -> PulsoIcons.BrandMamp
+    "brand-man" -> PulsoIcons.BrandMan
+    "brand-manageiq" -> PulsoIcons.BrandManageiq
+    "brand-mangacollec" -> PulsoIcons.BrandMangacollec
+    "brand-manjaro" -> PulsoIcons.BrandManjaro
+    "brand-mantine" -> PulsoIcons.BrandMantine
+    "brand-mapbox" -> PulsoIcons.BrandMapbox
+    "brand-mapillary" -> PulsoIcons.BrandMapillary
+    "brand-maplibre" -> PulsoIcons.BrandMaplibre
+    "brand-maptiler" -> PulsoIcons.BrandMaptiler
+    "brand-mariadb" -> PulsoIcons.BrandMariadb
     "brand-mariadb-foundation" -> PulsoIcons.BrandMariadbFoundation
     "brand-markdown" -> PulsoIcons.BrandMarkdown
     "brand-marko" -> PulsoIcons.BrandMarko
@@ -190,6 +233,7 @@ internal fun chunk6(key: String): PulsoIconSpec? = when (key) {
     "brand-nextjs" -> PulsoIcons.BrandNextjs
     "brand-nextra" -> PulsoIcons.BrandNextra
     "brand-nf-core" -> PulsoIcons.BrandNfCore
+    "brand-nginx" -> PulsoIcons.BrandNginx
     "brand-nginx-proxy-manager" -> PulsoIcons.BrandNginxProxyManager
     "brand-ngrok" -> PulsoIcons.BrandNgrok
     "brand-nhl" -> PulsoIcons.BrandNhl
@@ -363,49 +407,5 @@ internal fun chunk6(key: String): PulsoIconSpec? = when (key) {
     "brand-palo-alto-networks" -> PulsoIcons.BrandPaloAltoNetworks
     "brand-palo-alto-software" -> PulsoIcons.BrandPaloAltoSoftware
     "brand-panasonic" -> PulsoIcons.BrandPanasonic
-    "brand-pandas" -> PulsoIcons.BrandPandas
-    "brand-pangolin" -> PulsoIcons.BrandPangolin
-    "brand-pantheon" -> PulsoIcons.BrandPantheon
-    "brand-paperless-ngx" -> PulsoIcons.BrandPaperlessNgx
-    "brand-papers-with-code" -> PulsoIcons.BrandPapersWithCode
-    "brand-paradox-interactive" -> PulsoIcons.BrandParadoxInteractive
-    "brand-paramount-plus" -> PulsoIcons.BrandParamountPlus
-    "brand-parity-substrate" -> PulsoIcons.BrandParitySubstrate
-    "brand-parrot-security" -> PulsoIcons.BrandParrotSecurity
-    "brand-parse-ly" -> PulsoIcons.BrandParseLy
-    "brand-parsinta" -> PulsoIcons.BrandParsinta
-    "brand-passbolt" -> PulsoIcons.BrandPassbolt
-    "brand-pastebin" -> PulsoIcons.BrandPastebin
-    "brand-patreon" -> PulsoIcons.BrandPatreon
-    "brand-payback" -> PulsoIcons.BrandPayback
-    "brand-paychex" -> PulsoIcons.BrandPaychex
-    "brand-payhip" -> PulsoIcons.BrandPayhip
-    "brand-payload-cms" -> PulsoIcons.BrandPayloadCms
-    "brand-payoneer" -> PulsoIcons.BrandPayoneer
-    "brand-paypal" -> PulsoIcons.BrandPaypal
-    "brand-paypay" -> PulsoIcons.BrandPaypay
-    "brand-paysafe" -> PulsoIcons.BrandPaysafe
-    "brand-paytm" -> PulsoIcons.BrandPaytm
-    "brand-pcgamingwiki" -> PulsoIcons.BrandPcgamingwiki
-    "brand-pdm" -> PulsoIcons.BrandPdm
-    "brand-pdq" -> PulsoIcons.BrandPdq
-    "brand-peak-design" -> PulsoIcons.BrandPeakDesign
-    "brand-peanut" -> PulsoIcons.BrandPeanut
-    "brand-peerlist" -> PulsoIcons.BrandPeerlist
-    "brand-pelican" -> PulsoIcons.BrandPelican
-    "brand-peloton" -> PulsoIcons.BrandPeloton
-    "brand-penpot" -> PulsoIcons.BrandPenpot
-    "brand-pepsi" -> PulsoIcons.BrandPepsi
-    "brand-percy" -> PulsoIcons.BrandPercy
-    "brand-perforce" -> PulsoIcons.BrandPerforce
-    "brand-perl" -> PulsoIcons.BrandPerl
-    "brand-perplexity" -> PulsoIcons.BrandPerplexity
-    "brand-persistent" -> PulsoIcons.BrandPersistent
-    "brand-pets-at-home" -> PulsoIcons.BrandPetsAtHome
-    "brand-peugeot" -> PulsoIcons.BrandPeugeot
-    "brand-pfsense" -> PulsoIcons.BrandPfsense
-    "brand-phabricator" -> PulsoIcons.BrandPhabricator
-    "brand-philips-hue" -> PulsoIcons.BrandPhilipsHue
-    "brand-phoenix-framework" -> PulsoIcons.BrandPhoenixFramework
     else -> null
 }

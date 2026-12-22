@@ -17,5 +17,5 @@ val PulsoIcons.SquareRoundCorner: PulsoIconSpec
         path("M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }, solid = {
         path("M21 11a8 8 0 0 0-8-8", motion = IconMotion(Recipe.Redraw, d = 0.05f, ox = 17f, oy = 7f), fill = false)
-        path("M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4L9 15Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }).also { _squareRoundCorner = it }

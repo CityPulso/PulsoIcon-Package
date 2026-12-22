@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _croissant: PulsoIconSpec? = null
@@ -19,9 +20,14 @@ val PulsoIcons.Croissant: PulsoIconSpec
         path("M5 18a3 4 0 0 0 3 4 2 2 0 0 0 2-2 10 10 0 0 1 1.42-5.14", motion = IconMotion(Recipe.Fade, d = 0.25f, ox = 12.498f, oy = 12.498f))
         path("M8.709 2.554a10 10 0 0 0-6.155 6.155 1.5 1.5 0 0 0 .676 1.626l9.807 5.42a2 2 0 0 0 2.718-2.718l-5.42-9.807a1.5 1.5 0 0 0-1.626-.676")
     }, solid = {
+        path("M9 3.5L9.38 3.63L9.75 4.13L10 4.88L11.63 7.5L11.88 8.25L12.13 8.5L14.88 13.5L15 14.13L14.88 14.5L14.5 14.88L13.88 15L12.75 14.5L8.25 11.88L7.5 11.63L4.88 10L4.13 9.75L3.5 9.13L4.25 7.38L5.25 6L6.63 4.75L7.38 4.25Z")
+        path("M13.13 4L15.75 4.13L16.88 4.5L17 4.75L17 9.38L15.75 9.75L15.38 10L15.13 9.88L13.38 6.5L12 4.25L12.25 4.13L13 4.13Z", motion = IconMotion(Recipe.Fade, d = 0.15f, ox = 12.498f, oy = 12.498f))
+        path("M4.25 12L6.5 13.38L9.88 15.13L10 15.38L9.75 15.75L9.38 17L4.75 17L4.5 16.88L4.13 15.75L4.13 14.88L4 14.75L4 13.13L4.13 13L4.13 12.25Z", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 12.498f, oy = 12.498f))
         path("M10.2 18H4.774a1.5 1.5 0 0 1-1.352-.97 11 11 0 0 1 .132-6.487", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 12.498f, oy = 12.498f), fill = false)
         path("M18 10.2V4.774a1.5 1.5 0 0 0-.97-1.352 11 11 0 0 0-6.486.132", motion = IconMotion(Recipe.Fade, d = 0.15f, ox = 12.498f, oy = 12.498f), fill = false)
         path("M18 5a4 3 0 0 1 4 3 2 2 0 0 1-2 2 10 10 0 0 0-5.139 1.42", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 12.498f, oy = 12.498f), fill = false)
         path("M5 18a3 4 0 0 0 3 4 2 2 0 0 0 2-2 10 10 0 0 1 1.42-5.14", motion = IconMotion(Recipe.Fade, d = 0.25f, ox = 12.498f, oy = 12.498f), fill = false)
-        path("M8.709 2.554a10 10 0 0 0-6.155 6.155 1.5 1.5 0 0 0 .676 1.626l9.807 5.42a2 2 0 0 0 2.718-2.718l-5.42-9.807a1.5 1.5 0 0 0-1.626-.676")
+        path("M8.709 2.554a10 10 0 0 0-6.155 6.155 1.5 1.5 0 0 0 .676 1.626l9.807 5.42a2 2 0 0 0 2.718-2.718l-5.42-9.807a1.5 1.5 0 0 0-1.626-.676", fill = false)
+        path("M3.67 10.58L11.51 14.91", role = SolidRole.Cut)
+        path("M14.91 11.51L10.58 3.67", role = SolidRole.Cut)
     }).also { _croissant = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _microwaveOff: PulsoIconSpec? = null
@@ -21,13 +22,12 @@ val PulsoIcons.MicrowaveOff: PulsoIconSpec
         path("M6.5 13.5c1 -.667 1.5 -.667 2.5 0c.833 .347 1.667 .926 2.5 0", motion = IconMotion(Recipe.Float, d = 0.2f, ox = 9f, oy = 14f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M18 18h -14 a 1 1 0 0 1 -1 -1 v -10 a 1 1 0 0 1 1 -1 h 2", fill = false)
-        path("M10 6h 10 a 1 1 0 0 1 1 1 v 10", fill = false)
-        path("M15 6v 5", fill = false)
-        path("M15 15v 3", fill = false)
-        path("M18 12h.01", motion = IconMotion(Recipe.Flicker, ox = 18f, oy = 12f), fill = false)
-        path("M18 9h.01", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 18f, oy = 9f), fill = false)
-        path("M6.5 10.5c1 -.667 1.5 -.667 2.5 0c.636 .265 1.272 .665 1.907 .428", motion = IconMotion(Recipe.Float, d = 0.1f, ox = 9f, oy = 11f), fill = false)
-        path("M6.5 13.5c1 -.667 1.5 -.667 2.5 0c.833 .347 1.667 .926 2.5 0", motion = IconMotion(Recipe.Float, d = 0.2f, ox = 9f, oy = 14f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
+        path("M18 18h -14 a 1 1 0 0 1 -1 -1 v -10 a 1 1 0 0 1 1 -1 h 2L10 6h 10 a 1 1 0 0 1 1 1 v 10Z")
+        path("M15 6v 5", role = SolidRole.Line)
+        path("M15 15v 3", role = SolidRole.Line)
+        path("M18 12h.01", motion = IconMotion(Recipe.Flicker, ox = 18f, oy = 12f), role = SolidRole.Line)
+        path("M18 9h.01", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 18f, oy = 9f), role = SolidRole.Line)
+        path("M6.5 10.5c1 -.667 1.5 -.667 2.5 0c.636 .265 1.272 .665 1.907 .428", motion = IconMotion(Recipe.Float, d = 0.1f, ox = 9f, oy = 11f), role = SolidRole.Line)
+        path("M6.5 13.5c1 -.667 1.5 -.667 2.5 0c.833 .347 1.667 .926 2.5 0", motion = IconMotion(Recipe.Float, d = 0.2f, ox = 9f, oy = 14f), role = SolidRole.Line)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _microwaveOff = it }

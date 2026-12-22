@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _stackFront: PulsoIconSpec? = null
@@ -17,7 +18,15 @@ val PulsoIcons.StackFront: PulsoIconSpec
         path("M8 14l-4 2l8 4l8 -4l-4 -2")
         path("M8 10l-4 2l8 4l8 -4l-4 -2", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 13f))
     }, solid = {
+        path("M12 5.13L13.63 6L13.88 6L14.63 6.5L14.88 6.5L15.63 7L15.88 7L16.63 7.5L16.88 7.5L17.63 8L17.88 8L17.63 8L16.88 8.5L16.63 8.5L15.88 9L15.63 9L14.88 9.5L14.63 9.5L13.88 10L13.63 10L12 10.88L11.38 10.5L11.13 10.5L10.88 10.25L10.13 10L9.88 9.75L9.13 9.5L8.88 9.25L8.13 9L7.88 8.75L7.13 8.5L6.38 8L6.13 8L6.38 8L7.13 7.5L7.38 7.5L8.13 7L8.38 7L9.13 6.5L9.38 6.5L10.13 6L10.38 6Z", motion = IconMotion(Recipe.Slide, y = -1f, a = 2f, ox = 12f, oy = 8f))
+        path("M8 11.13L9.63 12L9.88 12L10.63 12.5L10.88 12.5L11.63 13L12.38 13L13.13 12.5L13.38 12.5L14.13 12L14.38 12L16 11.13L17.63 12L17.88 12L17.63 12L16.88 12.5L16.63 12.5L15.88 13L15.63 13L14.88 13.5L14.63 13.5L13.88 14L13.63 14L12 14.88L10.38 14L10.13 14L9.38 13.5L9.13 13.5L8.38 13L8.13 13L7.38 12.5L7.13 12.5L6.38 12L6.13 12L6.38 12Z", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 13f))
+        path("M8 15.13L9.63 16L9.88 16L10.63 16.5L10.88 16.5L11.63 17L12.38 17L13.13 16.5L13.38 16.5L14.13 16L14.38 16L16 15.13L17.63 16L17.88 16L17.63 16L16.88 16.5L16.63 16.5L15.88 17L15.63 17L14.88 17.5L14.63 17.5L13.88 18L13.63 18L12 18.88L10.38 18L10.13 18L9.38 17.5L9.13 17.5L8.38 17L8.13 17L7.38 16.5L7.13 16.5L6.38 16L6.13 16L6.38 16Z")
         path("M12 4l-8 4l8 4l8 -4l-8 -4", motion = IconMotion(Recipe.Slide, y = -1f, a = 2f, ox = 12f, oy = 8f), fill = true)
-        path("M8 14l-4 2l8 4l8 -4l-4 -2")
-        path("M8 10l-4 2l8 4l8 -4l-4 -2", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 13f))
+        path("M8 14l-4 2l8 4l8 -4l-4 -2", fill = false)
+        path("M8 14L6.89 14.56", role = SolidRole.Cut)
+        path("M17.11 14.56L16 14", role = SolidRole.Cut)
+        path("M8 10l-4 2l8 4l8 -4l-4 -2", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 13f), fill = false)
+        path("M8 10L6.89 10.56", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 13f), role = SolidRole.Cut)
+        path("M6.89 13.44L12 16L17.11 13.44", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 13f), role = SolidRole.Cut)
+        path("M17.11 10.56L16 10", motion = IconMotion(Recipe.Slide, d = 0.05f, y = -1f, a = 1f, ox = 12f, oy = 13f), role = SolidRole.Cut)
     }).also { _stackFront = it }

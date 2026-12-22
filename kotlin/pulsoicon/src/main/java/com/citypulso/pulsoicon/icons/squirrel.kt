@@ -19,8 +19,12 @@ val PulsoIcons.Squirrel: PulsoIconSpec
         path("M18 13h.01", motion = IconMotion(Recipe.Blink, d = 0.15f, ox = 18.005f, oy = 13f))
         path("M18 6a4 4 0 0 0-4 4 7 7 0 0 0-7 7c0-5 4-5 4-10.5a4.5 4.5 0 1 0-9 0 2.5 2.5 0 0 0 5 0C7 10 3 11 3 17c0 2.8 2.2 5 5 5h10", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1f, ox = 10f, oy = 12f))
     }, solid = {
-        path("M15.236 22a3 3 0 0 0-2.2-5", motion = IconMotion(Recipe.Fade, ox = 14.518f, oy = 19.5f), role = SolidRole.Line)
-        path("M16 20a3 3 0 0 1 3-3h1a2 2 0 0 0 2-2v-2a4 4 0 0 0-4-4V4", motion = IconMotion(Recipe.Swing, a = -10f, ox = 16f, oy = 20f), role = SolidRole.Line)
-        path("M18 13h.01", motion = IconMotion(Recipe.Blink, d = 0.15f, ox = 18.005f, oy = 13f), fill = false)
-        path("M18 6a4 4 0 0 0-4 4 7 7 0 0 0-7 7c0-5 4-5 4-10.5a4.5 4.5 0 1 0-9 0 2.5 2.5 0 0 0 5 0C7 10 3 11 3 17c0 2.8 2.2 5 5 5h10", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1f, ox = 10f, oy = 12f))
+        path("M6.5 3L6.63 3.13L7.75 3.25L8.63 3.75L9.25 4.38L9.63 5L9.88 6.38L10 6.5L9.88 8L9.5 9.25L9 10.25L7.63 12L6.75 13.38L6.13 15.13L6 17.25L6.5 17.88L7.25 18L7.88 17.5L8.38 14.88L9 13.63L9.75 12.75L10.63 12L11.88 11.38L14.5 10.88L15 10.25L15.25 8.75L15.75 8L16.75 7.25L17 7.25L17 9.25L17.13 9.5L17.75 10L19.25 10.25L20 10.75L20.75 11.75L20.88 12.63L21 12.75L21 15.13L20.88 15.5L20.5 15.88L20.13 16L18.13 16L17 16.5L16 17.38L15.38 16.75L14.25 16.13L12.75 16L12.13 16.5L12 17.25L12.5 17.88L13.25 18.13L13.75 18.13L14.63 18.88L15 19.75L15 20.25L14.75 21L7.75 21L7.63 20.88L7 20.88L5.63 20.25L4.63 19.25L4.38 18.75L4.13 18L4.13 17.38L4 17.25L4.13 15.25L4.25 15.13L4.38 14.25L5.25 12.25L6.75 10.13L7.88 8L8 6.25L7.5 5.63L6.75 5.5L6.13 6L5.63 7.5L4.5 8L3.5 7.63L3 6.5L3.13 6.38L3.25 5.25L3.75 4.38L4.38 3.75L5 3.38L6.38 3.13Z", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1f, ox = 10f, oy = 12f))
+        path("M15.236 22a3 3 0 0 0-2.2-5", motion = IconMotion(Recipe.Fade, ox = 14.518f, oy = 19.5f), fill = false)
+        path("M15.75 18.79L15.29 18.07L14.65 17.5L13.88 17.13L13.04 17", motion = IconMotion(Recipe.Fade, ox = 14.518f, oy = 19.5f), role = SolidRole.Cut)
+        path("M16 20a3 3 0 0 1 3-3h1a2 2 0 0 0 2-2v-2a4 4 0 0 0-4-4V4", motion = IconMotion(Recipe.Swing, a = -10f, ox = 16f, oy = 20f), fill = false)
+        path("M18 13h.01", motion = IconMotion(Recipe.Blink, d = 0.15f, ox = 18.005f, oy = 13f), role = SolidRole.Cut)
+        path("M18 6a4 4 0 0 0-4 4 7 7 0 0 0-7 7c0-5 4-5 4-10.5a4.5 4.5 0 1 0-9 0 2.5 2.5 0 0 0 5 0C7 10 3 11 3 17c0 2.8 2.2 5 5 5h10", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1f, ox = 10f, oy = 12f), fill = false)
+        path("M11.54 10.47L10.11 11.18L9.05 12.05L8.18 13.11L7.53 14.32L7.33 14.98L7.13 15.63L7 17L7.17 15.34L7.63 14.02L8.27 12.93L9.73 10.92L10.38 9.76L10.5 9.35", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1f, ox = 10f, oy = 12f), role = SolidRole.Cut)
+        path("M5.22 8.86L5.46 8.81L6.27 8.27L6.81 7.46L7 6.5L6.83 7.71L6.38 8.77L5.73 9.78", motion = IconMotion(Recipe.Float, d = 0.05f, a = 1f, ox = 10f, oy = 12f), role = SolidRole.Cut)
     }).also { _squirrel = it }

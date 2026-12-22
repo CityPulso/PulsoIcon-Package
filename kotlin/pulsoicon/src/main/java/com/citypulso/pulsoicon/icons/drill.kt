@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _drill: PulsoIconSpec? = null
@@ -20,9 +21,14 @@ val PulsoIcons.Drill: PulsoIconSpec
         path("m5 10-2 8", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 8f, oy = 10f))
         path("m7 18 2-8", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 8f, oy = 10f))
     }, solid = {
-        path("M10 18a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H5a3 3 0 0 1-3-3 1 1 0 0 1 1-1z", motion = IconMotion(Recipe.Fade, ox = 6.5f, oy = 20f))
+        path("M3.88 3L13 3L13 9L3.88 9L3.5 8.88L3.13 8.5L3 8.13L3 3.88L3.13 3.5L3.5 3.13Z", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 8f, oy = 10f))
+        path("M5.88 11L7.75 11L7.38 12L6.63 15.5L6.13 17L4.25 17L4.63 16L4.63 15.63L5 14.5L5 14Z", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 8f, oy = 10f))
+        path("M3 19L10 19L10 21L4.63 21L3.5 20.38L3 19.38Z", motion = IconMotion(Recipe.Fade, ox = 6.5f, oy = 20f))
+        path("M10 18a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H5a3 3 0 0 1-3-3 1 1 0 0 1 1-1z", motion = IconMotion(Recipe.Fade, ox = 6.5f, oy = 20f), fill = false)
+        path("M3.5 18L7.5 18", motion = IconMotion(Recipe.Fade, ox = 6.5f, oy = 20f), role = SolidRole.Cut)
         path("M13 10H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1l-.81 3.242a1 1 0 0 1-.97.758H8", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 8f, oy = 10f), fill = false)
-        path("M14 4h3a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-3", motion = IconMotion(Recipe.Spin, a = 720f, ox = 16f, oy = 6f), fill = false)
+        path("M8.75 10L4.5 10", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 8f, oy = 10f), role = SolidRole.Cut)
+        path("M14 4h3a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1h-3", motion = IconMotion(Recipe.Spin, a = 720f, ox = 16f, oy = 6f), role = SolidRole.Line)
         path("M18 6h4", motion = IconMotion(Recipe.Shake, x = 1f, a = 1f, ox = 20f, oy = 6f), fill = false)
         path("m5 10-2 8", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 8f, oy = 10f), fill = false)
         path("m7 18 2-8", motion = IconMotion(Recipe.Shake, a = 0.6f, ox = 8f, oy = 10f), fill = false)

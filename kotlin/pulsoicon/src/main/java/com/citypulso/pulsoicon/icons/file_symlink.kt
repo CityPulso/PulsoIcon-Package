@@ -17,6 +17,7 @@ val PulsoIcons.FileSymlink: PulsoIconSpec
         path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         path("m10 18 3-3-3-3", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 11.5f, oy = 15f))
     }, solid = {
+        path("M15 3.38L18.63 7L15 7Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         path("M4 11V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("m10 18 3-3-3-3", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 11.5f, oy = 15f), fill = false)

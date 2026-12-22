@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _briefcase: PulsoIconSpec? = null
@@ -16,6 +17,6 @@ val PulsoIcons.Briefcase: PulsoIconSpec
         path("M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 11f))
         rect(2f, 6f, 20f, 14f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 13f))
     }, solid = {
-        path("M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 11f))
+        path("M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 11f), role = SolidRole.Line)
         rect(2f, 6f, 20f, 14f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 13f))
     }).also { _briefcase = it }

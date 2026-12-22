@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brain: PulsoIconSpec? = null
@@ -22,12 +23,20 @@ val PulsoIcons.Brain: PulsoIconSpec
         path("M6 18a4 4 0 01-2-7.465", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f))
         path("M6.004 5.125a4 4 0 00-2.526 5.77", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f))
     }, solid = {
-        path("M12 18V5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 11.5f), fill = false)
-        path("M15 13a4.17 4.17 0 01-3-4 4.17 4.17 0 01-3 4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 11f), fill = false)
-        path("M17.707 6.294A3 3 0 1012 5a3 3 0 10-5.707 1.294", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f))
+        path("M8.38 3.13L9.63 3.13L10.25 3.5L10.75 4.13L11 5L11 9.38L10.75 10.25L10.38 10.88L9.63 11.63L8.5 12.13L8 12.75L8.13 13.5L8.75 14L9.38 14L11 13.13L11 18L10.88 18.13L10.75 19.13L10.25 19.75L10.13 20.13L8.75 20.88L7.38 20.88L7.25 20.75L6.88 20.75L6.13 20.25L5.63 19.75L5.25 19L5.25 18.88L5.38 19L6.25 19L6.5 18.88L7 18.25L6.88 17.5L6.25 17L5.25 16.88L4.38 16.5L3.5 15.63L3.13 14.88L3 13.75L3.13 13.63L3.25 12.75L3.75 12L5 10.75L4.88 10L4.5 9.63L4.13 9.5L4 9.25L4 8.63L4.5 7.38L5.25 6.63L6 7.25L6.5 7.25L7.13 6.75L7.25 6.5L7.25 5.75L7 5L7.25 4.13L7.75 3.5Z", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f))
+        path("M14.38 3.13L15.63 3.13L16.5 3.75L16.75 4.13L17 5L16.75 5.75L16.75 6.5L17.25 7.13L18 7.25L18.75 6.63L19.5 7.38L20 8.63L20 9.25L19.88 9.5L19.5 9.63L19.13 10L19 10.75L20.25 12L20.75 12.75L20.75 13.13L21 13.75L20.88 14.88L20.5 15.63L19.63 16.5L18.75 16.88L17.75 17L17.13 17.5L17 18.25L17.5 18.88L17.75 19L18.63 19L18.75 18.88L18.75 19L18.38 19.75L17.88 20.25L17.38 20.63L16.63 20.88L15.25 20.88L13.88 20.13L13.75 19.75L13.25 19.13L13.13 18.13L13 18L13 13.13L14.63 14L15.5 13.88L16 13.25L15.88 12.5L15.5 12.13L14.38 11.63L13.63 10.88L13.25 10.25L13 9.38L13 5L13.25 4.13L13.5 3.75Z", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f))
+        path("M12 18V5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 11.5f), role = SolidRole.Cut)
+        path("M15 13a4.17 4.17 0 01-3-4 4.17 4.17 0 01-3 4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 11f), role = SolidRole.Cut)
+        path("M17.707 6.294A3 3 0 1012 5a3 3 0 10-5.707 1.294", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), fill = false)
+        path("M17.71 6.29L17.9 5.43", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), role = SolidRole.Cut)
+        path("M12.44 3.53L12.3 3.7L12 5L11.7 3.7L11.56 3.53", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), role = SolidRole.Cut)
+        path("M6.1 5.43L6.29 6.29", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), role = SolidRole.Cut)
         path("M17.996 5.125a4 4 0 012.526 5.77", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), fill = false)
         path("M18 18a4 4 0 002-7.465", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), fill = false)
+        path("M18 18L19.29 17.79L19.48 17.69", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), role = SolidRole.Cut)
         path("M19.967 17.482a4 4 0 11-7.967.517 4 4 0 11-7.967-.517", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), fill = false)
+        path("M12.46 19.78L12.33 19.59L12 18L11.67 19.59L11.54 19.78", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), role = SolidRole.Cut)
         path("M6 18a4 4 0 01-2-7.465", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), fill = false)
+        path("M6 18L4.71 17.79L4.52 17.69", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), role = SolidRole.Cut)
         path("M6.004 5.125a4 4 0 00-2.526 5.77", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 11.998f), fill = false)
     }).also { _brain = it }

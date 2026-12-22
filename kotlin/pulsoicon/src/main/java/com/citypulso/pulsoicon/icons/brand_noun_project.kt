@@ -17,8 +17,9 @@ val PulsoIcons.BrandNounProject: PulsoIconSpec
         path("M10 10l4 4M14 10l-4 4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 12f, oy = 12f))
         rect(16.5f, 9.5f, 5f, 5f, 0f, 0f, motion = IconMotion(Recipe.Press, d = 0.2f, a = 0.15f, ox = 19f, oy = 12f))
     }, solid = {
+        path("M5 10.5L6 10.88L6.5 12L6.13 13L5 13.5L4 13.13L3.5 12L3.88 11Z", motion = IconMotion(Recipe.Pop, ox = 5f, oy = 12f))
+        path("M17.5 10.5L20.5 10.5L20.5 13.5L17.5 13.5Z", motion = IconMotion(Recipe.Press, d = 0.2f, a = 0.15f, ox = 19f, oy = 12f))
         circle(5f, 12f, 2.5f, motion = IconMotion(Recipe.Pop, ox = 5f, oy = 12f), fill = false)
-        path("M10 10l 4 4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 12f, oy = 12f), fill = false)
-        path("M14 10l -4 4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("M10 10l4 4M14 10l-4 4", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 90f, ox = 12f, oy = 12f), fill = false)
         rect(16.5f, 9.5f, 5f, 5f, 0f, 0f, motion = IconMotion(Recipe.Press, d = 0.2f, a = 0.15f, ox = 19f, oy = 12f), fill = false)
     }).also { _brandNounProject = it }

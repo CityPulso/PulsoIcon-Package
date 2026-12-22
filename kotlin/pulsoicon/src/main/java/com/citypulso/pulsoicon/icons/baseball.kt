@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _baseball: PulsoIconSpec? = null
@@ -19,5 +20,15 @@ val PulsoIcons.Baseball: PulsoIconSpec
         path("m6 7 2-1M7 10.5h2M7 13.5h2M6 17l2 1", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f))
         path("m18 7-2-1M17 10.5h-2M17 13.5h-2M18 17l-2 1", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M19.627 5.933a0.375 0.375 0 0 0-0.544-0.044 8.338 8.338 0 0 0-0.881 0.938 0.769 0.769 0 0 1-1.031 0.17A0.75 0.75 0 0 1 17.015 5.906a9.766 9.766 0 0 1 0.968-1.044 0.375 0.375 0 0 0-0.021-0.571 9.73 9.73 0 0 0-11.925 0 0.375 0.375 0 0 0-0.021 0.571A9.81 9.81 0 0 1 6.97 5.887 0.767 0.767 0 0 1 6.938 6.898 0.75 0.75 0 0 1 5.813 6.844a8.288 8.288 0 0 0-0.899-0.956 0.375 0.375 0 0 0-0.543 0.045 9.73 9.73 0 0 0 0 12.135 0.375 0.375 0 0 0 0.544 0.044 8.338 8.338 0 0 0 0.881-0.938 0.769 0.769 0 0 1 1.031-0.17A0.75 0.75 0 0 1 6.985 18.094a9.766 9.766 0 0 1-0.968 1.044 0.375 0.375 0 0 0 0.021 0.571 9.73 9.73 0 0 0 11.925 0 0.375 0.375 0 0 0 0.021-0.571A9.766 9.766 0 0 1 17.015 18.094a0.75 0.75 0 0 1 0.159-1.087 0.769 0.769 0 0 1 1.031 0.17 8.338 8.338 0 0 0 0.881 0.938 0.375 0.375 0 0 0 0.544-0.044 9.73 9.73 0 0 0 0-12.135ZM7.66 8.278a0.767 0.767 0 0 1 0.918 0.496 9.853 9.853 0 0 1 0.407 1.572A0.75 0.75 0 0 1 8.25 11.25a0.75 0.75 0 0 1-0.75-0.689c-0.036-0.416-0.104-0.835-0.3-1.204A0.75 0.75 0 0 1 7.66 8.278Zm1.325 5.371a9.707 9.707 0 0 1-0.415 1.601 0.75 0.75 0 0 1-1.047 0.418 0.768 0.768 0 0 1-0.358-0.945 8.235 8.235 0 0 0 0.346-1.347 0.75 0.75 0 0 1 0.954-0.595A0.766 0.766 0 0 1 8.985 13.649Zm7.492 2.019a0.75 0.75 0 0 1-1.047-0.418 9.707 9.707 0 0 1-0.415-1.601 0.767 0.767 0 0 1 0.52-0.868 0.75 0.75 0 0 1 0.954 0.595 8.235 8.235 0 0 0 0.346 1.347A0.768 0.768 0 0 1 16.477 15.668Zm0.32-6.311c-0.196 0.368-0.264 0.788-0.3 1.204a0.75 0.75 0 0 1-0.953 0.656 0.765 0.765 0 0 1-0.53-0.867A9.712 9.712 0 0 1 15.422 8.775a0.766 0.766 0 0 1 0.918-0.497A0.75 0.75 0 0 1 16.797 9.357Z", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), stroke = false)
+        circle(12f, 12f, 10f, motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f))
+        path("M5 4.9a10 10 0 0 1 0 14.2", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M19 4.9a10 10 0 0 0 0 14.2", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M6 7l2 -1", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M7 10.5h 2", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M7 13.5h 2", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M6 17l 2 1", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M18 7l-2 -1", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M17 10.5h -2", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M17 13.5h -2", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M18 17l -2 1", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _baseball = it }

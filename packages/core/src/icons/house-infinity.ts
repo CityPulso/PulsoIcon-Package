@@ -2,6 +2,7 @@ import { icon } from "../icon.js";
 
 // Adapted from Tabler Icons "home-infinity" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
 export const HouseInfinity = icon("HouseInfinity", "house-infinity", {
+  text: true,
   nodes: [
     ["path", { d: "M19 14v-2h2l-9 -9l-9 9h2v7a2 2 0 0 0 2 2h2.5" }],
     ["path", { d: "M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 1.75 1.032" }],

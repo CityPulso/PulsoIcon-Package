@@ -16,6 +16,6 @@ val PulsoIcons.BrandPioneerDj: PulsoIconSpec
         path("M3.5 18L6 6h3.5c3 0 4.5 2 4 5-.5 4-3 7-6.5 7z", motion = IconMotion(Recipe.Draw))
         path("M20.5 6l-2.3 11c-.4 2-1.7 3-3.7 3h-1", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M3.5 18L6 6h3.5c3 0 4.5 2 4 5-.5 4-3 7-6.5 7z", motion = IconMotion(Recipe.Draw))
+        path("M3.5 18L6 6h3.5c3 0 4.5 2 4 5-.5 4-3 7-6.5 7z", motion = IconMotion(Recipe.Draw), fill = false)
         path("M20.5 6l-2.3 11c-.4 2-1.7 3-3.7 3h-1", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _brandPioneerDj = it }

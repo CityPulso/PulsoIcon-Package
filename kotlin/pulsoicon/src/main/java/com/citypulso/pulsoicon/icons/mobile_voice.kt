@@ -22,7 +22,7 @@ val PulsoIcons.MobileVoice: PulsoIconSpec
         path("M19 4L19 12", motion = IconMotion(Recipe.Grow, d = 0.18f, ox = 19f, oy = 8f))
     }, solid = {
         path("M8 17.01L8.01 16.9989", fill = false)
-        path("M8 5H3.6C3.26863 5 3 5.26863 3 5.6V20.4C3 20.7314 3.26863 21 3.6 21H12.4C12.7314 21 13 20.7314 13 20.4V16", fill = false)
+        path("M8 5H3.6C3.26863 5 3 5.26863 3 5.6V20.4C3 20.7314 3.26863 21 3.6 21H12.4C12.7314 21 13 20.7314 13 20.4V16L8 16Z")
         path("M16 3L16 13", motion = IconMotion(Recipe.Grow, d = 0.12f, ox = 16f, oy = 8f), fill = false)
         path("M13 5L13 11", motion = IconMotion(Recipe.Grow, d = 0.06f, ox = 13f, oy = 8f), fill = false)
         path("M22 7L22 9", motion = IconMotion(Recipe.Grow, d = 0.24f, ox = 22f, oy = 8f), fill = false)

@@ -2,6 +2,7 @@ import { icon } from "../icon.js";
 
 // Drawn after Phosphor Icons "three-d" (MIT, Copyright (c) 2023 Phosphor Icons).
 export const ThreeD = icon("ThreeD", "three-d", {
+  text: true,
   nodes: [
     ["path", { d: "M4 4h16" }, { r: "growX", o: [12, 4] }],
     ["path", { d: "M4 20h16" }, { r: "growX", d: 0.05, o: [12, 20] }],

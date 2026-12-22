@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brand365DataScience: PulsoIconSpec? = null
@@ -19,8 +18,8 @@ val PulsoIcons.Brand365DataScience: PulsoIconSpec
         circle(11f, 17f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 11f, oy = 17f))
         circle(19f, 6f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 6f))
     }, solid = {
-        path("M5 8l6 9 8-11", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
-        circle(5f, 8f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5f, oy = 8f))
-        circle(11f, 17f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 11f, oy = 17f))
-        circle(19f, 6f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 6f))
+        path("M5 8l6 9 8-11", motion = IconMotion(Recipe.Draw), fill = false)
+        circle(5f, 8f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5f, oy = 8f), fill = false)
+        circle(11f, 17f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 11f, oy = 17f), fill = false)
+        circle(19f, 6f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 6f), fill = false)
     }).also { _brand365DataScience = it }

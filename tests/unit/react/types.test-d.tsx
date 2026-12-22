@@ -13,6 +13,8 @@ export const valid = [
   <Bell autoAnimated={flag} key="dynamic-auto" />,
   <Bell key="dynamic-animated" animated={flag} />,
   <Bell key="solid" solid />,
+  // Every SVG event prop is accepted, as in lucide-react.
+  <Bell key="events" onAnimationEnd={() => {}} onDragStart={() => {}} />,
 ];
 
 export const invalid = [

@@ -17,7 +17,6 @@ val PulsoIcons.CrownOff: PulsoIconSpec
         path("M18 18h-13l-1.865 -9.327a.25 .25 0 0 1 .4 -.244l4.465 3.571l1.6 -2.4m1.596 -2.394l.804 -1.206l4 6l4.464 -3.571a.25 .25 0 0 1 .401 .244l-1.363 6.818", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M11.562 3.266a.5.5 0 0 1 .876 0L15.39 8.87a1 1 0 0 0 1.516.294L21.183 5.5a.5.5 0 0 1 .798.519l-2.834 10.246a1 1 0 0 1-.956.734H5.81a1 1 0 0 1-.957-.734L2.02 6.02a.5.5 0 0 1 .798-.519l4.276 3.664a1 1 0 0 0 1.516-.294z", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f))
-        path("M5 21h14", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f), fill = false)
+        path("M18 18h -13 l -1.865 -9.327 a 0.25 0.25 0 0 1 0.4 -0.244 l 4.465 3.571 l 1.6 -2.4L11.196 7.206l 0.804 -1.206 l 4 6 l 4.464 -3.571 a 0.25 0.25 0 0 1 0.401 0.244 l -1.363 6.818Z", motion = IconMotion(Recipe.Float, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _crownOff = it }

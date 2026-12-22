@@ -16,6 +16,7 @@ val PulsoIcons.BrandAnydesk: PulsoIconSpec
         path("M8 6l6 6-6 6-6-6z", motion = IconMotion(Recipe.Turn, a = 45f, ox = 8f, oy = 12f))
         path("M15 6l6 6-6 6", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f))
     }, solid = {
+        path("M8 7.38L12.63 12L8 16.63L3.38 12Z", motion = IconMotion(Recipe.Turn, a = 45f, ox = 8f, oy = 12f))
         path("M8 6l6 6-6 6-6-6z", motion = IconMotion(Recipe.Turn, a = 45f, ox = 8f, oy = 12f), fill = false)
         path("M15 6l6 6-6 6", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f), fill = false)
     }).also { _brandAnydesk = it }

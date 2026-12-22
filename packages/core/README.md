@@ -7,7 +7,7 @@
 <p align="center"><a href="https://pulsoicon.com"><strong>pulsoicon.com</strong></a>: browse all icons, try them live and copy the code</p>
 
 <p align="center">
-  <strong>9955 animated icons. Every one has its own motion.</strong>
+  <strong>10380 animated icons. Every one has its own motion.</strong>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
   <img src="https://raw.githubusercontent.com/CityPulso/PulsoIcon/main/PulsoIcon_README_Loop.gif" alt="PulsoIcon icons animating on hover" width="720" />
 </p>
 
-The data every PulsoIcon package is built from: the 9955 icons (their shapes and the motion of each shape), the 35 motion recipes, the solid drawings and the other names icons answer to. It has no framework in it.
+The data every PulsoIcon package is built from: the 10380 icons (their shapes and the motion of each shape), the 35 motion recipes, the solid drawings and the other names icons answer to. It has no framework in it.
 
 **You normally don't install this package yourself.** `pulsoicon-react`, `pulsoicon-vue`, `pulsoicon-svelte`, `pulsoicon-solid`, `pulsoicon-preact`, `pulsoicon-angular` and `pulsoicon-astro` depend on it and install it for you. Use it directly to build PulsoIcon for another framework, or to read the icon data.
 

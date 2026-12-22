@@ -7,12 +7,84 @@ import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 
 internal fun chunk10(key: String): PulsoIconSpec? = when (key) {
+    "building-pin" -> PulsoIcons.BuildingPin
+    "building-plus" -> PulsoIcons.BuildingPlus
+    "building-question" -> PulsoIcons.BuildingQuestion
+    "building-search" -> PulsoIcons.BuildingSearch
+    "building-share" -> PulsoIcons.BuildingShare
+    "building-skyscraper" -> PulsoIcons.BuildingSkyscraper
+    "building-stadium" -> PulsoIcons.BuildingStadium
+    "building-star" -> PulsoIcons.BuildingStar
+    "building-store-pin" -> PulsoIcons.BuildingStorePin
+    "building-tunnel" -> PulsoIcons.BuildingTunnel
+    "building-up" -> PulsoIcons.BuildingUp
+    "building-wind-turbine" -> PulsoIcons.BuildingWindTurbine
+    "building-x" -> PulsoIcons.BuildingX
+    "buildings" -> PulsoIcons.Buildings
+    "bulldozer" -> PulsoIcons.Bulldozer
+    "bus" -> PulsoIcons.Bus
+    "bus-front" -> PulsoIcons.BusFront
+    "bus-green" -> PulsoIcons.BusGreen
+    "bus-off" -> PulsoIcons.BusOff
+    "bus-pin" -> PulsoIcons.BusPin
+    "bus-stop" -> PulsoIcons.BusStop
+    "bus-wifi" -> PulsoIcons.BusWifi
+    "businessplan" -> PulsoIcons.Businessplan
+    "butterfly" -> PulsoIcons.Butterfly
+    "c-square" -> PulsoIcons.CSquare
+    "cable" -> PulsoIcons.Cable
+    "cable-car" -> PulsoIcons.CableCar
+    "cable-tag" -> PulsoIcons.CableTag
+    "cactus" -> PulsoIcons.Cactus
+    "cactus-off" -> PulsoIcons.CactusOff
+    "cake" -> PulsoIcons.Cake
+    "cake-off" -> PulsoIcons.CakeOff
+    "cake-roll" -> PulsoIcons.CakeRoll
+    "cake-slice" -> PulsoIcons.CakeSlice
+    "calculator" -> PulsoIcons.Calculator
+    "calculator-off" -> PulsoIcons.CalculatorOff
+    "calendar" -> PulsoIcons.Calendar
+    "calendar-1" -> PulsoIcons.Calendar1
+    "calendar-ai" -> PulsoIcons.CalendarAi
+    "calendar-arrow-down" -> PulsoIcons.CalendarArrowDown
+    "calendar-arrow-left" -> PulsoIcons.CalendarArrowLeft
+    "calendar-arrow-right" -> PulsoIcons.CalendarArrowRight
+    "calendar-arrow-up" -> PulsoIcons.CalendarArrowUp
+    "calendar-bolt" -> PulsoIcons.CalendarBolt
+    "calendar-cancel" -> PulsoIcons.CalendarCancel
+    "calendar-check" -> PulsoIcons.CalendarCheck
+    "calendar-check-2" -> PulsoIcons.CalendarCheck2
+    "calendar-chevrons-left" -> PulsoIcons.CalendarChevronsLeft
+    "calendar-chevrons-right" -> PulsoIcons.CalendarChevronsRight
+    "calendar-clock" -> PulsoIcons.CalendarClock
+    "calendar-code" -> PulsoIcons.CalendarCode
+    "calendar-cog" -> PulsoIcons.CalendarCog
+    "calendar-days" -> PulsoIcons.CalendarDays
+    "calendar-dollar" -> PulsoIcons.CalendarDollar
+    "calendar-dot" -> PulsoIcons.CalendarDot
+    "calendar-down" -> PulsoIcons.CalendarDown
+    "calendar-due" -> PulsoIcons.CalendarDue
+    "calendar-event" -> PulsoIcons.CalendarEvent
+    "calendar-exclamation" -> PulsoIcons.CalendarExclamation
+    "calendar-flame" -> PulsoIcons.CalendarFlame
+    "calendar-fold" -> PulsoIcons.CalendarFold
+    "calendar-heart" -> PulsoIcons.CalendarHeart
+    "calendar-key" -> PulsoIcons.CalendarKey
+    "calendar-minus" -> PulsoIcons.CalendarMinus
+    "calendar-minus-2" -> PulsoIcons.CalendarMinus2
+    "calendar-month" -> PulsoIcons.CalendarMonth
+    "calendar-off" -> PulsoIcons.CalendarOff
+    "calendar-pause" -> PulsoIcons.CalendarPause
+    "calendar-pin" -> PulsoIcons.CalendarPin
+    "calendar-plus" -> PulsoIcons.CalendarPlus
+    "calendar-plus-2" -> PulsoIcons.CalendarPlus2
     "calendar-question" -> PulsoIcons.CalendarQuestion
     "calendar-range" -> PulsoIcons.CalendarRange
     "calendar-sad" -> PulsoIcons.CalendarSad
     "calendar-search" -> PulsoIcons.CalendarSearch
     "calendar-share" -> PulsoIcons.CalendarShare
     "calendar-smile" -> PulsoIcons.CalendarSmile
+    "calendar-spark" -> PulsoIcons.CalendarSpark
     "calendar-star" -> PulsoIcons.CalendarStar
     "calendar-stats" -> PulsoIcons.CalendarStats
     "calendar-sync" -> PulsoIcons.CalendarSync
@@ -35,7 +107,9 @@ internal fun chunk10(key: String): PulsoIconSpec? = when (key) {
     "camera-dollar" -> PulsoIcons.CameraDollar
     "camera-down" -> PulsoIcons.CameraDown
     "camera-exclamation" -> PulsoIcons.CameraExclamation
+    "camera-flame" -> PulsoIcons.CameraFlame
     "camera-heart" -> PulsoIcons.CameraHeart
+    "camera-key" -> PulsoIcons.CameraKey
     "camera-minus" -> PulsoIcons.CameraMinus
     "camera-moon" -> PulsoIcons.CameraMoon
     "camera-off" -> PulsoIcons.CameraOff
@@ -88,6 +162,7 @@ internal fun chunk10(key: String): PulsoIconSpec? = when (key) {
     "car-lifter" -> PulsoIcons.CarLifter
     "car-off" -> PulsoIcons.CarOff
     "car-off-road" -> PulsoIcons.CarOffRoad
+    "car-pin" -> PulsoIcons.CarPin
     "car-profile" -> PulsoIcons.CarProfile
     "car-suspension" -> PulsoIcons.CarSuspension
     "car-suv" -> PulsoIcons.CarSuv
@@ -125,22 +200,54 @@ internal fun chunk10(key: String): PulsoIconSpec? = when (key) {
     "case-lower" -> PulsoIcons.CaseLower
     "case-sensitive" -> PulsoIcons.CaseSensitive
     "case-upper" -> PulsoIcons.CaseUpper
+    "cash-banknote-bolt" -> PulsoIcons.CashBanknoteBolt
+    "cash-banknote-cancel" -> PulsoIcons.CashBanknoteCancel
+    "cash-banknote-check" -> PulsoIcons.CashBanknoteCheck
+    "cash-banknote-code" -> PulsoIcons.CashBanknoteCode
+    "cash-banknote-cog" -> PulsoIcons.CashBanknoteCog
+    "cash-banknote-dollar" -> PulsoIcons.CashBanknoteDollar
+    "cash-banknote-down" -> PulsoIcons.CashBanknoteDown
     "cash-banknote-edit" -> PulsoIcons.CashBanknoteEdit
+    "cash-banknote-exclamation" -> PulsoIcons.CashBanknoteExclamation
     "cash-banknote-heart" -> PulsoIcons.CashBanknoteHeart
     "cash-banknote-minus" -> PulsoIcons.CashBanknoteMinus
     "cash-banknote-move" -> PulsoIcons.CashBanknoteMove
     "cash-banknote-move-back" -> PulsoIcons.CashBanknoteMoveBack
     "cash-banknote-off" -> PulsoIcons.CashBanknoteOff
+    "cash-banknote-pause" -> PulsoIcons.CashBanknotePause
+    "cash-banknote-pin" -> PulsoIcons.CashBanknotePin
     "cash-banknote-plus" -> PulsoIcons.CashBanknotePlus
+    "cash-banknote-question" -> PulsoIcons.CashBanknoteQuestion
+    "cash-banknote-search" -> PulsoIcons.CashBanknoteSearch
+    "cash-banknote-share" -> PulsoIcons.CashBanknoteShare
+    "cash-banknote-star" -> PulsoIcons.CashBanknoteStar
+    "cash-banknote-up" -> PulsoIcons.CashBanknoteUp
+    "cash-banknote-x" -> PulsoIcons.CashBanknoteX
+    "cash-bolt" -> PulsoIcons.CashBolt
+    "cash-cancel" -> PulsoIcons.CashCancel
+    "cash-check" -> PulsoIcons.CashCheck
+    "cash-code" -> PulsoIcons.CashCode
+    "cash-cog" -> PulsoIcons.CashCog
     "cash-coin" -> PulsoIcons.CashCoin
+    "cash-dollar" -> PulsoIcons.CashDollar
+    "cash-down" -> PulsoIcons.CashDown
     "cash-edit" -> PulsoIcons.CashEdit
+    "cash-exclamation" -> PulsoIcons.CashExclamation
     "cash-heart" -> PulsoIcons.CashHeart
     "cash-minus" -> PulsoIcons.CashMinus
     "cash-move" -> PulsoIcons.CashMove
     "cash-move-back" -> PulsoIcons.CashMoveBack
     "cash-off" -> PulsoIcons.CashOff
+    "cash-pause" -> PulsoIcons.CashPause
+    "cash-pin" -> PulsoIcons.CashPin
     "cash-plus" -> PulsoIcons.CashPlus
+    "cash-question" -> PulsoIcons.CashQuestion
     "cash-register" -> PulsoIcons.CashRegister
+    "cash-search" -> PulsoIcons.CashSearch
+    "cash-share" -> PulsoIcons.CashShare
+    "cash-star" -> PulsoIcons.CashStar
+    "cash-up" -> PulsoIcons.CashUp
+    "cash-x" -> PulsoIcons.CashX
     "cassette-tape" -> PulsoIcons.CassetteTape
     "cast" -> PulsoIcons.Cast
     "cast-off" -> PulsoIcons.CastOff
@@ -300,112 +407,5 @@ internal fun chunk10(key: String): PulsoIconSpec? = when (key) {
     "christmas-ball" -> PulsoIcons.ChristmasBall
     "christmas-tree" -> PulsoIcons.ChristmasTree
     "christmas-tree-off" -> PulsoIcons.ChristmasTreeOff
-    "chromecast-active" -> PulsoIcons.ChromecastActive
-    "church" -> PulsoIcons.Church
-    "church-side" -> PulsoIcons.ChurchSide
-    "cigarette" -> PulsoIcons.Cigarette
-    "cigarette-off" -> PulsoIcons.CigaretteOff
-    "cinema-old" -> PulsoIcons.CinemaOld
-    "circle" -> PulsoIcons.Circle
-    "circle-alert" -> PulsoIcons.CircleAlert
-    "circle-arrow-down" -> PulsoIcons.CircleArrowDown
-    "circle-arrow-down-left" -> PulsoIcons.CircleArrowDownLeft
-    "circle-arrow-down-right" -> PulsoIcons.CircleArrowDownRight
-    "circle-arrow-left" -> PulsoIcons.CircleArrowLeft
-    "circle-arrow-out-down-left" -> PulsoIcons.CircleArrowOutDownLeft
-    "circle-arrow-out-down-right" -> PulsoIcons.CircleArrowOutDownRight
-    "circle-arrow-out-up-left" -> PulsoIcons.CircleArrowOutUpLeft
-    "circle-arrow-out-up-right" -> PulsoIcons.CircleArrowOutUpRight
-    "circle-arrow-right" -> PulsoIcons.CircleArrowRight
-    "circle-arrow-up" -> PulsoIcons.CircleArrowUp
-    "circle-arrow-up-left" -> PulsoIcons.CircleArrowUpLeft
-    "circle-arrow-up-right" -> PulsoIcons.CircleArrowUpRight
-    "circle-asterisk" -> PulsoIcons.CircleAsterisk
-    "circle-bitcoin" -> PulsoIcons.CircleBitcoin
-    "circle-caret-down" -> PulsoIcons.CircleCaretDown
-    "circle-caret-left" -> PulsoIcons.CircleCaretLeft
-    "circle-caret-right" -> PulsoIcons.CircleCaretRight
-    "circle-caret-up" -> PulsoIcons.CircleCaretUp
-    "circle-check" -> PulsoIcons.CircleCheck
-    "circle-check-big" -> PulsoIcons.CircleCheckBig
-    "circle-chevron-down" -> PulsoIcons.CircleChevronDown
-    "circle-chevron-left" -> PulsoIcons.CircleChevronLeft
-    "circle-chevron-right" -> PulsoIcons.CircleChevronRight
-    "circle-chevron-up" -> PulsoIcons.CircleChevronUp
-    "circle-chevrons-down" -> PulsoIcons.CircleChevronsDown
-    "circle-chevrons-left" -> PulsoIcons.CircleChevronsLeft
-    "circle-chevrons-right" -> PulsoIcons.CircleChevronsRight
-    "circle-chevrons-up" -> PulsoIcons.CircleChevronsUp
-    "circle-dashed" -> PulsoIcons.CircleDashed
-    "circle-dashed-check" -> PulsoIcons.CircleDashedCheck
-    "circle-dashed-letter-a" -> PulsoIcons.CircleDashedLetterA
-    "circle-dashed-letter-b" -> PulsoIcons.CircleDashedLetterB
-    "circle-dashed-letter-c" -> PulsoIcons.CircleDashedLetterC
-    "circle-dashed-letter-d" -> PulsoIcons.CircleDashedLetterD
-    "circle-dashed-letter-e" -> PulsoIcons.CircleDashedLetterE
-    "circle-dashed-letter-f" -> PulsoIcons.CircleDashedLetterF
-    "circle-dashed-letter-g" -> PulsoIcons.CircleDashedLetterG
-    "circle-dashed-letter-h" -> PulsoIcons.CircleDashedLetterH
-    "circle-dashed-letter-i" -> PulsoIcons.CircleDashedLetterI
-    "circle-dashed-letter-j" -> PulsoIcons.CircleDashedLetterJ
-    "circle-dashed-letter-k" -> PulsoIcons.CircleDashedLetterK
-    "circle-dashed-letter-l" -> PulsoIcons.CircleDashedLetterL
-    "circle-dashed-letter-m" -> PulsoIcons.CircleDashedLetterM
-    "circle-dashed-letter-n" -> PulsoIcons.CircleDashedLetterN
-    "circle-dashed-letter-o" -> PulsoIcons.CircleDashedLetterO
-    "circle-dashed-letter-p" -> PulsoIcons.CircleDashedLetterP
-    "circle-dashed-letter-q" -> PulsoIcons.CircleDashedLetterQ
-    "circle-dashed-letter-r" -> PulsoIcons.CircleDashedLetterR
-    "circle-dashed-letter-s" -> PulsoIcons.CircleDashedLetterS
-    "circle-dashed-letter-t" -> PulsoIcons.CircleDashedLetterT
-    "circle-dashed-letter-u" -> PulsoIcons.CircleDashedLetterU
-    "circle-dashed-letter-v" -> PulsoIcons.CircleDashedLetterV
-    "circle-dashed-letter-w" -> PulsoIcons.CircleDashedLetterW
-    "circle-dashed-letter-x" -> PulsoIcons.CircleDashedLetterX
-    "circle-dashed-letter-y" -> PulsoIcons.CircleDashedLetterY
-    "circle-dashed-letter-z" -> PulsoIcons.CircleDashedLetterZ
-    "circle-dashed-minus" -> PulsoIcons.CircleDashedMinus
-    "circle-dashed-number-0" -> PulsoIcons.CircleDashedNumber0
-    "circle-dashed-number-1" -> PulsoIcons.CircleDashedNumber1
-    "circle-dashed-number-2" -> PulsoIcons.CircleDashedNumber2
-    "circle-dashed-number-3" -> PulsoIcons.CircleDashedNumber3
-    "circle-dashed-number-4" -> PulsoIcons.CircleDashedNumber4
-    "circle-dashed-number-5" -> PulsoIcons.CircleDashedNumber5
-    "circle-dashed-number-6" -> PulsoIcons.CircleDashedNumber6
-    "circle-dashed-number-7" -> PulsoIcons.CircleDashedNumber7
-    "circle-dashed-number-8" -> PulsoIcons.CircleDashedNumber8
-    "circle-dashed-number-9" -> PulsoIcons.CircleDashedNumber9
-    "circle-dashed-percentage" -> PulsoIcons.CircleDashedPercentage
-    "circle-dashed-plus" -> PulsoIcons.CircleDashedPlus
-    "circle-dashed-x" -> PulsoIcons.CircleDashedX
-    "circle-divide" -> PulsoIcons.CircleDivide
-    "circle-dollar-sign" -> PulsoIcons.CircleDollarSign
-    "circle-dot" -> PulsoIcons.CircleDot
-    "circle-dot-dashed" -> PulsoIcons.CircleDotDashed
-    "circle-dotted" -> PulsoIcons.CircleDotted
-    "circle-dotted-letter-a" -> PulsoIcons.CircleDottedLetterA
-    "circle-dotted-letter-b" -> PulsoIcons.CircleDottedLetterB
-    "circle-dotted-letter-c" -> PulsoIcons.CircleDottedLetterC
-    "circle-dotted-letter-d" -> PulsoIcons.CircleDottedLetterD
-    "circle-dotted-letter-e" -> PulsoIcons.CircleDottedLetterE
-    "circle-dotted-letter-f" -> PulsoIcons.CircleDottedLetterF
-    "circle-dotted-letter-g" -> PulsoIcons.CircleDottedLetterG
-    "circle-dotted-letter-h" -> PulsoIcons.CircleDottedLetterH
-    "circle-dotted-letter-i" -> PulsoIcons.CircleDottedLetterI
-    "circle-dotted-letter-j" -> PulsoIcons.CircleDottedLetterJ
-    "circle-dotted-letter-k" -> PulsoIcons.CircleDottedLetterK
-    "circle-dotted-letter-l" -> PulsoIcons.CircleDottedLetterL
-    "circle-dotted-letter-m" -> PulsoIcons.CircleDottedLetterM
-    "circle-dotted-letter-n" -> PulsoIcons.CircleDottedLetterN
-    "circle-dotted-letter-o" -> PulsoIcons.CircleDottedLetterO
-    "circle-dotted-letter-p" -> PulsoIcons.CircleDottedLetterP
-    "circle-dotted-letter-q" -> PulsoIcons.CircleDottedLetterQ
-    "circle-dotted-letter-r" -> PulsoIcons.CircleDottedLetterR
-    "circle-dotted-letter-s" -> PulsoIcons.CircleDottedLetterS
-    "circle-dotted-letter-t" -> PulsoIcons.CircleDottedLetterT
-    "circle-dotted-letter-u" -> PulsoIcons.CircleDottedLetterU
-    "circle-dotted-letter-v" -> PulsoIcons.CircleDottedLetterV
-    "circle-dotted-letter-w" -> PulsoIcons.CircleDottedLetterW
-    "circle-dotted-letter-x" -> PulsoIcons.CircleDottedLetterX
     else -> null
 }

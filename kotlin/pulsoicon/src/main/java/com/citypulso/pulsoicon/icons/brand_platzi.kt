@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandPlatzi: PulsoIconSpec? = null
@@ -15,5 +16,7 @@ val PulsoIcons.BrandPlatzi: PulsoIconSpec
     get() = _brandPlatzi ?: icon("BrandPlatzi", "brand-platzi", outline = {
         path("M15 17l-3 3-8-8 8-8 8 8-4.5 4.5L12 13", motion = IconMotion(Recipe.Draw))
     }, solid = {
+        path("M12 5.38L18.63 12L15.5 15.13L12.5 12.13L12.25 12L11.5 12.13L11 12.75L11.13 13.5L14.13 16.5L12 18.63L5.38 12Z", motion = IconMotion(Recipe.Draw))
         path("M15 17l-3 3-8-8 8-8 8 8-4.5 4.5L12 13", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M14.97 15.97L12 13", motion = IconMotion(Recipe.Draw), role = SolidRole.Cut)
     }).also { _brandPlatzi = it }

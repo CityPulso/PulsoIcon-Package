@@ -18,8 +18,8 @@ val PulsoIcons.BrandHoppscotch: PulsoIconSpec
         ellipse(12f, 12f, 10f, 3.5f, motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f), matrix = floatArrayOf(0.906308f, -0.422618f, 0.422618f, 0.906308f, -3.947113f, 6.195726f))
         path("M10 10h.01M14 12.5h.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 11f))
     }, solid = {
-        circle(12f, 12f, 6f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
-        ellipse(12f, 12f, 10f, 3.5f, motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f), matrix = floatArrayOf(0.906308f, -0.422618f, 0.422618f, 0.906308f, -3.947113f, 6.195726f))
-        path("M10 10h 0.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 11f), role = SolidRole.Line)
-        path("M14 12.5h 0.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 11f), role = SolidRole.Line)
+        path("M11.38 9.5L15.75 9.75L16.5 10L16.63 10.13L16.75 11.25L17 12L16.88 12.13L16.63 13.88L15.75 14.25L12.75 14.38L12.63 14.5L8.25 14.25L7.5 14L7.38 13.88L7.25 12.75L7 12L7.13 11.88L7.38 10.13L8.25 9.75L9 9.75L9.13 10.5L9.75 11L10.25 11L11 10.25L11 9.75L10.88 9.63L11.25 9.63Z", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f))
+        circle(12f, 12f, 6f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
+        ellipse(12f, 12f, 10f, 3.5f, motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f), fill = false, matrix = floatArrayOf(0.906308f, -0.422618f, 0.422618f, 0.906308f, -3.947113f, 6.195726f))
+        path("M10 10h.01M14 12.5h.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 11f), role = SolidRole.Cut)
     }).also { _brandHoppscotch = it }

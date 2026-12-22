@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandOclc: PulsoIconSpec? = null
@@ -18,9 +17,7 @@ val PulsoIcons.BrandOclc: PulsoIconSpec
         circle(14.5f, 14f, 5.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 14.5f, oy = 14f))
         circle(10f, 17.5f, 3.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 10f, oy = 17.5f))
     }, solid = {
-        circle(10f, 9.5f, 7f, motion = IconMotion(Recipe.Pop, ox = 10f, oy = 9.5f))
-        circle(14.5f, 14f, 5.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 14.5f, oy = 14f))
-        circle(14.5f, 14f, 7.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 14.5f, oy = 14f), role = SolidRole.Cut)
-        circle(10f, 17.5f, 3.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 10f, oy = 17.5f))
-        circle(10f, 17.5f, 5.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 10f, oy = 17.5f), role = SolidRole.Cut)
+        circle(10f, 9.5f, 7f, motion = IconMotion(Recipe.Pop, ox = 10f, oy = 9.5f), fill = false)
+        circle(14.5f, 14f, 5.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 14.5f, oy = 14f), fill = false)
+        circle(10f, 17.5f, 3.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 10f, oy = 17.5f), fill = false)
     }).also { _brandOclc = it }

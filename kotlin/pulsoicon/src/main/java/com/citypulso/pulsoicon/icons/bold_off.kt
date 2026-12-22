@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _boldOff: PulsoIconSpec? = null
@@ -18,6 +17,7 @@ val PulsoIcons.BoldOff: PulsoIconSpec
         path("M17.107 17.112a3.5 3.5 0 0 1 -3.107 1.888h-7v-7", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M6 12h9a4 4 0 010 8H7a1 1 0 01-1-1V5a1 1 0 011-1h7a4 4 0 010 8", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M9 5h 4 a 3.5 3.5 0 0 1 2.222 6.204L12 12h -5 v -5Z", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 12f), fill = false)
+        path("M17.107 17.112a3.5 3.5 0 0 1 -3.107 1.888h-7v-7", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 12f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _boldOff = it }

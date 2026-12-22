@@ -23,12 +23,11 @@ val PulsoIcons.AugmentedRealityOff: PulsoIconSpec
         path("M8 10v4.5l4 2.5", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 13f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M4 8v-2a2 2 0 0 1 2 -2h2", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), fill = false)
+        path("M4 8v-2c0 -.557 .228 -1.061 .595 -1.424", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), fill = false)
         path("M4 16v2a2 2 0 0 0 2 2h2", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), fill = false)
         path("M16 4h2a2 2 0 0 1 2 2v2", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), fill = false)
-        path("M16 20h2a2 2 0 0 0 2 -2v-2", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), fill = false)
-        path("M12 12.5l4 -2.5", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 13f), role = SolidRole.Line)
-        path("M8 10l4 2.5v4.5l4 -2.5v-4.5l-4 -2.5l-4 2.5", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 13f))
-        path("M8 10v4.5l4 2.5", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 13f), fill = false)
+        path("M16 20h2c.558 0 1.062 -.228 1.425 -.596", motion = IconMotion(Recipe.Pulse, a = 0.06f, ox = 12f, oy = 12f), fill = false)
+        path("M12 7.5l4 2.5v4.5l-4 2.5l-4 -2.5v-4.5z", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 13f))
+        path("M8 10l4 2.5l4 -2.5M12 12.5v4.5", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 13f), role = SolidRole.Cut)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _augmentedRealityOff = it }

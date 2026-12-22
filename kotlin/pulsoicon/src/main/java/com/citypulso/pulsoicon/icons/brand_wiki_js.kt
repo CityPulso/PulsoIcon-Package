@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandWikiJs: PulsoIconSpec? = null
@@ -18,9 +19,15 @@ val PulsoIcons.BrandWikiJs: PulsoIconSpec
         path("M12 18c4 0 8-2.5 9.5-7-4.5-1-8 2-9.5 7", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 14f))
         path("M11 8.5 9.5 4.5M13 8.5l1.5-4", motion = IconMotion(Recipe.Sway, a = 8f, ox = 12f, oy = 8.5f))
     }, solid = {
-        path("M12 18c-2-2.5-2-6.5 0-9.5 2 3 2 7 0 9.5", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 14f))
+        path("M12 10.75L12.38 12.13L12.38 12.75L12.5 12.88L12.5 14L12.38 14.13L12.38 14.63L12 15.38L11.63 14.63L11.63 14.13L11.5 14L11.5 12.88L11.63 12.75L11.63 12.13Z", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 14f))
+        path("M4 11.88L5.63 12L6.38 12.25L7.88 13.13L8.88 14.13L9.63 15.13L9.88 16.25L10.13 16.75L8.75 16.38L6.88 15.38L5.13 13.75L4.63 13.13Z", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 14f))
+        path("M19 11.88L20 11.88L20 12L19.38 13.13L17.75 14.88L17.13 15.38L15.25 16.38L13.88 16.75L14.13 16.25L14.38 15.13L15.13 14.13L16.13 13.13L17.63 12.25Z", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 14f))
+        path("M12 18c-2-2.5-2-6.5 0-9.5 2 3 2 7 0 9.5", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 14f), fill = false)
+        path("M11.16 16.55L10.88 15.88L10.59 14.69L10.5 13.44L10.56 12.59", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 14f), role = SolidRole.Cut)
+        path("M13.44 12.59L13.5 13.44L13.41 14.69L13.13 15.88L12.84 16.55", motion = IconMotion(Recipe.Pulse, ox = 12f, oy = 14f), role = SolidRole.Cut)
         path("M12 18c-4 0-8-2.5-9.5-7 4.5-1 8 2 9.5 7", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 14f), fill = false)
+        path("M9.66 13.51L10.52 14.66L11.35 16.22L11.51 16.67", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 14f), role = SolidRole.Cut)
         path("M12 18c4 0 8-2.5 9.5-7-4.5-1-8 2-9.5 7", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 14f), fill = false)
-        path("M11 8.5L9.5 4.5", motion = IconMotion(Recipe.Sway, a = 8f, ox = 12f, oy = 8.5f), fill = false)
-        path("M13 8.5l 1.5 -4", motion = IconMotion(Recipe.Sway, a = 8f, ox = 12f, oy = 8.5f), fill = false)
+        path("M14.34 13.51L13.48 14.66L12.57 16.44", motion = IconMotion(Recipe.Flip, ox = 12f, oy = 14f), role = SolidRole.Cut)
+        path("M11 8.5 9.5 4.5M13 8.5l1.5-4", motion = IconMotion(Recipe.Sway, a = 8f, ox = 12f, oy = 8.5f), fill = false)
     }).also { _brandWikiJs = it }

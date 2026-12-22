@@ -22,9 +22,9 @@ val PulsoIcons.CalendarClock: PulsoIconSpec
         circle(16f, 16f, 6f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.06f, ox = 16f, oy = 16f))
     }, solid = {
         path("M16 14v2.2l1.6 1", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 16f, oy = 16f), role = SolidRole.Line)
-        path("M16 2v3", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 3.5f), fill = false)
-        path("M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
-        path("M3 9h5.859", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), fill = false)
-        path("M8 2v3", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3.5f), fill = false)
+        path("M16 2v3", motion = IconMotion(Recipe.Lift, ox = 12f, oy = 3.5f), role = SolidRole.Line)
+        path("M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338L7.338 7.338Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
+        path("M3 9h5.859", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M8 2v3", motion = IconMotion(Recipe.Lift, d = 0.06f, ox = 12f, oy = 3.5f), role = SolidRole.Line)
         circle(16f, 16f, 6f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.06f, ox = 16f, oy = 16f))
     }).also { _calendarClock = it }

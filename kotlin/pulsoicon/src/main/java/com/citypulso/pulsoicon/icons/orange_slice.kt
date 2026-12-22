@@ -21,7 +21,7 @@ val PulsoIcons.OrangeSlice: PulsoIconSpec
         path("m12 8 5 5", motion = IconMotion(Recipe.Fade, d = 0.22f, ox = 12f, oy = 11f))
     }, solid = {
         path("M2 8h20a10 10 0 0 1-20 0z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 8f))
-        path("M5 8a7 7 0 0 0 14 0", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 8f), role = SolidRole.Cut)
+        path("M5 8a7 7 0 0 0 14 0", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 8f), role = SolidRole.Line)
         path("M12 8v7", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 12f, oy = 11f), role = SolidRole.Line)
         path("m12 8-5 5", motion = IconMotion(Recipe.Fade, d = 0.16f, ox = 12f, oy = 11f), role = SolidRole.Line)
         path("m12 8 5 5", motion = IconMotion(Recipe.Fade, d = 0.22f, ox = 12f, oy = 11f), role = SolidRole.Line)

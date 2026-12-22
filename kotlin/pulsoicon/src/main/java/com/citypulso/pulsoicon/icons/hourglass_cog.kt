@@ -27,6 +27,8 @@ val PulsoIcons.HourglassCog: PulsoIconSpec
         path("M7 2v4.172a2 2 0 0 0 .586 1.414l5.188 5.188", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
         circle(18f, 18f, 3f, motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f))
     }, solid = {
+        path("M8 3L16 3L16 6.38L15.75 6.88L12 10.63L8.25 6.88L8 6.38Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
+        path("M18 16L19.13 16.38L19.63 16.88L20 18L19.63 19.13L19.13 19.63L18 20L16.88 19.63L16.38 19.13L16 18L16.38 16.88L16.88 16.38Z", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f))
         path("m14.305 19.53.923-.382", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m15.228 16.852-.923-.383", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
         path("m16.852 15.228-.383-.923", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
@@ -39,5 +41,5 @@ val PulsoIcons.HourglassCog: PulsoIconSpec
         path("M5 22h6.159", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
         path("M5 2h14", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
         path("M7 2v4.172a2 2 0 0 0 .586 1.414l5.188 5.188", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), fill = false)
-        circle(18f, 18f, 3f, motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f))
+        circle(18f, 18f, 3f, motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 18f), fill = false)
     }).also { _hourglassCog = it }

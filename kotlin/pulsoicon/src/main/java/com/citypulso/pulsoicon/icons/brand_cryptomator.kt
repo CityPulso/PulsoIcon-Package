@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandCryptomator: PulsoIconSpec? = null
@@ -19,10 +20,15 @@ val PulsoIcons.BrandCryptomator: PulsoIconSpec
         circle(12f, 13f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f))
         path("M12 14.5V17", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f))
     }, solid = {
+        path("M12 4.5L12.13 4.63L13.25 4.75L14.13 5.25L14.75 5.88L15.13 6.5L15.38 7.88L15.5 8L8.5 8L8.63 7.88L8.75 6.75L9.25 5.88L9.88 5.25L10.5 4.88L11.88 4.63Z", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 6f))
+        path("M6 10L18 10L18 19L6 19Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f))
+        path("M12 12.5L12.5 13L12 13.5L11.5 13Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f))
         path("M7.5 9V8a4.5 4.5 0 0 1 9 0v1", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 6f), fill = false)
         rect(5f, 9f, 14f, 11f, 3f, 3f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f), fill = false)
-        path("M5 13H 3 v 3", motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 13f), fill = false)
-        path("M19 13h 2 v 3", motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 13f), fill = false)
-        circle(12f, 13f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f))
-        path("M12 14.5V17", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), fill = false)
+        path("M7.5 9L16.5 9", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M19 13L19 15.75", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M5 15.75L5 13", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M5 13H3v3M19 13h2v3", motion = IconMotion(Recipe.Swing, a = 10f, ox = 12f, oy = 13f), role = SolidRole.Line)
+        circle(12f, 13f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Cut)
+        path("M12 14.5V17", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Cut)
     }).also { _brandCryptomator = it }

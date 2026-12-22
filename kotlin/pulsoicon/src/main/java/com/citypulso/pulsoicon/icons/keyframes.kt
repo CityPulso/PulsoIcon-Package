@@ -17,6 +17,7 @@ val PulsoIcons.Keyframes: PulsoIconSpec
         path("M15 6l5 6-5 6", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f, ox = 17.5f, oy = 12f))
         path("M19 6l3 6-3 6", motion = IconMotion(Recipe.Slide, d = 0.18f, x = 1f, a = 1.5f, ox = 20.5f, oy = 12f))
     }, solid = {
+        path("M7 7.63L9.5 10.5L9.88 11.13L10.75 12L9.88 12.88L9.5 13.5L7 16.38L4.5 13.5L4.13 12.88L3.25 12L4.13 11.13L4.5 10.5Z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 7f, oy = 12f))
         path("M7 6l5 6-5 6-5-6z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 7f, oy = 12f), fill = false)
         path("M15 6l5 6-5 6", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1.5f, ox = 17.5f, oy = 12f), fill = false)
         path("M19 6l3 6-3 6", motion = IconMotion(Recipe.Slide, d = 0.18f, x = 1f, a = 1.5f, ox = 20.5f, oy = 12f), fill = false)

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _shrimp: PulsoIconSpec? = null
@@ -19,9 +20,14 @@ val PulsoIcons.Shrimp: PulsoIconSpec
         path("M13 12h.01", motion = IconMotion(Recipe.Blink, d = 0.1f, ox = 13.005f, oy = 12f))
         path("M8 16c-2 0-4.5-4-4-6", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M8.25 9L8.5 9L8 10.88L8 13.13L8.5 15L7.63 14.88L7.13 14.63L6.5 14L5.63 12.75L5.25 12L5.13 11.13L5 11L5 10.25L5.63 9.75L7.13 9.13L8.13 9.13Z", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 12f))
+        path("M10.63 9L18 9L18 9.38L17.88 9.5L17.88 10.25L17.63 10.75L17.63 11.13L17 12.38L15.38 14L14.13 14.63L13.75 14.63L13.25 14.88L10.63 15L10 12.63L10.13 10.63Z", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 12f))
+        path("M3.38 12.63L4.5 14.75L5.88 16.13L5.13 17.38L5 18.75L4.13 17.88L3.38 16.5L3.13 15.75L3 13.88L3.13 13.75L3.13 13Z", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 12f))
         path("M10 2a3.28 3.28 0 003.227 1.798l6.17-.561A1 1 0 1119.614 8H8.5a6.44 6.44 0 00-5.63 9.75A6.5 6.5 0 008.5 21c1.38 0 2-.5 2.5-1", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 12f), fill = false)
         path("M10 8a8.5 8.5 0 000 8", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 12f), fill = false)
+        path("M9.74 8.57L9.25 9.94L9.06 10.96L9 12L9.06 13.04L9.25 14.06L9.74 15.43", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M11 22c-.5-.5-1.12-1-2.5-1a1 1 0 010-5H12a7 7 0 007-7V8", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 12f), fill = false)
-        path("M13 12h.01", motion = IconMotion(Recipe.Blink, d = 0.1f, ox = 13.005f, oy = 12f), fill = false)
+        path("M13 12h.01", motion = IconMotion(Recipe.Blink, d = 0.1f, ox = 13.005f, oy = 12f), role = SolidRole.Cut)
         path("M8 16c-2 0-4.5-4-4-6", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 12f), fill = false)
+        path("M7.23 15.82L6.46 15.34L5.72 14.63L5.06 13.75L4.52 12.78L4.13 11.78L3.95 10.83L3.97 10.42", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _shrimp = it }

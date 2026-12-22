@@ -25,7 +25,7 @@ val PulsoIcons.ClapperboardAi: PulsoIconSpec
         path("M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z", motion = IconMotion(Recipe.Turn, a = -14f, ox = 3f, oy = 11f))
         path("m12.296 3.464 3.02 3.956", motion = IconMotion(Recipe.Turn, a = -14f, ox = 3f, oy = 11f), role = SolidRole.Line)
         path("m6.18 5.276 3.1 3.899", motion = IconMotion(Recipe.Turn, a = -14f, ox = 3f, oy = 11f), role = SolidRole.Line)
-        path("M21 12v-1H3v8a2 2 0 0 0 2 2h6", motion = IconMotion(Recipe.Press, d = 0.25f, a = 0.04f, ox = 12f, oy = 21f), fill = false)
+        path("M21 12v-1H3v8a2 2 0 0 0 2 2h6L11 12Z", motion = IconMotion(Recipe.Press, d = 0.25f, a = 0.04f, ox = 12f, oy = 21f))
         path("M14 21v-4a2 2 0 1 1 4 0v4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 19f), fill = false)
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f), fill = false)
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.45f, ox = 21f, oy = 18f), fill = false)

@@ -19,5 +19,5 @@ val PulsoIcons.BrandRezgo: PulsoIconSpec
     }, solid = {
         circle(5.5f, 5.5f, 1.5f, motion = IconMotion(Recipe.Pop, ox = 5.5f, oy = 5.5f), fill = false)
         path("M10 12V8.5A4.5 4.5 0 0 1 14.5 4H17", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M4.5 14a7.5 7.5 0 0 0 15 0", motion = IconMotion(Recipe.Draw, d = 0.2f))
+        path("M4.5 14a7.5 7.5 0 0 0 15 0", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _brandRezgo = it }

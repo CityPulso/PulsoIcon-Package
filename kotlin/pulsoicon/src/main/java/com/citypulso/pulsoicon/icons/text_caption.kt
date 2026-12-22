@@ -18,6 +18,6 @@ val PulsoIcons.TextCaption: PulsoIconSpec
         path("M4 20h12", motion = IconMotion(Recipe.GrowX, d = 0.25f, ox = 4f, oy = 20f))
     }, solid = {
         path("M4 15h16", motion = IconMotion(Recipe.GrowX, d = 0.15f, ox = 4f, oy = 15f), fill = false)
-        path("M4 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4", motion = IconMotion(Recipe.Pop, ox = 7f, oy = 7f), fill = false)
+        path("M4 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4", motion = IconMotion(Recipe.Pop, ox = 7f, oy = 7f))
         path("M4 20h12", motion = IconMotion(Recipe.GrowX, d = 0.25f, ox = 4f, oy = 20f), fill = false)
     }).also { _textCaption = it }

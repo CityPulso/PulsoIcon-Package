@@ -19,8 +19,15 @@ val PulsoIcons.SolarRoof: PulsoIconSpec
         path("M8.75 7.5h10.5", motion = IconMotion(Recipe.Flicker, d = 0.05f, ox = 14f, oy = 7.5f))
         path("m11.75 4 4.5 7", motion = IconMotion(Recipe.Flicker, d = 0.15f, ox = 14f, oy = 7.5f))
     }, solid = {
+        path("M6.5 5.88L10 11.25L10 19L3 19L3 11.25Z")
+        path("M10.63 8.5L13.38 8.5L13.75 8.88L14.38 10L11.5 10Z", motion = IconMotion(Recipe.Flicker, d = 0.05f, ox = 14f, oy = 7.5f))
+        path("M12 12L20.5 12L20.5 19L12 19Z")
         path("M11 20v-9L6.5 4 2 11v9h19.5v-9", fill = false)
-        path("M6.5 4H17l4.5 7H11")
-        path("M8.75 7.5h10.5", motion = IconMotion(Recipe.Flicker, d = 0.05f, ox = 14f, oy = 7.5f), role = SolidRole.Line)
-        path("m11.75 4 4.5 7", motion = IconMotion(Recipe.Flicker, d = 0.15f, ox = 14f, oy = 7.5f), role = SolidRole.Line)
+        path("M11 19.5L11 11L9.01 7.91", role = SolidRole.Cut)
+        path("M6.5 4H17l4.5 7H11", fill = false)
+        path("M15.75 11L11 11", role = SolidRole.Cut)
+        path("M8.75 7.5h10.5", motion = IconMotion(Recipe.Flicker, d = 0.05f, ox = 14f, oy = 7.5f), fill = false)
+        path("M13 7.5L13.5 7.5", motion = IconMotion(Recipe.Flicker, d = 0.05f, ox = 14f, oy = 7.5f), role = SolidRole.Cut)
+        path("m11.75 4 4.5 7", motion = IconMotion(Recipe.Flicker, d = 0.15f, ox = 14f, oy = 7.5f), fill = false)
+        path("M14.26 7.91L14.53 8.32", motion = IconMotion(Recipe.Flicker, d = 0.15f, ox = 14f, oy = 7.5f), role = SolidRole.Cut)
     }).also { _solarRoof = it }

@@ -17,6 +17,9 @@ val PulsoIcons.BrandPlane: PulsoIconSpec
         path("M9.5 6.5l5 2.5v9l-5-2.5z", motion = IconMotion(Recipe.Slide, d = 0.08f, x = 1f, a = 1.5f))
         path("M17 6.5l5 2.5v9l-5-2.5z", motion = IconMotion(Recipe.Slide, d = 0.16f, x = 1f, a = 1.5f))
     }, solid = {
+        path("M3 8.13L6 9.63L6 16.38L3 14.88Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
+        path("M10.5 8.13L13.5 9.63L13.5 16.38L10.5 14.88Z", motion = IconMotion(Recipe.Slide, d = 0.08f, x = 1f, a = 1.5f))
+        path("M18 8.13L21 9.63L21 16.38L18 14.88Z", motion = IconMotion(Recipe.Slide, d = 0.16f, x = 1f, a = 1.5f))
         path("M2 6.5l5 2.5v9l-5-2.5z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), fill = false)
         path("M9.5 6.5l5 2.5v9l-5-2.5z", motion = IconMotion(Recipe.Slide, d = 0.08f, x = 1f, a = 1.5f), fill = false)
         path("M17 6.5l5 2.5v9l-5-2.5z", motion = IconMotion(Recipe.Slide, d = 0.16f, x = 1f, a = 1.5f), fill = false)

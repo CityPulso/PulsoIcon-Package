@@ -20,9 +20,10 @@ val PulsoIcons.LockPassword: PulsoIconSpec
         path("M12.01 16h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12.01f, oy = 16f))
         path("M9.02 16h.01", motion = IconMotion(Recipe.Pop, ox = 9.02f, oy = 16f))
     }, solid = {
-        path("M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -6")
-        path("M8 11v-4a4 4 0 1 1 8 0v4")
-        path("M15 16h.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 15f, oy = 16f), role = SolidRole.Line)
-        path("M12.01 16h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12.01f, oy = 16f), role = SolidRole.Line)
-        path("M9.02 16h.01", motion = IconMotion(Recipe.Pop, ox = 9.02f, oy = 16f), role = SolidRole.Line)
+        path("M6.88 12L17.13 12L17.5 12.13L17.88 12.5L18 12.88L18 19.13L17.88 19.5L17.5 19.88L17.13 20L6.88 20L6.5 19.88L6.13 19.5L6 19.13L6 12.88L6.13 12.5L6.5 12.13Z")
+        path("M5 13a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2l0 -6", fill = false)
+        path("M8 11v-4a4 4 0 1 1 8 0v4", role = SolidRole.Line)
+        path("M15 16h.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 15f, oy = 16f), role = SolidRole.Cut)
+        path("M12.01 16h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12.01f, oy = 16f), role = SolidRole.Cut)
+        path("M9.02 16h.01", motion = IconMotion(Recipe.Pop, ox = 9.02f, oy = 16f), role = SolidRole.Cut)
     }).also { _lockPassword = it }

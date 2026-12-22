@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _wheatOff: PulsoIconSpec? = null
@@ -25,14 +24,14 @@ val PulsoIcons.WheatOff: PulsoIconSpec
         path("M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f))
         line(2f, 2f, 22f, 22f, motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M2 22 16 8", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f), fill = false)
-        path("M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f))
-        path("M7.47 8.53 9 7l1.53 1.53a3.5 3.5 0 0 1 0 4.94L9 15l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f))
-        path("M11.47 4.53 13 3l1.53 1.53a3.5 3.5 0 0 1 0 4.94L13 11l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f))
-        path("M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f))
-        circle(19f, 5f, 5f, motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f), role = SolidRole.Cut)
-        path("M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f))
-        path("M15.47 13.47 17 15l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f))
-        path("M19.47 9.47 21 11l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L13 11l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f))
-        line(2f, 2f, 22f, 22f, motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("m2 22 10-10", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f), fill = false)
+        path("m16 8-1.17 1.17", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f), fill = false)
+        path("M3.47 12.53 5 11l1.53 1.53a3.5 3.5 0 0 1 0 4.94L5 19l-1.53-1.53a3.5 3.5 0 0 1 0-4.94Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f), fill = false)
+        path("m8 8-.53.53a3.5 3.5 0 0 0 0 4.94L9 15l1.53-1.53c.55-.55.88-1.25.98-1.97", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f), fill = false)
+        path("M10.91 5.26c.15-.26.34-.51.56-.73L13 3l1.53 1.53a3.5 3.5 0 0 1 .28 4.62", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f), fill = false)
+        path("M20 2h2v2a4 4 0 0 1-4 4h-2V6a4 4 0 0 1 4-4Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f), fill = false)
+        path("M11.47 17.47 13 19l-1.53 1.53a3.5 3.5 0 0 1-4.94 0L5 19l1.53-1.53a3.5 3.5 0 0 1 4.94 0Z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f), fill = false)
+        path("m16 16-.53.53a3.5 3.5 0 0 1-4.94 0L9 15l1.53-1.53a3.49 3.49 0 0 1 1.97-.98", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f), fill = false)
+        path("M18.74 13.09c.26-.15.51-.34.73-.56L21 11l-1.53-1.53a3.5 3.5 0 0 0-4.62-.28", motion = IconMotion(Recipe.Sway, a = 5f, ox = 2f, oy = 22f), fill = false)
+        line(2f, 2f, 22f, 22f, motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), fill = false)
     }).also { _wheatOff = it }

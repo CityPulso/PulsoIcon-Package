@@ -17,7 +17,7 @@ val PulsoIcons.Chair: PulsoIconSpec
         path("M5 13a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 15f))
         path("M7 15v7M17 15v7", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 18f))
     }, solid = {
-        path("M7 12V4a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v8", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1f, ox = 12f, oy = 7f))
+        path("M7 12V4a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v8Z", motion = IconMotion(Recipe.Float, d = 0.1f, a = 1f, ox = 12f, oy = 7f))
         path("M5 13a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 15f))
         path("M7 15v 7", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 18f), fill = false)
         path("M17 15v 7", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 18f), fill = false)

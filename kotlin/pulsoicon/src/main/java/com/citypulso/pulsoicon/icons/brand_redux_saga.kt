@@ -17,7 +17,7 @@ val PulsoIcons.BrandReduxSaga: PulsoIconSpec
         path("M15.5 15.5A6 3.5 0 1 0 3.5 15.5A6 3.5 0 1 0 15.5 15.5", motion = IconMotion(Recipe.Swing, d = 0.05f, a = -8f, ox = 9f, oy = 12f))
         path("M21.5 12.5A4.5 3 0 1 0 12.5 12.5A4.5 3 0 1 0 21.5 12.5", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 10f, ox = 13f, oy = 12.5f))
     }, solid = {
-        path("M11.25 16.39A6.5 3.25 65 1 0 5.75 4.61A6.5 3.25 65 1 0 11.25 16.39", motion = IconMotion(Recipe.Swing, a = 10f, ox = 9f, oy = 12f))
-        path("M15.5 15.5A6 3.5 0 1 0 3.5 15.5A6 3.5 0 1 0 15.5 15.5", motion = IconMotion(Recipe.Swing, d = 0.05f, a = -8f, ox = 9f, oy = 12f))
-        path("M21.5 12.5A4.5 3 0 1 0 12.5 12.5A4.5 3 0 1 0 21.5 12.5", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 10f, ox = 13f, oy = 12.5f))
+        path("M11.25 16.39A6.5 3.25 65 1 0 5.75 4.61A6.5 3.25 65 1 0 11.25 16.39", motion = IconMotion(Recipe.Swing, a = 10f, ox = 9f, oy = 12f), fill = false)
+        path("M15.5 15.5A6 3.5 0 1 0 3.5 15.5A6 3.5 0 1 0 15.5 15.5", motion = IconMotion(Recipe.Swing, d = 0.05f, a = -8f, ox = 9f, oy = 12f), fill = false)
+        path("M21.5 12.5A4.5 3 0 1 0 12.5 12.5A4.5 3 0 1 0 21.5 12.5", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 10f, ox = 13f, oy = 12.5f), fill = false)
     }).also { _brandReduxSaga = it }

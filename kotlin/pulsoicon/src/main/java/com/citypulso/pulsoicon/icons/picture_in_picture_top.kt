@@ -16,6 +16,6 @@ val PulsoIcons.PictureInPictureTop: PulsoIconSpec
         path("M11 5h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2 -2v-4")
         path("M15 10h5a1 1 0 0 0 1 -1v-3a1 1 0 0 0 -1 -1h-5a1 1 0 0 0 -1 1v3a1 1 0 0 0 1 1", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f, ox = 17.5f, oy = 7.5f))
     }, solid = {
-        path("M11 5h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2 -2v-4")
+        path("M11 5h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2 -2v-4L11 13Z")
         path("M15 10h5a1 1 0 0 0 1 -1v-3a1 1 0 0 0 -1 -1h-5a1 1 0 0 0 -1 1v3a1 1 0 0 0 1 1", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f, ox = 17.5f, oy = 7.5f))
     }).also { _pictureInPictureTop = it }

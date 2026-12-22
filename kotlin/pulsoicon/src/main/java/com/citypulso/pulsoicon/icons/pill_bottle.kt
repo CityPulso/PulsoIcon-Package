@@ -18,7 +18,7 @@ val PulsoIcons.PillBottle: PulsoIconSpec
         path("M6 7v13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7", motion = IconMotion(Recipe.Shake, d = 0.1f, a = 1f, ox = 12f, oy = 14.5f))
         rect(4f, 2f, 16f, 5f, 1f, 1f, motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4.5f))
     }, solid = {
-        path("M18 11h-4a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h4", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 15.5f, oy = 14.5f), role = SolidRole.Cut)
-        path("M6 7v13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7", motion = IconMotion(Recipe.Shake, d = 0.1f, a = 1f, ox = 12f, oy = 14.5f))
+        path("M18 11h-4a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1h4", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 15.5f, oy = 14.5f), role = SolidRole.Line)
+        path("M6 7v13a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V7Z", motion = IconMotion(Recipe.Shake, d = 0.1f, a = 1f, ox = 12f, oy = 14.5f))
         rect(4f, 2f, 16f, 5f, 1f, 1f, motion = IconMotion(Recipe.Lift, ox = 12f, oy = 4.5f))
     }).also { _pillBottle = it }

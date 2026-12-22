@@ -17,7 +17,10 @@ val PulsoIcons.BrandBookmeter: PulsoIconSpec
         rect(10f, 9f, 4f, 12f, 0.5f, 0.5f, motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 12f, oy = 21f))
         rect(17f, 3f, 4f, 18f, 0.5f, 0.5f, motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 19f, oy = 21f))
     }, solid = {
+        path("M18 4L20 4L20 20L18 20Z", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 19f, oy = 21f))
+        path("M11 10L13 10L13 20L11 20Z", motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 12f, oy = 21f))
+        path("M4 15L6 15L6 20L4 20Z", motion = IconMotion(Recipe.Grow, ox = 5f, oy = 21f))
         rect(3f, 14f, 4f, 7f, 0.5f, 0.5f, motion = IconMotion(Recipe.Grow, ox = 5f, oy = 21f), fill = false)
         rect(10f, 9f, 4f, 12f, 0.5f, 0.5f, motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 12f, oy = 21f), fill = false)
-        rect(17f, 3f, 4f, 18f, 0.5f, 0.5f, motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 19f, oy = 21f))
+        rect(17f, 3f, 4f, 18f, 0.5f, 0.5f, motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 19f, oy = 21f), fill = false)
     }).also { _brandBookmeter = it }

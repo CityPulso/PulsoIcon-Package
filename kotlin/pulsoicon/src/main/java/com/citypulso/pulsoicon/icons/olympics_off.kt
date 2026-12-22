@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _olympicsOff: PulsoIconSpec? = null
@@ -21,14 +20,10 @@ val PulsoIcons.OlympicsOff: PulsoIconSpec
         path("M12.878 12.88a3 3 0 0 0 4.239 4.247m.586 -3.431a3.012 3.012 0 0 0 -1.43 -1.414", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 15f, oy = 15f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        circle(5.5f, 10f, 3f, motion = IconMotion(Recipe.Pop, ox = 6f, oy = 9f))
-        circle(12f, 10f, 3f, motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 12f, oy = 9f))
-        circle(12f, 10f, 5f, motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 12f, oy = 9f), role = SolidRole.Cut)
-        circle(18.5f, 10f, 3f, motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 18f, oy = 9f))
-        circle(18.5f, 10f, 5f, motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 18f, oy = 9f), role = SolidRole.Cut)
-        circle(8.75f, 13.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 9f, oy = 15f))
-        circle(8.75f, 13.5f, 5f, motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 9f, oy = 15f), role = SolidRole.Cut)
-        circle(15.25f, 13.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 15f, oy = 15f))
-        circle(15.25f, 13.5f, 5f, motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 15f, oy = 15f), role = SolidRole.Cut)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M6 6a3 3 0 1 0 3 3", motion = IconMotion(Recipe.Pop, ox = 6f, oy = 9f), fill = false)
+        path("M15 9a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, d = 0.12f, ox = 18f, oy = 9f), fill = false)
+        path("M9 9a3 3 0 0 0 3 3m2.566 -1.445a3 3 0 0 0 -4.135 -4.113", motion = IconMotion(Recipe.Pop, d = 0.06f, ox = 12f, oy = 9f), fill = false)
+        path("M6 15a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, d = 0.18f, ox = 9f, oy = 15f), fill = false)
+        path("M12.878 12.88a3 3 0 0 0 4.239 4.247m.586 -3.431a3.012 3.012 0 0 0 -1.43 -1.414", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 15f, oy = 15f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _olympicsOff = it }

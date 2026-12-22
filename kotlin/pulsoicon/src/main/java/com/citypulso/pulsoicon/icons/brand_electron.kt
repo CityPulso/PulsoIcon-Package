@@ -21,11 +21,11 @@ val PulsoIcons.BrandElectron: PulsoIconSpec
         circle(19.36f, 16.25f, 1f)
         circle(4.64f, 16.25f, 1f)
     }, solid = {
-        ellipse(12f, 12f, 8.5f, 3.5f, matrix = floatArrayOf(0.866025f, 0.5f, -0.5f, 0.866025f, 7.607695f, -4.392305f))
-        ellipse(12f, 12f, 8.5f, 3.5f, matrix = floatArrayOf(0f, 1f, -1f, 0f, 24f, 0f))
-        ellipse(12f, 12f, 8.5f, 3.5f, matrix = floatArrayOf(-0.866025f, 0.5f, -0.5f, -0.866025f, 28.392305f, 16.392305f))
-        circle(12f, 12f, 1f)
-        circle(12f, 3.5f, 1f)
-        circle(19.36f, 16.25f, 1f)
-        circle(4.64f, 16.25f, 1f)
+        ellipse(12f, 12f, 8.5f, 3.5f, fill = false, matrix = floatArrayOf(0.866025f, 0.5f, -0.5f, 0.866025f, 7.607695f, -4.392305f))
+        ellipse(12f, 12f, 8.5f, 3.5f, fill = false, matrix = floatArrayOf(0f, 1f, -1f, 0f, 24f, 0f))
+        ellipse(12f, 12f, 8.5f, 3.5f, fill = false, matrix = floatArrayOf(-0.866025f, 0.5f, -0.5f, -0.866025f, 28.392305f, 16.392305f))
+        circle(12f, 12f, 1f, fill = false)
+        circle(12f, 3.5f, 1f, fill = false)
+        circle(19.36f, 16.25f, 1f, fill = false)
+        circle(4.64f, 16.25f, 1f, fill = false)
     }).also { _brandElectron = it }

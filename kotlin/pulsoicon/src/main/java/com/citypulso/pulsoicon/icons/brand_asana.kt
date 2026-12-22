@@ -17,7 +17,10 @@ val PulsoIcons.BrandAsana: PulsoIconSpec
         circle(6.5f, 15.5f, 3.5f, motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1f, ox = 6.5f, oy = 15.5f))
         circle(17.5f, 15.5f, 3.5f, motion = IconMotion(Recipe.Bounce, d = 0.2f, y = -1f, a = 1f, ox = 17.5f, oy = 15.5f))
     }, solid = {
-        circle(12f, 7f, 3.5f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 7f))
+        path("M12 4.5L12.13 4.63L13 4.75L13.75 5.25L14.25 6L14.38 6.88L14.5 7L14.38 7.13L14.25 8L13.75 8.75L13 9.25L12.13 9.38L12 9.5L11.88 9.38L11 9.25L10.25 8.75L9.75 8L9.63 7.13L9.5 7L9.63 6.88L9.75 6L10.25 5.25L11 4.75L11.88 4.63Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 7f))
+        path("M6.5 13L6.63 13.13L7.5 13.25L8.25 13.75L8.75 14.5L8.88 15.38L9 15.5L8.88 15.63L8.75 16.5L8.25 17.25L7.5 17.75L6.63 17.88L6.5 18L6.38 17.88L5.5 17.75L4.75 17.25L4.25 16.5L4.13 15.63L4 15.5L4.13 15.38L4.25 14.5L4.75 13.75L5.5 13.25L6.38 13.13Z", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1f, ox = 6.5f, oy = 15.5f))
+        path("M17.5 13L17.63 13.13L18.5 13.25L19.25 13.75L19.75 14.5L19.88 15.38L20 15.5L19.88 15.63L19.75 16.5L19.25 17.25L18.5 17.75L17.63 17.88L17.5 18L17.38 17.88L16.5 17.75L15.75 17.25L15.25 16.5L15.13 15.63L15 15.5L15.13 15.38L15.25 14.5L15.75 13.75L16.5 13.25L17.38 13.13Z", motion = IconMotion(Recipe.Bounce, d = 0.2f, y = -1f, a = 1f, ox = 17.5f, oy = 15.5f))
+        circle(12f, 7f, 3.5f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 1f, ox = 12f, oy = 7f), fill = false)
         circle(6.5f, 15.5f, 3.5f, motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1f, ox = 6.5f, oy = 15.5f), fill = false)
         circle(17.5f, 15.5f, 3.5f, motion = IconMotion(Recipe.Bounce, d = 0.2f, y = -1f, a = 1f, ox = 17.5f, oy = 15.5f), fill = false)
     }).also { _brandAsana = it }

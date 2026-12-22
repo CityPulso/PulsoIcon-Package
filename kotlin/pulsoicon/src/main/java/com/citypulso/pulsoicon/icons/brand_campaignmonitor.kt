@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandCampaignmonitor: PulsoIconSpec? = null
@@ -15,5 +16,8 @@ val PulsoIcons.BrandCampaignmonitor: PulsoIconSpec
     get() = _brandCampaignmonitor ?: icon("BrandCampaignmonitor", "brand-campaignmonitor", outline = {
         path("M3 18l9 -6.462l-9 -5.538v12h18v-12l-9 5.538", motion = IconMotion(Recipe.Draw))
     }, solid = {
+        path("M4 7.75L5 8.5L7.5 9.88L7.88 10.25L9.5 11.13L10.13 11.63L6.25 14.5L5 15.25L4.13 16L4 16Z", motion = IconMotion(Recipe.Draw))
+        path("M20 7.75L20 17L6.13 17L8.13 15.5L8.5 15.38L11.25 13.25L11.63 13.13L12.5 12.38L16.13 10.25L17.13 9.5L19 8.5Z", motion = IconMotion(Recipe.Draw))
         path("M3 18l9 -6.462l-9 -5.538v12h18v-12l-9 5.538", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M4 17.28L11.6 11.83", motion = IconMotion(Recipe.Draw), role = SolidRole.Cut)
     }).also { _brandCampaignmonitor = it }

@@ -22,11 +22,14 @@ val PulsoIcons.TowerControl: PulsoIconSpec
         path("M12 6V2", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 7.5f))
         path("M13 2h-2", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 7.5f))
     }, solid = {
-        path("M18.2 12.27 20 6H4l1.8 6.27a1 1 0 0 0 .95.73h10.5a1 1 0 0 0 .96-.73Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 7.5f))
-        path("M8 13v9", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        path("M16 22v-9", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
+        path("M5.38 7L8.13 7L8.5 10.13L8.63 10.25L8.63 11L8.75 11.13L8.75 11.88L8.88 12L6.75 12L6.75 11.63L6.38 10.75L6.25 9.88L6 9.38L6 9L5.63 8.13Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 7.5f))
+        path("M10.13 7L13.88 7L13.75 7.13L13.75 7.88L13.63 8L13.63 8.75L13.5 8.88L13.13 12L10.88 12L10.5 8.88L10.38 8.75L10.38 8L10.25 7.88L10.25 7.13Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 7.5f))
+        path("M15.88 7L18.63 7L18.38 8.13L18 9L18 9.38L17.75 9.88L17.63 10.75L17.25 11.63L17.25 12L15.13 12L15.25 11.88L15.25 11.13L15.38 11L15.38 10.25L15.5 10.13Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 7.5f))
+        path("M18.2 12.27 20 6H4l1.8 6.27a1 1 0 0 0 .95.73h10.5a1 1 0 0 0 .96-.73Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 7.5f), fill = false)
+        path("M8 13v9", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
+        path("M16 22v-9", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
         path("m9 6 1 7", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
         path("m15 6-1 7", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
-        path("M12 6V2", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 7.5f), fill = false)
+        path("M12 6V2", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 7.5f), role = SolidRole.Line)
         path("M13 2h-2", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 7.5f), fill = false)
     }).also { _towerControl = it }

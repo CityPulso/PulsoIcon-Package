@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _plugOff: PulsoIconSpec? = null
@@ -20,9 +19,10 @@ val PulsoIcons.PlugOff: PulsoIconSpec
         path("M20 9l-3.5 3.5", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.5f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M12 22v-5", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1f, ox = 5.7f, oy = 18.3f), fill = false)
-        path("M15 8V2", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
-        path("M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.5f, ox = 12f, oy = 12f))
-        path("M9 8V2", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M8 9.38L14.63 16L13.75 16.63L11.5 17L10.75 16.75L10.13 16.75L8.38 15.63L7.25 13.88L7.25 13.25L7 12.5L7.38 10.25Z", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.5f, ox = 12f, oy = 12f))
+        path("M16.123 16.092l-.177 .177a5.81 5.81 0 1 1 -8.215 -8.215l.159 -.159", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
+        path("M4 20l3.5 -3.5", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1f, ox = 5.7f, oy = 18.3f), fill = false)
+        path("M15 4l-3.5 3.5", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
+        path("M20 9l-3.5 3.5", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _plugOff = it }

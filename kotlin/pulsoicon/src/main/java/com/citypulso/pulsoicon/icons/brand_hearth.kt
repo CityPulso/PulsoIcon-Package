@@ -17,6 +17,7 @@ val PulsoIcons.BrandHearth: PulsoIconSpec
         path("M5 12l6-3.5", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M11 21V8.5l8 3.5v9z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 15f, oy = 21f))
     }, solid = {
+        path("M12 10L12.88 10.5L13.75 10.75L16.88 12.25L18 12.63L18 20L12 20Z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 15f, oy = 21f))
         path("M5 3v18", motion = IconMotion(Recipe.Draw), fill = false)
         path("M5 12l6-3.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M11 21V8.5l8 3.5v9z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 2f, ox = 15f, oy = 21f), fill = false)

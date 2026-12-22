@@ -19,7 +19,7 @@ val PulsoIcons.CloudMoonRain: PulsoIconSpec
         path("M7 19v2", motion = IconMotion(Recipe.Drop, d = 0.15f, a = -3f, ox = 9f, oy = 20.5f))
     }, solid = {
         path("M11 20v2", motion = IconMotion(Recipe.Drop, d = 0.25f, a = -3f, ox = 9f, oy = 20.5f), fill = false)
-        path("M18.376 14.512a6 6 0 0 0 3.461-4.127c.148-.625-.659-.97-1.248-.714a4 4 0 0 1-5.259-5.26c.255-.589-.09-1.395-.716-1.248a6 6 0 0 0-4.594 5.36", motion = IconMotion(Recipe.Swing, a = 10f, ox = 16f, oy = 8f), fill = false)
+        path("M18.376 14.512a6 6 0 0 0 3.461-4.127c.148-.625-.659-.97-1.248-.714a4 4 0 0 1-5.259-5.26c.255-.589-.09-1.395-.716-1.248a6 6 0 0 0-4.594 5.36Z", motion = IconMotion(Recipe.Swing, a = 10f, ox = 16f, oy = 8f))
         path("M3 20a5 5 0 1 1 8.9-4H13a3 3 0 0 1 2 5.24", motion = IconMotion(Recipe.Float, a = 1f, ox = 9.003f, oy = 16.621f), fill = false)
         path("M7 19v2", motion = IconMotion(Recipe.Drop, d = 0.15f, a = -3f, ox = 9f, oy = 20.5f), fill = false)
     }).also { _cloudMoonRain = it }

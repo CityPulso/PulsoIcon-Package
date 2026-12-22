@@ -23,9 +23,8 @@ val PulsoIcons.PackageSearch: PulsoIconSpec
     }, solid = {
         path("M12 22V12", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 17f), role = SolidRole.Line)
         path("M20.27 18.27 22 20", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 18.5f, oy = 16.5f), fill = false)
-        path("M21 10.498V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.98-.559", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M21 10.498V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.729l7 4a2 2 0 0 0 2 .001l.98-.559L13.98 10.498Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         path("M3.29 7 12 12l8.71-5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
         path("m7.5 4.27 8.997 5.148", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
         circle(18.5f, 16.5f, 2.5f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 18.5f, oy = 16.5f))
-        circle(18.5f, 16.5f, 4.5f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 18.5f, oy = 16.5f), role = SolidRole.Cut)
     }).also { _packageSearch = it }

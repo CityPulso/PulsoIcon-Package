@@ -18,8 +18,7 @@ val PulsoIcons.MailDot: PulsoIconSpec
         path("m2 7 9 5.701a2 2 0 0 0 2 0l1.084-.686", motion = IconMotion(Recipe.Draw, d = 0.05f, ox = 8.042f, oy = 9.984f))
         circle(19f, 7f, 3f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 19f, oy = 7f))
     }, solid = {
-        rect(2f, 4f, 20f, 16f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
-        path("m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7", motion = IconMotion(Recipe.Draw, d = 0.05f, ox = 8.042f, oy = 9.984f), role = SolidRole.Cut)
-        circle(19f, 7f, 5f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 19f, oy = 7f), role = SolidRole.Cut)
+        path("M12.674 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4.675L12.674 13.325Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("m2 7 9 5.701a2 2 0 0 0 2 0l1.084-.686", motion = IconMotion(Recipe.Draw, d = 0.05f, ox = 8.042f, oy = 9.984f), role = SolidRole.Line)
         circle(19f, 7f, 3f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 19f, oy = 7f))
     }).also { _mailDot = it }

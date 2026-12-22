@@ -19,9 +19,10 @@ val PulsoIcons.BrandTeamspeak: PulsoIconSpec
         path("M15 6c-1.5 1.5-1.5 3 0 4l-1.5 1.5 1.5 1c-.5 2 0 3.5 1.5 5", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M19 7.5c-1 1.5-1 3 0 4l-.5 1 .5 1c-.5 1.5-.5 2.5.5 4", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
+        path("M5 12.5L6 12.88L6.5 14L6.13 15L5 15.5L4 15.13L3.5 14L3.88 13Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5f, oy = 14f))
         path("M18.5 5A9 9 0 0 0 4 10", motion = IconMotion(Recipe.Draw), fill = false)
         path("M18.5 19A9 9 0 0 1 6 18", motion = IconMotion(Recipe.Draw), fill = false)
-        circle(5f, 14f, 2.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5f, oy = 14f))
+        circle(5f, 14f, 2.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5f, oy = 14f), fill = false)
         path("M15 6c-1.5 1.5-1.5 3 0 4l-1.5 1.5 1.5 1c-.5 2 0 3.5 1.5 5", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
         path("M19 7.5c-1 1.5-1 3 0 4l-.5 1 .5 1c-.5 1.5-.5 2.5.5 4", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
     }).also { _brandTeamspeak = it }

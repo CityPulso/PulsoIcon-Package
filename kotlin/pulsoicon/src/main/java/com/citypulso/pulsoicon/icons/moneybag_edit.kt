@@ -18,6 +18,6 @@ val PulsoIcons.MoneybagEdit: PulsoIconSpec
         path("M18.42 15.61a2.1 2.1 0 1 1 2.97 2.97l-3.39 3.42h-3v-3l3.42 -3.39", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 15f, oy = 21f))
     }, solid = {
         path("M9.5 3h5a1.5 1.5 0 0 1 1.5 1.5a3.5 3.5 0 0 1 -3.5 3.5h-1a3.5 3.5 0 0 1 -3.5 -3.5a1.5 1.5 0 0 1 1.5 -1.5")
-        path("M11 21h-3a4 4 0 0 1 -4 -4v-1a8 8 0 0 1 14.376 -4.833", fill = false)
+        path("M11 21h-3a4 4 0 0 1 -4 -4v-1a8 8 0 0 1 14.376 -4.833L11 11.167Z")
         path("M18.42 15.61a2.1 2.1 0 1 1 2.97 2.97l-3.39 3.42h-3v-3l3.42 -3.39", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 15f, oy = 21f))
     }).also { _moneybagEdit = it }

@@ -17,7 +17,10 @@ val PulsoIcons.BrandBetterStack: PulsoIconSpec
         path("M11.94 18.92L14.44 10.42A1.5 1.5 0 0 0 11.56 9.58L9.06 18.08A1.5 1.5 0 0 0 11.94 18.92Z", motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 10.5f, oy = 20f))
         path("M17.45 18.89L20.95 5.89A1.5 1.5 0 0 0 18.05 5.11L14.55 18.11A1.5 1.5 0 0 0 17.45 18.89Z", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 16f, oy = 20f))
     }, solid = {
+        path("M19.5 5L20 5.5L19.75 6.63L19.25 8L18.88 9.88L18.38 11.25L18 13.13L17.5 14.5L16.5 18.63L15.88 19L15.5 18.5L15.75 17.38L16.25 16L16.63 14.13L17.13 12.75L17.5 10.88L18 9.5L19 5.38Z", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 16f, oy = 20f))
+        path("M13 9.5L13.38 9.75L13.5 10.13L12.5 13.13L12.38 14L11.63 16.13L11.63 16.5L11 18.25L11 18.63L10.38 19L10 18.38L11 15.38L11.13 14.5L11.88 12.38L11.88 12L12.5 10.25L12.5 9.88Z", motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 10.5f, oy = 20f))
+        path("M6.5 13L6.88 13.25L7 13.63L6.75 14.13L6.75 14.5L6 16.63L6 17L5.75 17.5L5.5 18.63L4.88 19L4.5 18.38L4.75 17.88L4.75 17.5L5.5 15.38L5.5 15L5.75 14.5L6 13.38Z", motion = IconMotion(Recipe.Grow, ox = 5f, oy = 20f))
         path("M6.44 18.93L7.94 13.93A1.5 1.5 0 0 0 5.06 13.07L3.56 18.07A1.5 1.5 0 0 0 6.44 18.93Z", motion = IconMotion(Recipe.Grow, ox = 5f, oy = 20f), fill = false)
         path("M11.94 18.92L14.44 10.42A1.5 1.5 0 0 0 11.56 9.58L9.06 18.08A1.5 1.5 0 0 0 11.94 18.92Z", motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 10.5f, oy = 20f), fill = false)
-        path("M17.45 18.89L20.95 5.89A1.5 1.5 0 0 0 18.05 5.11L14.55 18.11A1.5 1.5 0 0 0 17.45 18.89Z", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 16f, oy = 20f))
+        path("M17.45 18.89L20.95 5.89A1.5 1.5 0 0 0 18.05 5.11L14.55 18.11A1.5 1.5 0 0 0 17.45 18.89Z", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 16f, oy = 20f), fill = false)
     }).also { _brandBetterStack = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _databaseSearch: PulsoIconSpec? = null
@@ -20,10 +21,14 @@ val PulsoIcons.DatabaseSearch: PulsoIconSpec
         circle(18f, 18f, 3f, motion = IconMotion(Recipe.Swing, d = 0.15f, a = 15f, ox = 18f, oy = 18f))
         ellipse(12f, 5f, 9f, 3f, motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
     }, solid = {
+        path("M11.38 3L14.5 3.13L14.63 3.25L15.5 3.25L16.13 3.5L17.75 3.75L19.63 4.63L19.88 5L19.63 5.38L18.13 6.13L17.25 6.25L16.63 6.5L16.13 6.5L15.5 6.75L14.63 6.75L14.5 6.88L12.75 6.88L12.63 7L9.5 6.88L9.38 6.75L8.5 6.75L7.88 6.5L6.25 6.25L4.38 5.38L4.13 5L4.38 4.63L6.25 3.75L6.75 3.75L8.5 3.25L11.25 3.13Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
+        path("M18 16L19.13 16.38L19.63 16.88L20 18L19.63 19.13L19.13 19.63L18 20L16.88 19.63L16.38 19.13L16 18L16.38 16.88L16.88 16.38Z", motion = IconMotion(Recipe.Swing, d = 0.15f, a = 15f, ox = 18f, oy = 18f))
         path("M21 11.693V5", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("m22 22-1.875-1.875", motion = IconMotion(Recipe.Swing, d = 0.15f, a = 15f, ox = 18f, oy = 18f), fill = false)
         path("M3 12a9 3 0 0 0 8.697 2.998", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
         path("M3 5v14a9 3 0 0 0 9.28 2.999", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        circle(18f, 18f, 3f, motion = IconMotion(Recipe.Swing, d = 0.15f, a = 15f, ox = 18f, oy = 18f))
-        ellipse(12f, 5f, 9f, 3f, motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f))
+        circle(18f, 18f, 3f, motion = IconMotion(Recipe.Swing, d = 0.15f, a = 15f, ox = 18f, oy = 18f), fill = false)
+        ellipse(12f, 5f, 9f, 3f, motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f), fill = false)
+        path("M20.43 5.96L20.31 6.15L20.1 6.26", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f), role = SolidRole.Cut)
+        path("M3.9 6.26L3.69 6.15L3.57 5.96", motion = IconMotion(Recipe.Float, a = 1f, ox = 12f, oy = 5f), role = SolidRole.Cut)
     }).also { _databaseSearch = it }

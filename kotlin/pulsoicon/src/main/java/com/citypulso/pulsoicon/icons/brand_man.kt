@@ -18,7 +18,7 @@ val PulsoIcons.BrandMan: PulsoIconSpec
         path("M9.5 19l2.5-6 2.5 6M10.5 17h3", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M16.5 19v-6l5 6v-6", motion = IconMotion(Recipe.Draw, d = 0.28f))
     }, solid = {
-        path("M3.5 10a8.5 8.5 0 0 1 17 0", motion = IconMotion(Recipe.Draw))
+        path("M3.5 10a8.5 8.5 0 0 1 17 0", motion = IconMotion(Recipe.Draw), fill = false)
         path("M2.5 19v-6l2.5 3.5L7.5 13v6", motion = IconMotion(Recipe.Draw, d = 0.12f), fill = false)
         path("M9.5 19l 2.5 -6 2.5 6", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
         path("M10.5 17h 3", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)

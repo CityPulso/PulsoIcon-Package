@@ -18,7 +18,13 @@ val PulsoIcons.LayersIntersect2: PulsoIconSpec
         path("M4 10a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -8", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1f, ox = 10f, oy = 14f))
         path("M9 15l6 -6", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M8 6a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -8", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1f, ox = 14f, oy = 10f))
-        path("M4 10a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -8", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1f, ox = 10f, oy = 14f))
-        path("M9 15l6 -6", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M9.88 5L18.13 5L18.5 5.13L18.88 5.5L19 5.88L19 14.13L18.88 14.5L18.5 14.88L18.13 15L17 15L17 9.38L16.38 8.13L15.5 7.38L14.63 7L9 7L9 5.88L9.13 5.5L9.5 5.13Z", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1f, ox = 14f, oy = 10f))
+        path("M5.88 9L7 9L7 14.63L7.63 15.88L8.5 16.63L9.38 17L15 17L15 18.13L14.88 18.5L14.5 18.88L14.13 19L5.88 19L5.5 18.88L5.13 18.5L5 18.13L5 9.88L5.13 9.5L5.5 9.13Z", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1f, ox = 10f, oy = 14f))
+        path("M9 9L13.63 9L9 13.63Z", motion = IconMotion(Recipe.Draw, d = 0.2f))
+        path("M15 10.38L15 15L10.38 15Z", motion = IconMotion(Recipe.Draw, d = 0.2f))
+        path("M8 6a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -8", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1f, ox = 14f, oy = 10f), fill = false)
+        path("M15.75 16L10 16L9.23 15.85L8.59 15.41L8.15 14.77L8 14L8 8.25", motion = IconMotion(Recipe.Slide, x = 0.7f, y = -0.7f, a = 1f, ox = 14f, oy = 10f), role = SolidRole.Cut)
+        path("M4 10a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2l0 -8", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1f, ox = 10f, oy = 14f), fill = false)
+        path("M8.25 8L14 8L14.77 8.15L15.41 8.59L15.85 9.23L16 10L16 15.75", motion = IconMotion(Recipe.Slide, x = -0.7f, y = 0.7f, a = 1f, ox = 10f, oy = 14f), role = SolidRole.Cut)
+        path("M9 15l6 -6", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Cut)
     }).also { _layersIntersect2 = it }

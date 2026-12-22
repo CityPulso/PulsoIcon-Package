@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandFlathub: PulsoIconSpec? = null
@@ -18,9 +19,13 @@ val PulsoIcons.BrandFlathub: PulsoIconSpec
         rect(3f, 13f, 8f, 8f, 2.5f, 2.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 7f, oy = 17f))
         path("M17 13v8M13 17h8", motion = IconMotion(Recipe.Spin, d = 0.3f, ox = 17f, oy = 17f))
     }, solid = {
+        path("M7 4L7.13 4.13L8.13 4.25L9.13 4.88L9.75 5.88L9.88 6.88L10 7L9.88 7.13L9.75 8.13L9.13 9.13L8.13 9.75L7.13 9.88L7 10L6.88 9.88L5.88 9.75L4.88 9.13L4.25 8.13L4.13 7.13L4 7L4.13 6.88L4.25 5.88L4.88 4.88L5.88 4.25L6.88 4.13Z", motion = IconMotion(Recipe.Pop, ox = 7f, oy = 7f))
+        path("M15 5.13L16.63 6L16.88 6L17.63 6.5L17.88 6.5L18.63 7L18.88 7L18.63 7L17.88 7.5L17.63 7.5L16.88 8L16.63 8L15 8.88Z", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.08f, ox = 17f, oy = 7f))
+        path("M4 14L10 14L10 20L4 20Z", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 7f, oy = 17f))
         circle(7f, 7f, 4f, motion = IconMotion(Recipe.Pop, ox = 7f, oy = 7f), fill = false)
+        path("M7.44 10.91L7 11L6.56 10.91", motion = IconMotion(Recipe.Pop, ox = 7f, oy = 7f), role = SolidRole.Cut)
         polygon(floatArrayOf(14f, 3.5f, 21f, 7f, 14f, 10.5f), motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.08f, ox = 17f, oy = 7f), fill = false)
-        rect(3f, 13f, 8f, 8f, 2.5f, 2.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 7f, oy = 17f))
-        path("M17 13v 8", motion = IconMotion(Recipe.Spin, d = 0.3f, ox = 17f, oy = 17f), fill = false)
-        path("M13 17h 8", motion = IconMotion(Recipe.Spin, d = 0.3f, ox = 17f, oy = 17f), fill = false)
+        rect(3f, 13f, 8f, 8f, 2.5f, 2.5f, motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 7f, oy = 17f), fill = false)
+        path("M6.5 13L7.5 13", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 7f, oy = 17f), role = SolidRole.Cut)
+        path("M17 13v8M13 17h8", motion = IconMotion(Recipe.Spin, d = 0.3f, ox = 17f, oy = 17f), fill = false)
     }).also { _brandFlathub = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _carSuv: PulsoIconSpec? = null
@@ -21,11 +22,15 @@ val PulsoIcons.CarSuv: PulsoIconSpec
         path("M22.001 14.001a4.992 4.992 0 0 0 -4.001 -2.001a4.992 4.992 0 0 0 -4 2h-3a4.998 4.998 0 0 0 -8.003 .003", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
         path("M5 12v-3h13", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
     }, solid = {
-        path("M5 17a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 7f, oy = 17f))
-        path("M16 17a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 18f, oy = 17f))
+        path("M7.63 6L9 6L9 8L6.63 8Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
+        path("M11 6L14.63 6L15.13 6.25L15.38 6.63L15.63 8L11 8Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
+        path("M6 10L20.13 10L20.5 10.13L20.88 10.5L21 11.75L20 11.25L19.63 11.25L19 11L17 11L16.88 11.13L16 11.25L15.25 11.63L14.25 12.25L13.5 13L11.38 13L10.75 12.25L8.88 11.25L7.88 11.13L7.75 11L6.25 11L6 11.13Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f))
+        path("M5 17a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 7f, oy = 17f), fill = false)
+        path("M16 17a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", motion = IconMotion(Recipe.Spin, ox = 18f, oy = 17f), fill = false)
         path("M5 9l2 -4h7.438a2 2 0 0 1 1.94 1.515l.622 2.485h3a2 2 0 0 1 2 2v3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
-        path("M10 9v-4", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
+        path("M10 9v-4", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), role = SolidRole.Line)
         path("M2 7v4", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
         path("M22.001 14.001a4.992 4.992 0 0 0 -4.001 -2.001a4.992 4.992 0 0 0 -4 2h-3a4.998 4.998 0 0 0 -8.003 .003", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
         path("M5 12v-3h13", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), fill = false)
+        path("M5.75 9L16.75 9", motion = IconMotion(Recipe.Slide, x = 1f, a = 1f), role = SolidRole.Cut)
     }).also { _carSuv = it }

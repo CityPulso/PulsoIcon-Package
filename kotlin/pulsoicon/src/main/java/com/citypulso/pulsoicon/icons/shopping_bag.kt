@@ -18,7 +18,7 @@ val PulsoIcons.ShoppingBag: PulsoIconSpec
         path("M3.103 6.034h17.794", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f))
         path("M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f))
     }, solid = {
-        path("M16 10a4 4 0 0 1-8 0", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M16 10a4 4 0 0 1-8 0", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M3.103 6.034h17.794", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f), role = SolidRole.Line)
         path("M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 2f))
     }).also { _shoppingBag = it }

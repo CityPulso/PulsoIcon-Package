@@ -20,9 +20,14 @@ val PulsoIcons.Ranking: PulsoIconSpec
         path("M15 15h5a1 1 0 0 1 1 1v4", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 18f, oy = 20f))
         path("M11 9.5 12.5 8v5", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 12f, oy = 10.5f))
     }, solid = {
+        path("M10 5L14 5L14 19L10 19Z", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f))
+        path("M4 12L8 12L8 19L4 19Z", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 6f, oy = 20f))
+        path("M16 16L20 16L20 19L16 19Z", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 18f, oy = 20f))
         path("M2 20h20", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 20f), fill = false)
-        path("M9 20V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v15", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f))
+        path("M9 20V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v15", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f), fill = false)
+        path("M9 19.5L9 11", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M15 15L15 19.5", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f), role = SolidRole.Cut)
         path("M9 11H4a1 1 0 0 0-1 1v8", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 6f, oy = 20f), fill = false)
         path("M15 15h5a1 1 0 0 1 1 1v4", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 18f, oy = 20f), fill = false)
-        path("M11 9.5 12.5 8v5", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 12f, oy = 10.5f), role = SolidRole.Line)
+        path("M11 9.5 12.5 8v5", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 12f, oy = 10.5f), role = SolidRole.Cut)
     }).also { _ranking = it }

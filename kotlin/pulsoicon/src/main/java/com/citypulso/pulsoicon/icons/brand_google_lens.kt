@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandGoogleLens: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.BrandGoogleLens: PulsoIconSpec
         circle(12f, 12f, 3f, motion = IconMotion(Recipe.Pulse, d = 0.05f, ox = 12f, oy = 12f))
         circle(18f, 18f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18f, oy = 18f))
     }, solid = {
-        path("M13 21H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        circle(12f, 12f, 3f, motion = IconMotion(Recipe.Pulse, d = 0.05f, ox = 12f, oy = 12f))
+        path("M13 21H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4v6L13 13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        circle(12f, 12f, 3f, motion = IconMotion(Recipe.Pulse, d = 0.05f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         circle(18f, 18f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18f, oy = 18f))
     }).also { _brandGoogleLens = it }

@@ -20,9 +20,9 @@ val PulsoIcons.ImagePin: PulsoIconSpec
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 19f))
     }, solid = {
-        path("M15 8h.01", fill = false)
-        path("M12.5 21h-6.5a3 3 0 0 1 -3 -3v-12a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v5.5", fill = false)
-        path("M3 16l5 -5c.928 -.893 2.072 -.893 3 0l2.5 2.5", fill = false)
+        path("M15 8h.01", role = SolidRole.Line)
+        path("M12.5 21h-6.5a3 3 0 0 1 -3 -3v-12a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v5.5L12.5 11.5Z")
+        path("M3 16l5 -5c.928 -.893 2.072 -.893 3 0l2.5 2.5", role = SolidRole.Line)
         path("M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 19f))
         path("M19 18v.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 19f, oy = 19f), role = SolidRole.Line)
     }).also { _imagePin = it }

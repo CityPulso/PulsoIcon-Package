@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandScikitLearn: PulsoIconSpec? = null
@@ -16,6 +17,10 @@ val PulsoIcons.BrandScikitLearn: PulsoIconSpec
         circle(6f, 15f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 6f, oy = 15f))
         ellipse(15f, 11f, 6.5f, 6f, motion = IconMotion(Recipe.Bounce, d = 0.12f, y = -1f, a = 1.5f, ox = 15f, oy = 11f))
     }, solid = {
+        path("M15 6L15.13 6.13L15.75 6.13L16.5 6.38L17.13 6.38L18.75 7.38L20 9L20.25 9.75L20.38 10.88L20.5 11L20.38 11.13L20.38 11.63L20 13L18.75 14.63L17.13 15.63L16.5 15.63L16.38 15.75L15.13 15.88L15 16L14.88 15.88L14.25 15.88L13.5 15.63L12.88 15.63L11.25 14.63L10 13L9.75 12.25L9.63 11.13L9.5 11L9.63 10.88L9.63 10.38L10 9L11.25 7.38L12.88 6.38L13.5 6.38L13.63 6.25L14.88 6.13Z", motion = IconMotion(Recipe.Bounce, d = 0.12f, y = -1f, a = 1.5f, ox = 15f, oy = 11f))
+        path("M6 13L7.13 13.38L7.63 13.88L8 15L7.63 16.13L7.13 16.63L6 17L4.88 16.63L4.38 16.13L4 15L4.38 13.88L4.88 13.38Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 6f, oy = 15f))
         circle(6f, 15f, 3f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 6f, oy = 15f), fill = false)
+        path("M7.73 12.62L8.12 12.88L8.77 13.85L8.95 14.77", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 6f, oy = 15f), role = SolidRole.Cut)
         ellipse(15f, 11f, 6.5f, 6f, motion = IconMotion(Recipe.Bounce, d = 0.12f, y = -1f, a = 1.5f, ox = 15f, oy = 11f), fill = false)
+        path("M9.98 14.66L8.99 13.3L8.75 12.15", motion = IconMotion(Recipe.Bounce, d = 0.12f, y = -1f, a = 1.5f, ox = 15f, oy = 11f), role = SolidRole.Cut)
     }).also { _brandScikitLearn = it }

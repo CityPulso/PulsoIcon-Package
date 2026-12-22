@@ -18,7 +18,7 @@ val PulsoIcons.BrandTarteaucitron: PulsoIconSpec
         circle(12f, 15f, 6.5f, motion = IconMotion(Recipe.Spin, d = 0.1f, a = 60f, ox = 12f, oy = 15f))
         path("M12 9.5v11M7.2 12.25l9.6 5.5M7.2 17.75l9.6-5.5", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 60f, ox = 12f, oy = 15f))
     }, solid = {
-        path("M8.5 9V6a3.5 3.5 0 0 1 7 0v3", motion = IconMotion(Recipe.Lift, a = 1.5f))
+        path("M8.5 9V6a3.5 3.5 0 0 1 7 0v3", motion = IconMotion(Recipe.Lift, a = 1.5f), fill = false)
         circle(12f, 15f, 6.5f, motion = IconMotion(Recipe.Spin, d = 0.1f, a = 60f, ox = 12f, oy = 15f))
         path("M12 9.5v 11", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 60f, ox = 12f, oy = 15f), role = SolidRole.Line)
         path("M7.2 12.25l 9.6 5.5", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 60f, ox = 12f, oy = 15f), role = SolidRole.Line)

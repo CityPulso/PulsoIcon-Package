@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _houseExclamation: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.HouseExclamation: PulsoIconSpec
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 19f, oy = 22f))
     }, solid = {
-        path("M21 12l-9 -9l-9 9h2v7a2 2 0 0 0 2 2h8", fill = false)
-        path("M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 1.857 1.257", fill = false)
+        path("M21 12l-9 -9l-9 9h2v7a2 2 0 0 0 2 2h8L15 12Z")
+        path("M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 1.857 1.257", role = SolidRole.Line)
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 19f, oy = 22f), fill = false)
     }).also { _houseExclamation = it }

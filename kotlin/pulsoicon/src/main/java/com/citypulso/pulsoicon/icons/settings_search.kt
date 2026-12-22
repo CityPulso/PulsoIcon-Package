@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _settingsSearch: PulsoIconSpec? = null
@@ -18,8 +19,10 @@ val PulsoIcons.SettingsSearch: PulsoIconSpec
         path("M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f))
         path("M20.2 20.2l1.8 1.8", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f))
     }, solid = {
+        path("M12 4L12.63 4.38L13 5.38L13.88 6.25L14.38 6.5L14.75 6.63L16 6.63L17.13 6.13L17.5 6.25L17.88 6.75L17.38 8L17.38 9.25L17.5 9.63L17.75 10.13L18.63 11L19.63 11.38L20 11.88L16 11.88L16 11.38L15.25 9.63L13.75 8.38L13.25 8.13L11 8.13L9.38 9L8.75 9.75L8.13 11L8.13 13.25L9.63 15.25L11.38 16L11.88 16L11.88 20L11.38 19.63L11 18.63L10.13 17.75L9.63 17.5L9.25 17.38L8 17.38L6.88 17.88L6.25 17.5L6.13 17.13L6.63 16L6.63 14.75L6.5 14.38L6.25 13.88L5.38 13L4.38 12.63L4 12L4.38 11.38L5.38 11L6.25 10.13L6.5 9.63L6.63 9.25L6.63 8L6.13 6.88L6.25 6.5L6.75 6.13L7.63 6.38L8 6.63L9.25 6.63L9.63 6.5L10.13 6.25L10.88 5.5L11.38 4.63L11.38 4.38Z")
+        path("M11.5 10.13L12.63 10.13L13.38 10.63L14 11.88L12.88 12.25L12.25 12.88L11.88 14L10.75 13.5L10.13 12.63L10.13 11.5L10.38 11L10.63 10.63Z")
         path("M11.646 20.965a1.67 1.67 0 0 1 -1.321 -1.282a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 1.065 2.572c.728 .177 1.154 .71 1.279 1.303", fill = false)
-        path("M14.985 11.694a3 3 0 1 0 -3.29 3.29", fill = false)
+        path("M14.985 11.694a3 3 0 1 0 -3.29 3.29", role = SolidRole.Cut)
         path("M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f))
         path("M20.2 20.2l1.8 1.8", motion = IconMotion(Recipe.Tilt, ox = 18f, oy = 18f), fill = false)
     }).also { _settingsSearch = it }

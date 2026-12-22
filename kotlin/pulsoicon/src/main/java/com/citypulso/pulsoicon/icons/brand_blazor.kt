@@ -17,7 +17,7 @@ val PulsoIcons.BrandBlazor: PulsoIconSpec
         path("M14 10v4a2 2 0 0 0 4 0v-1a7 7 0 1 0-2.8 5.6")
         path("M13 6.2c3-.2 5.5-1.7 7-4.2.6 3-.5 5.8-2.2 7.4", motion = IconMotion(Recipe.Flicker, ox = 17f, oy = 6f))
     }, solid = {
-        circle(11f, 13f, 3f)
+        circle(11f, 13f, 3f, fill = false)
         path("M14 10v4a2 2 0 0 0 4 0v-1a7 7 0 1 0-2.8 5.6", fill = false)
         path("M13 6.2c3-.2 5.5-1.7 7-4.2.6 3-.5 5.8-2.2 7.4", motion = IconMotion(Recipe.Flicker, ox = 17f, oy = 6f), fill = false)
     }).also { _brandBlazor = it }

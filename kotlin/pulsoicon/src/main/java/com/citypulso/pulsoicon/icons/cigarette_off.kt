@@ -21,10 +21,10 @@ val PulsoIcons.CigaretteOff: PulsoIconSpec
         path("M22 8c0-2.5-2-2.5-2-5", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 9.5f))
         path("M7 12v4", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 9.5f))
     }, solid = {
-        path("M17 12H3a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h14", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 9.5f), fill = false)
+        path("M12 12H3a1 1 0 0 0-1 1v2a1 1 0 0 0 1 1h13", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 9.5f))
         path("M18 8c0-2.5-2-2.5-2-5", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 9.5f), fill = false)
-        path("M21 16a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 9.5f), fill = false)
+        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), fill = false)
+        path("M21 12a1 1 0 0 1 1 1v2a1 1 0 0 1-.5.866", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 9.5f), fill = false)
         path("M22 8c0-2.5-2-2.5-2-5", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 9.5f), fill = false)
-        path("M7 12v4", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 9.5f), fill = false)
-        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M7 12v4", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 9.5f), role = SolidRole.Line)
     }).also { _cigaretteOff = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _fileVideoCamera: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.FileVideoCamera: PulsoIconSpec
         path("m10 17.843 3.033-1.755a.64.64 0 0 1 .967.56v4.704a.65.65 0 0 1-.967.56L10 20.157", motion = IconMotion(Recipe.Jelly, d = 0.2f, ox = 12f, oy = 18.996f))
         rect(3f, 16f, 7f, 6f, 1f, 1f, motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1f, ox = 6.5f, oy = 19f))
     }, solid = {
-        path("M4 12V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), fill = false)
-        path("m10 17.843 3.033-1.755a.64.64 0 0 1 .967.56v4.704a.65.65 0 0 1-.967.56L10 20.157", motion = IconMotion(Recipe.Jelly, d = 0.2f, ox = 12f, oy = 18.996f))
+        path("M4 12V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2L18 12Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
+        path("m10 17.843 3.033-1.755a.64.64 0 0 1 .967.56v4.704a.65.65 0 0 1-.967.56L10 20.157", motion = IconMotion(Recipe.Jelly, d = 0.2f, ox = 12f, oy = 18.996f), fill = false)
         rect(3f, 16f, 7f, 6f, 1f, 1f, motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1f, ox = 6.5f, oy = 19f))
     }).also { _fileVideoCamera = it }

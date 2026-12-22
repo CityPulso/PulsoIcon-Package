@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandTeal: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.BrandTeal: PulsoIconSpec
         path("M13 20h8.5l-2.5-3.5 2.5-3.5H17", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 6f, ox = 13f, oy = 20f))
         circle(10f, 11.5f, 2f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 10f, oy = 11.5f))
     }, solid = {
-        path("M13 20H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 10f, oy = 12f), fill = false)
+        path("M13 20H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v5L13 13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 10f, oy = 12f))
         path("M13 20h8.5l-2.5-3.5 2.5-3.5H17", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 6f, ox = 13f, oy = 20f), fill = false)
-        circle(10f, 11.5f, 2f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 10f, oy = 11.5f))
+        circle(10f, 11.5f, 2f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 10f, oy = 11.5f), role = SolidRole.Cut)
     }).also { _brandTeal = it }

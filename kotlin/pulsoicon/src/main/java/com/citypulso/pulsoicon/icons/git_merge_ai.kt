@@ -21,6 +21,9 @@ val PulsoIcons.GitMergeAi: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.4f))
     }, solid = {
+        path("M7 5L7.63 5.25L8 6L7.75 6.63L7 7L6.38 6.75L6 6L6.25 5.38Z")
+        path("M16 16L16.75 16.38L17 17L17 18L15 18L15 17L15.13 16.63L15.38 16.25Z", motion = IconMotion(Recipe.Draw, d = 0.3f))
+        path("M7 17L7.63 17.25L8 18L7.75 18.63L7 19L6.38 18.75L6 18L6.25 17.38Z")
         path("M5 18a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", fill = false)
         path("M5 6a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", fill = false)
         path("M7 8v8", fill = false)

@@ -16,6 +16,7 @@ val PulsoIcons.BrandRocksdb: PulsoIconSpec
         path("M2.5 12.5c2.5 0 4.5-3 8-3h4c1.5 0 2.5-1.5 4-2.5h2l.5 1.5-1.5.5-2 2.5c-1 1.5-3 2-5 2l1 3-2 .5-1.5-3H8.5l-3 3.5-1.5-1 2-3", motion = IconMotion(Recipe.Float, a = 1.5f))
         path("M13 21l3-3.5 2 1 2-2.5 1.5 1V21z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 1f))
     }, solid = {
+        path("M20.13 17.38L20.5 17.5L20.5 20L15.13 20L16.25 18.75L17.63 19.5L18.5 19.38L19.75 18Z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 1f))
         path("M2.5 12.5c2.5 0 4.5-3 8-3h4c1.5 0 2.5-1.5 4-2.5h2l.5 1.5-1.5.5-2 2.5c-1 1.5-3 2-5 2l1 3-2 .5-1.5-3H8.5l-3 3.5-1.5-1 2-3", motion = IconMotion(Recipe.Float, a = 1.5f), fill = false)
-        path("M13 21l3-3.5 2 1 2-2.5 1.5 1V21z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 1f))
+        path("M13 21l3-3.5 2 1 2-2.5 1.5 1V21z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 1f), fill = false)
     }).also { _brandRocksdb = it }

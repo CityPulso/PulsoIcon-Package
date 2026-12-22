@@ -24,6 +24,6 @@ val PulsoIcons.BrandWikipedia: PulsoIconSpec
         path("M8 4.984h2.5", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
         path("M14.5 4.984h2.5", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
         path("M22 4.984h-2", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
-        path("M4 4.984l5.455 14.516l6.545 -14.516", motion = IconMotion(Recipe.Draw))
-        path("M9 4.984l6 14.516l6 -14.516", motion = IconMotion(Recipe.Draw, d = 0.1f))
+        path("M4 4.984l5.455 14.516l6.545 -14.516", motion = IconMotion(Recipe.Draw), fill = false)
+        path("M9 4.984l6 14.516l6 -14.516", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
     }).also { _brandWikipedia = it }

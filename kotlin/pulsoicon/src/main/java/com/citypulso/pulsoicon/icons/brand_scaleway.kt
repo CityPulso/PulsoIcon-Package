@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandScaleway: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.BrandScaleway: PulsoIconSpec
         path("M12.5 8H10a1.5 1.5 0 0 0-1.5 1.5v3A1.5 1.5 0 0 0 10 14h1", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 0.5f, y = 0.5f, a = 1f))
         path("M11.5 16H14a1.5 1.5 0 0 0 1.5-1.5v-3A1.5 1.5 0 0 0 14 10h-1", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -0.5f, y = -0.5f, a = 1f))
     }, solid = {
-        path("M3 14V8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M12.5 8H10a1.5 1.5 0 0 0-1.5 1.5v3A1.5 1.5 0 0 0 10 14h1", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 0.5f, y = 0.5f, a = 1f), fill = false)
-        path("M11.5 16H14a1.5 1.5 0 0 0 1.5-1.5v-3A1.5 1.5 0 0 0 14 10h-1", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -0.5f, y = -0.5f, a = 1f), fill = false)
+        path("M3 14V8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8L8 14Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M12.5 8H10a1.5 1.5 0 0 0-1.5 1.5v3A1.5 1.5 0 0 0 10 14h1", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 0.5f, y = 0.5f, a = 1f), role = SolidRole.Line)
+        path("M11.5 16H14a1.5 1.5 0 0 0 1.5-1.5v-3A1.5 1.5 0 0 0 14 10h-1", motion = IconMotion(Recipe.Slide, d = 0.1f, x = -0.5f, y = -0.5f, a = 1f), role = SolidRole.Line)
     }).also { _brandScaleway = it }

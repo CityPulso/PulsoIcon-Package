@@ -20,9 +20,9 @@ val PulsoIcons.MoneyBag: PulsoIconSpec
         path("M12 10.5v8", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 14.5f))
         path("M14 11.5h-2.75a1.25 1.25 0 0 0 0 2.5h1.5a1.25 1.25 0 0 1 0 2.5H10", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 14f))
     }, solid = {
-        path("M9.5 6 8 3h8l-1.5 3", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 21f))
+        path("M9.5 6 8 3h8l-1.5 3", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 21f), fill = false)
         path("M9.5 6h5", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 21f), fill = false)
-        path("M9.5 6C6 8 4 12 4 15.5 4 19 6 21 9 21h6c3 0 5-2 5-5.5 0-3.5-2-7.5-5.5-9.5", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 21f))
+        path("M9.5 6C6 8 4 12 4 15.5 4 19 6 21 9 21h6c3 0 5-2 5-5.5 0-3.5-2-7.5-5.5-9.5Z", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 21f))
         path("M12 10.5v8", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 14.5f), role = SolidRole.Line)
         path("M14 11.5h-2.75a1.25 1.25 0 0 0 0 2.5h1.5a1.25 1.25 0 0 1 0 2.5H10", motion = IconMotion(Recipe.Redraw, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Line)
     }).also { _moneyBag = it }

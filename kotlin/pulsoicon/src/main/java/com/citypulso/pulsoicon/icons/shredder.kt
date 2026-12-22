@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _shredder: PulsoIconSpec? = null
@@ -21,8 +22,10 @@ val PulsoIcons.Shredder: PulsoIconSpec
         path("M2 13h20", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 7.5f))
         path("M6 20v-3", motion = IconMotion(Recipe.Grow, d = 0.05f, ox = 6f, oy = 18.5f))
     }, solid = {
+        path("M5.88 3L13 3L13 7.5L13.38 8.25L13.75 8.63L14.5 9L19 9L19 12L5 12L5 3.88L5.13 3.5L5.5 3.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 7.5f))
+        path("M15 3.38L18.63 7L15 7Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 7.5f))
         path("M4 13V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.706.706l3.588 3.588A2.4 2.4 0 0 1 20 8v5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 7.5f), fill = false)
-        path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 7.5f), fill = false)
+        path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 7.5f), role = SolidRole.Cut)
         path("M10 22v-5", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 10f, oy = 19.5f), fill = false)
         path("M14 19v-2", motion = IconMotion(Recipe.Grow, d = 0.15f, ox = 14f, oy = 18f), fill = false)
         path("M18 20v-3", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 18f, oy = 18.5f), fill = false)

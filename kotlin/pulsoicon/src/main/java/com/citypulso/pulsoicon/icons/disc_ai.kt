@@ -19,6 +19,8 @@ val PulsoIcons.DiscAi: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.45f, ox = 21f, oy = 18f))
     }, solid = {
+        path("M12 11L12.63 11.25L13 12L12.75 12.63L12 13L11.38 12.75L11 12L11.25 11.38Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 12f))
+        path("M16 16L16.75 16.38L17 17L17 18L15 18L15 17L15.13 16.63L15.38 16.25Z", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 19f))
         path("M10 21.8A10 10 0 1 1 21.8 10", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 12f), fill = false)
         circle(12f, 12f, 2f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 12f), fill = false)
         path("M14 21v-4a2 2 0 1 1 4 0v4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 19f), fill = false)

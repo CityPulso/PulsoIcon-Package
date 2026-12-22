@@ -22,7 +22,7 @@ val PulsoIcons.ServerSpark: PulsoIconSpec
     }, solid = {
         path("M19 22.5a4.75 4.75 0 0 1 3.5 -3.5a4.75 4.75 0 0 1 -3.5 -3.5a4.75 4.75 0 0 1 -3.5 3.5a4.75 4.75 0 0 1 3.5 3.5", motion = IconMotion(Recipe.Twinkle, d = 0.1f, ox = 19f, oy = 19f))
         path("M3 7a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3l0 -2")
-        path("M12 20h-6a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h10.5", fill = false)
+        path("M12 20h-6a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h10.5L12 12Z")
         path("M7 8v.01", motion = IconMotion(Recipe.Fade, d = 0.2f), role = SolidRole.Line)
-        path("M7 16v.01", motion = IconMotion(Recipe.Fade, d = 0.3f), fill = false)
+        path("M7 16v.01", motion = IconMotion(Recipe.Fade, d = 0.3f), role = SolidRole.Line)
     }).also { _serverSpark = it }

@@ -31,6 +31,7 @@ val PulsoIcons.VirusSearch: PulsoIconSpec
         path("M15 17.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 17.5f, oy = 17.5f))
         path("M19.5 19.5l2.5 2.5", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 17.5f, oy = 17.5f))
     }, solid = {
+        path("M17.5 16L18.5 16.38L19 17.5L18.63 18.5L17.5 19L16.5 18.63L16 17.5L16.38 16.5Z", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 17.5f, oy = 17.5f))
         path("M17 12a5 5 0 1 0 -5 5", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
         path("M12 7v-4", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
         path("M11 3h2", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
@@ -46,6 +47,6 @@ val PulsoIcons.VirusSearch: PulsoIconSpec
         path("M3 13v-2", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
         path("M8.464 8.464l-2.828 -2.828", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
         path("M4.929 6.343l1.414 -1.413", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
-        path("M15 17.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 17.5f, oy = 17.5f))
+        path("M15 17.5a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0 -5 0", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 17.5f, oy = 17.5f), fill = false)
         path("M19.5 19.5l2.5 2.5", motion = IconMotion(Recipe.Tilt, d = 0.1f, ox = 17.5f, oy = 17.5f), fill = false)
     }).also { _virusSearch = it }

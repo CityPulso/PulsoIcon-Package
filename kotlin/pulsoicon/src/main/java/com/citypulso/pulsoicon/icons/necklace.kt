@@ -16,6 +16,7 @@ val PulsoIcons.Necklace: PulsoIconSpec
         path("M4 3a8 9 0 0 0 16 0", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f))
         path("m12 12 3 4-3 5-3-5z", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f))
     }, solid = {
-        path("M4 3a8 9 0 0 0 16 0", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f))
-        path("m12 12 3 4-3 5-3-5z", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f))
+        path("M12 13.63L13.75 16L12 19.13L10.25 16.13Z", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f))
+        path("M4 3a8 9 0 0 0 16 0", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f), fill = false)
+        path("m12 12 3 4-3 5-3-5z", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 3f), fill = false)
     }).also { _necklace = it }

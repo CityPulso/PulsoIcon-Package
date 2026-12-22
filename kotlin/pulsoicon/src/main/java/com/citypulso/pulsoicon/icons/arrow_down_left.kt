@@ -16,5 +16,6 @@ val PulsoIcons.ArrowDownLeft: PulsoIconSpec
         path("M17 7 7 17", motion = IconMotion(Recipe.Shoot, x = -1f, y = 1f, a = 5f, ox = 12f, oy = 12f))
         path("M17 17H7V7", motion = IconMotion(Recipe.Shoot, x = -1f, y = 1f, a = 5f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M18.531 6.531 11.935 13.125l4.345 4.344A0.75 0.75 0 0 1 15.75 18.75H6a0.75 0.75 0 0 1-0.75-0.75V8.25a0.75 0.75 0 0 1 1.281-0.531L10.875 12.065l6.594-6.595a0.75 0.75 0 0 1 1.061 1.061Z", motion = IconMotion(Recipe.Shoot, x = -1f, y = 1f, a = 5f, ox = 12f, oy = 12f), stroke = false)
+        path("M17 7 7 17", motion = IconMotion(Recipe.Shoot, x = -1f, y = 1f, a = 5f, ox = 12f, oy = 12f), fill = false)
+        path("M17 17H7V7", motion = IconMotion(Recipe.Shoot, x = -1f, y = 1f, a = 5f, ox = 12f, oy = 12f), fill = false)
     }).also { _arrowDownLeft = it }

@@ -18,6 +18,7 @@ val PulsoIcons.BrandSoundcloud: PulsoIconSpec
         path("M5 11v7", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 5f, oy = 18f))
         path("M2 14v4", motion = IconMotion(Recipe.Grow, d = 0.05f, ox = 2f, oy = 18f))
     }, solid = {
+        path("M13 8.88L14.5 8.88L15.63 9.25L16.75 10.13L17.25 10.88L17.63 12L18.13 12.5L19.5 12.75L20 13L20.63 13.63L21 14.63L20.88 15.5L20 16.63L19 17L12 17L12 9.25Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 15f, oy = 13f))
         path("M11 18V8.6a5 5 0 0 1 7.6 3A3.2 3.2 0 0 1 19 18z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 15f, oy = 13f), fill = false)
         path("M8 9v9", motion = IconMotion(Recipe.Grow, d = 0.15f, ox = 8f, oy = 18f), fill = false)
         path("M5 11v7", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 5f, oy = 18f), fill = false)

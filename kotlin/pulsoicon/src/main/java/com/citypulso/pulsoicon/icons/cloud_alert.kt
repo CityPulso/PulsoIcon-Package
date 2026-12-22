@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cloudAlert: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.CloudAlert: PulsoIconSpec
         path("M12 20h.01", motion = IconMotion(Recipe.Drop, d = 0.25f, a = 3f, ox = 12.005f, oy = 20f))
         path("M8.128 16.949A7 7 0 1 1 15.71 8h1.79a1 1 0 0 1 0 9h-1.642", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 12.001f, oy = 10.002f))
     }, solid = {
-        path("M12 12v4", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 12f), fill = false)
+        path("M12 12v4", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M12 20h.01", motion = IconMotion(Recipe.Drop, d = 0.25f, a = 3f, ox = 12.005f, oy = 20f), fill = false)
-        path("M8.128 16.949A7 7 0 1 1 15.71 8h1.79a1 1 0 0 1 0 9h-1.642", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 12.001f, oy = 10.002f), fill = false)
+        path("M8.128 16.949A7 7 0 1 1 15.71 8h1.79a1 1 0 0 1 0 9h-1.642Z", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 12.001f, oy = 10.002f))
     }).also { _cloudAlert = it }

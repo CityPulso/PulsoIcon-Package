@@ -19,6 +19,6 @@ val PulsoIcons.BrandPino: PulsoIconSpec
         path("M12 2.5V13", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
         path("M12 2.5L3 21h18z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 14f))
-        path("M8 21l4-8 4 8", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Cut)
+        path("M8 21l4-8 4 8", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
         path("M12 2.5V13", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _brandPino = it }

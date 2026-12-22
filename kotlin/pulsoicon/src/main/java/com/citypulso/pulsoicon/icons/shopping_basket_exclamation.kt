@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _shoppingBasketExclamation: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.ShoppingBasketExclamation: PulsoIconSpec
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.05f))
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f))
     }, solid = {
-        path("M17 10l-2 -6", fill = false)
-        path("M7 10l2 -6", fill = false)
-        path("M15 20h-7.756a3 3 0 0 1 -2.965 -2.544l-1.255 -7.152a2 2 0 0 1 1.977 -2.304h13.999a2 2 0 0 1 1.977 2.304l-.36 2.055", fill = false)
-        path("M10 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0")
+        path("M17 10l-2 -6", role = SolidRole.Line)
+        path("M7 10l2 -6", role = SolidRole.Line)
+        path("M15 20h-7.756a3 3 0 0 1 -2.965 -2.544l-1.255 -7.152a2 2 0 0 1 1.977 -2.304h13.999a2 2 0 0 1 1.977 2.304l-.36 2.055L15 12.359Z")
+        path("M10 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", role = SolidRole.Cut)
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.05f), fill = false)
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f), fill = false)
     }).also { _shoppingBasketExclamation = it }

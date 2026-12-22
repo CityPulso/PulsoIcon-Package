@@ -18,7 +18,13 @@ val PulsoIcons.BrandDask: PulsoIconSpec
         path("M13 16.38L8.5 19V8L14.5 4.5V8.62", motion = IconMotion(Recipe.Float, d = 0.08f, a = 1.2f, ox = 11.5f, oy = 13f))
         path("M13 9.5 19 6.0v11l-6 3.5z", motion = IconMotion(Recipe.Float, d = 0.16f, a = 1.2f, ox = 16f, oy = 14f))
     }, solid = {
-        path("M8.5 14.88L4 17.5V6.5L10 3.0V7.12", motion = IconMotion(Recipe.Float, a = 1.2f, ox = 7f, oy = 11.5f))
-        path("M13 16.38L8.5 19V8L14.5 4.5V8.62", motion = IconMotion(Recipe.Float, d = 0.08f, a = 1.2f, ox = 11.5f, oy = 13f), role = SolidRole.Line)
-        path("M13 9.5 19 6.0v11l-6 3.5z", motion = IconMotion(Recipe.Float, d = 0.16f, a = 1.2f, ox = 16f, oy = 14f))
+        path("M9 4.75L9 6.63L8 7.13L7.5 7.75L7.5 14.38L5 15.75L5 7.13Z", motion = IconMotion(Recipe.Float, a = 1.2f, ox = 7f, oy = 11.5f))
+        path("M13.5 6.25L13.5 8.13L12.5 8.63L12 9.25L12 15.88L9.5 17.25L9.5 8.63Z", motion = IconMotion(Recipe.Float, d = 0.08f, a = 1.2f, ox = 11.5f, oy = 13f))
+        path("M18 7.75L18 16.5L14 18.75L14 10.13Z", motion = IconMotion(Recipe.Float, d = 0.16f, a = 1.2f, ox = 16f, oy = 14f))
+        path("M8.5 14.88L4 17.5V6.5L10 3.0V7.12", motion = IconMotion(Recipe.Float, a = 1.2f, ox = 7f, oy = 11.5f), fill = false)
+        path("M13 16.38L8.5 19V8L14.5 4.5V8.62", motion = IconMotion(Recipe.Float, d = 0.08f, a = 1.2f, ox = 11.5f, oy = 13f), fill = false)
+        path("M8.5 15.75L8.5 8L10.86 6.63", motion = IconMotion(Recipe.Float, d = 0.08f, a = 1.2f, ox = 11.5f, oy = 13f), role = SolidRole.Cut)
+        path("M13 9.5 19 6.0v11l-6 3.5z", motion = IconMotion(Recipe.Float, d = 0.16f, a = 1.2f, ox = 16f, oy = 14f), fill = false)
+        path("M13 9.5L15.36 8.13", motion = IconMotion(Recipe.Float, d = 0.16f, a = 1.2f, ox = 16f, oy = 14f), role = SolidRole.Cut)
+        path("M13 17.25L13 9.5", motion = IconMotion(Recipe.Float, d = 0.16f, a = 1.2f, ox = 16f, oy = 14f), role = SolidRole.Cut)
     }).also { _brandDask = it }

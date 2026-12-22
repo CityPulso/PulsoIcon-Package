@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandYoast: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.BrandYoast: PulsoIconSpec
         path("M8 9.5l5.25 7", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 10.5f, oy = 13f))
         path("M19.5 2 12 20", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 11f))
     }, solid = {
-        path("M14 4H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V10", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M8 9.5l5.25 7", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 10.5f, oy = 13f), fill = false)
-        path("M19.5 2 12 20", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 11f), fill = false)
+        path("M14 4H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V10L14 10Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M8 9.5l5.25 7", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 10.5f, oy = 13f), role = SolidRole.Line)
+        path("M19.5 2 12 20", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 11f), role = SolidRole.Line)
     }).also { _brandYoast = it }

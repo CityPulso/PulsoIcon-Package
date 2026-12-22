@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cashRegister: PulsoIconSpec? = null
@@ -22,15 +23,11 @@ val PulsoIcons.CashRegister: PulsoIconSpec
         path("M12 13.99v.01", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 12f, oy = 14f))
         path("M12 17v.01", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 12f, oy = 17f))
     }, solid = {
+        path("M9.88 3L14.13 3L14.5 3.13L14.88 3.5L15 3.88L15 9L9 9L9 3.88L9.13 3.5L9.5 3.13Z")
         path("M21 15h-2.5c-.398 0 -.779 .158 -1.061 .439c-.281 .281 -.439 .663 -.439 1.061c0 .398 .158 .779 .439 1.061c.281 .281 .663 .439 1.061 .439h1c.398 0 .779 .158 1.061 .439c.281 .281 .439 .663 .439 1.061c0 .398 -.158 .779 -.439 1.061c-.281 .281 -.663 .439 -1.061 .439h-2.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M19 21v 1", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M19 14v 1", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
-        path("M13 21h -7 c -0.53 0 -1.039 -0.211 -1.414 -0.586 c -0.375 -0.375 -0.586 -0.884 -0.586 -1.414 v -10 c 0 -0.53 0.211 -1.039 0.586 -1.414 c 0.375 -0.375 0.884 -0.586 1.414 -0.586 h 2", fill = false)
-        path("M20 10.12v -1.12 c 0 -0.53 -0.211 -1.039 -0.586 -1.414 c -0.375 -0.375 -0.884 -0.586 -1.414 -0.586 h -2", fill = false)
-        path("M16 10v -6 c 0 -0.53 -0.211 -1.039 -0.586 -1.414 c -0.375 -0.375 -0.884 -0.586 -1.414 -0.586 h -4 c -0.53 0 -1.039 0.211 -1.414 0.586 c -0.375 0.375 -0.586 0.884 -0.586 1.414 v 6")
-        path("M16 10h -8", fill = false)
-        path("M16 10h 1", fill = false)
-        path("M8 10h -1", fill = false)
+        path("M19 21v1m0 -8v1", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
+        path("M13 21h-7c-.53 0 -1.039 -.211 -1.414 -.586c-.375 -.375 -.586 -.884 -.586 -1.414v-10c0 -.53 .211 -1.039 .586 -1.414c.375 -.375 .884 -.586 1.414 -.586h2m12 3.12v-1.12c0 -.53 -.211 -1.039 -.586 -1.414c-.375 -.375 -.884 -.586 -1.414 -.586h-2", role = SolidRole.Line)
+        path("M16 10v-6c0 -.53 -.211 -1.039 -.586 -1.414c-.375 -.375 -.884 -.586 -1.414 -.586h-4c-.53 0 -1.039 .211 -1.414 .586c-.375 .375 -.586 .884 -.586 1.414v6m8 0h-8m8 0h1m-9 0h-1", fill = false)
         path("M8 14v.01", motion = IconMotion(Recipe.Pop, ox = 8f, oy = 14f), fill = false)
         path("M8 17v.01", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 8f, oy = 17f), fill = false)
         path("M12 13.99v.01", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 12f, oy = 14f), fill = false)

@@ -17,7 +17,9 @@ val PulsoIcons.BrandTaichiGraphics: PulsoIconSpec
         polygon(floatArrayOf(7.5f, 12.5f, 10.96f, 14.5f, 10.96f, 18.5f, 7.5f, 20.5f, 4.04f, 18.5f, 4.04f, 14.5f), motion = IconMotion(Recipe.Float, d = 0.12f, a = 1f))
         circle(17.5f, 18f, 2f, motion = IconMotion(Recipe.Float, d = 0.24f, a = 1f))
     }, solid = {
-        circle(14f, 7.5f, 5f, motion = IconMotion(Recipe.Float, a = 1f))
+        path("M14 3.5L14.13 3.63L15.63 3.88L16.75 4.63L17.63 5.88L17.88 7.38L18 7.5L17.88 7.63L17.63 9.13L16.88 10.25L15.63 11.13L14.13 11.38L14 11.5L13.88 11.38L12.38 11.13L11.25 10.38L10.38 9.13L10.13 7.63L10 7.5L10.13 7.38L10.38 5.88L11.13 4.75L12.38 3.88L13.88 3.63Z", motion = IconMotion(Recipe.Float, a = 1f))
+        path("M7.38 13.75L8.13 14L10 15.13L10 17.88L7.5 19.38L5 17.88L5 15.13Z", motion = IconMotion(Recipe.Float, d = 0.12f, a = 1f))
+        circle(14f, 7.5f, 5f, motion = IconMotion(Recipe.Float, a = 1f), fill = false)
         polygon(floatArrayOf(7.5f, 12.5f, 10.96f, 14.5f, 10.96f, 18.5f, 7.5f, 20.5f, 4.04f, 18.5f, 4.04f, 14.5f), motion = IconMotion(Recipe.Float, d = 0.12f, a = 1f), fill = false)
         circle(17.5f, 18f, 2f, motion = IconMotion(Recipe.Float, d = 0.24f, a = 1f), fill = false)
     }).also { _brandTaichiGraphics = it }

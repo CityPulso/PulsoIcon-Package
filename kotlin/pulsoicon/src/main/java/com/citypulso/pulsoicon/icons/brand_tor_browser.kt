@@ -21,6 +21,6 @@ val PulsoIcons.BrandTorBrowser: PulsoIconSpec
     }, solid = {
         circle(12f, 12f, 10f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M12 2v20", role = SolidRole.Line)
-        path("M12 5.5a6.5 6.5 0 0 1 0 13", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Cut)
-        path("M12 9a3 3 0 0 1 0 6", motion = IconMotion(Recipe.Draw), role = SolidRole.Cut)
+        path("M12 5.5a6.5 6.5 0 0 1 0 13", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
+        path("M12 9a3 3 0 0 1 0 6", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
     }).also { _brandTorBrowser = it }

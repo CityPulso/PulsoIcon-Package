@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _databaseHeart: PulsoIconSpec? = null
@@ -19,9 +20,13 @@ val PulsoIcons.DatabaseHeart: PulsoIconSpec
         path("M4 12v6c0 1.579 3.253 2.873 7.383 2.991")
         path("M18 22l3.35 -3.284a2.143 2.143 0 0 0 .005 -3.071a2.242 2.242 0 0 0 -3.129 -.006l-.224 .22l-.223 -.22a2.242 2.242 0 0 0 -3.128 -.006a2.143 2.143 0 0 0 -.006 3.071l3.355 3.296", motion = IconMotion(Recipe.Beat, d = 0.1f, ox = 18f, oy = 18.5f))
     }, solid = {
-        path("M4 6c0 1.657 3.582 3 8 3s8 -1.343 8 -3s-3.582 -3 -8 -3s-8 1.343 -8 3")
+        path("M10.63 4L13.38 4L13.5 4.13L14.38 4.13L14.5 4.25L15.25 4.25L15.88 4.5L16.38 4.5L18.25 5.25L18.75 5.63L18.88 6.13L18.25 6.75L17.5 7.13L15.25 7.75L13.5 7.88L13.38 8L10.63 8L10.5 7.88L9.63 7.88L9.5 7.75L8.75 7.75L8.13 7.5L7.63 7.5L6.5 7.13L5.25 6.38L5.13 6.13L5.25 5.63L6.5 4.88L7.63 4.5L8.13 4.5L8.75 4.25L9.5 4.25L9.63 4.13L10.5 4.13Z")
+        path("M16 16L16.75 16.13L17.75 16.88L18.25 16.88L19 16.25L19.63 16L20 16L20.75 16.5L21 17L21 17.38L20.75 17.88L18 20.63L15.25 17.88L15 17.38L15.13 16.63Z", motion = IconMotion(Recipe.Beat, d = 0.1f, ox = 18f, oy = 18.5f))
+        path("M4 6c0 1.657 3.582 3 8 3s8 -1.343 8 -3s-3.582 -3 -8 -3s-8 1.343 -8 3", fill = false)
+        path("M4.47 6.98L4.81 7.3", role = SolidRole.Cut)
+        path("M19.19 7.3L19.53 6.98", role = SolidRole.Cut)
         path("M4 6v6c0 1.453 2.755 2.665 6.414 2.941", fill = false)
         path("M20 11v-5", fill = false)
         path("M4 12v6c0 1.579 3.253 2.873 7.383 2.991", fill = false)
-        path("M18 22l3.35 -3.284a2.143 2.143 0 0 0 .005 -3.071a2.242 2.242 0 0 0 -3.129 -.006l-.224 .22l-.223 -.22a2.242 2.242 0 0 0 -3.128 -.006a2.143 2.143 0 0 0 -.006 3.071l3.355 3.296", motion = IconMotion(Recipe.Beat, d = 0.1f, ox = 18f, oy = 18.5f))
+        path("M18 22l3.35 -3.284a2.143 2.143 0 0 0 .005 -3.071a2.242 2.242 0 0 0 -3.129 -.006l-.224 .22l-.223 -.22a2.242 2.242 0 0 0 -3.128 -.006a2.143 2.143 0 0 0 -.006 3.071l3.355 3.296", motion = IconMotion(Recipe.Beat, d = 0.1f, ox = 18f, oy = 18.5f), fill = false)
     }).also { _databaseHeart = it }

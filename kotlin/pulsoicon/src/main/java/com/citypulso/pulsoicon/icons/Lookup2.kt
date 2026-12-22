@@ -7,12 +7,53 @@ import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 
 internal fun chunk2(key: String): PulsoIconSpec? = when (key) {
+    "box-3d-three-points" -> PulsoIcons.Box3dThreePoints
+    "box-align-bottom" -> PulsoIcons.BoxAlignBottom
+    "box-align-bottom-left" -> PulsoIcons.BoxAlignBottomLeft
+    "box-align-bottom-right" -> PulsoIcons.BoxAlignBottomRight
+    "box-align-left" -> PulsoIcons.BoxAlignLeft
+    "box-align-right" -> PulsoIcons.BoxAlignRight
+    "box-align-top" -> PulsoIcons.BoxAlignTop
+    "box-align-top-left" -> PulsoIcons.BoxAlignTopLeft
+    "box-align-top-right" -> PulsoIcons.BoxAlignTopRight
+    "box-arrow-down" -> PulsoIcons.BoxArrowDown
+    "box-arrow-up" -> PulsoIcons.BoxArrowUp
+    "box-iso" -> PulsoIcons.BoxIso
+    "box-margin" -> PulsoIcons.BoxMargin
+    "box-model" -> PulsoIcons.BoxModel
+    "box-model-2" -> PulsoIcons.BoxModel2
+    "box-model-2-off" -> PulsoIcons.BoxModel2Off
+    "box-model-off" -> PulsoIcons.BoxModelOff
+    "box-multiple" -> PulsoIcons.BoxMultiple
+    "box-multiple-0" -> PulsoIcons.BoxMultiple0
+    "box-multiple-1" -> PulsoIcons.BoxMultiple1
+    "box-multiple-2" -> PulsoIcons.BoxMultiple2
+    "box-multiple-3" -> PulsoIcons.BoxMultiple3
+    "box-multiple-4" -> PulsoIcons.BoxMultiple4
+    "box-multiple-5" -> PulsoIcons.BoxMultiple5
+    "box-multiple-6" -> PulsoIcons.BoxMultiple6
+    "box-multiple-7" -> PulsoIcons.BoxMultiple7
+    "box-multiple-8" -> PulsoIcons.BoxMultiple8
+    "box-multiple-9" -> PulsoIcons.BoxMultiple9
+    "box-off" -> PulsoIcons.BoxOff
+    "box-padding" -> PulsoIcons.BoxPadding
+    "box-shapes" -> PulsoIcons.BoxShapes
+    "boxes" -> PulsoIcons.Boxes
+    "boxes-linked" -> PulsoIcons.BoxesLinked
+    "boxing-glove" -> PulsoIcons.BoxingGlove
+    "braces" -> PulsoIcons.Braces
+    "braces-if" -> PulsoIcons.BracesIf
+    "braces-off" -> PulsoIcons.BracesOff
+    "brackets" -> PulsoIcons.Brackets
+    "brackets-angle" -> PulsoIcons.BracketsAngle
+    "brackets-angle-off" -> PulsoIcons.BracketsAngleOff
     "brackets-contain" -> PulsoIcons.BracketsContain
     "brackets-contain-end" -> PulsoIcons.BracketsContainEnd
     "brackets-contain-start" -> PulsoIcons.BracketsContainStart
     "brackets-off" -> PulsoIcons.BracketsOff
     "braille" -> PulsoIcons.Braille
     "brain" -> PulsoIcons.Brain
+    "brain-ai" -> PulsoIcons.BrainAi
     "brain-circuit" -> PulsoIcons.BrainCircuit
     "brain-cog" -> PulsoIcons.BrainCog
     "brain-electricity" -> PulsoIcons.BrainElectricity
@@ -366,46 +407,5 @@ internal fun chunk2(key: String): PulsoIconSpec? = when (key) {
     "brand-boeing" -> PulsoIcons.BrandBoeing
     "brand-bohemia-interactive" -> PulsoIcons.BrandBohemiaInteractive
     "brand-bombardier" -> PulsoIcons.BrandBombardier
-    "brand-bookbub" -> PulsoIcons.BrandBookbub
-    "brand-booking" -> PulsoIcons.BrandBooking
-    "brand-bookmeter" -> PulsoIcons.BrandBookmeter
-    "brand-bookmyshow" -> PulsoIcons.BrandBookmyshow
-    "brand-bookstack" -> PulsoIcons.BrandBookstack
-    "brand-boost" -> PulsoIcons.BrandBoost
-    "brand-boosty" -> PulsoIcons.BrandBoosty
-    "brand-bootstrap" -> PulsoIcons.BrandBootstrap
-    "brand-borgbackup" -> PulsoIcons.BrandBorgbackup
-    "brand-bosch" -> PulsoIcons.BrandBosch
-    "brand-bose" -> PulsoIcons.BrandBose
-    "brand-botble-cms" -> PulsoIcons.BrandBotbleCms
-    "brand-bower" -> PulsoIcons.BrandBower
-    "brand-box" -> PulsoIcons.BrandBox
-    "brand-boxy-svg" -> PulsoIcons.BrandBoxySvg
-    "brand-braintrust" -> PulsoIcons.BrandBraintrust
-    "brand-brandfolder" -> PulsoIcons.BrandBrandfolder
-    "brand-brave" -> PulsoIcons.BrandBrave
-    "brand-breaker" -> PulsoIcons.BrandBreaker
-    "brand-brex" -> PulsoIcons.BrandBrex
-    "brand-british-airways" -> PulsoIcons.BrandBritishAirways
-    "brand-bruno" -> PulsoIcons.BrandBruno
-    "brand-bsd" -> PulsoIcons.BrandBsd
-    "brand-bspwm" -> PulsoIcons.BrandBspwm
-    "brand-bt" -> PulsoIcons.BrandBt
-    "brand-buddy" -> PulsoIcons.BrandBuddy
-    "brand-budibase" -> PulsoIcons.BrandBudibase
-    "brand-buffer" -> PulsoIcons.BrandBuffer
-    "brand-bugatti" -> PulsoIcons.BrandBugatti
-    "brand-buhl" -> PulsoIcons.BrandBuhl
-    "brand-buildkite" -> PulsoIcons.BrandBuildkite
-    "brand-builtbybit" -> PulsoIcons.BrandBuiltbybit
-    "brand-bukalapak" -> PulsoIcons.BrandBukalapak
-    "brand-bulma" -> PulsoIcons.BrandBulma
-    "brand-bumble" -> PulsoIcons.BrandBumble
-    "brand-bun" -> PulsoIcons.BrandBun
-    "brand-bungie" -> PulsoIcons.BrandBungie
-    "brand-bunny-net" -> PulsoIcons.BrandBunnyNet
-    "brand-bunpo" -> PulsoIcons.BrandBunpo
-    "brand-bunq" -> PulsoIcons.BrandBunq
-    "brand-burger-king" -> PulsoIcons.BrandBurgerKing
     else -> null
 }

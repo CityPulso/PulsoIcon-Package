@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _fingerprintCheckCircle: PulsoIconSpec? = null
@@ -18,11 +19,11 @@ val PulsoIcons.FingerprintCheckCircle: PulsoIconSpec
         path("M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 13.0452 21.8396 14.053 21.5422 15")
         path("M15.5 20.5L17.5 22.5L22.5 17.5", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
-        path("M7 16V 11.3615 C 7 10.8518 7.10026 10.3624 7.28451 9.90769", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M17 16V 12.8154", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M9.222 7.734C 10.0167 7.27055 10.9721 7 12 7 C 14.2795 7 16.2027 8.33062 16.8046 10.15", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M10 17V 14.8235", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
-        path("M14 17V 11.8529 C 14 10.8296 13.1046 10 12 10 C 10.8954 10 10 10.8296 10 11.8529 V 12.6471", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
-        path("M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 13.0452 21.8396 14.053 21.5422 15", fill = false)
+        path("M7 16V 11.3615 C 7 10.8518 7.10026 10.3624 7.28451 9.90769", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M17 16V 12.8154", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M9.222 7.734C 10.0167 7.27055 10.9721 7 12 7 C 14.2795 7 16.2027 8.33062 16.8046 10.15", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M10 17V 14.8235", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M14 17V 11.8529 C 14 10.8296 13.1046 10 12 10 C 10.8954 10 10 10.8296 10 11.8529 V 12.6471", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12C22 13.0452 21.8396 14.053 21.5422 15L12 15Z")
         path("M15.5 20.5L17.5 22.5L22.5 17.5", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)
     }).also { _fingerprintCheckCircle = it }

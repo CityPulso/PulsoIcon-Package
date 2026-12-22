@@ -20,11 +20,9 @@ val PulsoIcons.FirstAidKitOff: PulsoIconSpec
         path("M12 12v4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M12 11v4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Line)
-        path("M14 13h-4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Line)
-        path("M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2", motion = IconMotion(Recipe.Lift, y = -1f, a = 1f, ox = 12f, oy = 6f), fill = false)
-        path("M18 6v14", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Line)
-        path("M6 6v14", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Line)
-        rect(2f, 6f, 20f, 14f, 2f, 2f, motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 14f))
+        path("M8.595 4.577a2 2 0 0 1 1.405 -.577h4a2 2 0 0 1 2 2v2", motion = IconMotion(Recipe.Lift, y = -1f, a = 1f, ox = 12f, oy = 6f), fill = false)
+        path("M12 8h 6 a 2 2 0 0 1 2 2 v 6L19.424 19.405a 2 2 0 0 1 -1.424 0.595 h -12 a 2 2 0 0 1 -2 -2 v -8 a 2 2 0 0 1 2 -2 h 2Z", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 14f))
+        path("M10 14h4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Line)
+        path("M12 12v4", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _firstAidKitOff = it }

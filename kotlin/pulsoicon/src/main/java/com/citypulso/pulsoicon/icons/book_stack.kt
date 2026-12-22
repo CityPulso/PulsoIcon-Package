@@ -22,7 +22,7 @@ val PulsoIcons.BookStack: PulsoIconSpec
         path("M6.5 18C5.5 18 5 17.3284 5 16.5C5 15.6716 5.5 15 6.5 15")
         path("M6.5 21C5.5 21 5 20.3284 5 19.5C5 18.6716 5.5 18 6.5 18")
     }, solid = {
-        path("M5 19.5V5C5 3.89543 5.89543 3 7 3H18.4C18.7314 3 19 3.26863 19 3.6V21")
+        path("M5 19.5V5C5 3.89543 5.89543 3 7 3H18.4C18.7314 3 19 3.26863 19 3.6V21Z")
         path("M9 7L15 7", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
         path("M6.5 15L19 15", motion = IconMotion(Recipe.Draw, d = 0.1f), role = SolidRole.Line)
         path("M6.5 18L19 18", motion = IconMotion(Recipe.Draw, d = 0.18f), role = SolidRole.Line)

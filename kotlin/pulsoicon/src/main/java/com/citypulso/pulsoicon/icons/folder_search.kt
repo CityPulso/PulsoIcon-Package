@@ -17,7 +17,7 @@ val PulsoIcons.FolderSearch: PulsoIconSpec
         path("m21 21-1.9-1.9", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 17f, oy = 17f))
         circle(17f, 17f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 17f, oy = 17f))
     }, solid = {
-        path("M10.7 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v4.1", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), fill = false)
+        path("M10.7 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v4.1L10.7 12.1Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
         path("m21 21-1.9-1.9", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 17f, oy = 17f), fill = false)
         circle(17f, 17f, 3f, motion = IconMotion(Recipe.Swing, d = 0.1f, a = 15f, ox = 17f, oy = 17f))
     }).also { _folderSearch = it }

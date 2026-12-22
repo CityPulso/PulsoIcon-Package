@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _shoppingBasket: PulsoIconSpec? = null
@@ -21,11 +22,19 @@ val PulsoIcons.ShoppingBasket: PulsoIconSpec
         path("m5 11 4-7", motion = IconMotion(Recipe.Swing, d = 0.05f, a = -10f, ox = 9f, oy = 11f))
         path("m9 11 1 9", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
     }, solid = {
-        path("m15 11-1 9", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), fill = false)
+        path("M4.75 12L8.13 12L8.38 14.5L5.38 14.5L5.25 14.38L5 12.75Z", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 12f, oy = 11f))
+        path("M10.13 12L13.88 12L13.63 14.5L10.38 14.5Z", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 12f, oy = 11f))
+        path("M15.88 12L19.38 12L19.25 12.13L18.75 14.5L15.63 14.5Z", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 12f, oy = 11f))
+        path("M5.75 16.5L8.63 16.5L8.88 19L6.88 19L6.38 18.75L6.13 18.38Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
+        path("M10.63 16.5L13.38 16.5L13.13 19L10.88 19Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
+        path("M15.38 16.5L18.25 16.5L17.75 18.63L17.13 19L15.13 19Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
+        path("m15 11-1 9", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), role = SolidRole.Line)
         path("m19 11-4-7", motion = IconMotion(Recipe.Swing, d = 0.05f, a = 10f, ox = 15f, oy = 11f), fill = false)
         path("M2 11h20", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 12f, oy = 11f), fill = false)
+        path("M5.5 11L6 11", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 12f, oy = 11f), role = SolidRole.Cut)
+        path("M18 11L18.5 11", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 12f, oy = 11f), role = SolidRole.Cut)
         path("m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), fill = false)
-        path("M4.5 15.5h15", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), fill = false)
+        path("M4.5 15.5h15", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), role = SolidRole.Cut)
         path("m5 11 4-7", motion = IconMotion(Recipe.Swing, d = 0.05f, a = -10f, ox = 9f, oy = 11f), fill = false)
-        path("m9 11 1 9", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), fill = false)
+        path("m9 11 1 9", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), role = SolidRole.Line)
     }).also { _shoppingBasket = it }

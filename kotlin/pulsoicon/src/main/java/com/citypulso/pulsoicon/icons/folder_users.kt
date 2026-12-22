@@ -18,7 +18,7 @@ val PulsoIcons.FolderUsers: PulsoIconSpec
         path("M17 22a4 4 0 0 0-8 0", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 1f, ox = 13f, oy = 20f))
         path("M22 22A4 4 0 0 0 20.24 18.686 1 1 0 0 1 20.1 17.143 3 3 0 0 0 19.5 12.402", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 20.75f, oy = 17.201f))
     }, solid = {
-        path("M5.254 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2V9.255", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f), fill = false)
+        path("M5.254 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2V9.255L5.254 9.255Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 20f))
         circle(13f, 15f, 3f, motion = IconMotion(Recipe.Float, d = 0.1f, a = 1.5f, ox = 13f, oy = 15f))
         path("M17 22a4 4 0 0 0-8 0", motion = IconMotion(Recipe.Rise, d = 0.15f, a = 1f, ox = 13f, oy = 20f))
         path("M22 22A4 4 0 0 0 20.24 18.686 1 1 0 0 1 20.1 17.143 3 3 0 0 0 19.5 12.402", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 20.75f, oy = 17.201f), fill = false)

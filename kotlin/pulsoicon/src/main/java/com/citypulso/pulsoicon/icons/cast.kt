@@ -18,7 +18,7 @@ val PulsoIcons.Cast: PulsoIconSpec
         path("M2 16a5 5 0 0 1 4 4", motion = IconMotion(Recipe.Draw, d = 0.08f, ox = 4f, oy = 18f))
         line(2f, 20f, 2.01f, 20f, motion = IconMotion(Recipe.Pop, ox = 2.005f, oy = 20f))
     }, solid = {
-        path("M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M2 8V6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-6L14 8Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M2 12a9 9 0 0 1 8 8", motion = IconMotion(Recipe.Draw, d = 0.16f, ox = 6f, oy = 16f), fill = false)
         path("M2 16a5 5 0 0 1 4 4", motion = IconMotion(Recipe.Draw, d = 0.08f, ox = 4f, oy = 18f), fill = false)
         line(2f, 20f, 2.01f, 20f, motion = IconMotion(Recipe.Pop, ox = 2.005f, oy = 20f), fill = false)

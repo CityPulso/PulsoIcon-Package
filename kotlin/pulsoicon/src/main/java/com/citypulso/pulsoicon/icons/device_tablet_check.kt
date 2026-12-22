@@ -17,7 +17,7 @@ val PulsoIcons.DeviceTabletCheck: PulsoIconSpec
         path("M12.314 16.05a1 1 0 0 0 -1.042 1.635")
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M11.5 21h-5.5a1 1 0 0 1 -1 -1v-16a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v9.5", fill = false)
+        path("M11.5 21h-5.5a1 1 0 0 1 -1 -1v-16a1 1 0 0 1 1 -1h12a1 1 0 0 1 1 1v9.5L11.5 13.5Z")
         path("M12.314 16.05a1 1 0 0 0 -1.042 1.635", fill = false)
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
     }).also { _deviceTabletCheck = it }

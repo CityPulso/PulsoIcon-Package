@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _settingsDollar: PulsoIconSpec? = null
@@ -18,8 +19,10 @@ val PulsoIcons.SettingsDollar: PulsoIconSpec
         path("M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M19 21v1m0 -8v1", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
+        path("M12 4L12.63 4.38L13 5.38L13.88 6.25L14.38 6.5L14.75 6.63L16 6.63L17.13 6.13L17.75 6.5L17.88 6.88L17.38 8L17.38 9.25L17.75 10.13L18.63 10.88L16 10.88L15.75 11L15.38 9.88L14.38 8.88L13.13 8.13L10.88 8.13L10.13 8.5L8.63 9.88L8.13 11.25L8 12.63L8.88 14.5L9.25 14.88L11.13 16L13.5 15.75L13.88 15.5L13.88 20.25L13.25 19.63L12.75 19.63L12.13 20L11.63 19.88L11.38 19.63L11 18.63L10.13 17.75L9.63 17.5L9.25 17.38L8 17.38L6.88 17.88L6.5 17.75L6.13 17.25L6.63 16L6.63 14.75L6.5 14.38L6.25 13.88L5.38 13L4.38 12.63L4 12L4.38 11.38L5.38 11L6.25 10.13L6.5 9.63L6.63 9.25L6.63 8L6.13 6.88L6.25 6.5L6.75 6.13L7.63 6.38L8 6.63L9.25 6.63L9.63 6.5L10.13 6.25L10.88 5.5L11.38 4.63L11.38 4.38Z")
+        path("M11.38 10.13L12.5 10.13L13.5 10.75L14 12.13L13.88 14L13.5 13.75L11.5 13.88L10.63 13.38L10.13 12.25L10.13 11.75L10.38 11Z")
         path("M13.038 20.666c-.902 .665 -2.393 .337 -2.713 -.983a1.724 1.724 0 0 0 -2.573 -1.066c-1.543 .94 -3.31 -.826 -2.37 -2.37a1.724 1.724 0 0 0 -1.065 -2.572c-1.756 -.426 -1.756 -2.924 0 -3.35a1.724 1.724 0 0 0 1.066 -2.573c-.94 -1.543 .826 -3.31 2.37 -2.37c1 .608 2.296 .07 2.572 -1.065c.426 -1.756 2.924 -1.756 3.35 0a1.724 1.724 0 0 0 2.573 1.066c1.543 -.94 3.31 .826 2.37 2.37a1.724 1.724 0 0 0 .402 2.248", fill = false)
-        path("M15 12a3 3 0 1 0 -1.724 2.716", fill = false)
+        path("M15 12a3 3 0 1 0 -1.724 2.716", role = SolidRole.Cut)
         path("M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 21v 1", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
         path("M19 14v 1", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)

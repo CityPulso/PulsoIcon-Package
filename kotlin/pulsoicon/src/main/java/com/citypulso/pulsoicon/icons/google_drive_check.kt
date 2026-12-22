@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _googleDriveCheck: PulsoIconSpec? = null
@@ -16,13 +17,12 @@ val PulsoIcons.GoogleDriveCheck: PulsoIconSpec
         path("M9.14286 3.00375L14.8571 3M9.14286 3.00375L2 15.0038M9.14286 3.00375L14.0446 12.5M14.8571 3L5.575 21M14.8571 3L21.5 14M5.575 21L2 15.0038M5.575 21H12.0036M2 15.0038H12.5")
         path("M15 19L18 22L23 17", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
-        path("M9.143 3.004L 14.8571 3", fill = false)
-        path("M9.143 3.004L 2 15.0038", fill = false)
-        path("M9.143 3.004L 14.0446 12.5", fill = false)
-        path("M14.857 3L 5.575 21", fill = false)
-        path("M14.857 3L 21.5 14", fill = false)
-        path("M5.575 21L 2 15.0038", fill = false)
-        path("M5.575 21H 12.0036", fill = false)
-        path("M2 15.004H 12.5", fill = false)
+        path("M9 5.13L9.13 5.13L9.38 5.75L9.63 6L9.63 6.25L10.88 8.5L9 12.25L8.75 12.5L8.5 13.25L8 14L3.75 14L5.38 11.38L5.63 10.75L6.75 9.13Z")
+        path("M3.75 16L7 16L5.5 19Z")
+        path("M9.14286 3.00375L14.8571 3M9.14286 3.00375L2 15.0038M9.14286 3.00375L14.0446 12.5M14.8571 3L5.575 21M14.8571 3L21.5 14M5.575 21L2 15.0038M5.575 21H12.0036M2 15.0038H12.5", fill = false)
+        path("M11.42 7.42L11.76 8.08", role = SolidRole.Cut)
+        path("M11.8 8.93L11.46 9.59", role = SolidRole.Cut)
+        path("M9.08 14.2L8.86 14.63", role = SolidRole.Cut)
+        path("M3.25 15L8.25 15", role = SolidRole.Cut)
         path("M15 19L18 22L23 17", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
     }).also { _googleDriveCheck = it }

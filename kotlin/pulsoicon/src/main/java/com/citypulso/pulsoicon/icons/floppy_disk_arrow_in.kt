@@ -25,7 +25,5 @@ val PulsoIcons.FloppyDiskArrowIn: PulsoIconSpec
         path("M18 21V13.6C18 13.2686 17.7314 13 17.4 13H15", fill = false)
         path("M16 3V8.4C16 8.73137 15.7314 9 15.4 9H13.5", fill = false)
         path("M8 3V6", fill = false)
-        path("M1 12H 12", motion = IconMotion(Recipe.Slide, x = 1f), fill = false)
-        path("M12 12L 9 9", motion = IconMotion(Recipe.Slide, x = 1f), fill = false)
-        path("M12 12L 9 15", motion = IconMotion(Recipe.Slide, x = 1f), fill = false)
+        path("M1 12H12M12 12L9 9M12 12L9 15", motion = IconMotion(Recipe.Slide, x = 1f), fill = false)
     }).also { _floppyDiskArrowIn = it }

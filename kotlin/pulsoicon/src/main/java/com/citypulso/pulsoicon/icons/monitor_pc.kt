@@ -22,7 +22,7 @@ val PulsoIcons.MonitorPc: PulsoIconSpec
         path("M9 19v-4", motion = IconMotion(Recipe.Fade, ox = 7.5f, oy = 17f))
         rect(14f, 3f, 8f, 18f, 1f, 1f, motion = IconMotion(Recipe.Float, a = 1f, ox = 18f, oy = 12f))
     }, solid = {
-        path("M10 15H4a2 2 0 01-2-2V7a2 2 0 012-2h6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 6f, oy = 10f), fill = false)
+        path("M10 15H4a2 2 0 01-2-2V7a2 2 0 012-2h6Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 6f, oy = 10f))
         path("M10 19H5", motion = IconMotion(Recipe.Fade, ox = 7.5f, oy = 17f), fill = false)
         path("M14 11h8", motion = IconMotion(Recipe.GrowX, d = 0.11f, ox = 18f, oy = 11f), role = SolidRole.Line)
         path("M14 7h8", motion = IconMotion(Recipe.GrowX, d = 0.05f, ox = 18f, oy = 7f), role = SolidRole.Line)

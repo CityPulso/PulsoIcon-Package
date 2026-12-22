@@ -17,7 +17,8 @@ val PulsoIcons.BatteryEco: PulsoIconSpec
         path("M3 16.143c0 -2.84 2.09 -5.143 4.667 -5.143h2.333v.857c0 2.84 -2.09 5.143 -4.667 5.143h-2.333v-.857", motion = IconMotion(Recipe.Sway, d = 0.05f, ox = 3f, oy = 19f))
         path("M3 20v-3", motion = IconMotion(Recipe.Sway, d = 0.05f, ox = 3f, oy = 19f))
     }, solid = {
+        path("M7.5 12L9 12L8.75 13.38L7.88 14.88L6.88 15.63L6.63 15.63L6.25 15.88L4 16L4.25 14.63L5.13 13.13L6.13 12.38Z", motion = IconMotion(Recipe.Sway, d = 0.05f, ox = 3f, oy = 19f))
         path("M4 9a2 2 0 0 1 2 -2h11a2 2 0 0 1 2 2v.5a.5 .5 0 0 0 .5 .5a.5 .5 0 0 1 .5 .5v3a.5 .5 0 0 1 -.5 .5a.5 .5 0 0 0 -.5 .5v.5a2 2 0 0 1 -2 2h-5.5", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M3 16.143c0 -2.84 2.09 -5.143 4.667 -5.143h2.333v.857c0 2.84 -2.09 5.143 -4.667 5.143h-2.333v-.857", motion = IconMotion(Recipe.Sway, d = 0.05f, ox = 3f, oy = 19f))
+        path("M3 16.143c0 -2.84 2.09 -5.143 4.667 -5.143h2.333v.857c0 2.84 -2.09 5.143 -4.667 5.143h-2.333v-.857", motion = IconMotion(Recipe.Sway, d = 0.05f, ox = 3f, oy = 19f), fill = false)
         path("M3 20v-3", motion = IconMotion(Recipe.Sway, d = 0.05f, ox = 3f, oy = 19f), fill = false)
     }).also { _batteryEco = it }

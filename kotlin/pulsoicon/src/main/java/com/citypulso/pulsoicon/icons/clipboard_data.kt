@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _clipboardData: PulsoIconSpec? = null
@@ -20,10 +21,10 @@ val PulsoIcons.ClipboardData: PulsoIconSpec
         path("M15 17v-2", motion = IconMotion(Recipe.Grow, d = 0.4f, ox = 15f, oy = 17f))
         path("M12 17v-1", motion = IconMotion(Recipe.Grow, d = 0.3f, ox = 12f, oy = 17f))
     }, solid = {
-        path("M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2", fill = false)
-        path("M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2")
-        path("M9 17v-4", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 9f, oy = 17f), fill = false)
-        path("M12 17v-1", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 12f, oy = 17f), fill = false)
-        path("M15 17v-2", motion = IconMotion(Recipe.Grow, d = 0.4f, ox = 15f, oy = 17f), fill = false)
-        path("M12 17v-1", motion = IconMotion(Recipe.Grow, d = 0.3f, ox = 12f, oy = 17f), fill = false)
+        path("M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2Z")
+        path("M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2", role = SolidRole.Line)
+        path("M9 17v-4", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 9f, oy = 17f), role = SolidRole.Line)
+        path("M12 17v-1", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 12f, oy = 17f), role = SolidRole.Line)
+        path("M15 17v-2", motion = IconMotion(Recipe.Grow, d = 0.4f, ox = 15f, oy = 17f), role = SolidRole.Line)
+        path("M12 17v-1", motion = IconMotion(Recipe.Grow, d = 0.3f, ox = 12f, oy = 17f), role = SolidRole.Line)
     }).also { _clipboardData = it }

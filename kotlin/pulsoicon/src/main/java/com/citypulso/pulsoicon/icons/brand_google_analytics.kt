@@ -17,7 +17,9 @@ val PulsoIcons.BrandGoogleAnalytics: PulsoIconSpec
         path("M17 4.105a1.105 1.105 0 0 1 1.105 -1.105h1.79a1.105 1.105 0 0 1 1.105 1.105v15.79a1.105 1.105 0 0 1 -1.105 1.105h-1.79a1.105 1.105 0 0 1 -1.105 -1.105l0 -15.79", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 19f, oy = 21f))
         path("M3 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, ox = 5f, oy = 19f))
     }, solid = {
+        path("M18.13 4L19.88 4L20 4.13L20 19.88L19.88 20L18.13 20L18 19.88L18 4.13Z", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 19f, oy = 21f))
+        path("M11.13 10L12.88 10L13 10.13L13 19.88L12.88 20L11.13 20L11 19.88L11 10.13Z", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 21f))
         path("M10 10.105a1.105 1.105 0 0 1 1.105 -1.105h1.79a1.105 1.105 0 0 1 1.105 1.105v9.79a1.105 1.105 0 0 1 -1.105 1.105h-1.79a1.105 1.105 0 0 1 -1.105 -1.105l0 -9.79", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 12f, oy = 21f), fill = false)
-        path("M17 4.105a1.105 1.105 0 0 1 1.105 -1.105h1.79a1.105 1.105 0 0 1 1.105 1.105v15.79a1.105 1.105 0 0 1 -1.105 1.105h-1.79a1.105 1.105 0 0 1 -1.105 -1.105l0 -15.79", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 19f, oy = 21f))
+        path("M17 4.105a1.105 1.105 0 0 1 1.105 -1.105h1.79a1.105 1.105 0 0 1 1.105 1.105v15.79a1.105 1.105 0 0 1 -1.105 1.105h-1.79a1.105 1.105 0 0 1 -1.105 -1.105l0 -15.79", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 19f, oy = 21f), fill = false)
         path("M3 19a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pop, ox = 5f, oy = 19f), fill = false)
     }).also { _brandGoogleAnalytics = it }

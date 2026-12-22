@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _globeUpload: PulsoIconSpec? = null
@@ -20,11 +21,11 @@ val PulsoIcons.GlobeUpload: PulsoIconSpec
         path("M12.5 3c1.719 2.755 2.5 5.876 2.5 9")
         path("M18 21v-7m3 3l-3 -3l-3 3", motion = IconMotion(Recipe.Slide, d = 0.1f, y = -1f, a = 2f))
     }, solid = {
-        path("M21 12a9 9 0 1 0 -9 9", fill = false)
-        path("M3.6 9h16.8", fill = false)
-        path("M3.6 15h8.4", fill = false)
-        path("M11.578 3a17 17 0 0 0 0 18", fill = false)
-        path("M12.5 3c1.719 2.755 2.5 5.876 2.5 9", fill = false)
+        path("M21 12a9 9 0 1 0 -9 9L12 12Z")
+        path("M3.6 9h16.8", role = SolidRole.Line)
+        path("M3.6 15h8.4", role = SolidRole.Line)
+        path("M11.578 3a17 17 0 0 0 0 18", role = SolidRole.Line)
+        path("M12.5 3c1.719 2.755 2.5 5.876 2.5 9", role = SolidRole.Line)
         path("M18 21v -7", motion = IconMotion(Recipe.Slide, d = 0.1f, y = -1f, a = 2f), fill = false)
         path("M21 17l -3 -3 l -3 3", motion = IconMotion(Recipe.Slide, d = 0.1f, y = -1f, a = 2f), fill = false)
     }).also { _globeUpload = it }

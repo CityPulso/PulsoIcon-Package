@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cameraPause: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.CameraPause: PulsoIconSpec
         path("M17 17v5", motion = IconMotion(Recipe.Press, a = 0.3f, ox = 19f, oy = 19.5f))
         path("M21 17v5", motion = IconMotion(Recipe.Press, a = 0.3f, ox = 19f, oy = 19.5f))
     }, solid = {
-        path("M13 20h-8a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v4", fill = false)
-        path("M14.958 13.506a3 3 0 1 0 -1.735 2.235", fill = false)
+        path("M13 20h-8a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v4L13 13Z")
+        path("M14.958 13.506a3 3 0 1 0 -1.735 2.235", role = SolidRole.Line)
         path("M17 17v5", motion = IconMotion(Recipe.Press, a = 0.3f, ox = 19f, oy = 19.5f), fill = false)
         path("M21 17v5", motion = IconMotion(Recipe.Press, a = 0.3f, ox = 19f, oy = 19.5f), fill = false)
     }).also { _cameraPause = it }

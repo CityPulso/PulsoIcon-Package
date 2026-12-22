@@ -19,7 +19,7 @@ val PulsoIcons.Grave2: PulsoIconSpec
         path("M10 9h4", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M5 21v-2a3 3 0 0 1 3 -3h8a3 3 0 0 1 3 3v2h-14")
     }, solid = {
-        path("M7 16.17v-9.17a3 3 0 0 1 3 -3h4a3 3 0 0 1 3 3v9.171", motion = IconMotion(Recipe.Rise, a = 1f, ox = 12f, oy = 12f))
+        path("M7 16.17v-9.17a3 3 0 0 1 3 -3h4a3 3 0 0 1 3 3v9.171Z", motion = IconMotion(Recipe.Rise, a = 1f, ox = 12f, oy = 12f))
         path("M12 7v5", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
         path("M10 9h4", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
         path("M5 21v-2a3 3 0 0 1 3 -3h8a3 3 0 0 1 3 3v2h-14")

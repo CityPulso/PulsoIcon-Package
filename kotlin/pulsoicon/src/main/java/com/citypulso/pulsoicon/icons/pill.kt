@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _pill: PulsoIconSpec? = null
@@ -16,5 +17,6 @@ val PulsoIcons.Pill: PulsoIconSpec
         path("m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
         path("m8.5 8.5 7 7", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M20.207 3.793a5.95 5.95 0 0 1 0 8.414l-8 8a5.95 5.95 0 0 1 -8.414 -8.414l8 -8a5.95 5.95 0 0 1 8.414 0m-7 1.414l-4.294 4.293l5.586 5.586l4.294 -4.292a3.95 3.95 0 1 0 -5.586 -5.586", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), stroke = false)
+        path("m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f))
+        path("m8.5 8.5 7 7", motion = IconMotion(Recipe.Spin, a = 180f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _pill = it }

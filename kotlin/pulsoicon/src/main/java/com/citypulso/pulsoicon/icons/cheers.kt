@@ -19,13 +19,11 @@ val PulsoIcons.Cheers: PulsoIconSpec
         path("M17.52 12.53L19.25 19.01M16.84 19.65L21.67 18.36", motion = IconMotion(Recipe.Turn, a = -8f, ox = 19.2f, oy = 19f))
         path("M12 2v1.5M8 2l1 1M16 2l-1 1", motion = IconMotion(Recipe.Twinkle, d = 0.25f, ox = 12f, oy = 2.5f))
     }, solid = {
+        path("M7 5.63L8.5 6.13L9.38 6.25L9.5 6.5L8.38 9.13L7.75 11L7.25 11.5L6.63 11.5L6.25 11.13L6.25 10L6.38 9.88L6.75 6.5Z", motion = IconMotion(Recipe.Turn, a = 8f, ox = 4.8f, oy = 19f))
+        path("M17 5.63L17.13 5.75L17.5 9L17.63 9.13L17.63 9.88L17.75 10L17.75 11.13L17.38 11.5L16.75 11.5L16.25 11L15.63 9.13L14.5 6.5L14.63 6.25L15.5 6.13Z", motion = IconMotion(Recipe.Turn, a = -8f, ox = 19.2f, oy = 19f))
         path("M6.09 4.35L10.91 5.65L8.69 11.26A1.8 1.8 0 0 1 5.21 10.33Z", motion = IconMotion(Recipe.Turn, a = 8f, ox = 4.8f, oy = 19f), fill = false)
-        path("M6.48 12.53L 4.75 19.01", motion = IconMotion(Recipe.Turn, a = 8f, ox = 4.8f, oy = 19f), fill = false)
-        path("M2.33 18.36L 7.16 19.65", motion = IconMotion(Recipe.Turn, a = 8f, ox = 4.8f, oy = 19f), fill = false)
+        path("M6.48 12.53L4.75 19.01M2.33 18.36L7.16 19.65", motion = IconMotion(Recipe.Turn, a = 8f, ox = 4.8f, oy = 19f), fill = false)
         path("M13.09 5.65L17.91 4.35L18.79 10.33A1.8 1.8 0 0 1 15.31 11.26Z", motion = IconMotion(Recipe.Turn, a = -8f, ox = 19.2f, oy = 19f), fill = false)
-        path("M17.52 12.53L 19.25 19.01", motion = IconMotion(Recipe.Turn, a = -8f, ox = 19.2f, oy = 19f), fill = false)
-        path("M16.84 19.65L 21.67 18.36", motion = IconMotion(Recipe.Turn, a = -8f, ox = 19.2f, oy = 19f), fill = false)
-        path("M12 2v 1.5", motion = IconMotion(Recipe.Twinkle, d = 0.25f, ox = 12f, oy = 2.5f), fill = false)
-        path("M8 2l 1 1", motion = IconMotion(Recipe.Twinkle, d = 0.25f, ox = 12f, oy = 2.5f), fill = false)
-        path("M16 2l -1 1", motion = IconMotion(Recipe.Twinkle, d = 0.25f, ox = 12f, oy = 2.5f), fill = false)
+        path("M17.52 12.53L19.25 19.01M16.84 19.65L21.67 18.36", motion = IconMotion(Recipe.Turn, a = -8f, ox = 19.2f, oy = 19f), fill = false)
+        path("M12 2v1.5M8 2l1 1M16 2l-1 1", motion = IconMotion(Recipe.Twinkle, d = 0.25f, ox = 12f, oy = 2.5f), fill = false)
     }).also { _cheers = it }

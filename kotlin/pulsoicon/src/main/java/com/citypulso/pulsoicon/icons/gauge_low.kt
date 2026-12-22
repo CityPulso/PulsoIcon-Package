@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _gaugeLow: PulsoIconSpec? = null
@@ -17,7 +18,7 @@ val PulsoIcons.GaugeLow: PulsoIconSpec
         path("m12 14-5 2", motion = IconMotion(Recipe.Turn, d = 0.05f, a = -25f, ox = 12f, oy = 14f))
         path("M12 14h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f))
     }, solid = {
-        path("M3.34 19a10 10 0 1 1 17.32 0", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 11.5f), fill = false)
-        path("m12 14-5 2", motion = IconMotion(Recipe.Turn, d = 0.05f, a = -25f, ox = 12f, oy = 14f), fill = false)
-        path("M12 14h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), fill = false)
+        path("M3.34 19a10 10 0 1 1 17.32 0Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 11.5f))
+        path("m12 14-5 2", motion = IconMotion(Recipe.Turn, d = 0.05f, a = -25f, ox = 12f, oy = 14f), role = SolidRole.Line)
+        path("M12 14h.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 14f), role = SolidRole.Line)
     }).also { _gaugeLow = it }

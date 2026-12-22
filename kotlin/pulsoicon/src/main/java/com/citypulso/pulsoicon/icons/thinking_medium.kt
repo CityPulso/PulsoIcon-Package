@@ -16,6 +16,7 @@ val PulsoIcons.ThinkingMedium: PulsoIconSpec
         path("M17 21v-1.25c0 -2.311 .778 -1.92 2.244 -3.749a8 8 0 1 0 -14.244 -5.001q 0 .25 -1.876 3.518a1 1 0 0 0 .876 1.482h2v3a2 2 0 0 0 2 2h3", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f))
         path("M11 11a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pulse, d = 0.05f, a = 0.25f, ox = 13f, oy = 11f))
     }, solid = {
+        path("M13 10L13.63 10.25L14 11L13.75 11.63L13 12L12.38 11.75L12 11L12.25 10.38Z", motion = IconMotion(Recipe.Pulse, d = 0.05f, a = 0.25f, ox = 13f, oy = 11f))
         path("M17 21v-1.25c0 -2.311 .778 -1.92 2.244 -3.749a8 8 0 1 0 -14.244 -5.001q 0 .25 -1.876 3.518a1 1 0 0 0 .876 1.482h2v3a2 2 0 0 0 2 2h3", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 12f), fill = false)
-        path("M11 11a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pulse, d = 0.05f, a = 0.25f, ox = 13f, oy = 11f))
+        path("M11 11a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", motion = IconMotion(Recipe.Pulse, d = 0.05f, a = 0.25f, ox = 13f, oy = 11f), fill = false)
     }).also { _thinkingMedium = it }

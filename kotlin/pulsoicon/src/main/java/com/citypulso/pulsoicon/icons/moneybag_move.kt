@@ -19,7 +19,7 @@ val PulsoIcons.MoneybagMove: PulsoIconSpec
         path("M19 16l3 3l-3 3", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f))
     }, solid = {
         path("M9.5 3h5a1.5 1.5 0 0 1 1.5 1.5a3.5 3.5 0 0 1 -3.5 3.5h-1a3.5 3.5 0 0 1 -3.5 -3.5a1.5 1.5 0 0 1 1.5 -1.5")
-        path("M12.5 21h-4.5a4 4 0 0 1 -4 -4v-1a8 8 0 0 1 14.946 -3.971", fill = false)
+        path("M12.5 21h-4.5a4 4 0 0 1 -4 -4v-1a8 8 0 0 1 14.946 -3.971L12.5 12.029Z")
         path("M16 19h6", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f), fill = false)
         path("M19 16l3 3l-3 3", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f), fill = false)
     }).also { _moneybagMove = it }

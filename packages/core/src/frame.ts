@@ -5,14 +5,13 @@ import { RECIPES } from "./recipes.js";
 import { SOLID_FALLBACK, solidNodes } from "./solid.js";
 
 /**
- * The resting frame of an icon as a framework-free element tree, for the Vue and Svelte packages.
- * It is exactly what the React package renders (same elements, attributes, attribute order and inline styles,
- * which motion writes from each shape's resting state), so every package draws the same icon.
+ * The resting frame of an icon as a framework-free element tree. Every web package renders it (same elements, attributes,
+ * attribute order and inline styles), so every package draws the same icon.
  * Elements that move carry their `motion`; the DOM player (`pulsoicon-core/dom`) animates them.
  */
 export interface FrameElement {
   tag: "svg" | "g" | "defs" | "mask" | "rect" | IconNodeTag;
-  /** Attribute names as written in the markup (`stroke-width`, `viewBox`), in render order. */
+  /** Attribute names as written in the markup (`stroke-width`, `viewBox`), in render order; `style` is `name:value` pairs joined by `;`. */
   attrs: Record<string, string>;
   children: FrameElement[];
   motion?: RecipeVariants;
@@ -42,12 +41,17 @@ export const TRIGGER_SELECTOR = 'button, a, label, summary, [role="button"], [ro
 /** Masks reach past the 24×24 box, because motions move shapes outside it. */
 const MASK_BOX = { x: "-12", y: "-12", width: "48", height: "48" };
 
+/**
+ * The gap after the dash that draws a stroke on, as a fraction of the path. With a gap of 1 − pathLength the pattern
+ * repeats exactly at the end of the path, and the next dash shows there as a dot (its round cap) while the stroke draws.
+ */
+export const DASH_GAP = 1;
+
 const TRANSFORM_VALUES = ["x", "y", "rotate", "scale", "scaleX", "scaleY", "skewY"] as const;
 
 export const toPixels = (size: number | string): number => (typeof size === "number" ? size : Number.parseFloat(size) || 24);
 
-const variantsOf = (m: IconMotion, filled: boolean): RecipeVariants =>
-  RECIPES[(filled && SOLID_FALLBACK[m.r]) || m.r]({ d: m.d ?? 0, x: m.x ?? 0, y: m.y ?? 0, a: m.a ?? 0 });
+const variantsOf = (m: IconMotion, filled: boolean): RecipeVariants => RECIPES[(filled && SOLID_FALLBACK[m.r]) || m.r]({ d: m.d ?? 0, x: m.x ?? 0, y: m.y ?? 0, a: m.a ?? 0 });
 
 /** React prop names in the icon data (`strokeDasharray`) as markup attribute names (`stroke-dasharray`). */
 const attrName = (name: string) => name.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`);
@@ -68,11 +72,11 @@ function shape(tag: IconNodeTag, own: Readonly<Record<string, string>>, m: IconM
   if (!m) return { tag, attrs, children: [] };
   const motion = variantsOf(m, filled);
   const { normal } = motion;
-  // The dash pattern as Motion renders it: the gap is 1 − pathLength, and the offset is written only when the state has one.
+  // One dash as long as the drawn part, then a gap as long as the whole path (DASH_GAP), so no second dash reaches the path.
   if (normal.pathLength !== undefined) {
     attrs.pathLength = "1";
     if (normal.pathOffset !== undefined) attrs["stroke-dashoffset"] = `${-Number(normal.pathOffset) || 0}`;
-    attrs["stroke-dasharray"] = `${normal.pathLength} ${1 - Number(normal.pathLength)}`;
+    attrs["stroke-dasharray"] = `${normal.pathLength} ${DASH_GAP}`;
   }
   const [x, y] = m.o ?? [12, 12];
   const rest = restingStyle(normal);
@@ -84,8 +88,7 @@ function shape(tag: IconNodeTag, own: Readonly<Record<string, string>>, m: IconM
   return own.transform ? { tag: "g", attrs: { transform: own.transform }, children: [element] } : element;
 }
 
-const shapes = (nodes: readonly (IconNode | SolidNode)[], filled = false) =>
-  nodes.map(([tag, attrs, m]) => shape(tag, attrs, m, filled && attrs.fill !== "none"));
+const shapes = (nodes: readonly (IconNode | SolidNode)[], filled = false) => nodes.map(([tag, attrs, m]) => shape(tag, attrs, m, filled && attrs.fill !== "none"));
 
 const group = (attrs: Record<string, string>, children: FrameElement[]): FrameElement => ({ tag: "g", attrs, children });
 
@@ -116,10 +119,7 @@ export function iconFrame(data: IconData, options: FrameOptions): FrameElement {
         {
           tag: "defs",
           attrs: {},
-          children: [
-            mask(`${maskId}-fill`, group({ stroke: "black" }, [...cuts, ...lines()])),
-            mask(`${maskId}-line`, group({ fill: "black", stroke: "none" }, fills())),
-          ],
+          children: [mask(`${maskId}-fill`, group({ stroke: "black" }, [...cuts, ...lines()])), mask(`${maskId}-line`, group({ fill: "black", stroke: "none" }, fills()))],
         },
         group({ fill: color, mask: `url(#${maskId}-fill)` }, fills()),
         group({ mask: `url(#${maskId}-line)` }, lines()),
@@ -143,7 +143,12 @@ export function iconFrame(data: IconData, options: FrameOptions): FrameElement {
   const motion = variantsOf(data.svg, solid);
   const [x, y] = data.svg.o ?? [12, 12];
   const rest = restingStyle(motion.normal);
-  attrs.style = ["overflow:visible", `transform-origin:${(x / 24) * 100}% ${(y / 24) * 100}%`, rest.opacity && `opacity:${rest.opacity}`, rest.transform && `transform:${rest.transform}`]
+  attrs.style = [
+    "overflow:visible",
+    `transform-origin:${(x / 24) * 100}% ${(y / 24) * 100}%`,
+    rest.opacity && `opacity:${rest.opacity}`,
+    rest.transform && `transform:${rest.transform}`,
+  ]
     .filter(Boolean)
     .join(";");
   return { tag: "svg", attrs, children, motion };

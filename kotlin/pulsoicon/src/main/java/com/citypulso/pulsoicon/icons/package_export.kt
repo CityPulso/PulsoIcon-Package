@@ -21,9 +21,9 @@ val PulsoIcons.PackageExport: PulsoIconSpec
         path("M15 18h7", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
         path("M19 15l3 3l-3 3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f))
     }, solid = {
-        path("M12 21l-8 -4.5v-9l8 -4.5l8 4.5v4.5")
+        path("M12 21l-8 -4.5v-9l8 -4.5l8 4.5v4.5L12 12Z")
         path("M12 12l8 -4.5", role = SolidRole.Line)
-        path("M12 12v9", role = SolidRole.Line)
+        path("M12 12v9", fill = false)
         path("M12 12l-8 -4.5", role = SolidRole.Line)
         path("M15 18h7", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), fill = false)
         path("M19 15l3 3l-3 3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f), fill = false)

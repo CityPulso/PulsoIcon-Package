@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandBower: PulsoIconSpec? = null
@@ -18,8 +19,11 @@ val PulsoIcons.BrandBower: PulsoIconSpec
         circle(12f, 10f, 1f, motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 10f))
         path("M14 5c.5-2 2.5-3 5-3-.5 2.5-2 3.5-5 3z", motion = IconMotion(Recipe.Sway, a = 10f, ox = 14f, oy = 5f))
     }, solid = {
+        path("M7.88 6.38L12.13 6.38L15.88 9.25L18.5 10.75L18.25 11L17.63 11.13L16.5 11.63L16 12.25L16 12.75L16.5 13.38L19 14.63L17.88 15.5L17.5 15.63L17.13 16L15.88 16.75L12.13 19.63L7.88 19.63L7.63 19.5L4.38 17.13L3.38 13.88L3.13 13.5L3.13 13.13L3 13L3.13 12.88L3.13 12.5L3.38 12.13L4.38 8.88Z", motion = IconMotion(Recipe.Float, a = 1f, ox = 10f, oy = 13f))
         path("M16.5 8.4A8 8 0 1 0 16.5 17.6", motion = IconMotion(Recipe.Float, a = 1f, ox = 10f, oy = 13f), fill = false)
+        path("M14.31 6.76L13.31 6.02", motion = IconMotion(Recipe.Float, a = 1f, ox = 10f, oy = 13f), role = SolidRole.Cut)
         path("M16.5 8.4L21 11l-4 1.5 4 2-4.5 3.1", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 16.5f, oy = 13f), fill = false)
-        circle(12f, 10f, 1f, motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 10f))
-        path("M14 5c.5-2 2.5-3 5-3-.5 2.5-2 3.5-5 3z", motion = IconMotion(Recipe.Sway, a = 10f, ox = 14f, oy = 5f))
+        path("M18.33 12L17 12.5L18.33 13.17", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 16.5f, oy = 13f), role = SolidRole.Cut)
+        circle(12f, 10f, 1f, motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 10f), role = SolidRole.Cut)
+        path("M14 5c.5-2 2.5-3 5-3-.5 2.5-2 3.5-5 3z", motion = IconMotion(Recipe.Sway, a = 10f, ox = 14f, oy = 5f), fill = false)
     }).also { _brandBower = it }

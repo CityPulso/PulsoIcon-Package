@@ -19,8 +19,9 @@ val PulsoIcons.FridgeOff: PulsoIconSpec
         path("M9 13v3", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 21f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M5 6a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6Z", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 21f))
-        path("M5 10h14", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 21f), role = SolidRole.Line)
-        path("M15 7v6", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M7 3h 10 a 2 2 0 0 1 2 2 v 10L19 19a 2 2 0 0 1 -2 2 h -10 a 2 2 0 0 1 -2 -2 v -14Z", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 21f))
+        path("M5 10h 5", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M14 10h 5", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M9 13v3", motion = IconMotion(Recipe.Wobble, a = 3f, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _fridgeOff = it }

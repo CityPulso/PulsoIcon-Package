@@ -23,7 +23,7 @@ val PulsoIcons.AddressBookUp: PulsoIconSpec
         path("M19 22v-7", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 19f, oy = 18f))
         path("m16 18 3-3 3 3", motion = IconMotion(Recipe.Bounce, d = 0.1f, y = -1f, a = 1.5f, ox = 19f, oy = 18f))
     }, solid = {
-        path("M14 20H8a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M14 20H8a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6L14 12Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         circle(12f, 10f, 2f, motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 12f, oy = 10f), role = SolidRole.Cut)
         path("M9.5 15h5", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 12f, oy = 15f), role = SolidRole.Line)
         path("M4 8h3", motion = IconMotion(Recipe.Slide, d = 0.05f, x = -1f, a = 1f, ox = 5.5f, oy = 8f), fill = false)

@@ -19,7 +19,7 @@ val PulsoIcons.Warehouse: PulsoIconSpec
         path("M6 13h12", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 12f, oy = 13f))
         path("M6 17h12", motion = IconMotion(Recipe.GrowX, d = 0.16f, ox = 12f, oy = 17f))
     }, solid = {
-        path("M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 12f, oy = 15f), role = SolidRole.Cut)
+        path("M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11", motion = IconMotion(Recipe.Lift, d = 0.05f, ox = 12f, oy = 15f), role = SolidRole.Line)
         path("M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
         path("M6 13h12", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 12f, oy = 13f), role = SolidRole.Line)
         path("M6 17h12", motion = IconMotion(Recipe.GrowX, d = 0.16f, ox = 12f, oy = 17f), role = SolidRole.Line)

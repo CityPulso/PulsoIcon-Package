@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _usbDrive: PulsoIconSpec? = null
@@ -19,7 +18,7 @@ val PulsoIcons.UsbDrive: PulsoIconSpec
         path("M11 6h.01M13 6h.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 12f))
     }, solid = {
         rect(7f, 9f, 10f, 13f, 2f, 2f, motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 12f))
-        path("M9 9V3h6v6", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 12f))
-        path("M11 6h 0.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M13 6h 0.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M9 9V3h6v6", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
+        path("M11 6h 0.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
+        path("M13 6h 0.01", motion = IconMotion(Recipe.Bounce, y = -1f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
     }).also { _usbDrive = it }

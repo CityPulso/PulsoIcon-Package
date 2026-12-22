@@ -9,4 +9,15 @@ export const MusicDollar = icon("MusicDollar", "music-dollar", {
     ["path", { d: "M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5" }, { r: "draw", o: [19, 18] }],
     ["path", { d: "M19 21v1m0 -8v1" }, { r: "draw", d: 0.2, o: [19, 18] }],
   ],
+  // Solid drawn from the regions the outline encloses (scripts/solid-regions.ts): fills first, then the strokes.
+  solid: [
+    ["path", { d: "M10 5L18 5L18 7L10 7Z" }],
+    ["path", { d: "M6 15L7.13 15.38L7.63 15.88L8 17L7.63 18.13L7.13 18.63L6 19L4.88 18.63L4.38 18.13L4 17L4.38 15.88L4.88 15.38Z" }],
+    ["path", { d: "M3 17a3 3 0 1 0 6 0a3 3 0 0 0 -6 0", fill: "none" }],
+    ["path", { d: "M8.51 15.46L8.12 14.88" }, undefined, "cut"],
+    ["path", { d: "M9 17v-13h10v6", fill: "none" }],
+    ["path", { d: "M9 8h10", fill: "none" }],
+    ["path", { d: "M21 15h-2.5a1.5 1.5 0 0 0 0 3h1a1.5 1.5 0 0 1 0 3h-2.5", fill: "none" }, { r: "draw", o: [19, 18] }],
+    ["path", { d: "M19 21v1m0 -8v1", fill: "none" }, { r: "draw", d: 0.2, o: [19, 18] }],
+  ],
 });

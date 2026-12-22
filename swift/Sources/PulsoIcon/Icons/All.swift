@@ -32,6 +32,8 @@ extension PulsoIcon {
         "address-book-off",
         "address-book-tabs",
         "address-book-up",
+        "adjustments-flame",
+        "adjustments-key",
         "aerial-lift",
         "affiliate",
         "african-tree",
@@ -92,6 +94,7 @@ extension PulsoIcon {
         "align-box-top-left",
         "align-box-top-right",
         "align-center-horizontal",
+        "align-center-justified",
         "align-center-vertical",
         "align-end-horizontal",
         "align-end-vertical",
@@ -104,7 +107,9 @@ extension PulsoIcon {
         "align-horizontal-space-around",
         "align-horizontal-space-between",
         "align-left-2",
+        "align-left-justified",
         "align-right-2",
+        "align-right-justified",
         "align-start-horizontal",
         "align-start-vertical",
         "align-top-simple",
@@ -290,9 +295,13 @@ extension PulsoIcon {
         "arrow-merge-left",
         "arrow-merge-right",
         "arrow-move-down",
+        "arrow-move-down-x",
         "arrow-move-left",
+        "arrow-move-left-x",
         "arrow-move-right",
+        "arrow-move-right-x",
         "arrow-move-up",
+        "arrow-move-up-x",
         "arrow-ramp-left",
         "arrow-ramp-left-2",
         "arrow-ramp-left-3",
@@ -508,6 +517,7 @@ extension PulsoIcon {
         "barbell",
         "barbell-off",
         "barcode",
+        "barcode-bars",
         "barcode-off",
         "barrel",
         "barrel-off",
@@ -519,6 +529,9 @@ extension PulsoIcon {
         "baseline-density-large",
         "baseline-density-medium",
         "baseline-density-small",
+        "basket-flame",
+        "basket-key",
+        "basket-spark",
         "basketball",
         "basketball-court",
         "bat",
@@ -569,6 +582,7 @@ extension PulsoIcon {
         "bed-double",
         "bed-flat",
         "bed-off",
+        "bed-pin",
         "bed-ready",
         "bed-single",
         "bee",
@@ -590,7 +604,9 @@ extension PulsoIcon {
         "bell-electric",
         "bell-exclamation",
         "bell-filled",
+        "bell-flame",
         "bell-heart",
+        "bell-key",
         "bell-minus",
         "bell-off",
         "bell-pause",
@@ -603,6 +619,7 @@ extension PulsoIcon {
         "bell-search",
         "bell-share",
         "bell-snooze",
+        "bell-spark",
         "bell-star",
         "bell-up",
         "bell-x",
@@ -617,6 +634,7 @@ extension PulsoIcon {
         "bike",
         "bike-electric",
         "bike-off",
+        "bike-pin",
         "bin-full",
         "bin-half",
         "bin-minus-in",
@@ -702,13 +720,27 @@ extension PulsoIcon {
         "booklet",
         "bookmark",
         "bookmark-ai",
+        "bookmark-bolt",
+        "bookmark-cancel",
         "bookmark-check",
         "bookmark-circle",
+        "bookmark-code",
+        "bookmark-cog",
+        "bookmark-dollar",
+        "bookmark-down",
         "bookmark-edit",
+        "bookmark-exclamation",
+        "bookmark-heart",
         "bookmark-minus",
         "bookmark-off",
+        "bookmark-pause",
+        "bookmark-pin",
         "bookmark-plus",
         "bookmark-question",
+        "bookmark-search",
+        "bookmark-share",
+        "bookmark-star",
+        "bookmark-up",
         "bookmark-x",
         "bookmarks",
         "bookmarks-off",
@@ -718,6 +750,12 @@ extension PulsoIcon {
         "boom",
         "boom-box",
         "boot",
+        "border-all-open-bottom",
+        "border-all-open-left",
+        "border-all-open-right",
+        "border-all-open-top",
+        "border-all-split-horizontal",
+        "border-all-split-vertical",
         "border-bl",
         "border-bottom",
         "border-bottom-plus",
@@ -795,10 +833,12 @@ extension PulsoIcon {
         "box-multiple-9",
         "box-off",
         "box-padding",
+        "box-shapes",
         "boxes",
         "boxes-linked",
         "boxing-glove",
         "braces",
+        "braces-if",
         "braces-off",
         "brackets",
         "brackets-angle",
@@ -809,6 +849,7 @@ extension PulsoIcon {
         "brackets-off",
         "braille",
         "brain",
+        "brain-ai",
         "brain-circuit",
         "brain-cog",
         "brain-electricity",
@@ -1363,6 +1404,7 @@ extension PulsoIcon {
         "brand-coding-ninjas",
         "brand-codingame",
         "brand-coffeescript",
+        "brand-cohere",
         "brand-cohost",
         "brand-coinbase",
         "brand-collabora-online",
@@ -1688,6 +1730,7 @@ extension PulsoIcon {
         "brand-fawry",
         "brand-fedex",
         "brand-fediverse",
+        "brand-fedora",
         "brand-feedly",
         "brand-ferrari",
         "brand-ferrari-n-v",
@@ -2586,6 +2629,7 @@ extension PulsoIcon {
         "brand-nextjs",
         "brand-nextra",
         "brand-nf-core",
+        "brand-nginx",
         "brand-nginx-proxy-manager",
         "brand-ngrok",
         "brand-nhl",
@@ -3301,6 +3345,7 @@ extension PulsoIcon {
         "brand-srg-ssr",
         "brand-ssrn",
         "brand-sst",
+        "brand-stability-ai",
         "brand-stack-exchange",
         "brand-stackbit",
         "brand-stackblitz",
@@ -3393,6 +3438,7 @@ extension PulsoIcon {
         "brand-system76",
         "brand-tabelog",
         "brand-tablecheck",
+        "brand-tabler",
         "brand-tabnine",
         "brand-taco-bell",
         "brand-tado",
@@ -3875,6 +3921,7 @@ extension PulsoIcon {
         "briefcase-medical",
         "briefcase-metal",
         "briefcase-off",
+        "briefcase-pin",
         "briefcase-plus",
         "bright-crown",
         "bright-star",
@@ -3903,6 +3950,7 @@ extension PulsoIcon {
         "brush",
         "brush-cleaning",
         "brush-off",
+        "brush-paint",
         "brush-sparkle",
         "bubble",
         "bubble-income",
@@ -3925,36 +3973,56 @@ extension PulsoIcon {
         "building-airport",
         "building-apartment",
         "building-arch",
+        "building-bolt",
         "building-bridge-2",
         "building-burj-al-arab",
+        "building-cancel",
         "building-capitol",
         "building-carousel",
+        "building-check",
         "building-circus",
+        "building-code",
         "building-cog",
         "building-community",
         "building-complex",
         "building-complex-plus",
         "building-cottage",
+        "building-dollar",
+        "building-down",
         "building-eiffel-tower",
         "building-estate",
+        "building-exclamation",
         "building-factory-2",
         "building-fortress",
+        "building-garage",
+        "building-heart",
+        "building-hospital-pin",
         "building-minus",
         "building-monument",
         "building-off",
         "building-office",
+        "building-pause",
         "building-pavilion",
+        "building-pin",
         "building-plus",
+        "building-question",
+        "building-search",
+        "building-share",
         "building-skyscraper",
         "building-stadium",
+        "building-star",
+        "building-store-pin",
         "building-tunnel",
+        "building-up",
         "building-wind-turbine",
+        "building-x",
         "buildings",
         "bulldozer",
         "bus",
         "bus-front",
         "bus-green",
         "bus-off",
+        "bus-pin",
         "bus-stop",
         "bus-wifi",
         "businessplan",
@@ -3973,6 +4041,7 @@ extension PulsoIcon {
         "calculator-off",
         "calendar",
         "calendar-1",
+        "calendar-ai",
         "calendar-arrow-down",
         "calendar-arrow-left",
         "calendar-arrow-right",
@@ -3993,8 +4062,10 @@ extension PulsoIcon {
         "calendar-due",
         "calendar-event",
         "calendar-exclamation",
+        "calendar-flame",
         "calendar-fold",
         "calendar-heart",
+        "calendar-key",
         "calendar-minus",
         "calendar-minus-2",
         "calendar-month",
@@ -4009,6 +4080,7 @@ extension PulsoIcon {
         "calendar-search",
         "calendar-share",
         "calendar-smile",
+        "calendar-spark",
         "calendar-star",
         "calendar-stats",
         "calendar-sync",
@@ -4031,7 +4103,9 @@ extension PulsoIcon {
         "camera-dollar",
         "camera-down",
         "camera-exclamation",
+        "camera-flame",
         "camera-heart",
+        "camera-key",
         "camera-minus",
         "camera-moon",
         "camera-off",
@@ -4084,6 +4158,7 @@ extension PulsoIcon {
         "car-lifter",
         "car-off",
         "car-off-road",
+        "car-pin",
         "car-profile",
         "car-suspension",
         "car-suv",
@@ -4121,22 +4196,54 @@ extension PulsoIcon {
         "case-lower",
         "case-sensitive",
         "case-upper",
+        "cash-banknote-bolt",
+        "cash-banknote-cancel",
+        "cash-banknote-check",
+        "cash-banknote-code",
+        "cash-banknote-cog",
+        "cash-banknote-dollar",
+        "cash-banknote-down",
         "cash-banknote-edit",
+        "cash-banknote-exclamation",
         "cash-banknote-heart",
         "cash-banknote-minus",
         "cash-banknote-move",
         "cash-banknote-move-back",
         "cash-banknote-off",
+        "cash-banknote-pause",
+        "cash-banknote-pin",
         "cash-banknote-plus",
+        "cash-banknote-question",
+        "cash-banknote-search",
+        "cash-banknote-share",
+        "cash-banknote-star",
+        "cash-banknote-up",
+        "cash-banknote-x",
+        "cash-bolt",
+        "cash-cancel",
+        "cash-check",
+        "cash-code",
+        "cash-cog",
         "cash-coin",
+        "cash-dollar",
+        "cash-down",
         "cash-edit",
+        "cash-exclamation",
         "cash-heart",
         "cash-minus",
         "cash-move",
         "cash-move-back",
         "cash-off",
+        "cash-pause",
+        "cash-pin",
         "cash-plus",
+        "cash-question",
         "cash-register",
+        "cash-search",
+        "cash-share",
+        "cash-star",
+        "cash-up",
+        "cash-x",
         "cassette-tape",
         "cast",
         "cast-off",
@@ -4488,28 +4595,70 @@ extension PulsoIcon {
         "circle-user-round",
         "circle-x",
         "circles",
+        "circles-dots",
         "circles-relation",
         "circles-three-plus",
         "circuit-ammeter",
+        "circuit-antenna",
         "circuit-battery",
         "circuit-board",
+        "circuit-breaker",
         "circuit-bulb",
+        "circuit-buzzer",
         "circuit-capacitor",
         "circuit-capacitor-polarized",
+        "circuit-capacitor-variable",
         "circuit-cell",
         "circuit-cell-plus",
         "circuit-changeover",
+        "circuit-crystal",
         "circuit-diode",
+        "circuit-diode-schottky",
         "circuit-diode-zener",
+        "circuit-fuse",
+        "circuit-galvanometer",
+        "circuit-generator",
         "circuit-ground",
+        "circuit-ground-chassis",
         "circuit-ground-digital",
+        "circuit-heater",
         "circuit-inductor",
+        "circuit-inductor-core",
+        "circuit-junction",
+        "circuit-led",
+        "circuit-microphone",
+        "circuit-mosfet-n",
+        "circuit-mosfet-p",
         "circuit-motor",
+        "circuit-ohmmeter",
+        "circuit-opamp",
+        "circuit-oscilloscope",
+        "circuit-photodiode",
+        "circuit-photoresistor",
+        "circuit-potentiometer",
         "circuit-pushbutton",
+        "circuit-pushbutton-nc",
+        "circuit-relay",
         "circuit-resistor",
+        "circuit-resistor-iec",
+        "circuit-resistor-variable",
+        "circuit-source-ac",
+        "circuit-source-current",
+        "circuit-source-dc",
+        "circuit-speaker",
         "circuit-switch-closed",
+        "circuit-switch-dpst",
         "circuit-switch-open",
+        "circuit-terminal",
+        "circuit-thermistor",
+        "circuit-thyristor",
+        "circuit-transformer",
+        "circuit-transistor-npn",
+        "circuit-transistor-pnp",
+        "circuit-triac",
         "circuit-voltmeter",
+        "circuit-wattmeter",
+        "circuit-wire-crossing",
         "citrus",
         "city",
         "clap",
@@ -4571,7 +4720,9 @@ extension PulsoIcon {
         "clock-dollar",
         "clock-edit",
         "clock-fading",
+        "clock-flame",
         "clock-heart",
+        "clock-key",
         "clock-minus",
         "clock-off",
         "clock-pause",
@@ -4585,6 +4736,7 @@ extension PulsoIcon {
         "clock-share",
         "clock-shield",
         "clock-sleep",
+        "clock-spark",
         "clock-star",
         "clock-stop",
         "clock-user",
@@ -4612,9 +4764,11 @@ extension PulsoIcon {
         "cloud-download",
         "cloud-drizzle",
         "cloud-exclamation",
+        "cloud-flame",
         "cloud-fog",
         "cloud-hail",
         "cloud-heart",
+        "cloud-key",
         "cloud-lightning",
         "cloud-lock",
         "cloud-lock-open",
@@ -4632,6 +4786,7 @@ extension PulsoIcon {
         "cloud-search",
         "cloud-share",
         "cloud-snow",
+        "cloud-spark",
         "cloud-square",
         "cloud-star",
         "cloud-sun",
@@ -4664,6 +4819,7 @@ extension PulsoIcon {
         "coffee",
         "coffee-bean",
         "coffee-off",
+        "coffee-pin",
         "coffin",
         "cog",
         "coin-bitcoin",
@@ -4691,9 +4847,11 @@ extension PulsoIcon {
         "columns-3",
         "columns-3-cog",
         "columns-4",
+        "columns-balanced",
         "columns-off",
         "columns-plus-left",
         "columns-plus-right",
+        "columns-unbalanced",
         "combine",
         "comet",
         "command",
@@ -4716,6 +4874,7 @@ extension PulsoIcon {
         "confetti-off",
         "confucius",
         "congruent-to",
+        "conjunction",
         "connect",
         "connection",
         "constrained-surface",
@@ -4797,6 +4956,7 @@ extension PulsoIcon {
         "credit-card-refund",
         "credit-card-x",
         "credit-cards",
+        "creditcard-numbers",
         "credits",
         "crib",
         "cricket",
@@ -4924,12 +5084,17 @@ extension PulsoIcon {
         "data-transfer-up",
         "data-transfer-warning",
         "database",
+        "database-ai",
         "database-arrow-down",
         "database-arrow-up",
         "database-backup",
+        "database-bolt",
+        "database-cancel",
         "database-check",
+        "database-code",
         "database-cog",
         "database-dollar",
+        "database-down",
         "database-edit",
         "database-exclamation",
         "database-export",
@@ -4939,7 +5104,10 @@ extension PulsoIcon {
         "database-minus",
         "database-monitor",
         "database-off",
+        "database-pause",
+        "database-pin",
         "database-plus",
+        "database-question",
         "database-restore",
         "database-script",
         "database-script-minus",
@@ -4951,6 +5119,7 @@ extension PulsoIcon {
         "database-star",
         "database-stats",
         "database-tag",
+        "database-up",
         "database-warning",
         "database-x",
         "database-zap",
@@ -4984,6 +5153,9 @@ extension PulsoIcon {
         "device-analytics",
         "device-camera-phone",
         "device-computer-camera-2",
+        "device-desktop-flame",
+        "device-desktop-key",
+        "device-desktop-spark",
         "device-heart-monitor",
         "device-imac",
         "device-imac-bolt",
@@ -4994,7 +5166,9 @@ extension PulsoIcon {
         "device-imac-dollar",
         "device-imac-down",
         "device-imac-exclamation",
+        "device-imac-flame",
         "device-imac-heart",
+        "device-imac-key",
         "device-imac-minus",
         "device-imac-off",
         "device-imac-pause",
@@ -5003,6 +5177,7 @@ extension PulsoIcon {
         "device-imac-question",
         "device-imac-search",
         "device-imac-share",
+        "device-imac-spark",
         "device-imac-star",
         "device-imac-up",
         "device-imac-x",
@@ -5014,7 +5189,12 @@ extension PulsoIcon {
         "device-ipad-dollar",
         "device-ipad-down",
         "device-ipad-exclamation",
+        "device-ipad-flame",
         "device-ipad-heart",
+        "device-ipad-horizontal-flame",
+        "device-ipad-horizontal-key",
+        "device-ipad-horizontal-spark",
+        "device-ipad-key",
         "device-ipad-minus",
         "device-ipad-off",
         "device-ipad-pause",
@@ -5023,10 +5203,14 @@ extension PulsoIcon {
         "device-ipad-question",
         "device-ipad-search",
         "device-ipad-share",
+        "device-ipad-spark",
         "device-ipad-star",
         "device-ipad-up",
         "device-ipad-x",
         "device-landline-phone",
+        "device-mobile-flame",
+        "device-mobile-key",
+        "device-mobile-spark",
         "device-nintendo",
         "device-nintendo-off",
         "device-remote",
@@ -5047,7 +5231,9 @@ extension PulsoIcon {
         "device-tablet-dollar",
         "device-tablet-down",
         "device-tablet-exclamation",
+        "device-tablet-flame",
         "device-tablet-heart",
+        "device-tablet-key",
         "device-tablet-minus",
         "device-tablet-off",
         "device-tablet-pause",
@@ -5056,6 +5242,7 @@ extension PulsoIcon {
         "device-tablet-question",
         "device-tablet-search",
         "device-tablet-share",
+        "device-tablet-spark",
         "device-tablet-speaker",
         "device-tablet-star",
         "device-tablet-up",
@@ -5064,6 +5251,9 @@ extension PulsoIcon {
         "device-usb",
         "device-vision-pro",
         "device-vision-pro-wifi",
+        "device-watch-flame",
+        "device-watch-key",
+        "device-watch-spark",
         "device-workstation",
         "devices",
         "devices-2",
@@ -5075,7 +5265,9 @@ extension PulsoIcon {
         "devices-dollar",
         "devices-down",
         "devices-exclamation",
+        "devices-flame",
         "devices-heart",
+        "devices-key",
         "devices-minus",
         "devices-off",
         "devices-pause",
@@ -5086,6 +5278,7 @@ extension PulsoIcon {
         "devices-question",
         "devices-search",
         "devices-share",
+        "devices-spark",
         "devices-star",
         "devices-up",
         "devices-x",
@@ -5193,6 +5386,7 @@ extension PulsoIcon {
         "drag-hand-gesture",
         "dragon",
         "drama",
+        "drawbar-trailer",
         "drawer",
         "dress",
         "dresser",
@@ -5217,9 +5411,11 @@ extension PulsoIcon {
         "droplet-dollar",
         "droplet-down",
         "droplet-exclamation",
+        "droplet-flame",
         "droplet-half",
         "droplet-half-2",
         "droplet-heart",
+        "droplet-key",
         "droplet-minus",
         "droplet-off",
         "droplet-pause",
@@ -5230,6 +5426,7 @@ extension PulsoIcon {
         "droplet-search",
         "droplet-share",
         "droplet-snow-flake-in",
+        "droplet-spark",
         "droplet-star",
         "droplet-up",
         "droplet-x",
@@ -5357,7 +5554,10 @@ extension PulsoIcon {
         "eye-down",
         "eye-edit",
         "eye-exclamation",
+        "eye-file",
+        "eye-flame",
         "eye-heart",
+        "eye-key",
         "eye-minus",
         "eye-off",
         "eye-pause",
@@ -5502,6 +5702,7 @@ extension PulsoIcon {
         "file-down",
         "file-excel",
         "file-exclamation-point",
+        "file-eye",
         "file-function",
         "file-gif",
         "file-headphone",
@@ -5560,8 +5761,27 @@ extension PulsoIcon {
         "file-terminal",
         "file-text",
         "file-text-ai",
+        "file-text-bolt",
+        "file-text-cancel",
+        "file-text-check",
+        "file-text-code",
+        "file-text-cog",
+        "file-text-dollar",
+        "file-text-down",
+        "file-text-exclamation",
+        "file-text-heart",
+        "file-text-minus",
+        "file-text-pause",
+        "file-text-pin",
+        "file-text-plus",
+        "file-text-question",
+        "file-text-search",
+        "file-text-share",
         "file-text-shield",
         "file-text-spark",
+        "file-text-star",
+        "file-text-up",
+        "file-text-x",
         "file-tiff",
         "file-transfer",
         "file-type",
@@ -5609,6 +5829,10 @@ extension PulsoIcon {
         "film-ai",
         "film-reel",
         "film-script",
+        "filter-2-flame",
+        "filter-2-key",
+        "filter-flame",
+        "filter-key",
         "filter-list-circle",
         "filters",
         "fingerprint-check",
@@ -5654,7 +5878,9 @@ extension PulsoIcon {
         "flag-dollar",
         "flag-down",
         "flag-exclamation",
+        "flag-flame",
         "flag-heart",
+        "flag-key",
         "flag-minus",
         "flag-off",
         "flag-pause",
@@ -5706,6 +5932,7 @@ extension PulsoIcon {
         "folder",
         "folder-ai",
         "folder-archive",
+        "folder-arrow-right",
         "folder-bolt",
         "folder-bookmark",
         "folder-cancel",
@@ -5720,6 +5947,7 @@ extension PulsoIcon {
         "folder-dot",
         "folder-down",
         "folder-exclamation",
+        "folder-flame",
         "folder-git",
         "folder-git-2",
         "folder-heart",
@@ -5747,6 +5975,7 @@ extension PulsoIcon {
         "folder-search-2",
         "folder-share",
         "folder-shield",
+        "folder-spark",
         "folder-sparkle",
         "folder-star",
         "folder-stats",
@@ -5865,6 +6094,7 @@ extension PulsoIcon {
         "garden-hose",
         "gas",
         "gas-station-off",
+        "gas-station-pin",
         "gas-tank",
         "gas-tank-droplet",
         "gate",
@@ -5872,6 +6102,7 @@ extension PulsoIcon {
         "gauge-high",
         "gauge-low",
         "gauge-off",
+        "gaussian-distribution",
         "gavel",
         "gem",
         "gender-agender",
@@ -5906,6 +6137,7 @@ extension PulsoIcon {
         "gift",
         "gift-card",
         "gift-off",
+        "gift-open",
         "git-branch",
         "git-branch-check",
         "git-branch-deleted",
@@ -6129,8 +6361,10 @@ extension PulsoIcon {
         "heart-dollar",
         "heart-down",
         "heart-exclamation",
+        "heart-flame",
         "heart-half",
         "heart-handshake",
+        "heart-key",
         "heart-minus",
         "heart-off",
         "heart-pause",
@@ -6237,7 +6471,10 @@ extension PulsoIcon {
         "hockey-stick",
         "home-alt-slim",
         "home-alt-slim-horiz",
+        "home-flame",
         "home-hospital",
+        "home-key",
+        "home-pin",
         "home-simple-door",
         "home-table",
         "home-temperature-in",
@@ -6476,6 +6713,7 @@ extension PulsoIcon {
         "jpg",
         "json",
         "jump-rope",
+        "jupiter",
         "kanban",
         "karate",
         "kayak",
@@ -6736,12 +6974,30 @@ extension PulsoIcon {
         "link",
         "link-2",
         "link-2-off",
+        "link-bolt",
+        "link-cancel",
+        "link-check",
+        "link-code",
+        "link-cog",
+        "link-dollar",
+        "link-down",
+        "link-exclamation",
+        "link-heart",
         "link-minus",
+        "link-pause",
+        "link-pin",
         "link-plus",
+        "link-question",
+        "link-search",
+        "link-share",
         "link-simple-horizontal-break",
+        "link-star",
+        "link-up",
+        "link-x",
         "link-xmark",
         "lion",
         "list",
+        "list-ai",
         "list-check",
         "list-checks",
         "list-chevrons-down-up",
@@ -6781,8 +7037,10 @@ extension PulsoIcon {
         "loader-3",
         "loader-4",
         "loader-circle",
+        "loader-dense",
         "loader-pinwheel",
         "loader-quarter",
+        "loader-slow",
         "locate",
         "locate-fixed",
         "locate-off",
@@ -6795,7 +7053,9 @@ extension PulsoIcon {
         "location-dollar",
         "location-down",
         "location-exclamation",
+        "location-flame",
         "location-heart",
+        "location-key",
         "location-minus",
         "location-pause",
         "location-pin",
@@ -6803,6 +7063,7 @@ extension PulsoIcon {
         "location-question",
         "location-search",
         "location-share",
+        "location-spark",
         "location-star",
         "location-up",
         "location-x",
@@ -6818,6 +7079,7 @@ extension PulsoIcon {
         "lock-dollar",
         "lock-down",
         "lock-exclamation",
+        "lock-flame",
         "lock-heart",
         "lock-keyhole",
         "lock-keyhole-open",
@@ -6835,6 +7097,7 @@ extension PulsoIcon {
         "lock-question",
         "lock-search",
         "lock-share",
+        "lock-spark",
         "lock-square",
         "lock-square-rounded",
         "lock-star",
@@ -6866,6 +7129,7 @@ extension PulsoIcon {
         "luggage-lock",
         "luggage-off",
         "lullaby",
+        "lunar-node",
         "lungs",
         "lungs-off",
         "mac-control-key",
@@ -6895,9 +7159,11 @@ extension PulsoIcon {
         "mail-exclamation",
         "mail-fast",
         "mail-filled",
+        "mail-flame",
         "mail-forward",
         "mail-heart",
         "mail-in",
+        "mail-key",
         "mail-lock",
         "mail-minus",
         "mail-off",
@@ -6935,7 +7201,9 @@ extension PulsoIcon {
         "map-down",
         "map-east",
         "map-exclamation",
+        "map-flame",
         "map-heart",
+        "map-key",
         "map-lock",
         "map-minus",
         "map-north",
@@ -6955,8 +7223,10 @@ extension PulsoIcon {
         "map-pin-dollar",
         "map-pin-down",
         "map-pin-exclamation",
+        "map-pin-flame",
         "map-pin-heart",
         "map-pin-house",
+        "map-pin-key",
         "map-pin-minus",
         "map-pin-minus-inside",
         "map-pin-off",
@@ -6968,6 +7238,7 @@ extension PulsoIcon {
         "map-pin-question",
         "map-pin-search",
         "map-pin-share",
+        "map-pin-spark",
         "map-pin-square-user",
         "map-pin-star",
         "map-pin-up",
@@ -6984,6 +7255,7 @@ extension PulsoIcon {
         "map-share",
         "map-shield",
         "map-south",
+        "map-spark",
         "map-star",
         "map-up",
         "map-west",
@@ -7091,6 +7363,7 @@ extension PulsoIcon {
         "menu-deep",
         "menu-order",
         "menu-scale",
+        "mercury",
         "merge",
         "mesh",
         "message-2",
@@ -7103,7 +7376,9 @@ extension PulsoIcon {
         "message-2-dollar",
         "message-2-down",
         "message-2-exclamation",
+        "message-2-flame",
         "message-2-heart",
+        "message-2-key",
         "message-2-minus",
         "message-2-off",
         "message-2-pause",
@@ -7112,6 +7387,7 @@ extension PulsoIcon {
         "message-2-question",
         "message-2-search",
         "message-2-share",
+        "message-2-spark",
         "message-2-sparkle",
         "message-2-star",
         "message-2-up",
@@ -7131,7 +7407,9 @@ extension PulsoIcon {
         "message-circle-dollar",
         "message-circle-down",
         "message-circle-exclamation",
+        "message-circle-flame",
         "message-circle-heart",
+        "message-circle-key",
         "message-circle-minus",
         "message-circle-more",
         "message-circle-off",
@@ -7142,6 +7420,7 @@ extension PulsoIcon {
         "message-circle-reply",
         "message-circle-search",
         "message-circle-share",
+        "message-circle-spark",
         "message-circle-star",
         "message-circle-text",
         "message-circle-up",
@@ -7153,8 +7432,10 @@ extension PulsoIcon {
         "message-dollar",
         "message-down",
         "message-exclamation",
+        "message-flame",
         "message-forward",
         "message-heart",
+        "message-key",
         "message-language",
         "message-minus",
         "message-pause",
@@ -7163,6 +7444,7 @@ extension PulsoIcon {
         "message-question",
         "message-search",
         "message-share",
+        "message-spark",
         "message-sparkle",
         "message-square",
         "message-square-chart",
@@ -7298,9 +7580,17 @@ extension PulsoIcon {
         "monkeybar",
         "moon",
         "moon-2",
+        "moon-first-quarter",
+        "moon-full",
+        "moon-last-quarter",
+        "moon-new",
         "moon-off",
         "moon-sat",
         "moon-star",
+        "moon-waning-crescent",
+        "moon-waning-gibbous",
+        "moon-waxing-crescent",
+        "moon-waxing-gibbous",
         "mop",
         "mop-sparkles",
         "moped",
@@ -7371,7 +7661,9 @@ extension PulsoIcon {
         "music-double-note",
         "music-down",
         "music-exclamation",
+        "music-flame",
         "music-heart",
+        "music-key",
         "music-minus",
         "music-note",
         "music-note-plus",
@@ -7384,6 +7676,7 @@ extension PulsoIcon {
         "music-question",
         "music-search",
         "music-share",
+        "music-spark",
         "music-star",
         "music-up",
         "music-video",
@@ -7403,7 +7696,9 @@ extension PulsoIcon {
         "navigation-down",
         "navigation-east",
         "navigation-exclamation",
+        "navigation-flame",
         "navigation-heart",
+        "navigation-key",
         "navigation-minus",
         "navigation-north",
         "navigation-off",
@@ -7414,6 +7709,7 @@ extension PulsoIcon {
         "navigation-search",
         "navigation-share",
         "navigation-south",
+        "navigation-spark",
         "navigation-star",
         "navigation-top",
         "navigation-up",
@@ -7425,6 +7721,7 @@ extension PulsoIcon {
         "needle-thread",
         "neighbourhood",
         "nepali-rupee",
+        "neptune",
         "network",
         "network-alert",
         "network-left",
@@ -7459,6 +7756,7 @@ extension PulsoIcon {
         "notepad-text",
         "notepad-text-dashed",
         "notes",
+        "notes-ai",
         "notes-off",
         "notification",
         "notification-off",
@@ -7470,6 +7768,7 @@ extension PulsoIcon {
         "number-1-small",
         "number-10",
         "number-10-small",
+        "number-100-dots",
         "number-100-small",
         "number-11",
         "number-11-small",
@@ -7617,6 +7916,7 @@ extension PulsoIcon {
         "open-in-window",
         "open-select",
         "open-select-hand-gesture",
+        "opposition",
         "option",
         "orange",
         "orange-half",
@@ -7642,6 +7942,7 @@ extension PulsoIcon {
         "package-minus",
         "package-off",
         "package-open",
+        "package-pin",
         "package-plus",
         "package-search",
         "package-x",
@@ -7709,6 +8010,7 @@ extension PulsoIcon {
         "parking",
         "parking-meter",
         "parking-off",
+        "parking-pin",
         "party-popper",
         "passport",
         "password",
@@ -7754,7 +8056,9 @@ extension PulsoIcon {
         "pencil-dollar",
         "pencil-down",
         "pencil-exclamation",
+        "pencil-flame",
         "pencil-heart",
+        "pencil-key",
         "pencil-line",
         "pencil-minus",
         "pencil-off",
@@ -7766,6 +8070,7 @@ extension PulsoIcon {
         "pencil-scribble",
         "pencil-search",
         "pencil-share",
+        "pencil-spark",
         "pencil-sparkles",
         "pencil-star",
         "pencil-up",
@@ -7812,6 +8117,7 @@ extension PulsoIcon {
         "percentage-90",
         "perfume-bottle",
         "person-arms-spread",
+        "person-mind-body",
         "person-simple-circle",
         "person-simple-tai-chi",
         "person-simple-throw",
@@ -7839,9 +8145,13 @@ extension PulsoIcon {
         "phone-off",
         "phone-outgoing",
         "phone-pause",
+        "phone-pin",
         "phone-plus",
         "phone-spark",
         "phone-x",
+        "photo-compare",
+        "photo-flame",
+        "photo-key",
         "physiotherapist",
         "pi",
         "piano",
@@ -7884,6 +8194,7 @@ extension PulsoIcon {
         "plane-inflight",
         "plane-landing",
         "plane-off",
+        "plane-pin",
         "plane-takeoff",
         "planet",
         "planet-off",
@@ -7951,6 +8262,7 @@ extension PulsoIcon {
         "plus",
         "plus-equal",
         "plus-minus",
+        "pluto",
         "png",
         "pocket-knife",
         "podium",
@@ -7972,7 +8284,9 @@ extension PulsoIcon {
         "pointer-dollar",
         "pointer-down",
         "pointer-exclamation",
+        "pointer-flame",
         "pointer-heart",
+        "pointer-key",
         "pointer-minus",
         "pointer-off",
         "pointer-pause",
@@ -7981,6 +8295,7 @@ extension PulsoIcon {
         "pointer-question",
         "pointer-search",
         "pointer-share",
+        "pointer-spark",
         "pointer-star",
         "pointer-up",
         "pointer-x",
@@ -8056,6 +8371,7 @@ extension PulsoIcon {
         "pyramid-off",
         "pyramid-plus",
         "qr-code",
+        "qr-code-frame",
         "qrcode-off",
         "question-mark",
         "queue-pop-in",
@@ -8226,8 +8542,10 @@ extension PulsoIcon {
         "road-off",
         "road-sign",
         "robot",
+        "robot-ai",
         "robot-arm",
         "robot-face",
+        "robot-user",
         "robot-vacuum",
         "rocket",
         "rocket-off",
@@ -8266,6 +8584,7 @@ extension PulsoIcon {
         "rotate-cw-sparkle",
         "rotate-cw-square",
         "rotate-dot",
+        "rotate-key",
         "rotate-lock",
         "rotate-rectangle",
         "roulette",
@@ -8278,6 +8597,7 @@ extension PulsoIcon {
         "route-scan",
         "route-square",
         "route-square-2",
+        "route-text",
         "route-x",
         "route-x-2",
         "router",
@@ -8330,6 +8650,7 @@ extension PulsoIcon {
         "satellite",
         "satellite-dish",
         "satellite-off",
+        "saturn",
         "saudi-riyal",
         "sausage",
         "save",
@@ -8370,6 +8691,7 @@ extension PulsoIcon {
         "school",
         "school-bell",
         "school-off",
+        "school-pin",
         "scissors",
         "scissors-line-dashed",
         "scissors-off",
@@ -8427,6 +8749,9 @@ extension PulsoIcon {
         "selection-off",
         "selection-plus",
         "selective-tool",
+        "selector-off",
+        "self-hosting",
+        "semi-trailer",
         "send",
         "send-2",
         "send-dollars",
@@ -8467,7 +8792,9 @@ extension PulsoIcon {
         "settings-dollar",
         "settings-down",
         "settings-exclamation",
+        "settings-flame",
         "settings-heart",
+        "settings-key",
         "settings-minus",
         "settings-off",
         "settings-pause",
@@ -8512,9 +8839,11 @@ extension PulsoIcon {
         "shield-download",
         "shield-ellipsis",
         "shield-eye",
+        "shield-flame",
         "shield-half",
         "shield-heart",
         "shield-house",
+        "shield-key",
         "shield-keyhole",
         "shield-loading",
         "shield-lock",
@@ -8526,6 +8855,7 @@ extension PulsoIcon {
         "shield-question-mark",
         "shield-search",
         "shield-share",
+        "shield-spark",
         "shield-star",
         "shield-up",
         "shield-upload",
@@ -8550,16 +8880,28 @@ extension PulsoIcon {
         "shopping-bag",
         "shopping-bag-arrow-down",
         "shopping-bag-arrow-up",
+        "shopping-bag-bolt",
+        "shopping-bag-cancel",
         "shopping-bag-check",
+        "shopping-bag-code",
+        "shopping-bag-cog",
         "shopping-bag-discount",
+        "shopping-bag-dollar",
+        "shopping-bag-down",
         "shopping-bag-edit",
         "shopping-bag-exclamation",
         "shopping-bag-heart",
         "shopping-bag-minus",
         "shopping-bag-open",
+        "shopping-bag-pause",
+        "shopping-bag-pin",
         "shopping-bag-plus",
         "shopping-bag-pocket",
+        "shopping-bag-question",
         "shopping-bag-search",
+        "shopping-bag-share",
+        "shopping-bag-star",
+        "shopping-bag-up",
         "shopping-bag-warning",
         "shopping-bag-x",
         "shopping-basket",
@@ -8595,7 +8937,9 @@ extension PulsoIcon {
         "shopping-cart-dollar",
         "shopping-cart-down",
         "shopping-cart-exclamation",
+        "shopping-cart-flame",
         "shopping-cart-heart",
+        "shopping-cart-key",
         "shopping-cart-minus",
         "shopping-cart-off",
         "shopping-cart-pause",
@@ -8604,6 +8948,7 @@ extension PulsoIcon {
         "shopping-cart-question",
         "shopping-cart-search",
         "shopping-cart-share",
+        "shopping-cart-spark",
         "shopping-cart-star",
         "shopping-cart-up",
         "shopping-cart-x",
@@ -8653,7 +8998,9 @@ extension PulsoIcon {
         "siren",
         "siren-off",
         "sitemap",
+        "sitemap-minus",
         "sitemap-off",
+        "sitemap-plus",
         "sixteenth-notes",
         "skateboard",
         "skateboard-off",
@@ -8739,6 +9086,7 @@ extension PulsoIcon {
         "snowboarding",
         "snowflake",
         "snowflake-off",
+        "snowflake-sun",
         "snowman",
         "soap",
         "soap-dispenser-droplet",
@@ -8759,11 +9107,14 @@ extension PulsoIcon {
         "sort-9-0",
         "sort-a-z",
         "sort-ascending-2",
+        "sort-ascending-off",
         "sort-ascending-shapes",
         "sort-ascending-small-big",
         "sort-descending-2",
+        "sort-descending-off",
         "sort-descending-shapes",
         "sort-descending-small-big",
+        "sort-off",
         "sort-z-a",
         "sos",
         "sound-min",
@@ -8856,6 +9207,10 @@ extension PulsoIcon {
         "square-chevrons-right",
         "square-chevrons-up",
         "square-code",
+        "square-corner-bottom-left",
+        "square-corner-bottom-right",
+        "square-corner-top-left",
+        "square-corner-top-right",
         "square-dashed",
         "square-dashed-bottom",
         "square-dashed-bottom-code",
@@ -9078,6 +9433,7 @@ extension PulsoIcon {
         "star-plus",
         "star-smile",
         "star-x",
+        "starburst",
         "starfish",
         "stars-off",
         "stat-down",
@@ -9138,6 +9494,7 @@ extension PulsoIcon {
         "sum-off",
         "summary",
         "sun",
+        "sun-arrow-up",
         "sun-dim",
         "sun-electricity",
         "sun-high",
@@ -9195,13 +9552,21 @@ extension PulsoIcon {
         "table",
         "table-2",
         "table-2-columns",
+        "table-ai",
         "table-alias",
+        "table-bolt",
+        "table-cancel",
         "table-cells-merge",
         "table-cells-split",
+        "table-check",
+        "table-code",
+        "table-cog",
         "table-column",
         "table-columns-split",
         "table-dashed",
+        "table-dollar",
         "table-down",
+        "table-exclamation",
         "table-export",
         "table-heart",
         "table-import",
@@ -9209,14 +9574,21 @@ extension PulsoIcon {
         "table-of-contents",
         "table-off",
         "table-options",
+        "table-pause",
+        "table-pin",
         "table-plus",
         "table-properties",
+        "table-question",
         "table-row",
         "table-rows",
         "table-rows-split",
+        "table-search",
         "table-share",
         "table-shortcut",
         "table-spark",
+        "table-star",
+        "table-up",
+        "table-x",
         "tablet",
         "tablet-horizontal",
         "tablet-horizontal-bolt",
@@ -9244,11 +9616,27 @@ extension PulsoIcon {
         "tabs",
         "taco",
         "tag",
+        "tag-bolt",
+        "tag-cancel",
+        "tag-check",
         "tag-chevron",
+        "tag-code",
+        "tag-cog",
+        "tag-dollar",
+        "tag-down",
+        "tag-exclamation",
+        "tag-heart",
         "tag-minus",
         "tag-off",
+        "tag-pause",
+        "tag-pin",
         "tag-plus",
+        "tag-question",
+        "tag-search",
+        "tag-share",
+        "tag-star",
         "tag-starred",
+        "tag-up",
         "tag-x",
         "tags",
         "tags-chevron-down",
@@ -9287,9 +9675,11 @@ extension PulsoIcon {
         "tennis-ball",
         "tent",
         "tent-off",
+        "tent-pin",
         "tent-tree",
         "terminal",
         "terminal-2",
+        "terminal-ai",
         "test-pipe-2",
         "test-pipe-off",
         "test-tube",
@@ -9311,6 +9701,7 @@ extension PulsoIcon {
         "text-cursor",
         "text-cursor-input",
         "text-grammar",
+        "text-height",
         "text-initial",
         "text-orientation",
         "text-outline",
@@ -9329,6 +9720,7 @@ extension PulsoIcon {
         "text-square",
         "text-t-off",
         "text-to-speech",
+        "text-width",
         "text-wrap",
         "text-wrap-column",
         "text-wrap-disabled",
@@ -9414,6 +9806,7 @@ extension PulsoIcon {
         "tools-kitchen",
         "tools-kitchen-2",
         "tools-kitchen-2-off",
+        "tools-kitchen-2-pin",
         "tools-kitchen-3",
         "tools-kitchen-off",
         "tools-off",
@@ -9491,6 +9884,8 @@ extension PulsoIcon {
         "trash",
         "trash-off",
         "trash-x",
+        "tray-empty",
+        "tray-filled",
         "treadmill",
         "treasure-chest",
         "treasure-map",
@@ -9523,6 +9918,7 @@ extension PulsoIcon {
         "triangles",
         "triangles-centerline-dashed-horizontal",
         "triangles-centerline-dashed-vertical",
+        "triangular-distribution",
         "trident",
         "trolley",
         "trolley-suitcase",
@@ -9531,6 +9927,7 @@ extension PulsoIcon {
         "trowel",
         "truck",
         "truck-delivery",
+        "truck-delivery-pin",
         "truck-electric",
         "truck-green",
         "truck-length",
@@ -9582,6 +9979,7 @@ extension PulsoIcon {
         "unfold-vertical",
         "ungroup",
         "unicycle",
+        "uniform-distribution",
         "uninstall",
         "union-alt",
         "union-horiz-alt",
@@ -9596,10 +9994,12 @@ extension PulsoIcon {
         "upload-data-window",
         "upload-square",
         "upvote",
+        "uranus",
         "usb",
         "usb-c-port",
         "usb-drive",
         "user",
+        "user-ai",
         "user-arrow-down-left",
         "user-arrow-right",
         "user-badge-check",
@@ -9621,6 +10021,7 @@ extension PulsoIcon {
         "user-dollar",
         "user-down",
         "user-exclamation",
+        "user-flame",
         "user-group",
         "user-heart",
         "user-hexagon",
@@ -9655,21 +10056,41 @@ extension PulsoIcon {
         "user-shield",
         "user-smile",
         "user-sound",
+        "user-spark",
         "user-star",
         "user-switch",
         "user-up",
         "user-x",
         "users",
+        "users-ai",
+        "users-bolt",
+        "users-cancel",
+        "users-check",
+        "users-code",
+        "users-cog",
         "users-collaboration",
+        "users-dollar",
+        "users-down",
+        "users-exclamation",
         "users-four",
+        "users-heart",
         "users-minus",
+        "users-pause",
+        "users-pin",
         "users-plus",
+        "users-question",
         "users-round",
         "users-round-collaboration",
+        "users-search",
+        "users-share",
+        "users-star",
         "users-three",
+        "users-up",
+        "users-x",
         "utensils",
         "utensils-crossed",
         "utility-pole",
+        "utility-trailer",
         "uv-index",
         "ux-circle",
         "vaccine-bottle",
@@ -9906,6 +10327,10 @@ extension PulsoIcon {
         "woman",
         "wood",
         "workflow",
+        "world-ai",
+        "world-flame",
+        "world-key",
+        "world-spark",
         "worm",
         "wrecking-ball",
         "wrench",
@@ -9995,6 +10420,8 @@ extension PulsoIcon {
         case "address-book-off": .addressBookOff
         case "address-book-tabs": .addressBookTabs
         case "address-book-up": .addressBookUp
+        case "adjustments-flame": .adjustmentsFlame
+        case "adjustments-key": .adjustmentsKey
         case "aerial-lift": .aerialLift
         case "affiliate": .affiliate
         case "african-tree": .africanTree
@@ -10055,6 +10482,7 @@ extension PulsoIcon {
         case "align-box-top-left": .alignBoxTopLeft
         case "align-box-top-right": .alignBoxTopRight
         case "align-center-horizontal": .alignCenterHorizontal
+        case "align-center-justified": .alignCenterJustified
         case "align-center-vertical": .alignCenterVertical
         case "align-end-horizontal": .alignEndHorizontal
         case "align-end-vertical": .alignEndVertical
@@ -10067,7 +10495,9 @@ extension PulsoIcon {
         case "align-horizontal-space-around": .alignHorizontalSpaceAround
         case "align-horizontal-space-between": .alignHorizontalSpaceBetween
         case "align-left-2": .alignLeft2
+        case "align-left-justified": .alignLeftJustified
         case "align-right-2": .alignRight2
+        case "align-right-justified": .alignRightJustified
         case "align-start-horizontal": .alignStartHorizontal
         case "align-start-vertical": .alignStartVertical
         case "align-top-simple": .alignTopSimple
@@ -10253,9 +10683,13 @@ extension PulsoIcon {
         case "arrow-merge-left": .arrowMergeLeft
         case "arrow-merge-right": .arrowMergeRight
         case "arrow-move-down": .arrowMoveDown
+        case "arrow-move-down-x": .arrowMoveDownX
         case "arrow-move-left": .arrowMoveLeft
+        case "arrow-move-left-x": .arrowMoveLeftX
         case "arrow-move-right": .arrowMoveRight
+        case "arrow-move-right-x": .arrowMoveRightX
         case "arrow-move-up": .arrowMoveUp
+        case "arrow-move-up-x": .arrowMoveUpX
         case "arrow-ramp-left": .arrowRampLeft
         case "arrow-ramp-left-2": .arrowRampLeft2
         case "arrow-ramp-left-3": .arrowRampLeft3
@@ -10471,6 +10905,7 @@ extension PulsoIcon {
         case "barbell": .barbell
         case "barbell-off": .barbellOff
         case "barcode": .barcode
+        case "barcode-bars": .barcodeBars
         case "barcode-off": .barcodeOff
         case "barrel": .barrel
         case "barrel-off": .barrelOff
@@ -10482,6 +10917,9 @@ extension PulsoIcon {
         case "baseline-density-large": .baselineDensityLarge
         case "baseline-density-medium": .baselineDensityMedium
         case "baseline-density-small": .baselineDensitySmall
+        case "basket-flame": .basketFlame
+        case "basket-key": .basketKey
+        case "basket-spark": .basketSpark
         case "basketball": .basketball
         case "basketball-court": .basketballCourt
         case "bat": .bat
@@ -10532,6 +10970,7 @@ extension PulsoIcon {
         case "bed-double": .bedDouble
         case "bed-flat": .bedFlat
         case "bed-off": .bedOff
+        case "bed-pin": .bedPin
         case "bed-ready": .bedReady
         case "bed-single": .bedSingle
         case "bee": .bee
@@ -10553,7 +10992,9 @@ extension PulsoIcon {
         case "bell-electric": .bellElectric
         case "bell-exclamation": .bellExclamation
         case "bell-filled": .bellFilled
+        case "bell-flame": .bellFlame
         case "bell-heart": .bellHeart
+        case "bell-key": .bellKey
         case "bell-minus": .bellMinus
         case "bell-off": .bellOff
         case "bell-pause": .bellPause
@@ -10566,6 +11007,7 @@ extension PulsoIcon {
         case "bell-search": .bellSearch
         case "bell-share": .bellShare
         case "bell-snooze": .bellSnooze
+        case "bell-spark": .bellSpark
         case "bell-star": .bellStar
         case "bell-up": .bellUp
         case "bell-x": .bellX
@@ -10580,6 +11022,7 @@ extension PulsoIcon {
         case "bike": .bike
         case "bike-electric": .bikeElectric
         case "bike-off": .bikeOff
+        case "bike-pin": .bikePin
         case "bin-full": .binFull
         case "bin-half": .binHalf
         case "bin-minus-in": .binMinusIn
@@ -10665,13 +11108,27 @@ extension PulsoIcon {
         case "booklet": .booklet
         case "bookmark": .bookmark
         case "bookmark-ai": .bookmarkAi
+        case "bookmark-bolt": .bookmarkBolt
+        case "bookmark-cancel": .bookmarkCancel
         case "bookmark-check": .bookmarkCheck
         case "bookmark-circle": .bookmarkCircle
+        case "bookmark-code": .bookmarkCode
+        case "bookmark-cog": .bookmarkCog
+        case "bookmark-dollar": .bookmarkDollar
+        case "bookmark-down": .bookmarkDown
         case "bookmark-edit": .bookmarkEdit
+        case "bookmark-exclamation": .bookmarkExclamation
+        case "bookmark-heart": .bookmarkHeart
         case "bookmark-minus": .bookmarkMinus
         case "bookmark-off": .bookmarkOff
+        case "bookmark-pause": .bookmarkPause
+        case "bookmark-pin": .bookmarkPin
         case "bookmark-plus": .bookmarkPlus
         case "bookmark-question": .bookmarkQuestion
+        case "bookmark-search": .bookmarkSearch
+        case "bookmark-share": .bookmarkShare
+        case "bookmark-star": .bookmarkStar
+        case "bookmark-up": .bookmarkUp
         case "bookmark-x": .bookmarkX
         case "bookmarks": .bookmarks
         case "bookmarks-off": .bookmarksOff
@@ -10681,6 +11138,12 @@ extension PulsoIcon {
         case "boom": .boom
         case "boom-box": .boomBox
         case "boot": .boot
+        case "border-all-open-bottom": .borderAllOpenBottom
+        case "border-all-open-left": .borderAllOpenLeft
+        case "border-all-open-right": .borderAllOpenRight
+        case "border-all-open-top": .borderAllOpenTop
+        case "border-all-split-horizontal": .borderAllSplitHorizontal
+        case "border-all-split-vertical": .borderAllSplitVertical
         case "border-bl": .borderBl
         case "border-bottom": .borderBottom
         case "border-bottom-plus": .borderBottomPlus
@@ -10758,10 +11221,12 @@ extension PulsoIcon {
         case "box-multiple-9": .boxMultiple9
         case "box-off": .boxOff
         case "box-padding": .boxPadding
+        case "box-shapes": .boxShapes
         case "boxes": .boxes
         case "boxes-linked": .boxesLinked
         case "boxing-glove": .boxingGlove
         case "braces": .braces
+        case "braces-if": .bracesIf
         case "braces-off": .bracesOff
         case "brackets": .brackets
         case "brackets-angle": .bracketsAngle
@@ -10772,6 +11237,7 @@ extension PulsoIcon {
         case "brackets-off": .bracketsOff
         case "braille": .braille
         case "brain": .brain
+        case "brain-ai": .brainAi
         case "brain-circuit": .brainCircuit
         case "brain-cog": .brainCog
         case "brain-electricity": .brainElectricity
@@ -11326,6 +11792,7 @@ extension PulsoIcon {
         case "brand-coding-ninjas": .brandCodingNinjas
         case "brand-codingame": .brandCodingame
         case "brand-coffeescript": .brandCoffeescript
+        case "brand-cohere": .brandCohere
         case "brand-cohost": .brandCohost
         case "brand-coinbase": .brandCoinbase
         case "brand-collabora-online": .brandCollaboraOnline
@@ -11651,6 +12118,7 @@ extension PulsoIcon {
         case "brand-fawry": .brandFawry
         case "brand-fedex": .brandFedex
         case "brand-fediverse": .brandFediverse
+        case "brand-fedora": .brandFedora
         case "brand-feedly": .brandFeedly
         case "brand-ferrari": .brandFerrari
         case "brand-ferrari-n-v": .brandFerrariNV
@@ -12549,6 +13017,7 @@ extension PulsoIcon {
         case "brand-nextjs": .brandNextjs
         case "brand-nextra": .brandNextra
         case "brand-nf-core": .brandNfCore
+        case "brand-nginx": .brandNginx
         case "brand-nginx-proxy-manager": .brandNginxProxyManager
         case "brand-ngrok": .brandNgrok
         case "brand-nhl": .brandNhl
@@ -13264,6 +13733,7 @@ extension PulsoIcon {
         case "brand-srg-ssr": .brandSrgSsr
         case "brand-ssrn": .brandSsrn
         case "brand-sst": .brandSst
+        case "brand-stability-ai": .brandStabilityAi
         case "brand-stack-exchange": .brandStackExchange
         case "brand-stackbit": .brandStackbit
         case "brand-stackblitz": .brandStackblitz
@@ -13356,6 +13826,7 @@ extension PulsoIcon {
         case "brand-system76": .brandSystem76
         case "brand-tabelog": .brandTabelog
         case "brand-tablecheck": .brandTablecheck
+        case "brand-tabler": .brandTabler
         case "brand-tabnine": .brandTabnine
         case "brand-taco-bell": .brandTacoBell
         case "brand-tado": .brandTado
@@ -13838,6 +14309,7 @@ extension PulsoIcon {
         case "briefcase-medical": .briefcaseMedical
         case "briefcase-metal": .briefcaseMetal
         case "briefcase-off": .briefcaseOff
+        case "briefcase-pin": .briefcasePin
         case "briefcase-plus": .briefcasePlus
         case "bright-crown": .brightCrown
         case "bright-star": .brightStar
@@ -13866,6 +14338,7 @@ extension PulsoIcon {
         case "brush": .brush
         case "brush-cleaning": .brushCleaning
         case "brush-off": .brushOff
+        case "brush-paint": .brushPaint
         case "brush-sparkle": .brushSparkle
         case "bubble": .bubble
         case "bubble-income": .bubbleIncome
@@ -13888,36 +14361,56 @@ extension PulsoIcon {
         case "building-airport": .buildingAirport
         case "building-apartment": .buildingApartment
         case "building-arch": .buildingArch
+        case "building-bolt": .buildingBolt
         case "building-bridge-2": .buildingBridge2
         case "building-burj-al-arab": .buildingBurjAlArab
+        case "building-cancel": .buildingCancel
         case "building-capitol": .buildingCapitol
         case "building-carousel": .buildingCarousel
+        case "building-check": .buildingCheck
         case "building-circus": .buildingCircus
+        case "building-code": .buildingCode
         case "building-cog": .buildingCog
         case "building-community": .buildingCommunity
         case "building-complex": .buildingComplex
         case "building-complex-plus": .buildingComplexPlus
         case "building-cottage": .buildingCottage
+        case "building-dollar": .buildingDollar
+        case "building-down": .buildingDown
         case "building-eiffel-tower": .buildingEiffelTower
         case "building-estate": .buildingEstate
+        case "building-exclamation": .buildingExclamation
         case "building-factory-2": .buildingFactory2
         case "building-fortress": .buildingFortress
+        case "building-garage": .buildingGarage
+        case "building-heart": .buildingHeart
+        case "building-hospital-pin": .buildingHospitalPin
         case "building-minus": .buildingMinus
         case "building-monument": .buildingMonument
         case "building-off": .buildingOff
         case "building-office": .buildingOffice
+        case "building-pause": .buildingPause
         case "building-pavilion": .buildingPavilion
+        case "building-pin": .buildingPin
         case "building-plus": .buildingPlus
+        case "building-question": .buildingQuestion
+        case "building-search": .buildingSearch
+        case "building-share": .buildingShare
         case "building-skyscraper": .buildingSkyscraper
         case "building-stadium": .buildingStadium
+        case "building-star": .buildingStar
+        case "building-store-pin": .buildingStorePin
         case "building-tunnel": .buildingTunnel
+        case "building-up": .buildingUp
         case "building-wind-turbine": .buildingWindTurbine
+        case "building-x": .buildingX
         case "buildings": .buildings
         case "bulldozer": .bulldozer
         case "bus": .bus
         case "bus-front": .busFront
         case "bus-green": .busGreen
         case "bus-off": .busOff
+        case "bus-pin": .busPin
         case "bus-stop": .busStop
         case "bus-wifi": .busWifi
         case "businessplan": .businessplan
@@ -13936,6 +14429,7 @@ extension PulsoIcon {
         case "calculator-off": .calculatorOff
         case "calendar": .calendar
         case "calendar-1": .calendar1
+        case "calendar-ai": .calendarAi
         case "calendar-arrow-down": .calendarArrowDown
         case "calendar-arrow-left": .calendarArrowLeft
         case "calendar-arrow-right": .calendarArrowRight
@@ -13956,8 +14450,10 @@ extension PulsoIcon {
         case "calendar-due": .calendarDue
         case "calendar-event": .calendarEvent
         case "calendar-exclamation": .calendarExclamation
+        case "calendar-flame": .calendarFlame
         case "calendar-fold": .calendarFold
         case "calendar-heart": .calendarHeart
+        case "calendar-key": .calendarKey
         case "calendar-minus": .calendarMinus
         case "calendar-minus-2": .calendarMinus2
         case "calendar-month": .calendarMonth
@@ -13972,6 +14468,7 @@ extension PulsoIcon {
         case "calendar-search": .calendarSearch
         case "calendar-share": .calendarShare
         case "calendar-smile": .calendarSmile
+        case "calendar-spark": .calendarSpark
         case "calendar-star": .calendarStar
         case "calendar-stats": .calendarStats
         case "calendar-sync": .calendarSync
@@ -13994,7 +14491,9 @@ extension PulsoIcon {
         case "camera-dollar": .cameraDollar
         case "camera-down": .cameraDown
         case "camera-exclamation": .cameraExclamation
+        case "camera-flame": .cameraFlame
         case "camera-heart": .cameraHeart
+        case "camera-key": .cameraKey
         case "camera-minus": .cameraMinus
         case "camera-moon": .cameraMoon
         case "camera-off": .cameraOff
@@ -14047,6 +14546,7 @@ extension PulsoIcon {
         case "car-lifter": .carLifter
         case "car-off": .carOff
         case "car-off-road": .carOffRoad
+        case "car-pin": .carPin
         case "car-profile": .carProfile
         case "car-suspension": .carSuspension
         case "car-suv": .carSuv
@@ -14084,22 +14584,54 @@ extension PulsoIcon {
         case "case-lower": .caseLower
         case "case-sensitive": .caseSensitive
         case "case-upper": .caseUpper
+        case "cash-banknote-bolt": .cashBanknoteBolt
+        case "cash-banknote-cancel": .cashBanknoteCancel
+        case "cash-banknote-check": .cashBanknoteCheck
+        case "cash-banknote-code": .cashBanknoteCode
+        case "cash-banknote-cog": .cashBanknoteCog
+        case "cash-banknote-dollar": .cashBanknoteDollar
+        case "cash-banknote-down": .cashBanknoteDown
         case "cash-banknote-edit": .cashBanknoteEdit
+        case "cash-banknote-exclamation": .cashBanknoteExclamation
         case "cash-banknote-heart": .cashBanknoteHeart
         case "cash-banknote-minus": .cashBanknoteMinus
         case "cash-banknote-move": .cashBanknoteMove
         case "cash-banknote-move-back": .cashBanknoteMoveBack
         case "cash-banknote-off": .cashBanknoteOff
+        case "cash-banknote-pause": .cashBanknotePause
+        case "cash-banknote-pin": .cashBanknotePin
         case "cash-banknote-plus": .cashBanknotePlus
+        case "cash-banknote-question": .cashBanknoteQuestion
+        case "cash-banknote-search": .cashBanknoteSearch
+        case "cash-banknote-share": .cashBanknoteShare
+        case "cash-banknote-star": .cashBanknoteStar
+        case "cash-banknote-up": .cashBanknoteUp
+        case "cash-banknote-x": .cashBanknoteX
+        case "cash-bolt": .cashBolt
+        case "cash-cancel": .cashCancel
+        case "cash-check": .cashCheck
+        case "cash-code": .cashCode
+        case "cash-cog": .cashCog
         case "cash-coin": .cashCoin
+        case "cash-dollar": .cashDollar
+        case "cash-down": .cashDown
         case "cash-edit": .cashEdit
+        case "cash-exclamation": .cashExclamation
         case "cash-heart": .cashHeart
         case "cash-minus": .cashMinus
         case "cash-move": .cashMove
         case "cash-move-back": .cashMoveBack
         case "cash-off": .cashOff
+        case "cash-pause": .cashPause
+        case "cash-pin": .cashPin
         case "cash-plus": .cashPlus
+        case "cash-question": .cashQuestion
         case "cash-register": .cashRegister
+        case "cash-search": .cashSearch
+        case "cash-share": .cashShare
+        case "cash-star": .cashStar
+        case "cash-up": .cashUp
+        case "cash-x": .cashX
         case "cassette-tape": .cassetteTape
         case "cast": .cast
         case "cast-off": .castOff
@@ -14451,28 +14983,70 @@ extension PulsoIcon {
         case "circle-user-round": .circleUserRound
         case "circle-x": .circleX
         case "circles": .circles
+        case "circles-dots": .circlesDots
         case "circles-relation": .circlesRelation
         case "circles-three-plus": .circlesThreePlus
         case "circuit-ammeter": .circuitAmmeter
+        case "circuit-antenna": .circuitAntenna
         case "circuit-battery": .circuitBattery
         case "circuit-board": .circuitBoard
+        case "circuit-breaker": .circuitBreaker
         case "circuit-bulb": .circuitBulb
+        case "circuit-buzzer": .circuitBuzzer
         case "circuit-capacitor": .circuitCapacitor
         case "circuit-capacitor-polarized": .circuitCapacitorPolarized
+        case "circuit-capacitor-variable": .circuitCapacitorVariable
         case "circuit-cell": .circuitCell
         case "circuit-cell-plus": .circuitCellPlus
         case "circuit-changeover": .circuitChangeover
+        case "circuit-crystal": .circuitCrystal
         case "circuit-diode": .circuitDiode
+        case "circuit-diode-schottky": .circuitDiodeSchottky
         case "circuit-diode-zener": .circuitDiodeZener
+        case "circuit-fuse": .circuitFuse
+        case "circuit-galvanometer": .circuitGalvanometer
+        case "circuit-generator": .circuitGenerator
         case "circuit-ground": .circuitGround
+        case "circuit-ground-chassis": .circuitGroundChassis
         case "circuit-ground-digital": .circuitGroundDigital
+        case "circuit-heater": .circuitHeater
         case "circuit-inductor": .circuitInductor
+        case "circuit-inductor-core": .circuitInductorCore
+        case "circuit-junction": .circuitJunction
+        case "circuit-led": .circuitLed
+        case "circuit-microphone": .circuitMicrophone
+        case "circuit-mosfet-n": .circuitMosfetN
+        case "circuit-mosfet-p": .circuitMosfetP
         case "circuit-motor": .circuitMotor
+        case "circuit-ohmmeter": .circuitOhmmeter
+        case "circuit-opamp": .circuitOpamp
+        case "circuit-oscilloscope": .circuitOscilloscope
+        case "circuit-photodiode": .circuitPhotodiode
+        case "circuit-photoresistor": .circuitPhotoresistor
+        case "circuit-potentiometer": .circuitPotentiometer
         case "circuit-pushbutton": .circuitPushbutton
+        case "circuit-pushbutton-nc": .circuitPushbuttonNc
+        case "circuit-relay": .circuitRelay
         case "circuit-resistor": .circuitResistor
+        case "circuit-resistor-iec": .circuitResistorIec
+        case "circuit-resistor-variable": .circuitResistorVariable
+        case "circuit-source-ac": .circuitSourceAc
+        case "circuit-source-current": .circuitSourceCurrent
+        case "circuit-source-dc": .circuitSourceDc
+        case "circuit-speaker": .circuitSpeaker
         case "circuit-switch-closed": .circuitSwitchClosed
+        case "circuit-switch-dpst": .circuitSwitchDpst
         case "circuit-switch-open": .circuitSwitchOpen
+        case "circuit-terminal": .circuitTerminal
+        case "circuit-thermistor": .circuitThermistor
+        case "circuit-thyristor": .circuitThyristor
+        case "circuit-transformer": .circuitTransformer
+        case "circuit-transistor-npn": .circuitTransistorNpn
+        case "circuit-transistor-pnp": .circuitTransistorPnp
+        case "circuit-triac": .circuitTriac
         case "circuit-voltmeter": .circuitVoltmeter
+        case "circuit-wattmeter": .circuitWattmeter
+        case "circuit-wire-crossing": .circuitWireCrossing
         case "citrus": .citrus
         case "city": .city
         case "clap": .clap
@@ -14534,7 +15108,9 @@ extension PulsoIcon {
         case "clock-dollar": .clockDollar
         case "clock-edit": .clockEdit
         case "clock-fading": .clockFading
+        case "clock-flame": .clockFlame
         case "clock-heart": .clockHeart
+        case "clock-key": .clockKey
         case "clock-minus": .clockMinus
         case "clock-off": .clockOff
         case "clock-pause": .clockPause
@@ -14548,6 +15124,7 @@ extension PulsoIcon {
         case "clock-share": .clockShare
         case "clock-shield": .clockShield
         case "clock-sleep": .clockSleep
+        case "clock-spark": .clockSpark
         case "clock-star": .clockStar
         case "clock-stop": .clockStop
         case "clock-user": .clockUser
@@ -14575,9 +15152,11 @@ extension PulsoIcon {
         case "cloud-download": .cloudDownload
         case "cloud-drizzle": .cloudDrizzle
         case "cloud-exclamation": .cloudExclamation
+        case "cloud-flame": .cloudFlame
         case "cloud-fog": .cloudFog
         case "cloud-hail": .cloudHail
         case "cloud-heart": .cloudHeart
+        case "cloud-key": .cloudKey
         case "cloud-lightning": .cloudLightning
         case "cloud-lock": .cloudLock
         case "cloud-lock-open": .cloudLockOpen
@@ -14595,6 +15174,7 @@ extension PulsoIcon {
         case "cloud-search": .cloudSearch
         case "cloud-share": .cloudShare
         case "cloud-snow": .cloudSnow
+        case "cloud-spark": .cloudSpark
         case "cloud-square": .cloudSquare
         case "cloud-star": .cloudStar
         case "cloud-sun": .cloudSun
@@ -14627,6 +15207,7 @@ extension PulsoIcon {
         case "coffee": .coffee
         case "coffee-bean": .coffeeBean
         case "coffee-off": .coffeeOff
+        case "coffee-pin": .coffeePin
         case "coffin": .coffin
         case "cog": .cog
         case "coin-bitcoin": .coinBitcoin
@@ -14654,9 +15235,11 @@ extension PulsoIcon {
         case "columns-3": .columns3
         case "columns-3-cog": .columns3Cog
         case "columns-4": .columns4
+        case "columns-balanced": .columnsBalanced
         case "columns-off": .columnsOff
         case "columns-plus-left": .columnsPlusLeft
         case "columns-plus-right": .columnsPlusRight
+        case "columns-unbalanced": .columnsUnbalanced
         case "combine": .combine
         case "comet": .comet
         case "command": .command
@@ -14679,6 +15262,7 @@ extension PulsoIcon {
         case "confetti-off": .confettiOff
         case "confucius": .confucius
         case "congruent-to": .congruentTo
+        case "conjunction": .conjunction
         case "connect": .connect
         case "connection": .connection
         case "constrained-surface": .constrainedSurface
@@ -14760,6 +15344,7 @@ extension PulsoIcon {
         case "credit-card-refund": .creditCardRefund
         case "credit-card-x": .creditCardX
         case "credit-cards": .creditCards
+        case "creditcard-numbers": .creditcardNumbers
         case "credits": .credits
         case "crib": .crib
         case "cricket": .cricket
@@ -14887,12 +15472,17 @@ extension PulsoIcon {
         case "data-transfer-up": .dataTransferUp
         case "data-transfer-warning": .dataTransferWarning
         case "database": .database
+        case "database-ai": .databaseAi
         case "database-arrow-down": .databaseArrowDown
         case "database-arrow-up": .databaseArrowUp
         case "database-backup": .databaseBackup
+        case "database-bolt": .databaseBolt
+        case "database-cancel": .databaseCancel
         case "database-check": .databaseCheck
+        case "database-code": .databaseCode
         case "database-cog": .databaseCog
         case "database-dollar": .databaseDollar
+        case "database-down": .databaseDown
         case "database-edit": .databaseEdit
         case "database-exclamation": .databaseExclamation
         case "database-export": .databaseExport
@@ -14902,7 +15492,10 @@ extension PulsoIcon {
         case "database-minus": .databaseMinus
         case "database-monitor": .databaseMonitor
         case "database-off": .databaseOff
+        case "database-pause": .databasePause
+        case "database-pin": .databasePin
         case "database-plus": .databasePlus
+        case "database-question": .databaseQuestion
         case "database-restore": .databaseRestore
         case "database-script": .databaseScript
         case "database-script-minus": .databaseScriptMinus
@@ -14914,6 +15507,7 @@ extension PulsoIcon {
         case "database-star": .databaseStar
         case "database-stats": .databaseStats
         case "database-tag": .databaseTag
+        case "database-up": .databaseUp
         case "database-warning": .databaseWarning
         case "database-x": .databaseX
         case "database-zap": .databaseZap
@@ -14947,6 +15541,9 @@ extension PulsoIcon {
         case "device-analytics": .deviceAnalytics
         case "device-camera-phone": .deviceCameraPhone
         case "device-computer-camera-2": .deviceComputerCamera2
+        case "device-desktop-flame": .deviceDesktopFlame
+        case "device-desktop-key": .deviceDesktopKey
+        case "device-desktop-spark": .deviceDesktopSpark
         case "device-heart-monitor": .deviceHeartMonitor
         case "device-imac": .deviceImac
         case "device-imac-bolt": .deviceImacBolt
@@ -14957,7 +15554,9 @@ extension PulsoIcon {
         case "device-imac-dollar": .deviceImacDollar
         case "device-imac-down": .deviceImacDown
         case "device-imac-exclamation": .deviceImacExclamation
+        case "device-imac-flame": .deviceImacFlame
         case "device-imac-heart": .deviceImacHeart
+        case "device-imac-key": .deviceImacKey
         case "device-imac-minus": .deviceImacMinus
         case "device-imac-off": .deviceImacOff
         case "device-imac-pause": .deviceImacPause
@@ -14966,6 +15565,7 @@ extension PulsoIcon {
         case "device-imac-question": .deviceImacQuestion
         case "device-imac-search": .deviceImacSearch
         case "device-imac-share": .deviceImacShare
+        case "device-imac-spark": .deviceImacSpark
         case "device-imac-star": .deviceImacStar
         case "device-imac-up": .deviceImacUp
         case "device-imac-x": .deviceImacX
@@ -14977,7 +15577,12 @@ extension PulsoIcon {
         case "device-ipad-dollar": .deviceIpadDollar
         case "device-ipad-down": .deviceIpadDown
         case "device-ipad-exclamation": .deviceIpadExclamation
+        case "device-ipad-flame": .deviceIpadFlame
         case "device-ipad-heart": .deviceIpadHeart
+        case "device-ipad-horizontal-flame": .deviceIpadHorizontalFlame
+        case "device-ipad-horizontal-key": .deviceIpadHorizontalKey
+        case "device-ipad-horizontal-spark": .deviceIpadHorizontalSpark
+        case "device-ipad-key": .deviceIpadKey
         case "device-ipad-minus": .deviceIpadMinus
         case "device-ipad-off": .deviceIpadOff
         case "device-ipad-pause": .deviceIpadPause
@@ -14986,10 +15591,14 @@ extension PulsoIcon {
         case "device-ipad-question": .deviceIpadQuestion
         case "device-ipad-search": .deviceIpadSearch
         case "device-ipad-share": .deviceIpadShare
+        case "device-ipad-spark": .deviceIpadSpark
         case "device-ipad-star": .deviceIpadStar
         case "device-ipad-up": .deviceIpadUp
         case "device-ipad-x": .deviceIpadX
         case "device-landline-phone": .deviceLandlinePhone
+        case "device-mobile-flame": .deviceMobileFlame
+        case "device-mobile-key": .deviceMobileKey
+        case "device-mobile-spark": .deviceMobileSpark
         case "device-nintendo": .deviceNintendo
         case "device-nintendo-off": .deviceNintendoOff
         case "device-remote": .deviceRemote
@@ -15010,7 +15619,9 @@ extension PulsoIcon {
         case "device-tablet-dollar": .deviceTabletDollar
         case "device-tablet-down": .deviceTabletDown
         case "device-tablet-exclamation": .deviceTabletExclamation
+        case "device-tablet-flame": .deviceTabletFlame
         case "device-tablet-heart": .deviceTabletHeart
+        case "device-tablet-key": .deviceTabletKey
         case "device-tablet-minus": .deviceTabletMinus
         case "device-tablet-off": .deviceTabletOff
         case "device-tablet-pause": .deviceTabletPause
@@ -15019,6 +15630,7 @@ extension PulsoIcon {
         case "device-tablet-question": .deviceTabletQuestion
         case "device-tablet-search": .deviceTabletSearch
         case "device-tablet-share": .deviceTabletShare
+        case "device-tablet-spark": .deviceTabletSpark
         case "device-tablet-speaker": .deviceTabletSpeaker
         case "device-tablet-star": .deviceTabletStar
         case "device-tablet-up": .deviceTabletUp
@@ -15027,6 +15639,9 @@ extension PulsoIcon {
         case "device-usb": .deviceUsb
         case "device-vision-pro": .deviceVisionPro
         case "device-vision-pro-wifi": .deviceVisionProWifi
+        case "device-watch-flame": .deviceWatchFlame
+        case "device-watch-key": .deviceWatchKey
+        case "device-watch-spark": .deviceWatchSpark
         case "device-workstation": .deviceWorkstation
         case "devices": .devices
         case "devices-2": .devices2
@@ -15038,7 +15653,9 @@ extension PulsoIcon {
         case "devices-dollar": .devicesDollar
         case "devices-down": .devicesDown
         case "devices-exclamation": .devicesExclamation
+        case "devices-flame": .devicesFlame
         case "devices-heart": .devicesHeart
+        case "devices-key": .devicesKey
         case "devices-minus": .devicesMinus
         case "devices-off": .devicesOff
         case "devices-pause": .devicesPause
@@ -15049,6 +15666,7 @@ extension PulsoIcon {
         case "devices-question": .devicesQuestion
         case "devices-search": .devicesSearch
         case "devices-share": .devicesShare
+        case "devices-spark": .devicesSpark
         case "devices-star": .devicesStar
         case "devices-up": .devicesUp
         case "devices-x": .devicesX
@@ -15156,6 +15774,7 @@ extension PulsoIcon {
         case "drag-hand-gesture": .dragHandGesture
         case "dragon": .dragon
         case "drama": .drama
+        case "drawbar-trailer": .drawbarTrailer
         case "drawer": .drawer
         case "dress": .dress
         case "dresser": .dresser
@@ -15180,9 +15799,11 @@ extension PulsoIcon {
         case "droplet-dollar": .dropletDollar
         case "droplet-down": .dropletDown
         case "droplet-exclamation": .dropletExclamation
+        case "droplet-flame": .dropletFlame
         case "droplet-half": .dropletHalf
         case "droplet-half-2": .dropletHalf2
         case "droplet-heart": .dropletHeart
+        case "droplet-key": .dropletKey
         case "droplet-minus": .dropletMinus
         case "droplet-off": .dropletOff
         case "droplet-pause": .dropletPause
@@ -15193,6 +15814,7 @@ extension PulsoIcon {
         case "droplet-search": .dropletSearch
         case "droplet-share": .dropletShare
         case "droplet-snow-flake-in": .dropletSnowFlakeIn
+        case "droplet-spark": .dropletSpark
         case "droplet-star": .dropletStar
         case "droplet-up": .dropletUp
         case "droplet-x": .dropletX
@@ -15320,7 +15942,10 @@ extension PulsoIcon {
         case "eye-down": .eyeDown
         case "eye-edit": .eyeEdit
         case "eye-exclamation": .eyeExclamation
+        case "eye-file": .eyeFile
+        case "eye-flame": .eyeFlame
         case "eye-heart": .eyeHeart
+        case "eye-key": .eyeKey
         case "eye-minus": .eyeMinus
         case "eye-off": .eyeOff
         case "eye-pause": .eyePause
@@ -15465,6 +16090,7 @@ extension PulsoIcon {
         case "file-down": .fileDown
         case "file-excel": .fileExcel
         case "file-exclamation-point": .fileExclamationPoint
+        case "file-eye": .fileEye
         case "file-function": .fileFunction
         case "file-gif": .fileGif
         case "file-headphone": .fileHeadphone
@@ -15523,8 +16149,27 @@ extension PulsoIcon {
         case "file-terminal": .fileTerminal
         case "file-text": .fileText
         case "file-text-ai": .fileTextAi
+        case "file-text-bolt": .fileTextBolt
+        case "file-text-cancel": .fileTextCancel
+        case "file-text-check": .fileTextCheck
+        case "file-text-code": .fileTextCode
+        case "file-text-cog": .fileTextCog
+        case "file-text-dollar": .fileTextDollar
+        case "file-text-down": .fileTextDown
+        case "file-text-exclamation": .fileTextExclamation
+        case "file-text-heart": .fileTextHeart
+        case "file-text-minus": .fileTextMinus
+        case "file-text-pause": .fileTextPause
+        case "file-text-pin": .fileTextPin
+        case "file-text-plus": .fileTextPlus
+        case "file-text-question": .fileTextQuestion
+        case "file-text-search": .fileTextSearch
+        case "file-text-share": .fileTextShare
         case "file-text-shield": .fileTextShield
         case "file-text-spark": .fileTextSpark
+        case "file-text-star": .fileTextStar
+        case "file-text-up": .fileTextUp
+        case "file-text-x": .fileTextX
         case "file-tiff": .fileTiff
         case "file-transfer": .fileTransfer
         case "file-type": .fileType
@@ -15572,6 +16217,10 @@ extension PulsoIcon {
         case "film-ai": .filmAi
         case "film-reel": .filmReel
         case "film-script": .filmScript
+        case "filter-2-flame": .filter2Flame
+        case "filter-2-key": .filter2Key
+        case "filter-flame": .filterFlame
+        case "filter-key": .filterKey
         case "filter-list-circle": .filterListCircle
         case "filters": .filters
         case "fingerprint-check": .fingerprintCheck
@@ -15617,7 +16266,9 @@ extension PulsoIcon {
         case "flag-dollar": .flagDollar
         case "flag-down": .flagDown
         case "flag-exclamation": .flagExclamation
+        case "flag-flame": .flagFlame
         case "flag-heart": .flagHeart
+        case "flag-key": .flagKey
         case "flag-minus": .flagMinus
         case "flag-off": .flagOff
         case "flag-pause": .flagPause
@@ -15669,6 +16320,7 @@ extension PulsoIcon {
         case "folder": .folder
         case "folder-ai": .folderAi
         case "folder-archive": .folderArchive
+        case "folder-arrow-right": .folderArrowRight
         case "folder-bolt": .folderBolt
         case "folder-bookmark": .folderBookmark
         case "folder-cancel": .folderCancel
@@ -15683,6 +16335,7 @@ extension PulsoIcon {
         case "folder-dot": .folderDot
         case "folder-down": .folderDown
         case "folder-exclamation": .folderExclamation
+        case "folder-flame": .folderFlame
         case "folder-git": .folderGit
         case "folder-git-2": .folderGit2
         case "folder-heart": .folderHeart
@@ -15710,6 +16363,7 @@ extension PulsoIcon {
         case "folder-search-2": .folderSearch2
         case "folder-share": .folderShare
         case "folder-shield": .folderShield
+        case "folder-spark": .folderSpark
         case "folder-sparkle": .folderSparkle
         case "folder-star": .folderStar
         case "folder-stats": .folderStats
@@ -15828,6 +16482,7 @@ extension PulsoIcon {
         case "garden-hose": .gardenHose
         case "gas": .gas
         case "gas-station-off": .gasStationOff
+        case "gas-station-pin": .gasStationPin
         case "gas-tank": .gasTank
         case "gas-tank-droplet": .gasTankDroplet
         case "gate": .gate
@@ -15835,6 +16490,7 @@ extension PulsoIcon {
         case "gauge-high": .gaugeHigh
         case "gauge-low": .gaugeLow
         case "gauge-off": .gaugeOff
+        case "gaussian-distribution": .gaussianDistribution
         case "gavel": .gavel
         case "gem": .gem
         case "gender-agender": .genderAgender
@@ -15869,6 +16525,7 @@ extension PulsoIcon {
         case "gift": .gift
         case "gift-card": .giftCard
         case "gift-off": .giftOff
+        case "gift-open": .giftOpen
         case "git-branch": .gitBranch
         case "git-branch-check": .gitBranchCheck
         case "git-branch-deleted": .gitBranchDeleted
@@ -16092,8 +16749,10 @@ extension PulsoIcon {
         case "heart-dollar": .heartDollar
         case "heart-down": .heartDown
         case "heart-exclamation": .heartExclamation
+        case "heart-flame": .heartFlame
         case "heart-half": .heartHalf
         case "heart-handshake": .heartHandshake
+        case "heart-key": .heartKey
         case "heart-minus": .heartMinus
         case "heart-off": .heartOff
         case "heart-pause": .heartPause
@@ -16200,7 +16859,10 @@ extension PulsoIcon {
         case "hockey-stick": .hockeyStick
         case "home-alt-slim": .homeAltSlim
         case "home-alt-slim-horiz": .homeAltSlimHoriz
+        case "home-flame": .homeFlame
         case "home-hospital": .homeHospital
+        case "home-key": .homeKey
+        case "home-pin": .homePin
         case "home-simple-door": .homeSimpleDoor
         case "home-table": .homeTable
         case "home-temperature-in": .homeTemperatureIn
@@ -16439,6 +17101,7 @@ extension PulsoIcon {
         case "jpg": .jpg
         case "json": .json
         case "jump-rope": .jumpRope
+        case "jupiter": .jupiter
         case "kanban": .kanban
         case "karate": .karate
         case "kayak": .kayak
@@ -16699,12 +17362,30 @@ extension PulsoIcon {
         case "link": .link
         case "link-2": .link2
         case "link-2-off": .link2Off
+        case "link-bolt": .linkBolt
+        case "link-cancel": .linkCancel
+        case "link-check": .linkCheck
+        case "link-code": .linkCode
+        case "link-cog": .linkCog
+        case "link-dollar": .linkDollar
+        case "link-down": .linkDown
+        case "link-exclamation": .linkExclamation
+        case "link-heart": .linkHeart
         case "link-minus": .linkMinus
+        case "link-pause": .linkPause
+        case "link-pin": .linkPin
         case "link-plus": .linkPlus
+        case "link-question": .linkQuestion
+        case "link-search": .linkSearch
+        case "link-share": .linkShare
         case "link-simple-horizontal-break": .linkSimpleHorizontalBreak
+        case "link-star": .linkStar
+        case "link-up": .linkUp
+        case "link-x": .linkX
         case "link-xmark": .linkXmark
         case "lion": .lion
         case "list": .list
+        case "list-ai": .listAi
         case "list-check": .listCheck
         case "list-checks": .listChecks
         case "list-chevrons-down-up": .listChevronsDownUp
@@ -16744,8 +17425,10 @@ extension PulsoIcon {
         case "loader-3": .loader3
         case "loader-4": .loader4
         case "loader-circle": .loaderCircle
+        case "loader-dense": .loaderDense
         case "loader-pinwheel": .loaderPinwheel
         case "loader-quarter": .loaderQuarter
+        case "loader-slow": .loaderSlow
         case "locate": .locate
         case "locate-fixed": .locateFixed
         case "locate-off": .locateOff
@@ -16758,7 +17441,9 @@ extension PulsoIcon {
         case "location-dollar": .locationDollar
         case "location-down": .locationDown
         case "location-exclamation": .locationExclamation
+        case "location-flame": .locationFlame
         case "location-heart": .locationHeart
+        case "location-key": .locationKey
         case "location-minus": .locationMinus
         case "location-pause": .locationPause
         case "location-pin": .locationPin
@@ -16766,6 +17451,7 @@ extension PulsoIcon {
         case "location-question": .locationQuestion
         case "location-search": .locationSearch
         case "location-share": .locationShare
+        case "location-spark": .locationSpark
         case "location-star": .locationStar
         case "location-up": .locationUp
         case "location-x": .locationX
@@ -16781,6 +17467,7 @@ extension PulsoIcon {
         case "lock-dollar": .lockDollar
         case "lock-down": .lockDown
         case "lock-exclamation": .lockExclamation
+        case "lock-flame": .lockFlame
         case "lock-heart": .lockHeart
         case "lock-keyhole": .lockKeyhole
         case "lock-keyhole-open": .lockKeyholeOpen
@@ -16798,6 +17485,7 @@ extension PulsoIcon {
         case "lock-question": .lockQuestion
         case "lock-search": .lockSearch
         case "lock-share": .lockShare
+        case "lock-spark": .lockSpark
         case "lock-square": .lockSquare
         case "lock-square-rounded": .lockSquareRounded
         case "lock-star": .lockStar
@@ -16829,6 +17517,7 @@ extension PulsoIcon {
         case "luggage-lock": .luggageLock
         case "luggage-off": .luggageOff
         case "lullaby": .lullaby
+        case "lunar-node": .lunarNode
         case "lungs": .lungs
         case "lungs-off": .lungsOff
         case "mac-control-key": .macControlKey
@@ -16858,9 +17547,11 @@ extension PulsoIcon {
         case "mail-exclamation": .mailExclamation
         case "mail-fast": .mailFast
         case "mail-filled": .mailFilled
+        case "mail-flame": .mailFlame
         case "mail-forward": .mailForward
         case "mail-heart": .mailHeart
         case "mail-in": .mailIn
+        case "mail-key": .mailKey
         case "mail-lock": .mailLock
         case "mail-minus": .mailMinus
         case "mail-off": .mailOff
@@ -16898,7 +17589,9 @@ extension PulsoIcon {
         case "map-down": .mapDown
         case "map-east": .mapEast
         case "map-exclamation": .mapExclamation
+        case "map-flame": .mapFlame
         case "map-heart": .mapHeart
+        case "map-key": .mapKey
         case "map-lock": .mapLock
         case "map-minus": .mapMinus
         case "map-north": .mapNorth
@@ -16918,8 +17611,10 @@ extension PulsoIcon {
         case "map-pin-dollar": .mapPinDollar
         case "map-pin-down": .mapPinDown
         case "map-pin-exclamation": .mapPinExclamation
+        case "map-pin-flame": .mapPinFlame
         case "map-pin-heart": .mapPinHeart
         case "map-pin-house": .mapPinHouse
+        case "map-pin-key": .mapPinKey
         case "map-pin-minus": .mapPinMinus
         case "map-pin-minus-inside": .mapPinMinusInside
         case "map-pin-off": .mapPinOff
@@ -16931,6 +17626,7 @@ extension PulsoIcon {
         case "map-pin-question": .mapPinQuestion
         case "map-pin-search": .mapPinSearch
         case "map-pin-share": .mapPinShare
+        case "map-pin-spark": .mapPinSpark
         case "map-pin-square-user": .mapPinSquareUser
         case "map-pin-star": .mapPinStar
         case "map-pin-up": .mapPinUp
@@ -16947,6 +17643,7 @@ extension PulsoIcon {
         case "map-share": .mapShare
         case "map-shield": .mapShield
         case "map-south": .mapSouth
+        case "map-spark": .mapSpark
         case "map-star": .mapStar
         case "map-up": .mapUp
         case "map-west": .mapWest
@@ -17054,6 +17751,7 @@ extension PulsoIcon {
         case "menu-deep": .menuDeep
         case "menu-order": .menuOrder
         case "menu-scale": .menuScale
+        case "mercury": .mercury
         case "merge": .merge
         case "mesh": .mesh
         case "message-2": .message2
@@ -17066,7 +17764,9 @@ extension PulsoIcon {
         case "message-2-dollar": .message2Dollar
         case "message-2-down": .message2Down
         case "message-2-exclamation": .message2Exclamation
+        case "message-2-flame": .message2Flame
         case "message-2-heart": .message2Heart
+        case "message-2-key": .message2Key
         case "message-2-minus": .message2Minus
         case "message-2-off": .message2Off
         case "message-2-pause": .message2Pause
@@ -17075,6 +17775,7 @@ extension PulsoIcon {
         case "message-2-question": .message2Question
         case "message-2-search": .message2Search
         case "message-2-share": .message2Share
+        case "message-2-spark": .message2Spark
         case "message-2-sparkle": .message2Sparkle
         case "message-2-star": .message2Star
         case "message-2-up": .message2Up
@@ -17094,7 +17795,9 @@ extension PulsoIcon {
         case "message-circle-dollar": .messageCircleDollar
         case "message-circle-down": .messageCircleDown
         case "message-circle-exclamation": .messageCircleExclamation
+        case "message-circle-flame": .messageCircleFlame
         case "message-circle-heart": .messageCircleHeart
+        case "message-circle-key": .messageCircleKey
         case "message-circle-minus": .messageCircleMinus
         case "message-circle-more": .messageCircleMore
         case "message-circle-off": .messageCircleOff
@@ -17105,6 +17808,7 @@ extension PulsoIcon {
         case "message-circle-reply": .messageCircleReply
         case "message-circle-search": .messageCircleSearch
         case "message-circle-share": .messageCircleShare
+        case "message-circle-spark": .messageCircleSpark
         case "message-circle-star": .messageCircleStar
         case "message-circle-text": .messageCircleText
         case "message-circle-up": .messageCircleUp
@@ -17116,8 +17820,10 @@ extension PulsoIcon {
         case "message-dollar": .messageDollar
         case "message-down": .messageDown
         case "message-exclamation": .messageExclamation
+        case "message-flame": .messageFlame
         case "message-forward": .messageForward
         case "message-heart": .messageHeart
+        case "message-key": .messageKey
         case "message-language": .messageLanguage
         case "message-minus": .messageMinus
         case "message-pause": .messagePause
@@ -17126,6 +17832,7 @@ extension PulsoIcon {
         case "message-question": .messageQuestion
         case "message-search": .messageSearch
         case "message-share": .messageShare
+        case "message-spark": .messageSpark
         case "message-sparkle": .messageSparkle
         case "message-square": .messageSquare
         case "message-square-chart": .messageSquareChart
@@ -17261,9 +17968,17 @@ extension PulsoIcon {
         case "monkeybar": .monkeybar
         case "moon": .moon
         case "moon-2": .moon2
+        case "moon-first-quarter": .moonFirstQuarter
+        case "moon-full": .moonFull
+        case "moon-last-quarter": .moonLastQuarter
+        case "moon-new": .moonNew
         case "moon-off": .moonOff
         case "moon-sat": .moonSat
         case "moon-star": .moonStar
+        case "moon-waning-crescent": .moonWaningCrescent
+        case "moon-waning-gibbous": .moonWaningGibbous
+        case "moon-waxing-crescent": .moonWaxingCrescent
+        case "moon-waxing-gibbous": .moonWaxingGibbous
         case "mop": .mop
         case "mop-sparkles": .mopSparkles
         case "moped": .moped
@@ -17334,7 +18049,9 @@ extension PulsoIcon {
         case "music-double-note": .musicDoubleNote
         case "music-down": .musicDown
         case "music-exclamation": .musicExclamation
+        case "music-flame": .musicFlame
         case "music-heart": .musicHeart
+        case "music-key": .musicKey
         case "music-minus": .musicMinus
         case "music-note": .musicNote
         case "music-note-plus": .musicNotePlus
@@ -17347,6 +18064,7 @@ extension PulsoIcon {
         case "music-question": .musicQuestion
         case "music-search": .musicSearch
         case "music-share": .musicShare
+        case "music-spark": .musicSpark
         case "music-star": .musicStar
         case "music-up": .musicUp
         case "music-video": .musicVideo
@@ -17366,7 +18084,9 @@ extension PulsoIcon {
         case "navigation-down": .navigationDown
         case "navigation-east": .navigationEast
         case "navigation-exclamation": .navigationExclamation
+        case "navigation-flame": .navigationFlame
         case "navigation-heart": .navigationHeart
+        case "navigation-key": .navigationKey
         case "navigation-minus": .navigationMinus
         case "navigation-north": .navigationNorth
         case "navigation-off": .navigationOff
@@ -17377,6 +18097,7 @@ extension PulsoIcon {
         case "navigation-search": .navigationSearch
         case "navigation-share": .navigationShare
         case "navigation-south": .navigationSouth
+        case "navigation-spark": .navigationSpark
         case "navigation-star": .navigationStar
         case "navigation-top": .navigationTop
         case "navigation-up": .navigationUp
@@ -17388,6 +18109,7 @@ extension PulsoIcon {
         case "needle-thread": .needleThread
         case "neighbourhood": .neighbourhood
         case "nepali-rupee": .nepaliRupee
+        case "neptune": .neptune
         case "network": .network
         case "network-alert": .networkAlert
         case "network-left": .networkLeft
@@ -17422,6 +18144,7 @@ extension PulsoIcon {
         case "notepad-text": .notepadText
         case "notepad-text-dashed": .notepadTextDashed
         case "notes": .notes
+        case "notes-ai": .notesAi
         case "notes-off": .notesOff
         case "notification": .notification
         case "notification-off": .notificationOff
@@ -17433,6 +18156,7 @@ extension PulsoIcon {
         case "number-1-small": .number1Small
         case "number-10": .number10
         case "number-10-small": .number10Small
+        case "number-100-dots": .number100Dots
         case "number-100-small": .number100Small
         case "number-11": .number11
         case "number-11-small": .number11Small
@@ -17580,6 +18304,7 @@ extension PulsoIcon {
         case "open-in-window": .openInWindow
         case "open-select": .openSelect
         case "open-select-hand-gesture": .openSelectHandGesture
+        case "opposition": .opposition
         case "option": .option
         case "orange": .orange
         case "orange-half": .orangeHalf
@@ -17605,6 +18330,7 @@ extension PulsoIcon {
         case "package-minus": .packageMinus
         case "package-off": .packageOff
         case "package-open": .packageOpen
+        case "package-pin": .packagePin
         case "package-plus": .packagePlus
         case "package-search": .packageSearch
         case "package-x": .packageX
@@ -17672,6 +18398,7 @@ extension PulsoIcon {
         case "parking": .parking
         case "parking-meter": .parkingMeter
         case "parking-off": .parkingOff
+        case "parking-pin": .parkingPin
         case "party-popper": .partyPopper
         case "passport": .passport
         case "password": .password
@@ -17717,7 +18444,9 @@ extension PulsoIcon {
         case "pencil-dollar": .pencilDollar
         case "pencil-down": .pencilDown
         case "pencil-exclamation": .pencilExclamation
+        case "pencil-flame": .pencilFlame
         case "pencil-heart": .pencilHeart
+        case "pencil-key": .pencilKey
         case "pencil-line": .pencilLine
         case "pencil-minus": .pencilMinus
         case "pencil-off": .pencilOff
@@ -17729,6 +18458,7 @@ extension PulsoIcon {
         case "pencil-scribble": .pencilScribble
         case "pencil-search": .pencilSearch
         case "pencil-share": .pencilShare
+        case "pencil-spark": .pencilSpark
         case "pencil-sparkles": .pencilSparkles
         case "pencil-star": .pencilStar
         case "pencil-up": .pencilUp
@@ -17775,6 +18505,7 @@ extension PulsoIcon {
         case "percentage-90": .percentage90
         case "perfume-bottle": .perfumeBottle
         case "person-arms-spread": .personArmsSpread
+        case "person-mind-body": .personMindBody
         case "person-simple-circle": .personSimpleCircle
         case "person-simple-tai-chi": .personSimpleTaiChi
         case "person-simple-throw": .personSimpleThrow
@@ -17802,9 +18533,13 @@ extension PulsoIcon {
         case "phone-off": .phoneOff
         case "phone-outgoing": .phoneOutgoing
         case "phone-pause": .phonePause
+        case "phone-pin": .phonePin
         case "phone-plus": .phonePlus
         case "phone-spark": .phoneSpark
         case "phone-x": .phoneX
+        case "photo-compare": .photoCompare
+        case "photo-flame": .photoFlame
+        case "photo-key": .photoKey
         case "physiotherapist": .physiotherapist
         case "pi": .pi
         case "piano": .piano
@@ -17847,6 +18582,7 @@ extension PulsoIcon {
         case "plane-inflight": .planeInflight
         case "plane-landing": .planeLanding
         case "plane-off": .planeOff
+        case "plane-pin": .planePin
         case "plane-takeoff": .planeTakeoff
         case "planet": .planet
         case "planet-off": .planetOff
@@ -17914,6 +18650,7 @@ extension PulsoIcon {
         case "plus": .plus
         case "plus-equal": .plusEqual
         case "plus-minus": .plusMinus
+        case "pluto": .pluto
         case "png": .png
         case "pocket-knife": .pocketKnife
         case "podium": .podium
@@ -17935,7 +18672,9 @@ extension PulsoIcon {
         case "pointer-dollar": .pointerDollar
         case "pointer-down": .pointerDown
         case "pointer-exclamation": .pointerExclamation
+        case "pointer-flame": .pointerFlame
         case "pointer-heart": .pointerHeart
+        case "pointer-key": .pointerKey
         case "pointer-minus": .pointerMinus
         case "pointer-off": .pointerOff
         case "pointer-pause": .pointerPause
@@ -17944,6 +18683,7 @@ extension PulsoIcon {
         case "pointer-question": .pointerQuestion
         case "pointer-search": .pointerSearch
         case "pointer-share": .pointerShare
+        case "pointer-spark": .pointerSpark
         case "pointer-star": .pointerStar
         case "pointer-up": .pointerUp
         case "pointer-x": .pointerX
@@ -18019,6 +18759,7 @@ extension PulsoIcon {
         case "pyramid-off": .pyramidOff
         case "pyramid-plus": .pyramidPlus
         case "qr-code": .qrCode
+        case "qr-code-frame": .qrCodeFrame
         case "qrcode-off": .qrcodeOff
         case "question-mark": .questionMark
         case "queue-pop-in": .queuePopIn
@@ -18189,8 +18930,10 @@ extension PulsoIcon {
         case "road-off": .roadOff
         case "road-sign": .roadSign
         case "robot": .robot
+        case "robot-ai": .robotAi
         case "robot-arm": .robotArm
         case "robot-face": .robotFace
+        case "robot-user": .robotUser
         case "robot-vacuum": .robotVacuum
         case "rocket": .rocket
         case "rocket-off": .rocketOff
@@ -18229,6 +18972,7 @@ extension PulsoIcon {
         case "rotate-cw-sparkle": .rotateCwSparkle
         case "rotate-cw-square": .rotateCwSquare
         case "rotate-dot": .rotateDot
+        case "rotate-key": .rotateKey
         case "rotate-lock": .rotateLock
         case "rotate-rectangle": .rotateRectangle
         case "roulette": .roulette
@@ -18241,6 +18985,7 @@ extension PulsoIcon {
         case "route-scan": .routeScan
         case "route-square": .routeSquare
         case "route-square-2": .routeSquare2
+        case "route-text": .routeText
         case "route-x": .routeX
         case "route-x-2": .routeX2
         case "router": .router
@@ -18293,6 +19038,7 @@ extension PulsoIcon {
         case "satellite": .satellite
         case "satellite-dish": .satelliteDish
         case "satellite-off": .satelliteOff
+        case "saturn": .saturn
         case "saudi-riyal": .saudiRiyal
         case "sausage": .sausage
         case "save": .save
@@ -18333,6 +19079,7 @@ extension PulsoIcon {
         case "school": .school
         case "school-bell": .schoolBell
         case "school-off": .schoolOff
+        case "school-pin": .schoolPin
         case "scissors": .scissors
         case "scissors-line-dashed": .scissorsLineDashed
         case "scissors-off": .scissorsOff
@@ -18390,6 +19137,9 @@ extension PulsoIcon {
         case "selection-off": .selectionOff
         case "selection-plus": .selectionPlus
         case "selective-tool": .selectiveTool
+        case "selector-off": .selectorOff
+        case "self-hosting": .selfHosting
+        case "semi-trailer": .semiTrailer
         case "send": .send
         case "send-2": .send2
         case "send-dollars": .sendDollars
@@ -18430,7 +19180,9 @@ extension PulsoIcon {
         case "settings-dollar": .settingsDollar
         case "settings-down": .settingsDown
         case "settings-exclamation": .settingsExclamation
+        case "settings-flame": .settingsFlame
         case "settings-heart": .settingsHeart
+        case "settings-key": .settingsKey
         case "settings-minus": .settingsMinus
         case "settings-off": .settingsOff
         case "settings-pause": .settingsPause
@@ -18475,9 +19227,11 @@ extension PulsoIcon {
         case "shield-download": .shieldDownload
         case "shield-ellipsis": .shieldEllipsis
         case "shield-eye": .shieldEye
+        case "shield-flame": .shieldFlame
         case "shield-half": .shieldHalf
         case "shield-heart": .shieldHeart
         case "shield-house": .shieldHouse
+        case "shield-key": .shieldKey
         case "shield-keyhole": .shieldKeyhole
         case "shield-loading": .shieldLoading
         case "shield-lock": .shieldLock
@@ -18489,6 +19243,7 @@ extension PulsoIcon {
         case "shield-question-mark": .shieldQuestionMark
         case "shield-search": .shieldSearch
         case "shield-share": .shieldShare
+        case "shield-spark": .shieldSpark
         case "shield-star": .shieldStar
         case "shield-up": .shieldUp
         case "shield-upload": .shieldUpload
@@ -18513,16 +19268,28 @@ extension PulsoIcon {
         case "shopping-bag": .shoppingBag
         case "shopping-bag-arrow-down": .shoppingBagArrowDown
         case "shopping-bag-arrow-up": .shoppingBagArrowUp
+        case "shopping-bag-bolt": .shoppingBagBolt
+        case "shopping-bag-cancel": .shoppingBagCancel
         case "shopping-bag-check": .shoppingBagCheck
+        case "shopping-bag-code": .shoppingBagCode
+        case "shopping-bag-cog": .shoppingBagCog
         case "shopping-bag-discount": .shoppingBagDiscount
+        case "shopping-bag-dollar": .shoppingBagDollar
+        case "shopping-bag-down": .shoppingBagDown
         case "shopping-bag-edit": .shoppingBagEdit
         case "shopping-bag-exclamation": .shoppingBagExclamation
         case "shopping-bag-heart": .shoppingBagHeart
         case "shopping-bag-minus": .shoppingBagMinus
         case "shopping-bag-open": .shoppingBagOpen
+        case "shopping-bag-pause": .shoppingBagPause
+        case "shopping-bag-pin": .shoppingBagPin
         case "shopping-bag-plus": .shoppingBagPlus
         case "shopping-bag-pocket": .shoppingBagPocket
+        case "shopping-bag-question": .shoppingBagQuestion
         case "shopping-bag-search": .shoppingBagSearch
+        case "shopping-bag-share": .shoppingBagShare
+        case "shopping-bag-star": .shoppingBagStar
+        case "shopping-bag-up": .shoppingBagUp
         case "shopping-bag-warning": .shoppingBagWarning
         case "shopping-bag-x": .shoppingBagX
         case "shopping-basket": .shoppingBasket
@@ -18558,7 +19325,9 @@ extension PulsoIcon {
         case "shopping-cart-dollar": .shoppingCartDollar
         case "shopping-cart-down": .shoppingCartDown
         case "shopping-cart-exclamation": .shoppingCartExclamation
+        case "shopping-cart-flame": .shoppingCartFlame
         case "shopping-cart-heart": .shoppingCartHeart
+        case "shopping-cart-key": .shoppingCartKey
         case "shopping-cart-minus": .shoppingCartMinus
         case "shopping-cart-off": .shoppingCartOff
         case "shopping-cart-pause": .shoppingCartPause
@@ -18567,6 +19336,7 @@ extension PulsoIcon {
         case "shopping-cart-question": .shoppingCartQuestion
         case "shopping-cart-search": .shoppingCartSearch
         case "shopping-cart-share": .shoppingCartShare
+        case "shopping-cart-spark": .shoppingCartSpark
         case "shopping-cart-star": .shoppingCartStar
         case "shopping-cart-up": .shoppingCartUp
         case "shopping-cart-x": .shoppingCartX
@@ -18616,7 +19386,9 @@ extension PulsoIcon {
         case "siren": .siren
         case "siren-off": .sirenOff
         case "sitemap": .sitemap
+        case "sitemap-minus": .sitemapMinus
         case "sitemap-off": .sitemapOff
+        case "sitemap-plus": .sitemapPlus
         case "sixteenth-notes": .sixteenthNotes
         case "skateboard": .skateboard
         case "skateboard-off": .skateboardOff
@@ -18702,6 +19474,7 @@ extension PulsoIcon {
         case "snowboarding": .snowboarding
         case "snowflake": .snowflake
         case "snowflake-off": .snowflakeOff
+        case "snowflake-sun": .snowflakeSun
         case "snowman": .snowman
         case "soap": .soap
         case "soap-dispenser-droplet": .soapDispenserDroplet
@@ -18722,11 +19495,14 @@ extension PulsoIcon {
         case "sort-9-0": .sort90
         case "sort-a-z": .sortAZ
         case "sort-ascending-2": .sortAscending2
+        case "sort-ascending-off": .sortAscendingOff
         case "sort-ascending-shapes": .sortAscendingShapes
         case "sort-ascending-small-big": .sortAscendingSmallBig
         case "sort-descending-2": .sortDescending2
+        case "sort-descending-off": .sortDescendingOff
         case "sort-descending-shapes": .sortDescendingShapes
         case "sort-descending-small-big": .sortDescendingSmallBig
+        case "sort-off": .sortOff
         case "sort-z-a": .sortZA
         case "sos": .sos
         case "sound-min": .soundMin
@@ -18819,6 +19595,10 @@ extension PulsoIcon {
         case "square-chevrons-right": .squareChevronsRight
         case "square-chevrons-up": .squareChevronsUp
         case "square-code": .squareCode
+        case "square-corner-bottom-left": .squareCornerBottomLeft
+        case "square-corner-bottom-right": .squareCornerBottomRight
+        case "square-corner-top-left": .squareCornerTopLeft
+        case "square-corner-top-right": .squareCornerTopRight
         case "square-dashed": .squareDashed
         case "square-dashed-bottom": .squareDashedBottom
         case "square-dashed-bottom-code": .squareDashedBottomCode
@@ -19041,6 +19821,7 @@ extension PulsoIcon {
         case "star-plus": .starPlus
         case "star-smile": .starSmile
         case "star-x": .starX
+        case "starburst": .starburst
         case "starfish": .starfish
         case "stars-off": .starsOff
         case "stat-down": .statDown
@@ -19101,6 +19882,7 @@ extension PulsoIcon {
         case "sum-off": .sumOff
         case "summary": .summary
         case "sun": .sun
+        case "sun-arrow-up": .sunArrowUp
         case "sun-dim": .sunDim
         case "sun-electricity": .sunElectricity
         case "sun-high": .sunHigh
@@ -19158,13 +19940,21 @@ extension PulsoIcon {
         case "table": .table
         case "table-2": .table2
         case "table-2-columns": .table2Columns
+        case "table-ai": .tableAi
         case "table-alias": .tableAlias
+        case "table-bolt": .tableBolt
+        case "table-cancel": .tableCancel
         case "table-cells-merge": .tableCellsMerge
         case "table-cells-split": .tableCellsSplit
+        case "table-check": .tableCheck
+        case "table-code": .tableCode
+        case "table-cog": .tableCog
         case "table-column": .tableColumn
         case "table-columns-split": .tableColumnsSplit
         case "table-dashed": .tableDashed
+        case "table-dollar": .tableDollar
         case "table-down": .tableDown
+        case "table-exclamation": .tableExclamation
         case "table-export": .tableExport
         case "table-heart": .tableHeart
         case "table-import": .tableImport
@@ -19172,14 +19962,21 @@ extension PulsoIcon {
         case "table-of-contents": .tableOfContents
         case "table-off": .tableOff
         case "table-options": .tableOptions
+        case "table-pause": .tablePause
+        case "table-pin": .tablePin
         case "table-plus": .tablePlus
         case "table-properties": .tableProperties
+        case "table-question": .tableQuestion
         case "table-row": .tableRow
         case "table-rows": .tableRows
         case "table-rows-split": .tableRowsSplit
+        case "table-search": .tableSearch
         case "table-share": .tableShare
         case "table-shortcut": .tableShortcut
         case "table-spark": .tableSpark
+        case "table-star": .tableStar
+        case "table-up": .tableUp
+        case "table-x": .tableX
         case "tablet": .tablet
         case "tablet-horizontal": .tabletHorizontal
         case "tablet-horizontal-bolt": .tabletHorizontalBolt
@@ -19207,11 +20004,27 @@ extension PulsoIcon {
         case "tabs": .tabs
         case "taco": .taco
         case "tag": .tag
+        case "tag-bolt": .tagBolt
+        case "tag-cancel": .tagCancel
+        case "tag-check": .tagCheck
         case "tag-chevron": .tagChevron
+        case "tag-code": .tagCode
+        case "tag-cog": .tagCog
+        case "tag-dollar": .tagDollar
+        case "tag-down": .tagDown
+        case "tag-exclamation": .tagExclamation
+        case "tag-heart": .tagHeart
         case "tag-minus": .tagMinus
         case "tag-off": .tagOff
+        case "tag-pause": .tagPause
+        case "tag-pin": .tagPin
         case "tag-plus": .tagPlus
+        case "tag-question": .tagQuestion
+        case "tag-search": .tagSearch
+        case "tag-share": .tagShare
+        case "tag-star": .tagStar
         case "tag-starred": .tagStarred
+        case "tag-up": .tagUp
         case "tag-x": .tagX
         case "tags": .tags
         case "tags-chevron-down": .tagsChevronDown
@@ -19250,9 +20063,11 @@ extension PulsoIcon {
         case "tennis-ball": .tennisBall
         case "tent": .tent
         case "tent-off": .tentOff
+        case "tent-pin": .tentPin
         case "tent-tree": .tentTree
         case "terminal": .terminal
         case "terminal-2": .terminal2
+        case "terminal-ai": .terminalAi
         case "test-pipe-2": .testPipe2
         case "test-pipe-off": .testPipeOff
         case "test-tube": .testTube
@@ -19274,6 +20089,7 @@ extension PulsoIcon {
         case "text-cursor": .textCursor
         case "text-cursor-input": .textCursorInput
         case "text-grammar": .textGrammar
+        case "text-height": .textHeight
         case "text-initial": .textInitial
         case "text-orientation": .textOrientation
         case "text-outline": .textOutline
@@ -19292,6 +20108,7 @@ extension PulsoIcon {
         case "text-square": .textSquare
         case "text-t-off": .textTOff
         case "text-to-speech": .textToSpeech
+        case "text-width": .textWidth
         case "text-wrap": .textWrap
         case "text-wrap-column": .textWrapColumn
         case "text-wrap-disabled": .textWrapDisabled
@@ -19377,6 +20194,7 @@ extension PulsoIcon {
         case "tools-kitchen": .toolsKitchen
         case "tools-kitchen-2": .toolsKitchen2
         case "tools-kitchen-2-off": .toolsKitchen2Off
+        case "tools-kitchen-2-pin": .toolsKitchen2Pin
         case "tools-kitchen-3": .toolsKitchen3
         case "tools-kitchen-off": .toolsKitchenOff
         case "tools-off": .toolsOff
@@ -19454,6 +20272,8 @@ extension PulsoIcon {
         case "trash": .trash
         case "trash-off": .trashOff
         case "trash-x": .trashX
+        case "tray-empty": .trayEmpty
+        case "tray-filled": .trayFilled
         case "treadmill": .treadmill
         case "treasure-chest": .treasureChest
         case "treasure-map": .treasureMap
@@ -19486,6 +20306,7 @@ extension PulsoIcon {
         case "triangles": .triangles
         case "triangles-centerline-dashed-horizontal": .trianglesCenterlineDashedHorizontal
         case "triangles-centerline-dashed-vertical": .trianglesCenterlineDashedVertical
+        case "triangular-distribution": .triangularDistribution
         case "trident": .trident
         case "trolley": .trolley
         case "trolley-suitcase": .trolleySuitcase
@@ -19494,6 +20315,7 @@ extension PulsoIcon {
         case "trowel": .trowel
         case "truck": .truck
         case "truck-delivery": .truckDelivery
+        case "truck-delivery-pin": .truckDeliveryPin
         case "truck-electric": .truckElectric
         case "truck-green": .truckGreen
         case "truck-length": .truckLength
@@ -19545,6 +20367,7 @@ extension PulsoIcon {
         case "unfold-vertical": .unfoldVertical
         case "ungroup": .ungroup
         case "unicycle": .unicycle
+        case "uniform-distribution": .uniformDistribution
         case "uninstall": .uninstall
         case "union-alt": .unionAlt
         case "union-horiz-alt": .unionHorizAlt
@@ -19559,10 +20382,12 @@ extension PulsoIcon {
         case "upload-data-window": .uploadDataWindow
         case "upload-square": .uploadSquare
         case "upvote": .upvote
+        case "uranus": .uranus
         case "usb": .usb
         case "usb-c-port": .usbCPort
         case "usb-drive": .usbDrive
         case "user": .user
+        case "user-ai": .userAi
         case "user-arrow-down-left": .userArrowDownLeft
         case "user-arrow-right": .userArrowRight
         case "user-badge-check": .userBadgeCheck
@@ -19584,6 +20409,7 @@ extension PulsoIcon {
         case "user-dollar": .userDollar
         case "user-down": .userDown
         case "user-exclamation": .userExclamation
+        case "user-flame": .userFlame
         case "user-group": .userGroup
         case "user-heart": .userHeart
         case "user-hexagon": .userHexagon
@@ -19618,21 +20444,41 @@ extension PulsoIcon {
         case "user-shield": .userShield
         case "user-smile": .userSmile
         case "user-sound": .userSound
+        case "user-spark": .userSpark
         case "user-star": .userStar
         case "user-switch": .userSwitch
         case "user-up": .userUp
         case "user-x": .userX
         case "users": .users
+        case "users-ai": .usersAi
+        case "users-bolt": .usersBolt
+        case "users-cancel": .usersCancel
+        case "users-check": .usersCheck
+        case "users-code": .usersCode
+        case "users-cog": .usersCog
         case "users-collaboration": .usersCollaboration
+        case "users-dollar": .usersDollar
+        case "users-down": .usersDown
+        case "users-exclamation": .usersExclamation
         case "users-four": .usersFour
+        case "users-heart": .usersHeart
         case "users-minus": .usersMinus
+        case "users-pause": .usersPause
+        case "users-pin": .usersPin
         case "users-plus": .usersPlus
+        case "users-question": .usersQuestion
         case "users-round": .usersRound
         case "users-round-collaboration": .usersRoundCollaboration
+        case "users-search": .usersSearch
+        case "users-share": .usersShare
+        case "users-star": .usersStar
         case "users-three": .usersThree
+        case "users-up": .usersUp
+        case "users-x": .usersX
         case "utensils": .utensils
         case "utensils-crossed": .utensilsCrossed
         case "utility-pole": .utilityPole
+        case "utility-trailer": .utilityTrailer
         case "uv-index": .uvIndex
         case "ux-circle": .uxCircle
         case "vaccine-bottle": .vaccineBottle
@@ -19869,6 +20715,10 @@ extension PulsoIcon {
         case "woman": .woman
         case "wood": .wood
         case "workflow": .workflow
+        case "world-ai": .worldAi
+        case "world-flame": .worldFlame
+        case "world-key": .worldKey
+        case "world-spark": .worldSpark
         case "worm": .worm
         case "wrecking-ball": .wreckingBall
         case "wrench": .wrench

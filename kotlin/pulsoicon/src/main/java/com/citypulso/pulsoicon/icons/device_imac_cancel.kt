@@ -21,8 +21,8 @@ val PulsoIcons.DeviceImacCancel: PulsoIconSpec
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 19f, oy = 19f))
         path("M17 21l4 -4", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
-        path("M12.5 17h-8.5a1 1 0 0 1 -1 -1v-12a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v8", fill = false)
-        path("M3 13h12.5", fill = false)
+        path("M12.5 17h-8.5a1 1 0 0 1 -1 -1v-12a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v8L12.5 12Z")
+        path("M3 13h12.5", role = SolidRole.Line)
         path("M8 21h4.5", fill = false)
         path("M10 17l-.5 4", fill = false)
         path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 19f, oy = 19f))

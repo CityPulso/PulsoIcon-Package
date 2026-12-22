@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandSeagate: PulsoIconSpec? = null
@@ -16,6 +17,10 @@ val PulsoIcons.BrandSeagate: PulsoIconSpec
         path("M3.5 16.5C2 13 6 7.5 12 5.5c4.5-1.5 7.5 0 6.5 2.5-.8 2.2-5 4-7.5 4", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f))
         path("M20.5 7.5C22 11 18 16.5 12 18.5c-4.5 1.5-7.5 0-6.5-2.5.8-2.2 5-4 7.5-4", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M15.13 5.88L17.13 6.25L17.63 6.88L17.63 7.38L17.38 8L16.5 9L15.13 9.88L14.88 9.88L14 10.38L13.63 10.38L13.25 10.63L12.25 10.75L12.13 10.88L10.75 11L9.88 11.63L9.5 11.63L7.88 12.38L6.5 13.25L5 14.75L4.5 15.63L4.5 16L4.38 15.88L4.25 14.25L4.88 12.38L5.88 10.88L7.25 9.38L8.5 8.38L10.63 7.13L11.5 6.88L12.13 6.5L13 6.38L14 6L15 6Z", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f))
+        path("M19.5 8L19.75 8.75L19.75 9.75L19.13 11.63L18.38 12.88L17.5 13.88L15.5 15.63L13.38 16.88L12.5 17.13L11.88 17.5L11 17.63L10 18L9 18L8.88 18.13L8.63 18L7.75 18L6.88 17.75L6.5 17.38L6.38 17.13L6.5 16.25L6.88 15.63L7.5 15L8.88 14.13L9.13 14.13L10 13.63L10.38 13.63L10.75 13.38L11.75 13.25L11.88 13.13L13.25 13L14.13 12.38L14.5 12.38L16.13 11.63L17.5 10.75L19 9.25L19.5 8.38Z", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f))
         path("M3.5 16.5C2 13 6 7.5 12 5.5c4.5-1.5 7.5 0 6.5 2.5-.8 2.2-5 4-7.5 4", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f), fill = false)
+        path("M18.55 7.78L18.5 8L18.05 8.8L17.34 9.55L16.43 10.23L15.39 10.82L14.26 11.31L13.11 11.68L12.01 11.92L11 12", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M20.5 7.5C22 11 18 16.5 12 18.5c-4.5 1.5-7.5 0-6.5-2.5.8-2.2 5-4 7.5-4", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f), fill = false)
+        path("M5.45 16.22L5.5 16L5.95 15.2L6.66 14.45L7.57 13.77L8.61 13.18L9.74 12.69L10.89 12.32L11.99 12.08L13 12", motion = IconMotion(Recipe.Turn, a = 20f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _brandSeagate = it }

@@ -20,7 +20,7 @@ val PulsoIcons.Cheese: PulsoIconSpec
         path("M8 13v.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 8f, oy = 13f))
         path("M11 16v.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 11f, oy = 16f))
     }, solid = {
-        path("M4.519 20.008l16.481 -.008v-3.5a2 2 0 1 1 0 -4v-3.5h-16.722")
+        path("M4.519 20.008l16.481 -.008v-3.5a2 2 0 1 1 0 -4v-3.5h-16.722Z")
         path("M21 9l-9.385 -4.992c-2.512 .12 -4.758 1.42 -6.327 3.425c-1.423 1.82 -2.288 4.221 -2.288 6.854c0 2.117 .56 4.085 1.519 5.721", fill = false)
         path("M15 13v.01", motion = IconMotion(Recipe.Pop, ox = 15f, oy = 13f), role = SolidRole.Line)
         path("M8 13v.01", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 8f, oy = 13f), role = SolidRole.Line)

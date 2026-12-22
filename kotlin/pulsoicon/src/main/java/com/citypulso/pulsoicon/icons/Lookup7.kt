@@ -7,6 +7,50 @@ import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 
 internal fun chunk7(key: String): PulsoIconSpec? = when (key) {
+    "brand-pandas" -> PulsoIcons.BrandPandas
+    "brand-pangolin" -> PulsoIcons.BrandPangolin
+    "brand-pantheon" -> PulsoIcons.BrandPantheon
+    "brand-paperless-ngx" -> PulsoIcons.BrandPaperlessNgx
+    "brand-papers-with-code" -> PulsoIcons.BrandPapersWithCode
+    "brand-paradox-interactive" -> PulsoIcons.BrandParadoxInteractive
+    "brand-paramount-plus" -> PulsoIcons.BrandParamountPlus
+    "brand-parity-substrate" -> PulsoIcons.BrandParitySubstrate
+    "brand-parrot-security" -> PulsoIcons.BrandParrotSecurity
+    "brand-parse-ly" -> PulsoIcons.BrandParseLy
+    "brand-parsinta" -> PulsoIcons.BrandParsinta
+    "brand-passbolt" -> PulsoIcons.BrandPassbolt
+    "brand-pastebin" -> PulsoIcons.BrandPastebin
+    "brand-patreon" -> PulsoIcons.BrandPatreon
+    "brand-payback" -> PulsoIcons.BrandPayback
+    "brand-paychex" -> PulsoIcons.BrandPaychex
+    "brand-payhip" -> PulsoIcons.BrandPayhip
+    "brand-payload-cms" -> PulsoIcons.BrandPayloadCms
+    "brand-payoneer" -> PulsoIcons.BrandPayoneer
+    "brand-paypal" -> PulsoIcons.BrandPaypal
+    "brand-paypay" -> PulsoIcons.BrandPaypay
+    "brand-paysafe" -> PulsoIcons.BrandPaysafe
+    "brand-paytm" -> PulsoIcons.BrandPaytm
+    "brand-pcgamingwiki" -> PulsoIcons.BrandPcgamingwiki
+    "brand-pdm" -> PulsoIcons.BrandPdm
+    "brand-pdq" -> PulsoIcons.BrandPdq
+    "brand-peak-design" -> PulsoIcons.BrandPeakDesign
+    "brand-peanut" -> PulsoIcons.BrandPeanut
+    "brand-peerlist" -> PulsoIcons.BrandPeerlist
+    "brand-pelican" -> PulsoIcons.BrandPelican
+    "brand-peloton" -> PulsoIcons.BrandPeloton
+    "brand-penpot" -> PulsoIcons.BrandPenpot
+    "brand-pepsi" -> PulsoIcons.BrandPepsi
+    "brand-percy" -> PulsoIcons.BrandPercy
+    "brand-perforce" -> PulsoIcons.BrandPerforce
+    "brand-perl" -> PulsoIcons.BrandPerl
+    "brand-perplexity" -> PulsoIcons.BrandPerplexity
+    "brand-persistent" -> PulsoIcons.BrandPersistent
+    "brand-pets-at-home" -> PulsoIcons.BrandPetsAtHome
+    "brand-peugeot" -> PulsoIcons.BrandPeugeot
+    "brand-pfsense" -> PulsoIcons.BrandPfsense
+    "brand-phabricator" -> PulsoIcons.BrandPhabricator
+    "brand-philips-hue" -> PulsoIcons.BrandPhilipsHue
+    "brand-phoenix-framework" -> PulsoIcons.BrandPhoenixFramework
     "brand-phosphor-icons" -> PulsoIcons.BrandPhosphorIcons
     "brand-photobucket" -> PulsoIcons.BrandPhotobucket
     "brand-photocrowd" -> PulsoIcons.BrandPhotocrowd
@@ -363,49 +407,5 @@ internal fun chunk7(key: String): PulsoIconSpec? = when (key) {
     "brand-screencastify" -> PulsoIcons.BrandScreencastify
     "brand-scrimba" -> PulsoIcons.BrandScrimba
     "brand-scrollreveal" -> PulsoIcons.BrandScrollreveal
-    "brand-scylladb" -> PulsoIcons.BrandScylladb
-    "brand-seafile" -> PulsoIcons.BrandSeafile
-    "brand-seagate" -> PulsoIcons.BrandSeagate
-    "brand-searxng" -> PulsoIcons.BrandSearxng
-    "brand-seat" -> PulsoIcons.BrandSeat
-    "brand-seatgeek" -> PulsoIcons.BrandSeatgeek
-    "brand-securityscorecard" -> PulsoIcons.BrandSecurityscorecard
-    "brand-sefaria" -> PulsoIcons.BrandSefaria
-    "brand-selenium" -> PulsoIcons.BrandSelenium
-    "brand-semantic-release" -> PulsoIcons.BrandSemanticRelease
-    "brand-semantic-scholar" -> PulsoIcons.BrandSemanticScholar
-    "brand-semantic-ui-react" -> PulsoIcons.BrandSemanticUiReact
-    "brand-semantic-web" -> PulsoIcons.BrandSemanticWeb
-    "brand-semaphore-ci" -> PulsoIcons.BrandSemaphoreCi
-    "brand-semrush" -> PulsoIcons.BrandSemrush
-    "brand-sencha" -> PulsoIcons.BrandSencha
-    "brand-sennheiser" -> PulsoIcons.BrandSennheiser
-    "brand-sensu" -> PulsoIcons.BrandSensu
-    "brand-sentry" -> PulsoIcons.BrandSentry
-    "brand-sepa" -> PulsoIcons.BrandSepa
-    "brand-sequelize" -> PulsoIcons.BrandSequelize
-    "brand-servbay" -> PulsoIcons.BrandServbay
-    "brand-server-fault" -> PulsoIcons.BrandServerFault
-    "brand-serverless" -> PulsoIcons.BrandServerless
-    "brand-sessionize" -> PulsoIcons.BrandSessionize
-    "brand-setapp" -> PulsoIcons.BrandSetapp
-    "brand-setuptools" -> PulsoIcons.BrandSetuptools
-    "brand-sfml" -> PulsoIcons.BrandSfml
-    "brand-shadcn-ui" -> PulsoIcons.BrandShadcnUi
-    "brand-shadow" -> PulsoIcons.BrandShadow
-    "brand-shanghai-metro" -> PulsoIcons.BrandShanghaiMetro
-    "brand-sharex" -> PulsoIcons.BrandSharex
-    "brand-sharik" -> PulsoIcons.BrandSharik
-    "brand-sharp" -> PulsoIcons.BrandSharp
-    "brand-shazam" -> PulsoIcons.BrandShazam
-    "brand-shell" -> PulsoIcons.BrandShell
-    "brand-shenzhen-metro" -> PulsoIcons.BrandShenzhenMetro
-    "brand-shopee" -> PulsoIcons.BrandShopee
-    "brand-shopify" -> PulsoIcons.BrandShopify
-    "brand-shopware" -> PulsoIcons.BrandShopware
-    "brand-shortcut" -> PulsoIcons.BrandShortcut
-    "brand-showpad" -> PulsoIcons.BrandShowpad
-    "brand-showtime" -> PulsoIcons.BrandShowtime
-    "brand-showwcase" -> PulsoIcons.BrandShowwcase
     else -> null
 }

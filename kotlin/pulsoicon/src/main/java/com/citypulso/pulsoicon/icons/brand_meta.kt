@@ -15,5 +15,5 @@ val PulsoIcons.BrandMeta: PulsoIconSpec
     get() = _brandMeta ?: icon("BrandMeta", "brand-meta", outline = {
         path("M2.5 15.5c0-4 2.5-8.5 5-8.5 3 0 5 5 7 8 1.5 2.2 2.5 2.5 3.5 2.5 2 0 3.5-1.5 3.5-4 0-4-2.5-7.5-5-7.5-2.5 0-4 2.5-6.5 6.5S6.5 18 5 18c-1.5 0-2.5-1-2.5-2.5z", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f))
     }, solid = {
-        path("M2.5 15.5c0-4 2.5-8.5 5-8.5 3 0 5 5 7 8 1.5 2.2 2.5 2.5 3.5 2.5 2 0 3.5-1.5 3.5-4 0-4-2.5-7.5-5-7.5-2.5 0-4 2.5-6.5 6.5S6.5 18 5 18c-1.5 0-2.5-1-2.5-2.5z", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f))
+        path("M2.5 15.5c0-4 2.5-8.5 5-8.5 3 0 5 5 7 8 1.5 2.2 2.5 2.5 3.5 2.5 2 0 3.5-1.5 3.5-4 0-4-2.5-7.5-5-7.5-2.5 0-4 2.5-6.5 6.5S6.5 18 5 18c-1.5 0-2.5-1-2.5-2.5z", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f), fill = false)
     }).also { _brandMeta = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _dentalOff: PulsoIconSpec? = null
@@ -17,8 +18,7 @@ val PulsoIcons.DentalOff: PulsoIconSpec
         path("M12 5.5l3 1.5", motion = IconMotion(Recipe.Draw, d = 0.25f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M19.277 15.281c 0.463 -1.75 0.723 -3.844 0.723 -6.281 c 0 -3.74 -1.908 -5 -4 -5 c -1.423 0 -2.92 0.911 -4 1.5 c -1.074 -0.586 -2.583 -1.5 -4 -1.5", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f), fill = false)
-        path("M5.157 5.153c -0.707 0.784 -1.157 2.017 -1.157 3.847 c 0 4.899 1.056 8.41 2.671 10.537 c 0.573 0.756 1.97 0.521 2.567 -0.236 c 0.398 -0.505 0.819 -1.439 1.262 -2.801 c 0.292 -0.771 0.892 -1.504 1.5 -1.5 c 0.602 0 1.21 0.737 1.5 1.5 c 0.443 1.362 0.864 2.295 1.262 2.8 c 0.597 0.759 2 0.993 2.567 0.237 c 0.305 -0.402 0.59 -0.853 0.852 -1.353", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f), fill = false)
-        path("M12 5.5l3 1.5", motion = IconMotion(Recipe.Draw, d = 0.25f, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
+        path("M19.277 15.281c 0.463 -1.75 0.723 -3.844 0.723 -6.281 c 0 -3.74 -1.908 -5 -4 -5 c -1.423 0 -2.92 0.911 -4 1.5 c -1.074 -0.586 -2.583 -1.5 -4 -1.5L5.157 5.153c -0.707 0.784 -1.157 2.017 -1.157 3.847 c 0 4.899 1.056 8.41 2.671 10.537 c 0.573 0.756 1.97 0.521 2.567 -0.236 c 0.398 -0.505 0.819 -1.439 1.262 -2.801 c 0.292 -0.771 0.892 -1.504 1.5 -1.5 c 0.602 0 1.21 0.737 1.5 1.5 c 0.443 1.362 0.864 2.295 1.262 2.8 c 0.597 0.759 2 0.993 2.567 0.237 c 0.305 -0.402 0.59 -0.853 0.852 -1.353Z", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f))
+        path("M12 5.5l3 1.5", motion = IconMotion(Recipe.Draw, d = 0.25f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _dentalOff = it }

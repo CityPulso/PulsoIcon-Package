@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _sportShoe: PulsoIconSpec? = null
@@ -17,7 +18,9 @@ val PulsoIcons.SportShoe: PulsoIconSpec
         path("M19 18h3", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1f, ox = 20.5f, oy = 18f))
         path("M9.5 22 21.414 9.415A2 2 0 0 0 21.2 6.4l-5.61-4.208A1 1 0 0 0 14 3v2a2 2 0 0 1-1.394 1.906L8.677 8.053A1 1 0 0 0 8 9c-.155 6.393-2.082 9-4 9a2 2 0 0 0 0 4h14", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 20f))
     }, solid = {
-        path("m15 10.42 4.8-5.07", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 20f), fill = false)
+        path("M15 3L17.25 4.75L17.75 5L18.25 5.5L14.13 9.88L14 10.63L14.5 11.25L14.75 11.38L15.63 11.25L19.88 6.75L20.38 7L20.88 7.5L21 7.88L20.88 8.5L11.5 18.5L9 21L4 21L3.38 20.75L3 20L3.25 19.38L4 19L5.13 18.88L6.13 18.25L7 17.38L8 15.5L8.63 13.38L8.63 12.63L8.88 11.75L9 9L10.63 8.63L11.88 8.13L12.75 8L13.88 7.38L14.88 6.13L14.88 5.75L15 5.63Z", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 20f))
+        path("m15 10.42 4.8-5.07", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 20f), role = SolidRole.Cut)
         path("M19 18h3", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1f, ox = 20.5f, oy = 18f), fill = false)
         path("M9.5 22 21.414 9.415A2 2 0 0 0 21.2 6.4l-5.61-4.208A1 1 0 0 0 14 3v2a2 2 0 0 1-1.394 1.906L8.677 8.053A1 1 0 0 0 8 9c-.155 6.393-2.082 9-4 9a2 2 0 0 0 0 4h14", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 20f), fill = false)
+        path("M10.01 21.46L10.52 20.92", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 20f), role = SolidRole.Cut)
     }).also { _sportShoe = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _shoppingBasketBolt: PulsoIconSpec? = null
@@ -19,9 +20,9 @@ val PulsoIcons.ShoppingBasketBolt: PulsoIconSpec
         path("M10 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0")
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker))
     }, solid = {
-        path("M17 10l-2 -6", fill = false)
-        path("M7 10l2 -6", fill = false)
-        path("M13 20h-5.756a3 3 0 0 1 -2.965 -2.544l-1.255 -7.152a2 2 0 0 1 1.977 -2.304h13.999a2 2 0 0 1 1.977 2.304l-.358 2.04", fill = false)
-        path("M10 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0")
+        path("M17 10l-2 -6", role = SolidRole.Line)
+        path("M7 10l2 -6", role = SolidRole.Line)
+        path("M13 20h-5.756a3 3 0 0 1 -2.965 -2.544l-1.255 -7.152a2 2 0 0 1 1.977 -2.304h13.999a2 2 0 0 1 1.977 2.304l-.358 2.04L13 12.344Z")
+        path("M10 14a2 2 0 1 0 4 0a2 2 0 0 0 -4 0", role = SolidRole.Cut)
         path("M19 16l-2 3h4l-2 3", motion = IconMotion(Recipe.Flicker), fill = false)
     }).also { _shoppingBasketBolt = it }

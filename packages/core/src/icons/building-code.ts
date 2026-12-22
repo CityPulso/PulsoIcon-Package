@@ -1,0 +1,16 @@
+import { icon } from "../icon.js";
+
+// Adapted from Tabler Icons "building-code" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
+export const BuildingCode = icon("BuildingCode", "building-code", {
+  nodes: [
+    ["path", { d: "M3 21h6.535" }],
+    ["path", { d: "M9 8l1 0" }],
+    ["path", { d: "M9 12l1 0" }],
+    ["path", { d: "M9 16l1 0" }],
+    ["path", { d: "M14 8l1 0" }],
+    ["path", { d: "M14 12l1 0" }],
+    ["path", { d: "M5 21v-16c0 -1.105 .895 -2 2 -2h10c1.105 0 2 .895 2 2v7" }],
+    ["path", { d: "M20 21l2 -2l-2 -2" }, { r: "slide", x: 1, a: 1.5 }],
+    ["path", { d: "M17 17l-2 2l2 2" }, { r: "slide", x: -1, a: 1.5 }],
+  ],
+});

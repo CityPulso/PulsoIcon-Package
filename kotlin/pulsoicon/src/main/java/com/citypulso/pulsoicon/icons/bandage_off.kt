@@ -21,7 +21,6 @@ val PulsoIcons.BandageOff: PulsoIconSpec
     }, solid = {
         path("M10 12v.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 10f, oy = 12f), role = SolidRole.Line)
         path("M12 14v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 12f, oy = 14f), role = SolidRole.Line)
-        path("M10.513 6.487l 1.987 -1.987 a 4.95 4.95 0 0 1 7 7 l -2.018 2.018", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 12f), fill = false)
-        path("M15.5 15.5l -4 4 a 4.95 4.95 0 0 1 -7 -7 l 4 -4", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 12f))
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
+        path("M10.513 6.487l 1.987 -1.987 a 4.95 4.95 0 0 1 7 7 l -2.018 2.018L15.5 15.5l -4 4 a 4.95 4.95 0 0 1 -7 -7 l 4 -4Z", motion = IconMotion(Recipe.Wobble, a = 6f, ox = 12f, oy = 12f))
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _bandageOff = it }

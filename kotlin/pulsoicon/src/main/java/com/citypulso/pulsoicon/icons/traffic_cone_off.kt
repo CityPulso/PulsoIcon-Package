@@ -21,9 +21,13 @@ val PulsoIcons.TrafficConeOff: PulsoIconSpec
         path("M10.5 6.5l.5 -1.5h2l2 6m2 6l1 3", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M16.05 10.966a5 2.5 0 0 1-8.1 0", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f), role = SolidRole.Line)
-        path("m16.923 14.049 4.48 2.04a1 1 0 0 1 .001 1.831l-8.574 3.9a2 2 0 0 1-1.66 0l-8.574-3.91a1 1 0 0 1 0-1.83l4.484-2.04", fill = false)
-        path("M16.949 14.14a5 2.5 0 1 1-9.9 0L10.063 3.5a2 2 0 0 1 3.874 0z", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f))
-        path("M9.194 6.57a5 2.5 0 0 0 5.61 0", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f), role = SolidRole.Line)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M10 11.38L12.63 14L9.13 14Z", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
+        path("M8.38 16L14.63 16L16.13 17.5L16.63 19L7.38 19Z")
+        path("M4 20h16", fill = false)
+        path("M9.4 10h.6m4 0h.6", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f), fill = false)
+        path("M7.8 15h7.2", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f), fill = false)
+        path("M8.3 15L14.26 15", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f), role = SolidRole.Cut)
+        path("M6 20l3.5 -10.5", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f), fill = false)
+        path("M10.5 6.5l.5 -1.5h2l2 6m2 6l1 3", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 20f), role = SolidRole.Line)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _trafficConeOff = it }

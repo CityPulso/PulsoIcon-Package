@@ -19,11 +19,11 @@ val PulsoIcons.BrandMoleculer: PulsoIconSpec
         circle(18f, 18.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18f, oy = 18.5f))
         path("M12 11.2 14.4 6M8.5 13.4H6M12.9 15.3l2.8 1.6")
     }, solid = {
+        path("M11 12L12 12.38L12.5 13.5L12.13 14.5L11 15L10 14.63L9.5 13.5L9.88 12.5Z", motion = IconMotion(Recipe.Pulse, ox = 11f, oy = 13.5f))
+        path("M18 16.5L19.13 16.88L19.63 17.38L20 18.5L19.63 19.63L19.13 20.13L18 20.5L16.88 20.13L16.38 19.63L16 18.5L16.13 18.38L16.13 17.88L16.63 17.38L16.75 17L17.38 16.63L17.88 16.63Z", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18f, oy = 18.5f))
         circle(11f, 13.5f, 2.5f, motion = IconMotion(Recipe.Pulse, ox = 11f, oy = 13.5f), fill = false)
-        circle(15f, 4.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 15f, oy = 4.5f))
+        circle(15f, 4.5f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 15f, oy = 4.5f), fill = false)
         circle(4.5f, 13f, 1.5f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 4.5f, oy = 13f), fill = false)
-        circle(18f, 18.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18f, oy = 18.5f))
-        path("M12 11.2L14.4 6", fill = false)
-        path("M8.5 13.4H 6", fill = false)
-        path("M12.9 15.3l 2.8 1.6", fill = false)
+        circle(18f, 18.5f, 3f, motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 18f, oy = 18.5f), fill = false)
+        path("M12 11.2 14.4 6M8.5 13.4H6M12.9 15.3l2.8 1.6", fill = false)
     }).also { _brandMoleculer = it }

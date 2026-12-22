@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _pencilAi: PulsoIconSpec? = null
@@ -19,8 +20,8 @@ val PulsoIcons.PencilAi: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.3f))
     }, solid = {
-        path("M17.013 10.987l1.487 -1.487a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4h4l2 -2", fill = false)
-        path("M13.5 6.5l4 4", fill = false)
+        path("M17.013 10.987l1.487 -1.487a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4h4l2 -2L11 18L11 12L17.013 12Z")
+        path("M13.5 6.5l4 4", role = SolidRole.Line)
         path("M14 21v-4a2 2 0 1 1 4 0v4", motion = IconMotion(Recipe.Draw), fill = false)
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.3f), fill = false)

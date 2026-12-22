@@ -9,11 +9,4 @@ export const CurrencyYenOff = icon("CurrencyYenOff", "currency-yen-off", {
     ["path", { d: "M8 13h5" }, { r: "flip", o: [12, 12] }],
     ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15 }],
   ],
-  solid: [
-    ["path", { d: "M12 12v8", fill: "none" }, { r: "flip", o: [12, 12] }],
-    ["path", { d: "m6 4 6 8 6-8", fill: "none" }, { r: "flip", o: [12, 12] }],
-    ["path", { d: "M8 13h8", fill: "none" }, { r: "flip", o: [12, 12] }],
-    ["path", { d: "M8 17h8", fill: "none" }, { r: "flip", o: [12, 12] }],
-    ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.15 }, "line"],
-  ],
 });

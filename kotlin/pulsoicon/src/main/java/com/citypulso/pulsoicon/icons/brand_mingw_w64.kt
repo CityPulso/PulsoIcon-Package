@@ -18,8 +18,12 @@ val PulsoIcons.BrandMingwW64: PulsoIconSpec
         path("M12 14.5 15 17.5 12 20.5 9 17.5z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 12f, oy = 17.5f))
         path("M6.5 9 9.5 12 6.5 15 3.5 12z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 6.5f, oy = 12f))
     }, solid = {
-        path("M12 3.5 15 6.5 12 9.5 9 6.5z", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 6.5f))
+        path("M12 4.88L13.63 6.5L12 8.13L10.38 6.5Z", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 6.5f))
+        path("M6.5 10.38L8.13 12L6.5 13.63L4.88 12Z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 6.5f, oy = 12f))
+        path("M17.5 10.38L19.13 12L17.5 13.63L15.88 12Z", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 17.5f, oy = 12f))
+        path("M12 15.88L13.63 17.5L12 19.13L10.38 17.5Z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 12f, oy = 17.5f))
+        path("M12 3.5 15 6.5 12 9.5 9 6.5z", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 6.5f), fill = false)
         path("M17.5 9 20.5 12 17.5 15 14.5 12z", motion = IconMotion(Recipe.Pop, d = 0.08f, ox = 17.5f, oy = 12f), fill = false)
-        path("M12 14.5 15 17.5 12 20.5 9 17.5z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 12f, oy = 17.5f))
+        path("M12 14.5 15 17.5 12 20.5 9 17.5z", motion = IconMotion(Recipe.Pop, d = 0.16f, ox = 12f, oy = 17.5f), fill = false)
         path("M6.5 9 9.5 12 6.5 15 3.5 12z", motion = IconMotion(Recipe.Pop, d = 0.24f, ox = 6.5f, oy = 12f), fill = false)
     }).also { _brandMingwW64 = it }

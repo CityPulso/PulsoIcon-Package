@@ -18,10 +18,11 @@ val PulsoIcons.PushPinSimpleOff: PulsoIconSpec
         path("M12 15v7", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f))
         path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M8 3h 8", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
-        path("M9 3L7.5 15", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
-        path("M15 3l 1.5 12", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
-        path("M4 15h 16", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
-        path("M12 15v7", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
-        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M9.88 4L14.13 4L14.13 4.75L14.25 4.88L14.25 5.75L14.38 5.88L14.38 6.75L14.5 6.88L14.5 7.75L14.63 7.88L14.63 8.75L14.75 8.88L14.75 9.63L14.88 9.75L14.88 10.63L15 10.75L15 11.63L15.13 11.75L15.13 12.63L15.25 12.75L15.38 14L9.38 8L9.63 5.88L9.75 5.75Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f))
+        path("M9.13 10.5L12.63 14L8.63 14Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f))
+        path("M8 3h8M15 3l1.5 12M16.5 15H20M4 15h9.5M9 3l-.55 4.4M8.16 9.7 7.5 15", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), fill = false)
+        path("M8.51 6.91L8.45 7.4", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M12 15v7", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("m2 2 20 20", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), fill = false)
+        path("M9.02 9.02L14.11 14.11", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _pushPinSimpleOff = it }

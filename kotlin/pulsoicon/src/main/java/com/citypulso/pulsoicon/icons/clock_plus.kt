@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _clockPlus: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.ClockPlus: PulsoIconSpec
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 19f, oy = 19f))
         path("M21.92 13.267a10 10 0 1 0-8.653 8.653", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12.001f, oy = 12.001f))
     }, solid = {
-        path("M12 6v6l3.644 1.822", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), fill = false)
+        path("M12 6v6l3.644 1.822", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M16 19h6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 19f, oy = 19f), fill = false)
         path("M19 16v6", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 90f, ox = 19f, oy = 19f), fill = false)
-        path("M21.92 13.267a10 10 0 1 0-8.653 8.653", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12.001f, oy = 12.001f), fill = false)
+        path("M21.92 13.267a10 10 0 1 0-8.653 8.653L13.267 13.267Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12.001f, oy = 12.001f))
     }).also { _clockPlus = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandPrefect: PulsoIconSpec? = null
@@ -17,7 +18,9 @@ val PulsoIcons.BrandPrefect: PulsoIconSpec
         path("M6 3v18l6-4.5V12", motion = IconMotion(Recipe.Draw, d = 0.12f))
         path("M6 12h6", motion = IconMotion(Recipe.Draw, d = 0.24f))
     }, solid = {
+        path("M7 4L17 4L17 11L7 11Z", motion = IconMotion(Recipe.Draw))
+        path("M7 13L11 13L11 16L7 19Z", motion = IconMotion(Recipe.Draw, d = 0.12f))
         path("M6 3h12v9H12", motion = IconMotion(Recipe.Draw), fill = false)
         path("M6 3v18l6-4.5V12", motion = IconMotion(Recipe.Draw, d = 0.12f), fill = false)
-        path("M6 12h6", motion = IconMotion(Recipe.Draw, d = 0.24f), fill = false)
+        path("M6 12h6", motion = IconMotion(Recipe.Draw, d = 0.24f), role = SolidRole.Cut)
     }).also { _brandPrefect = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandCbc: PulsoIconSpec? = null
@@ -20,13 +21,19 @@ val PulsoIcons.BrandCbc: PulsoIconSpec
         path("M7.5 15a3 3 0 0 1 0-6z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 7.5f, oy = 12f))
         path("M5.5 5.5h.01M18.5 5.5h.01M5.5 18.5h.01M18.5 18.5h.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M12 5.5L13.13 5.88L13.63 6.5L10.38 6.5L10.88 5.88Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 7.5f))
+        path("M6.38 10.38L6.5 10.38L6.5 13.63L5.88 13.13L5.5 12L5.88 10.88Z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 7.5f, oy = 12f))
+        path("M17.5 10.38L18.13 10.88L18.5 12L18.13 13.13L17.63 13.63L17.5 13.63Z", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 16.5f, oy = 12f))
+        path("M12 10.5L13 10.88L13.5 12L13.13 13L12 13.5L11 13.13L10.5 12L10.88 11Z", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 12f))
+        path("M10.38 17.5L13.63 17.5L13.63 17.63L13.13 18.13L12 18.5L10.88 18.13Z", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 16.5f))
         circle(12f, 12f, 2.5f, motion = IconMotion(Recipe.Pop, ox = 12f, oy = 12f), fill = false)
-        path("M9 7.5a3 3 0 0 1 6 0z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 7.5f))
+        path("M9 7.5a3 3 0 0 1 6 0z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 7.5f), fill = false)
+        path("M12.25 7.5L11.75 7.5", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 7.5f), role = SolidRole.Cut)
         path("M16.5 9a3 3 0 0 1 0 6z", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 16.5f, oy = 12f), fill = false)
-        path("M15 16.5a3 3 0 0 1-6 0z", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 16.5f))
+        path("M16.5 12.25L16.5 11.75", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 16.5f, oy = 12f), role = SolidRole.Cut)
+        path("M15 16.5a3 3 0 0 1-6 0z", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 16.5f), fill = false)
+        path("M11.75 16.5L12.25 16.5", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 12f, oy = 16.5f), role = SolidRole.Cut)
         path("M7.5 15a3 3 0 0 1 0-6z", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 7.5f, oy = 12f), fill = false)
-        path("M5.5 5.5h 0.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 12f, oy = 12f), fill = false)
-        path("M18.5 5.5h 0.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 12f, oy = 12f), fill = false)
-        path("M5.5 18.5h 0.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 12f, oy = 12f), fill = false)
-        path("M18.5 18.5h 0.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 12f, oy = 12f), fill = false)
+        path("M7.5 11.75L7.5 12.25", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 7.5f, oy = 12f), role = SolidRole.Cut)
+        path("M5.5 5.5h.01M18.5 5.5h.01M5.5 18.5h.01M18.5 18.5h.01", motion = IconMotion(Recipe.Pop, d = 0.35f, ox = 12f, oy = 12f), fill = false)
     }).also { _brandCbc = it }

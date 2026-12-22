@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandGiphy: PulsoIconSpec? = null
@@ -17,6 +16,6 @@ val PulsoIcons.BrandGiphy: PulsoIconSpec
         path("M14 2H5v20h14V7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         path("M14 2v2.5h2.5V7H19", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 16.5f, oy = 4.5f))
     }, solid = {
-        path("M14 2H5v20h14V7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
-        path("M14 2v2.5h2.5V7H19", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 16.5f, oy = 4.5f), role = SolidRole.Line)
+        path("M14 2H5v20h14V7L14 7Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
+        path("M14 2v2.5h2.5V7H19", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 16.5f, oy = 4.5f), fill = false)
     }).also { _brandGiphy = it }

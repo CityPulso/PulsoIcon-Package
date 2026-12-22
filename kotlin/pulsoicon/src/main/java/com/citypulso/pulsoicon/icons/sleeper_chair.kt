@@ -17,7 +17,7 @@ val PulsoIcons.SleeperChair: PulsoIconSpec
         rect(3f, 13f, 18f, 4f, 1f, 1f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 17f))
         path("M5 17v3M19 17v3", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 17f))
     }, solid = {
-        path("M3 13V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v6", motion = IconMotion(Recipe.Turn, a = -25f, ox = 3f, oy = 13f))
+        path("M3 13V7a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v6", motion = IconMotion(Recipe.Turn, a = -25f, ox = 3f, oy = 13f), fill = false)
         rect(3f, 13f, 18f, 4f, 1f, 1f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 17f))
         path("M5 17v 3", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 17f), fill = false)
         path("M19 17v 3", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 17f), fill = false)

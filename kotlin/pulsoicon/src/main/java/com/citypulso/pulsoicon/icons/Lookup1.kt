@@ -7,6 +7,15 @@ import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 
 internal fun chunk1(key: String): PulsoIconSpec? = when (key) {
+    "artboard-off" -> PulsoIcons.ArtboardOff
+    "article" -> PulsoIcons.Article
+    "article-medium" -> PulsoIcons.ArticleMedium
+    "article-ny-times" -> PulsoIcons.ArticleNyTimes
+    "article-off" -> PulsoIcons.ArticleOff
+    "asclepius" -> PulsoIcons.Asclepius
+    "aspect-ratio" -> PulsoIcons.AspectRatio
+    "aspect-ratio-off" -> PulsoIcons.AspectRatioOff
+    "assembly" -> PulsoIcons.Assembly
     "assembly-off" -> PulsoIcons.AssemblyOff
     "asset" -> PulsoIcons.Asset
     "asterisk" -> PulsoIcons.Asterisk
@@ -112,6 +121,7 @@ internal fun chunk1(key: String): PulsoIconSpec? = when (key) {
     "barbell" -> PulsoIcons.Barbell
     "barbell-off" -> PulsoIcons.BarbellOff
     "barcode" -> PulsoIcons.Barcode
+    "barcode-bars" -> PulsoIcons.BarcodeBars
     "barcode-off" -> PulsoIcons.BarcodeOff
     "barrel" -> PulsoIcons.Barrel
     "barrel-off" -> PulsoIcons.BarrelOff
@@ -123,6 +133,9 @@ internal fun chunk1(key: String): PulsoIconSpec? = when (key) {
     "baseline-density-large" -> PulsoIcons.BaselineDensityLarge
     "baseline-density-medium" -> PulsoIcons.BaselineDensityMedium
     "baseline-density-small" -> PulsoIcons.BaselineDensitySmall
+    "basket-flame" -> PulsoIcons.BasketFlame
+    "basket-key" -> PulsoIcons.BasketKey
+    "basket-spark" -> PulsoIcons.BasketSpark
     "basketball" -> PulsoIcons.Basketball
     "basketball-court" -> PulsoIcons.BasketballCourt
     "bat" -> PulsoIcons.Bat
@@ -173,6 +186,7 @@ internal fun chunk1(key: String): PulsoIconSpec? = when (key) {
     "bed-double" -> PulsoIcons.BedDouble
     "bed-flat" -> PulsoIcons.BedFlat
     "bed-off" -> PulsoIcons.BedOff
+    "bed-pin" -> PulsoIcons.BedPin
     "bed-ready" -> PulsoIcons.BedReady
     "bed-single" -> PulsoIcons.BedSingle
     "bee" -> PulsoIcons.Bee
@@ -194,7 +208,9 @@ internal fun chunk1(key: String): PulsoIconSpec? = when (key) {
     "bell-electric" -> PulsoIcons.BellElectric
     "bell-exclamation" -> PulsoIcons.BellExclamation
     "bell-filled" -> PulsoIcons.BellFilled
+    "bell-flame" -> PulsoIcons.BellFlame
     "bell-heart" -> PulsoIcons.BellHeart
+    "bell-key" -> PulsoIcons.BellKey
     "bell-minus" -> PulsoIcons.BellMinus
     "bell-off" -> PulsoIcons.BellOff
     "bell-pause" -> PulsoIcons.BellPause
@@ -207,6 +223,7 @@ internal fun chunk1(key: String): PulsoIconSpec? = when (key) {
     "bell-search" -> PulsoIcons.BellSearch
     "bell-share" -> PulsoIcons.BellShare
     "bell-snooze" -> PulsoIcons.BellSnooze
+    "bell-spark" -> PulsoIcons.BellSpark
     "bell-star" -> PulsoIcons.BellStar
     "bell-up" -> PulsoIcons.BellUp
     "bell-x" -> PulsoIcons.BellX
@@ -221,6 +238,7 @@ internal fun chunk1(key: String): PulsoIconSpec? = when (key) {
     "bike" -> PulsoIcons.Bike
     "bike-electric" -> PulsoIcons.BikeElectric
     "bike-off" -> PulsoIcons.BikeOff
+    "bike-pin" -> PulsoIcons.BikePin
     "bin-full" -> PulsoIcons.BinFull
     "bin-half" -> PulsoIcons.BinHalf
     "bin-minus-in" -> PulsoIcons.BinMinusIn
@@ -306,13 +324,27 @@ internal fun chunk1(key: String): PulsoIconSpec? = when (key) {
     "booklet" -> PulsoIcons.Booklet
     "bookmark" -> PulsoIcons.Bookmark
     "bookmark-ai" -> PulsoIcons.BookmarkAi
+    "bookmark-bolt" -> PulsoIcons.BookmarkBolt
+    "bookmark-cancel" -> PulsoIcons.BookmarkCancel
     "bookmark-check" -> PulsoIcons.BookmarkCheck
     "bookmark-circle" -> PulsoIcons.BookmarkCircle
+    "bookmark-code" -> PulsoIcons.BookmarkCode
+    "bookmark-cog" -> PulsoIcons.BookmarkCog
+    "bookmark-dollar" -> PulsoIcons.BookmarkDollar
+    "bookmark-down" -> PulsoIcons.BookmarkDown
     "bookmark-edit" -> PulsoIcons.BookmarkEdit
+    "bookmark-exclamation" -> PulsoIcons.BookmarkExclamation
+    "bookmark-heart" -> PulsoIcons.BookmarkHeart
     "bookmark-minus" -> PulsoIcons.BookmarkMinus
     "bookmark-off" -> PulsoIcons.BookmarkOff
+    "bookmark-pause" -> PulsoIcons.BookmarkPause
+    "bookmark-pin" -> PulsoIcons.BookmarkPin
     "bookmark-plus" -> PulsoIcons.BookmarkPlus
     "bookmark-question" -> PulsoIcons.BookmarkQuestion
+    "bookmark-search" -> PulsoIcons.BookmarkSearch
+    "bookmark-share" -> PulsoIcons.BookmarkShare
+    "bookmark-star" -> PulsoIcons.BookmarkStar
+    "bookmark-up" -> PulsoIcons.BookmarkUp
     "bookmark-x" -> PulsoIcons.BookmarkX
     "bookmarks" -> PulsoIcons.Bookmarks
     "bookmarks-off" -> PulsoIcons.BookmarksOff
@@ -322,6 +354,12 @@ internal fun chunk1(key: String): PulsoIconSpec? = when (key) {
     "boom" -> PulsoIcons.Boom
     "boom-box" -> PulsoIcons.BoomBox
     "boot" -> PulsoIcons.Boot
+    "border-all-open-bottom" -> PulsoIcons.BorderAllOpenBottom
+    "border-all-open-left" -> PulsoIcons.BorderAllOpenLeft
+    "border-all-open-right" -> PulsoIcons.BorderAllOpenRight
+    "border-all-open-top" -> PulsoIcons.BorderAllOpenTop
+    "border-all-split-horizontal" -> PulsoIcons.BorderAllSplitHorizontal
+    "border-all-split-vertical" -> PulsoIcons.BorderAllSplitVertical
     "border-bl" -> PulsoIcons.BorderBl
     "border-bottom" -> PulsoIcons.BorderBottom
     "border-bottom-plus" -> PulsoIcons.BorderBottomPlus
@@ -369,43 +407,5 @@ internal fun chunk1(key: String): PulsoIconSpec? = when (key) {
     "box" -> PulsoIcons.Box
     "box-3d-center" -> PulsoIcons.Box3dCenter
     "box-3d-point" -> PulsoIcons.Box3dPoint
-    "box-3d-three-points" -> PulsoIcons.Box3dThreePoints
-    "box-align-bottom" -> PulsoIcons.BoxAlignBottom
-    "box-align-bottom-left" -> PulsoIcons.BoxAlignBottomLeft
-    "box-align-bottom-right" -> PulsoIcons.BoxAlignBottomRight
-    "box-align-left" -> PulsoIcons.BoxAlignLeft
-    "box-align-right" -> PulsoIcons.BoxAlignRight
-    "box-align-top" -> PulsoIcons.BoxAlignTop
-    "box-align-top-left" -> PulsoIcons.BoxAlignTopLeft
-    "box-align-top-right" -> PulsoIcons.BoxAlignTopRight
-    "box-arrow-down" -> PulsoIcons.BoxArrowDown
-    "box-arrow-up" -> PulsoIcons.BoxArrowUp
-    "box-iso" -> PulsoIcons.BoxIso
-    "box-margin" -> PulsoIcons.BoxMargin
-    "box-model" -> PulsoIcons.BoxModel
-    "box-model-2" -> PulsoIcons.BoxModel2
-    "box-model-2-off" -> PulsoIcons.BoxModel2Off
-    "box-model-off" -> PulsoIcons.BoxModelOff
-    "box-multiple" -> PulsoIcons.BoxMultiple
-    "box-multiple-0" -> PulsoIcons.BoxMultiple0
-    "box-multiple-1" -> PulsoIcons.BoxMultiple1
-    "box-multiple-2" -> PulsoIcons.BoxMultiple2
-    "box-multiple-3" -> PulsoIcons.BoxMultiple3
-    "box-multiple-4" -> PulsoIcons.BoxMultiple4
-    "box-multiple-5" -> PulsoIcons.BoxMultiple5
-    "box-multiple-6" -> PulsoIcons.BoxMultiple6
-    "box-multiple-7" -> PulsoIcons.BoxMultiple7
-    "box-multiple-8" -> PulsoIcons.BoxMultiple8
-    "box-multiple-9" -> PulsoIcons.BoxMultiple9
-    "box-off" -> PulsoIcons.BoxOff
-    "box-padding" -> PulsoIcons.BoxPadding
-    "boxes" -> PulsoIcons.Boxes
-    "boxes-linked" -> PulsoIcons.BoxesLinked
-    "boxing-glove" -> PulsoIcons.BoxingGlove
-    "braces" -> PulsoIcons.Braces
-    "braces-off" -> PulsoIcons.BracesOff
-    "brackets" -> PulsoIcons.Brackets
-    "brackets-angle" -> PulsoIcons.BracketsAngle
-    "brackets-angle-off" -> PulsoIcons.BracketsAngleOff
     else -> null
 }

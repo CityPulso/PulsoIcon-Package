@@ -21,10 +21,11 @@ val PulsoIcons.BrandSnort: PulsoIconSpec
         path("M6.5 7 5 3l4.5 2.5", motion = IconMotion(Recipe.Swing, a = 12f, ox = 6.5f, oy = 6f))
         path("M9.5 10.5h.01")
     }, solid = {
+        path("M16.5 9.5L17 9.75L17.38 9.75L18.25 10.5L18.25 10.75L18.75 11.5L18.88 12.75L19 12.88L18.75 14.5L18.38 15L18.25 15.5L17.38 16.25L17 16.25L16.5 16.5L16 16.25L15.63 16.25L14.75 15.5L14.75 15.25L14.25 14.5L14.13 13.25L14 13.13L14.25 11.5L14.63 11L14.75 10.5L15.63 9.75L16 9.75Z", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 14f, oy = 13f))
         path("M14 7.5A6.5 6.5 0 1 0 13 18", fill = false)
-        ellipse(16.5f, 13f, 3.5f, 4.5f, motion = IconMotion(Recipe.Wobble, a = 8f, ox = 14f, oy = 13f))
-        path("M15.5 12h.01", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 14f, oy = 13f), role = SolidRole.Line)
-        path("M17.5 14h.01", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 14f, oy = 13f), role = SolidRole.Line)
+        ellipse(16.5f, 13f, 3.5f, 4.5f, motion = IconMotion(Recipe.Wobble, a = 8f, ox = 14f, oy = 13f), fill = false)
+        path("M15.5 12h.01", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 14f, oy = 13f), role = SolidRole.Cut)
+        path("M17.5 14h.01", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 14f, oy = 13f), role = SolidRole.Cut)
         path("M6.5 7 5 3l4.5 2.5", motion = IconMotion(Recipe.Swing, a = 12f, ox = 6.5f, oy = 6f), fill = false)
         path("M9.5 10.5h.01", fill = false)
     }).also { _brandSnort = it }

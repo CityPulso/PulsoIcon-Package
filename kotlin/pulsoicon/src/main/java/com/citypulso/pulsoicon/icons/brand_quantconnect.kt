@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandQuantconnect: PulsoIconSpec? = null
@@ -18,7 +17,7 @@ val PulsoIcons.BrandQuantconnect: PulsoIconSpec
         path("M18.5 12a6.5 6.5 0 1 1-6.5-6.5", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f))
         path("M15 12a3 3 0 1 1-3-3", motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M12 2a10 10 0 1 1-10 10h4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
-        path("M18.5 12a6.5 6.5 0 1 1-6.5-6.5", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M15 12a3 3 0 1 1-3-3", motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M12 2a10 10 0 1 1-10 10h4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M18.5 12a6.5 6.5 0 1 1-6.5-6.5", motion = IconMotion(Recipe.Spin, ox = 12f, oy = 12f), fill = false)
+        path("M15 12a3 3 0 1 1-3-3", motion = IconMotion(Recipe.Spin, d = 0.1f, ox = 12f, oy = 12f), fill = false)
     }).also { _brandQuantconnect = it }

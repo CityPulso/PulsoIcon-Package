@@ -20,9 +20,14 @@ val PulsoIcons.PropellerOff: PulsoIconSpec
         path("M8.664 13c-1.693 .143 -3.213 .52 -4.56 1.128c-1.522 .623 -2.206 2.153 -.852 4.498s3.02 2.517 4.321 1.512c1.2 -.863 2.287 -1.991 3.258 -3.386", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M9 13a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f))
-        path("M14.167 10.5c.722 -1.538 1.156 -3.043 1.303 -4.514c.22 -1.63 -.762 -2.986 -3.47 -2.986s-3.69 1.357 -3.47 2.986c.147 1.471 .581 2.976 1.303 4.514", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f), fill = false)
-        path("M13.169 16.751c.97 1.395 2.057 2.523 3.257 3.386c1.3 1 2.967 .833 4.321 -1.512c1.354 -2.345 .67 -3.874 -.85 -4.498c-1.348 -.608 -2.868 -.985 -4.562 -1.128", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f), fill = false)
+        path("M10.38 11.88L13.13 14.63L12.25 15L12.13 14.88L11.38 14.88L10.75 14.5L10.13 13.63L10.13 12.5L10.38 12.13Z", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f))
+        path("M7.63 14.13L8.13 14.13L8.88 15.5L9.38 16L9.88 16.25L9.88 16.38L9 17.5L7 19.38L6.5 19.63L5.25 19.5L4.63 18.88L3.75 17.38L3.63 17L3.63 15.75L4.25 15.13L4.5 15.13L5.5 14.63L5.88 14.63L6.88 14.25L7.5 14.25Z", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f))
+        path("M14.63 16L18.25 19.63L17.88 19.75L17.5 19.63L16.38 18.88L15 17.5L14.13 16.38Z", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f))
+        path("M10.448 10.432a3 3 0 1 0 4.106 4.143", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f), fill = false)
+        path("M9.07 13.08L9.16 13.97L9.87 15.11L11.01 15.83", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f), role = SolidRole.Cut)
+        path("M12.98 15.76L13.61 15.53L14.08 15.05", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f), role = SolidRole.Cut)
+        path("M14.272 10.272c.66 -1.459 1.058 -2.888 1.198 -4.286c.22 -1.63 -.762 -2.986 -3.47 -2.986c-1.94 0 -3 .696 -3.355 1.69m.697 4.653c.145 .384 .309 .77 .491 1.157", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f), fill = false)
+        path("M13.169 16.751c.97 1.395 2.057 2.523 3.257 3.386c1.02 .789 2.265 .853 3.408 -.288m1.479 -2.493c.492 -1.634 -.19 -2.726 -1.416 -3.229c-.82 -.37 -1.703 -.654 -2.65 -.852", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f), fill = false)
         path("M8.664 13c-1.693 .143 -3.213 .52 -4.56 1.128c-1.522 .623 -2.206 2.153 -.852 4.498s3.02 2.517 4.321 1.512c1.2 -.863 2.287 -1.991 3.258 -3.386", motion = IconMotion(Recipe.Spin, a = 360f, ox = 12.5f, oy = 12.5f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _propellerOff = it }

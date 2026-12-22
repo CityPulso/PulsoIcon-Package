@@ -19,6 +19,7 @@ val PulsoIcons.TextOrientation: PulsoIconSpec
         path("M21 12v4", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f))
         path("M21 12h-4", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f))
     }, solid = {
+        path("M6.13 5L7.38 5.13L8.25 5.63L9.13 6.5L5.5 10.13L4.38 8.88L4 7.88L4 7.13L4.13 7L4.13 6.63L4.63 5.75L5.13 5.38Z", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 9f, oy = 9f))
         path("M9 15l-5 -5c-1.367 -1.367 -1.367 -3.633 0 -5s3.633 -1.367 5 0l5 5", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 9f, oy = 9f), fill = false)
         path("M5.5 11.5l5 -5", motion = IconMotion(Recipe.Tilt, a = 8f, ox = 9f, oy = 9f), fill = false)
         path("M21 12l-9 9", motion = IconMotion(Recipe.Slide, x = 1f, y = -1f, a = 1.5f), fill = false)

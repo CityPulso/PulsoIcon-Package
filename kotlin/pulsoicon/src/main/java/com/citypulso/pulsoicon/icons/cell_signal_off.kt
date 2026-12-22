@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cellSignalOff: PulsoIconSpec? = null
@@ -16,7 +17,6 @@ val PulsoIcons.CellSignalOff: PulsoIconSpec
         path("M20 20h-15.269a.731 .731 0 0 1 -.517 -1.249l7.265 -7.264m2 -2l5.272 -5.272a.731 .731 0 0 1 1.249 .517v11.269", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M20 20h -15.269 a 0.731 0.731 0 0 1 -0.517 -1.249 l 7.265 -7.264", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f))
-        path("M13.479 9.487l 5.272 -5.272 a 0.731 0.731 0 0 1 1.249 0.517 v 11.269", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
+        path("M20 20h -15.269 a 0.731 0.731 0 0 1 -0.517 -1.249 l 7.265 -7.264L13.479 9.487l 5.272 -5.272 a 0.731 0.731 0 0 1 1.249 0.517 v 11.269Z", motion = IconMotion(Recipe.Grow, ox = 12f, oy = 20f))
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _cellSignalOff = it }

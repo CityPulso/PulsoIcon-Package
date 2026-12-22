@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _slice: PulsoIconSpec? = null
@@ -15,5 +16,8 @@ val PulsoIcons.Slice: PulsoIconSpec
     get() = _slice ?: icon("Slice", "slice", outline = {
         path("M11 16.586V19a1 1 0 0 1-1 1H2L18.37 3.63a1 1 0 1 1 3 3l-9.663 9.663a1 1 0 0 1-1.414 0L8 14", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 3f, oy = 19f))
     }, solid = {
+        path("M19.88 4L20 4.13L20.38 4.13L20.88 4.63L20.88 5L21 5.13L20.88 5.25L20.88 5.63L20.5 6.13L11.13 15.5L10.88 15.5L9.38 14L18.88 4.5L19.38 4.13L19.75 4.13Z", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 3f, oy = 19f))
+        path("M8 15.38L10 17.38L10 19L4.38 19Z", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 3f, oy = 19f))
         path("M11 16.586V19a1 1 0 0 1-1 1H2L18.37 3.63a1 1 0 1 1 3 3l-9.663 9.663a1 1 0 0 1-1.414 0L8 14", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 3f, oy = 19f), fill = false)
+        path("M10.8 16.57L10.29 16.29L8.35 14.35", motion = IconMotion(Recipe.Tilt, a = 10f, ox = 3f, oy = 19f), role = SolidRole.Cut)
     }).also { _slice = it }

@@ -16,6 +16,6 @@ val PulsoIcons.Oxygen: PulsoIconSpec
         circle(9f, 12f, 6f, motion = IconMotion(Recipe.Pulse, a = 0.08f, ox = 9f, oy = 12f))
         path("M16 15a2 2 0 1 1 3.5 1.3L16 20h4", motion = IconMotion(Recipe.Float, d = 0.15f, a = 1.5f, ox = 18f, oy = 17f))
     }, solid = {
-        circle(9f, 12f, 6f, motion = IconMotion(Recipe.Pulse, a = 0.08f, ox = 9f, oy = 12f))
+        circle(9f, 12f, 6f, motion = IconMotion(Recipe.Pulse, a = 0.08f, ox = 9f, oy = 12f), fill = false)
         path("M16 15a2 2 0 1 1 3.5 1.3L16 20h4", motion = IconMotion(Recipe.Float, d = 0.15f, a = 1.5f, ox = 18f, oy = 17f), fill = false)
     }).also { _oxygen = it }

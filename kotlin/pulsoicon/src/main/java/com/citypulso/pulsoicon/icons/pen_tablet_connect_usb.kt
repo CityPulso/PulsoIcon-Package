@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _penTabletConnectUsb: PulsoIconSpec? = null
@@ -21,11 +22,11 @@ val PulsoIcons.PenTabletConnectUsb: PulsoIconSpec
         path("M17.6 12L16.5 9H14.575", motion = IconMotion(Recipe.Draw, d = 0.15f))
         path("M22 12C22 11.2469 21.3844 10.6364 20.625 10.6364C19.8656 10.6364 19.25 11.2469 19.25 12C19.25 12.7531 19.8656 13.3636 20.625 13.3636C21.3844 13.3636 22 12.7531 22 12Z", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20.6f, oy = 12f))
     }, solid = {
-        path("M22 7V5C22 3.89543 21.1046 3 20 3H4C2.89543 3 2 3.89543 2 5V19C2 20.1046 2.89543 21 4 21H20C21.1046 21 22 20.1046 22 19V17", fill = false)
-        path("M2 12H6", fill = false)
-        path("M6 3V21", fill = false)
-        path("M19.25 12H11", motion = IconMotion(Recipe.Draw), fill = false)
-        path("M18.7 12L17.875 15H16.225", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
-        path("M17.6 12L16.5 9H14.575", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
-        path("M22 12C22 11.2469 21.3844 10.6364 20.625 10.6364C19.8656 10.6364 19.25 11.2469 19.25 12C19.25 12.7531 19.8656 13.3636 20.625 13.3636C21.3844 13.3636 22 12.7531 22 12Z", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20.6f, oy = 12f))
+        path("M22 7V5C22 3.89543 21.1046 3 20 3H4C2.89543 3 2 3.89543 2 5V19C2 20.1046 2.89543 21 4 21H20C21.1046 21 22 20.1046 22 19V17Z")
+        path("M2 12H6", role = SolidRole.Line)
+        path("M6 3V21", role = SolidRole.Line)
+        path("M19.25 12H11", motion = IconMotion(Recipe.Draw), role = SolidRole.Line)
+        path("M18.7 12L17.875 15H16.225", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M17.6 12L16.5 9H14.575", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M22 12C22 11.2469 21.3844 10.6364 20.625 10.6364C19.8656 10.6364 19.25 11.2469 19.25 12C19.25 12.7531 19.8656 13.3636 20.625 13.3636C21.3844 13.3636 22 12.7531 22 12Z", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 20.6f, oy = 12f), role = SolidRole.Cut)
     }).also { _penTabletConnectUsb = it }

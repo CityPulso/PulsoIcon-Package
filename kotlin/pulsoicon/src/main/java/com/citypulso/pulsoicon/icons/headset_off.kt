@@ -20,9 +20,11 @@ val PulsoIcons.HeadsetOff: PulsoIconSpec
         path("M16.169 12.18c.253 -.115 .534 -.18 .831 -.18h1a2 2 0 0 1 2 2v2m-1.183 2.826c-.25 .112 -.526 .174 -.817 .174h-1a2 2 0 0 1 -2 -2v-2", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 13f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M3 11h 3 a 2 2 0 0 1 2 2 v 3 a 2 2 0 0 1 -2 2 H 5 a 2 2 0 0 1 -2 -2 v -5 Z", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 13f))
-        path("M3 11a 9 9 0 1 1 18 0", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 13f))
-        path("M21 11v 5 a 2 2 0 0 1 -2 2 h -1 a 2 2 0 0 1 -2 -2 v -3 a 2 2 0 0 1 2 -2 h 3 Z", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 13f))
-        path("M21 16v2a4 4 0 0 1-4 4h-5", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M5.88 13L7.13 13L7.5 13.13L7.88 13.5L8 13.88L8 17.13L7.88 17.5L7.5 17.88L7.13 18L5.88 18L5.5 17.88L5.13 17.5L5 17.13L5 13.88L5.13 13.5L5.5 13.13Z", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 13f))
+        path("M4 14v-3c0 -1.953 .7 -3.742 1.862 -5.13m2.182 -1.825a8 8 0 0 1 11.956 6.955v3", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 13f), fill = false)
+        path("M18 19c0 1.657 -2.686 3 -6 3", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), fill = false)
+        path("M4 14a2 2 0 0 1 2 -2h1a2 2 0 0 1 2 2v3a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2v-3", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 13f), fill = false)
+        path("M4.59 12.59L4.89 12.34", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 13f), role = SolidRole.Cut)
+        path("M16.169 12.18c.253 -.115 .534 -.18 .831 -.18h1a2 2 0 0 1 2 2v2m-1.183 2.826c-.25 .112 -.526 .174 -.817 .174h-1a2 2 0 0 1 -2 -2v-2", motion = IconMotion(Recipe.Pulse, a = 0.04f, ox = 12f, oy = 13f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), fill = false)
     }).also { _headsetOff = it }

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _browserMaximize: PulsoIconSpec? = null
@@ -19,9 +20,9 @@ val PulsoIcons.BrowserMaximize: PulsoIconSpec
         path("M16 8l5 -5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 1.2f, ox = 18.5f, oy = 5.5f))
         path("M21 7.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 1.2f, ox = 18.5f, oy = 5.5f))
     }, solid = {
-        path("M4 8h8", fill = false)
-        path("M20 11.5v6.5a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h6.5", fill = false)
-        path("M8 4v4", fill = false)
+        path("M4 8h8", role = SolidRole.Line)
+        path("M20 11.5v6.5a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2h6.5L12.5 11.5Z")
+        path("M8 4v4", role = SolidRole.Line)
         path("M16 8l5 -5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 1.2f, ox = 18.5f, oy = 5.5f), fill = false)
         path("M21 7.5v-4.5h-4.5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 1.2f, ox = 18.5f, oy = 5.5f), fill = false)
     }).also { _browserMaximize = it }

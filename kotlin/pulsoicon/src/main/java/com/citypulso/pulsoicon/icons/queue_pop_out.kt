@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _queuePopOut: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.QueuePopOut: PulsoIconSpec
         path("M16 3h5v5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 1.5f, ox = 18f, oy = 6f))
         path("M21 3l-6 6", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 1.5f, ox = 18f, oy = 6f))
     }, solid = {
-        path("M11 5h-6a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-6", fill = false)
-        path("M3 13h6a2 2 0 0 1 2 2v6", motion = IconMotion(Recipe.Press, ox = 7f, oy = 17f), fill = false)
+        path("M11 5h-6a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-6L11 13Z")
+        path("M3 13h6a2 2 0 0 1 2 2v6", motion = IconMotion(Recipe.Press, ox = 7f, oy = 17f), role = SolidRole.Line)
         path("M16 3h5v5", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 1.5f, ox = 18f, oy = 6f), fill = false)
         path("M21 3l-6 6", motion = IconMotion(Recipe.Slide, d = 0.05f, x = 1f, y = -1f, a = 1.5f, ox = 18f, oy = 6f), fill = false)
     }).also { _queuePopOut = it }

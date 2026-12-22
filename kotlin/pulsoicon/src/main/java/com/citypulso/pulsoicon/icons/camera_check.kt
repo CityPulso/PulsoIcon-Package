@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cameraCheck: PulsoIconSpec? = null
@@ -17,7 +18,8 @@ val PulsoIcons.CameraCheck: PulsoIconSpec
         path("M9 13a3 3 0 1 0 6 0a3 3 0 0 0 -6 0")
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, ox = 18f, oy = 19f))
     }, solid = {
-        path("M11 20h-6a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v4", fill = false)
+        path("M11 20h-6a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v4L11 13Z")
         path("M9 13a3 3 0 1 0 6 0a3 3 0 0 0 -6 0")
+        circle(12f, 13f, 5f, role = SolidRole.Cut)
         path("M15 19l2 2l4 -4", motion = IconMotion(Recipe.Draw, ox = 18f, oy = 19f), fill = false)
     }).also { _cameraCheck = it }

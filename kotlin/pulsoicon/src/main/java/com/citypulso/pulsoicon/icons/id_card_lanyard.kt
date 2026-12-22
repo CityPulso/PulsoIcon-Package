@@ -20,10 +20,13 @@ val PulsoIcons.IdCardLanyard: PulsoIconSpec
         path("m9 2 3 6", motion = IconMotion(Recipe.Fade, ox = 10.5f, oy = 5f))
         circle(12f, 15f, 3f, motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f))
     }, solid = {
+        path("M12 13L13.13 13.38L13.63 13.88L14 15L13.63 16.13L13.13 16.63L12 17L10.88 16.63L10.38 16.13L10 15L10.38 13.88L10.88 13.38Z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f))
+        path("M12 19L12.13 19.13L13.13 19.25L14.13 19.88L14.75 21L9.25 21L9.88 19.88L10.88 19.25L11.88 19.13Z", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f))
         path("M13.5 8h-3", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f), fill = false)
         path("m15 2-1 2h3a2 2 0 012 2v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6a2 2 0 012-2h3", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f), fill = false)
-        path("M16 22a4 4 0 00-8 0", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f))
+        path("M16 22a4 4 0 00-8 0", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f), fill = false)
+        path("M13.53 18.3L12 18L10.47 18.3", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f), role = SolidRole.Cut)
         path("m9 2 3 6", motion = IconMotion(Recipe.Fade, ox = 10.5f, oy = 5f), fill = false)
-        circle(12f, 15f, 3f, motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f))
-        circle(12f, 15f, 5f, motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f), role = SolidRole.Cut)
+        circle(12f, 15f, 3f, motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f), fill = false)
+        path("M13.54 17.51L13.15 17.77L12 18L10.85 17.77L10.46 17.51", motion = IconMotion(Recipe.Swing, a = 8f, ox = 12f, oy = 0f), role = SolidRole.Cut)
     }).also { _idCardLanyard = it }

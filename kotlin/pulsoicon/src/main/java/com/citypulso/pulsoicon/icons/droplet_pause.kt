@@ -17,7 +17,7 @@ val PulsoIcons.DropletPause: PulsoIconSpec
         path("M17 17v5", motion = IconMotion(Recipe.Press, d = 0.1f, ox = 19f, oy = 19.5f))
         path("M21 17v5", motion = IconMotion(Recipe.Press, d = 0.1f, ox = 19f, oy = 19.5f))
     }, solid = {
-        path("M18.952 13.456a6.573 6.573 0 0 0 -.888 -2.579l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546a7.176 7.176 0 0 0 5.517 1.507", fill = false)
+        path("M18.952 13.456a6.573 6.573 0 0 0 -.888 -2.579l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546a7.176 7.176 0 0 0 5.517 1.507L13.019 13.456Z")
         path("M17 17v5", motion = IconMotion(Recipe.Press, d = 0.1f, ox = 19f, oy = 19.5f), fill = false)
         path("M21 17v5", motion = IconMotion(Recipe.Press, d = 0.1f, ox = 19f, oy = 19.5f), fill = false)
     }).also { _dropletPause = it }

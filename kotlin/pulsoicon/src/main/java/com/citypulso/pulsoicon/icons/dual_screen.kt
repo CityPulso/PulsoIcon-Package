@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _dualScreen: PulsoIconSpec? = null
@@ -16,6 +17,9 @@ val PulsoIcons.DualScreen: PulsoIconSpec
         path("M5 4l8 3v15l-8 -3l0 -15", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f))
         path("M13 19h6v-15h-14", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M5 4l8 3v15l-8 -3l0 -15", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f))
+        path("M10.5 5L18 5L18 18L14 18L14 6.75L13.5 6.13Z", motion = IconMotion(Recipe.Draw, d = 0.15f))
+        path("M6 5.5L12 7.75L12 20.5L6 18.25Z", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f))
+        path("M5 4l8 3v15l-8 -3l0 -15", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f), fill = false)
+        path("M6.37 4.51L13 7L13 19", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f), role = SolidRole.Cut)
         path("M13 19h6v-15h-14", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _dualScreen = it }

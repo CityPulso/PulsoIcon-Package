@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _telescope: PulsoIconSpec? = null
@@ -21,11 +22,20 @@ val PulsoIcons.Telescope: PulsoIconSpec
         path("m8 21 3.105-6.21", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f))
         circle(12f, 13f, 2f, motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f))
     }, solid = {
+        path("M19 4.25L19.25 4.25L19.38 4.63L20.38 9L20.75 10L20.75 10.25L19.88 10.5L19.13 10.5L18.63 10.13L17.5 5.88L17.5 5.13L17.63 4.88L18.13 4.5Z", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f))
+        path("M15.38 6.63L15.63 6.63L15.75 7L16 8.5L16.38 9.63L16.38 10.13L13.75 10.63L13 10.13L11.5 10L11.38 10.13L11 10.13L10.13 10.63L9.63 11.13L9.38 11.63L8 11.88L7.75 10.5L7.38 9.5L7.5 9.25L13.5 7.25L13.88 7.25Z", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f))
+        path("M5.25 10L5.5 10.13L6 12.25L5.38 12.5L3.75 12.75L3.25 10.63Z", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f))
+        path("M12 12L12.63 12.25L13 13L12.75 13.63L12 14L11.38 13.75L11 13L11.25 12.38Z", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f))
         path("m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f), fill = false)
         path("m13.56 11.747 4.332-.924", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f), fill = false)
+        path("M13.56 11.75L14.04 11.64", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f), role = SolidRole.Cut)
         path("m16 21-3.105-6.21", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), fill = false)
-        path("M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f))
+        path("M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f), fill = false)
+        path("M16.48 5.94L16.43 5.55", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f), role = SolidRole.Cut)
+        path("M17.58 10.24L16.48 5.94", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f), role = SolidRole.Cut)
         path("m6.158 8.633 1.114 4.456", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), fill = false)
+        path("M6.28 9.1L7.15 12.62", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), role = SolidRole.Cut)
         path("m8 21 3.105-6.21", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 21f), fill = false)
         circle(12f, 13f, 2f, motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f), fill = false)
+        path("M10.04 12.81L10.15 12.23L10.59 11.59L11.23 11.15L12 11L12.77 11.15L13.41 11.59L13.63 11.91", motion = IconMotion(Recipe.Turn, a = -8f, ox = 12f, oy = 13f), role = SolidRole.Cut)
     }).also { _telescope = it }

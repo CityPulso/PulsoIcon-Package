@@ -20,8 +20,10 @@ val PulsoIcons.IceCreamOff: PulsoIconSpec
         path("M8 14.5l4.488 -1.964", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f))
-        path("M17 7A5 5 0 0 0 7 7", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f))
-        path("M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f), fill = false)
+        path("M12 21.5v-4.5", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f), fill = false)
+        path("M8 8v 9 h 8 v -1L16 12v -5 a 4 4 0 0 0 -7.277 -2.294Z", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f))
+        path("M8 10.5l 1.74 -0.76", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M12.53 8.518l 3.47 -1.518", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f), role = SolidRole.Line)
+        path("M8 14.5l4.488 -1.964", motion = IconMotion(Recipe.Sway, a = 4f, ox = 12f, oy = 21f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _iceCreamOff = it }

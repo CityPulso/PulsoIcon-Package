@@ -20,7 +20,7 @@ val PulsoIcons.Gpu: PulsoIconSpec
         circle(16f, 11f, 2f, motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 16f, oy = 11f))
         circle(8f, 11f, 2f, motion = IconMotion(Recipe.Spin, d = 0.12f, a = 360f, ox = 8f, oy = 11f))
     }, solid = {
-        path("M2 17h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H2", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f))
+        path("M2 17h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H2Z", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f))
         path("M2 21V3", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
         path("M7 17v3a1 1 0 0 0 1 1h5a1 1 0 0 0 1-1v-3", motion = IconMotion(Recipe.Press, a = 0.03f, ox = 12f, oy = 12f), fill = false)
         circle(16f, 11f, 2f, motion = IconMotion(Recipe.Spin, d = 0.05f, a = 360f, ox = 16f, oy = 11f), role = SolidRole.Cut)

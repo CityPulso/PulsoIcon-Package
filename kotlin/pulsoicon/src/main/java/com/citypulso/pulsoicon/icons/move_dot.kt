@@ -19,6 +19,7 @@ val PulsoIcons.MoveDot: PulsoIconSpec
         path("m19 9 3 3-3 3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.5f, ox = 20.5f, oy = 12f))
         circle(12f, 12f, 2f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M12 11L12.63 11.25L13 12L12.75 12.63L12 13L11.38 12.75L11 12L11.25 11.38Z", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 12f))
         path("m9 5 3-3 3 3", motion = IconMotion(Recipe.Slide, y = -1f, a = 1.5f, ox = 12f, oy = 3.5f), fill = false)
         path("m9 19 3 3 3-3", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 20.5f), fill = false)
         path("m5 9-3 3 3 3", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.5f, ox = 3.5f, oy = 12f), fill = false)

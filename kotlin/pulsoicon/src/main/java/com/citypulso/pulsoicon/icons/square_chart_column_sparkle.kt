@@ -20,9 +20,10 @@ val PulsoIcons.SquareChartColumnSparkle: PulsoIconSpec
         path("M16 17v-3", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 16f, oy = 17f))
         path("M18 2c.5 2.5 1.5 3.5 4 4-2.5.5-3.5 1.5-4 4-.5-2.5-1.5-3.5-4-4 2.5-.5 3.5-1.5 4-4z", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 18f, oy = 6f))
     }, solid = {
-        path("M11 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 12f))
-        path("M8 17v-3", motion = IconMotion(Recipe.Grow, ox = 8f, oy = 17f), role = SolidRole.Line)
-        path("M12 17v-7", motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 12f, oy = 17f), role = SolidRole.Line)
-        path("M16 17v-3", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 16f, oy = 17f), role = SolidRole.Line)
+        path("M4.88 4L10.88 4L10.88 11L11 11.13L11 12L8.88 13.38L8.25 13L7.75 13L7.13 13.5L7 13.75L7 17.25L7.13 17.5L7.75 18L8.25 18L8.88 17.5L9 17.25L9 13.75L11 12.5L11 17.25L11.75 18L12.5 17.88L13 17.25L13 13.13L15.63 13.13L15 13.75L15 17.25L15.75 18L16.5 17.88L17 17.25L17 13.75L16.38 13.13L20 13.13L20 19.13L19.88 19.5L19.5 19.88L19.13 20L4.88 20L4.5 19.88L4.13 19.5L4 19.13L4 4.88L4.13 4.5L4.5 4.13Z", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 12f))
+        path("M11 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 12f), fill = false)
+        path("M8 17v-3", motion = IconMotion(Recipe.Grow, ox = 8f, oy = 17f), role = SolidRole.Cut)
+        path("M12 17v-7", motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 12f, oy = 17f), role = SolidRole.Cut)
+        path("M16 17v-3", motion = IconMotion(Recipe.Grow, d = 0.16f, ox = 16f, oy = 17f), role = SolidRole.Cut)
         path("M18 2c.5 2.5 1.5 3.5 4 4-2.5.5-3.5 1.5-4 4-.5-2.5-1.5-3.5-4-4 2.5-.5 3.5-1.5 4-4z", motion = IconMotion(Recipe.Twinkle, d = 0.2f, ox = 18f, oy = 6f))
     }).also { _squareChartColumnSparkle = it }

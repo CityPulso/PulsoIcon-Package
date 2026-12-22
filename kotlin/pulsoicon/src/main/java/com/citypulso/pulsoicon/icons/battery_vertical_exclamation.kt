@@ -17,6 +17,7 @@ val PulsoIcons.BatteryVerticalExclamation: PulsoIconSpec
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.2f))
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.4f, ox = 19f, oy = 22f))
     }, solid = {
+        path("M11 5L13 5L13.75 5.88L14 6L15.13 6L15.5 6.13L15.88 6.5L16 6.88L16 12.25L16.5 12.88L17.25 13.13L16.88 13.25L16.25 13.88L16 14.38L16 14.88L15.88 15L15.88 19.63L15.25 19L8.88 19L8.5 18.88L8.13 18.5L8 18.13L8 6.88L8.13 6.5L8.5 6.13L8.88 6L10 6Z", motion = IconMotion(Recipe.Draw))
         path("M17 12v-5c0 -1.105 -.895 -2 -2 -2h-.5c-.276 0 -.5 -.224 -.5 -.5s-.224 -.5 -.5 -.5h-3c-.276 0 -.5 .224 -.5 .5s-.224 .5 -.5 .5h-.5c-1.105 0 -2 .895 -2 2v11c0 1.105 .895 2 2 2h6", motion = IconMotion(Recipe.Draw), fill = false)
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.4f, ox = 19f, oy = 22f), fill = false)

@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cpuAi: PulsoIconSpec? = null
@@ -32,7 +33,7 @@ val PulsoIcons.CpuAi: PulsoIconSpec
     }, solid = {
         path("M12 20v2", motion = IconMotion(Recipe.Grow, d = 0.14f, ox = 12f, oy = 21f), fill = false)
         path("M12 2v2", motion = IconMotion(Recipe.Grow, d = 0.05f, ox = 12f, oy = 3f), fill = false)
-        path("M16 9v6", fill = false)
+        path("M16 9v6", role = SolidRole.Line)
         path("M17 20v2", motion = IconMotion(Recipe.Grow, d = 0.17f, ox = 17f, oy = 21f), fill = false)
         path("M17 2v2", motion = IconMotion(Recipe.Grow, d = 0.08f, ox = 17f, oy = 3f), fill = false)
         path("M2 12h2", motion = IconMotion(Recipe.GrowX, d = 0.1f, ox = 3f, oy = 12f), fill = false)
@@ -43,7 +44,7 @@ val PulsoIcons.CpuAi: PulsoIconSpec
         path("M20 7h2", motion = IconMotion(Recipe.GrowX, d = 0.25f, ox = 21f, oy = 7f), fill = false)
         path("M7 20v2", motion = IconMotion(Recipe.Grow, d = 0.2f, ox = 7f, oy = 21f), fill = false)
         path("M7 2v2", motion = IconMotion(Recipe.Grow, d = 0.11f, ox = 7f, oy = 3f), fill = false)
-        path("M8 13h4", motion = IconMotion(Recipe.Stamp, d = 0.3f, a = 0.3f, ox = 10f, oy = 12f), fill = false)
-        path("M8 15v-4a2 2 0 014 0v4", motion = IconMotion(Recipe.Stamp, d = 0.3f, a = 0.3f, ox = 10f, oy = 12f), fill = false)
-        rect(4f, 4f, 16f, 16f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M8 13h4", motion = IconMotion(Recipe.Stamp, d = 0.3f, a = 0.3f, ox = 10f, oy = 12f), role = SolidRole.Line)
+        path("M8 15v-4a2 2 0 014 0v4", motion = IconMotion(Recipe.Stamp, d = 0.3f, a = 0.3f, ox = 10f, oy = 12f), role = SolidRole.Line)
+        rect(4f, 4f, 16f, 16f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
     }).also { _cpuAi = it }

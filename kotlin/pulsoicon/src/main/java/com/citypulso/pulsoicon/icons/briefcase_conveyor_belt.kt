@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _briefcaseConveyorBelt: PulsoIconSpec? = null
@@ -26,6 +27,6 @@ val PulsoIcons.BriefcaseConveyorBelt: PulsoIconSpec
         path("M18 20v2", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 180f, ox = 18f, oy = 21f), fill = false)
         path("M21 20H3", motion = IconMotion(Recipe.GrowX, ox = 12f, oy = 20f), fill = false)
         path("M6 20v2", motion = IconMotion(Recipe.Spin, d = 0.15f, a = 180f, ox = 6f, oy = 21f), fill = false)
-        path("M8 16V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v12", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 12f, oy = 9f))
+        path("M8 16V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v12", motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 12f, oy = 9f), role = SolidRole.Line)
         rect(4f, 6f, 16f, 10f, 2f, 2f, motion = IconMotion(Recipe.Slide, x = 1f, a = 2f, ox = 12f, oy = 9f))
     }).also { _briefcaseConveyorBelt = it }

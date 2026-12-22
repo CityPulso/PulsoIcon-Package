@@ -28,7 +28,7 @@ val PulsoIcons.EyeTable: PulsoIconSpec
         path("M12 18h-.011", motion = IconMotion(Recipe.Pop, d = 0.05f, ox = 12f, oy = 18f), role = SolidRole.Line)
         path("M16 18h-.011", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 16f, oy = 18f), role = SolidRole.Line)
         path("M4 3h16", fill = false)
-        path("M5 3v17a1 1 0 0 0 1 1h12a1 1 0 0 0 1 -1v-17")
+        path("M5 3v17a1 1 0 0 0 1 1h12a1 1 0 0 0 1 -1v-17Z")
         path("M14 7h-4", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
         path("M9 15h1", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Line)
         path("M14 15h1", motion = IconMotion(Recipe.Draw, d = 0.3f), role = SolidRole.Line)

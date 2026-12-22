@@ -22,7 +22,7 @@ val PulsoIcons.MailClock: PulsoIconSpec
     }, solid = {
         path("M16 14v2.2l1.6 1", motion = IconMotion(Recipe.Spin, d = 0.1f, a = 360f, ox = 16f, oy = 16f), role = SolidRole.Line)
         path("m22 7-.759.484", motion = IconMotion(Recipe.Fade, ox = 21.621f, oy = 7.242f), fill = false)
-        path("M6.835 20H4a2 2 0 01-2-2V6a2 2 0 012-2h16a2 2 0 012 2v2", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
-        path("M7.605 10.567 2 7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M6.835 20H4a2 2 0 01-2-2V6a2 2 0 012-2h16a2 2 0 012 2v2L6.835 8Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M7.605 10.567 2 7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), role = SolidRole.Line)
         circle(16f, 16f, 6f, motion = IconMotion(Recipe.Pulse, d = 0.1f, a = 0.05f, ox = 16f, oy = 16f))
     }).also { _mailClock = it }

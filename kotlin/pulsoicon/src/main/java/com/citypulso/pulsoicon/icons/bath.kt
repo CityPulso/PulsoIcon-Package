@@ -19,6 +19,7 @@ val PulsoIcons.Bath: PulsoIconSpec
         path("M7 19v2", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 7f, oy = 20f))
         path("M9 5 7.621 3.621A2.121 2.121 0 0 0 4 5v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 19f))
     }, solid = {
+        path("M5 13L19 13L19 17.13L18.88 17.5L18.5 17.88L18.13 18L5.88 18L5.5 17.88L5.13 17.5L5 17.13Z", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 19f))
         path("M10 4 8 6", motion = IconMotion(Recipe.Drop, d = 0.1f, ox = 9f, oy = 5f), fill = false)
         path("M17 19v2", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 17f, oy = 20f), fill = false)
         path("M2 12h20", fill = false)

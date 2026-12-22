@@ -11,12 +11,4 @@ export const VipOff = icon("VipOff", "vip-off", {
     ["path", { d: "M16 12v-3h2a2 2 0 1 1 0 4h-1" }, { r: "draw", d: 0.16 }],
     ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.2 }],
   ],
-  solid: [
-    ["path", { d: "M3 5h18", fill: "none" }],
-    ["path", { d: "M3 19h18", fill: "none" }],
-    ["path", { d: "M4 9l2 6h1l2 -6", fill: "none" }, { r: "draw" }],
-    ["path", { d: "M12 9v6", fill: "none" }, { r: "draw", d: 0.08 }],
-    ["path", { d: "M16 15v-6h2a2 2 0 1 1 0 4h-2", fill: "none" }, { r: "draw", d: 0.16 }],
-    ["path", { d: "M3 3l18 18" }, { r: "draw", d: 0.2 }, "line"],
-  ],
 });

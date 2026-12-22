@@ -15,5 +15,5 @@ val PulsoIcons.BrandGoogle: PulsoIconSpec
     get() = _brandGoogle ?: icon("BrandGoogle", "brand-google", outline = {
         path("M17.6 6.4A8 8 0 1 0 20 12h-8", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f))
     }, solid = {
-        path("M12 2a9.96 9.96 0 0 1 6.29 2.226a1 1 0 0 1 .04 1.52l-1.51 1.362a1 1 0 0 1 -1.265 .06a6 6 0 1 0 2.103 6.836l.001 -.004h-3.66a1 1 0 0 1 -.992 -.883l-.007 -.117v-2a1 1 0 0 1 1 -1h6.945a1 1 0 0 1 .994 .89c.04 .367 .061 .737 .061 1.11c0 5.523 -4.477 10 -10 10s-10 -4.477 -10 -10s4.477 -10 10 -10z", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f), stroke = false)
+        path("M17.6 6.4A8 8 0 1 0 20 12h-8", motion = IconMotion(Recipe.Redraw, ox = 12f, oy = 12f), fill = false)
     }).also { _brandGoogle = it }

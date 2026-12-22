@@ -16,6 +16,6 @@ val PulsoIcons.AtSign: PulsoIconSpec
         circle(12f, 12f, 4f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 12f))
         path("M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8", motion = IconMotion(Recipe.Spin, a = -360f, ox = 12f, oy = 12f))
     }, solid = {
-        circle(12f, 12f, 4f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 12f))
+        circle(12f, 12f, 4f, motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 12f, oy = 12f), fill = false)
         path("M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8", motion = IconMotion(Recipe.Spin, a = -360f, ox = 12f, oy = 12f), fill = false)
     }).also { _atSign = it }

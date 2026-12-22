@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _arrowLeftFromArc: PulsoIconSpec? = null
@@ -18,7 +17,7 @@ val PulsoIcons.ArrowLeftFromArc: PulsoIconSpec
         path("M17 16l4 -4l-4 -4", motion = IconMotion(Recipe.Shoot, x = 1f, a = 3f, ox = 15f, oy = 12f))
         path("M12 3a9 9 0 1 0 0 18", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M9 12h12", motion = IconMotion(Recipe.Shoot, x = 1f, a = 3f, ox = 15f, oy = 12f), role = SolidRole.Line)
+        path("M9 12h12", motion = IconMotion(Recipe.Shoot, x = 1f, a = 3f, ox = 15f, oy = 12f), fill = false)
         path("M17 16l4 -4l-4 -4", motion = IconMotion(Recipe.Shoot, x = 1f, a = 3f, ox = 15f, oy = 12f), fill = false)
-        path("M12 3a9 9 0 1 0 0 18", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f))
+        path("M12 3a9 9 0 1 0 0 18", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), fill = false)
     }).also { _arrowLeftFromArc = it }

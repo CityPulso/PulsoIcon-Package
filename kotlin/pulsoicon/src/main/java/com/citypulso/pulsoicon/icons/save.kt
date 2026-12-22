@@ -19,6 +19,6 @@ val PulsoIcons.Save: PulsoIconSpec
         path("M7 3v4a1 1 0 0 0 1 1h7", motion = IconMotion(Recipe.Slide, d = 0.05f, y = 1f, a = 1.5f, ox = 11f, oy = 5.5f))
     }, solid = {
         path("M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 12f))
-        path("M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7", motion = IconMotion(Recipe.Pulse, d = 0.15f, a = 0.06f, ox = 12f, oy = 17f), role = SolidRole.Cut)
+        path("M17 21v-7a1 1 0 0 0-1-1H8a1 1 0 0 0-1 1v7", motion = IconMotion(Recipe.Pulse, d = 0.15f, a = 0.06f, ox = 12f, oy = 17f), role = SolidRole.Line)
         path("M7 3v4a1 1 0 0 0 1 1h7", motion = IconMotion(Recipe.Slide, d = 0.05f, y = 1f, a = 1.5f, ox = 11f, oy = 5.5f), role = SolidRole.Line)
     }).also { _save = it }

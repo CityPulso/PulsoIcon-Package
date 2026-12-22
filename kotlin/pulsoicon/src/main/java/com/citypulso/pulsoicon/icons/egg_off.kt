@@ -17,6 +17,7 @@ val PulsoIcons.EggOff: PulsoIconSpec
         path("M20 14.347V14c0-6-4-12-8-12-1.078 0-2.157.436-3.157 1.19", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 14.422f, oy = 8.173f))
         path("M6.206 6.21C4.871 8.4 4 11.2 4 14a8 8 0 0 0 14.568 4.568", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 20f))
     }, solid = {
+        path("M6.5 7.88L17.13 18.5L16.13 19.63L14.25 20.63L13 20.75L12.25 21L11.13 20.88L11 20.75L9.75 20.63L8.75 20L8.25 19.88L6.38 18.13L5.38 16.13L5.25 14.88L5 14.13L5 13.13L5.13 13L5.13 12L5.25 11.88L5.38 10.75L5.63 10.25L5.63 9.88L5.88 9.5L5.88 9.13Z", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 20f))
         path("m2 2 20 20", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 20f), fill = false)
         path("M20 14.347V14c0-6-4-12-8-12-1.078 0-2.157.436-3.157 1.19", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 14.422f, oy = 8.173f), fill = false)
         path("M6.206 6.21C4.871 8.4 4 11.2 4 14a8 8 0 0 0 14.568 4.568", motion = IconMotion(Recipe.Wobble, ox = 12f, oy = 20f), fill = false)

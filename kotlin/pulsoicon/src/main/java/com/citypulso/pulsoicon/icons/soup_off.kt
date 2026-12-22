@@ -20,11 +20,9 @@ val PulsoIcons.SoupOff: PulsoIconSpec
         path("M15 5v3", motion = IconMotion(Recipe.Float, d = 0.2f, ox = 15f, oy = 6f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M11.248 3c.273.1.808.53.747 1.36-.05.83-.938 1.2-.989 2.02-.06.78.333 1.24.727 1.62", motion = IconMotion(Recipe.Float, d = 0.1f, ox = 12f, oy = 6f), fill = false)
-        path("M16.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.725 1.62", motion = IconMotion(Recipe.Float, d = 0.2f, ox = 15f, oy = 6f), fill = false)
-        path("M19.5 12 22 6", motion = IconMotion(Recipe.Float, d = 0.2f, ox = 15f, oy = 6f), fill = false)
-        path("M4 12a1 1 0 00-.99 1.133A9 9 0 0012 21a9 9 0 008.99-7.867A1 1 0 0020 12z", motion = IconMotion(Recipe.Pulse, a = 0.03f, ox = 12f, oy = 15f))
-        path("M6.252 3c.268.1.794.53.745 1.36-.06.83-.923 1.2-.993 2.02-.05.78.338 1.24.735 1.62", motion = IconMotion(Recipe.Float, d = 0.1f, ox = 12f, oy = 6f), fill = false)
-        path("M7 21h10", fill = false)
+        path("M3 19h16", fill = false)
+        path("M15 11h 6 c 0 1.691 -0.525 3.26 -1.42 4.552L17.546 17.584a 7.963 7.963 0 0 1 -4.546 1.416 h -2 a 8 8 0 0 1 -8 -8 h 8Z", motion = IconMotion(Recipe.Pulse, a = 0.03f, ox = 12f, oy = 15f))
+        path("M12 5v3", motion = IconMotion(Recipe.Float, d = 0.1f, ox = 12f, oy = 6f), fill = false)
+        path("M15 5v3", motion = IconMotion(Recipe.Float, d = 0.2f, ox = 15f, oy = 6f), fill = false)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _soupOff = it }

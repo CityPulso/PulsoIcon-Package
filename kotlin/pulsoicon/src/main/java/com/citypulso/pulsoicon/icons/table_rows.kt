@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _tableRows: PulsoIconSpec? = null
@@ -15,13 +16,12 @@ val PulsoIcons.TableRows: PulsoIconSpec
     get() = _tableRows ?: icon("TableRows", "table-rows", outline = {
         path("M3 12H7.5H12H16.5H21M3 12V16.5M3 12V7.5M21 12V16.5M21 12V7.5M3 16.5V20.4C3 20.7314 3.26863 21 3.6 21H7.5H12H16.5H20.4C20.7314 21 21 20.7314 21 20.4V16.5M3 16.5H7.5H12H16.5H21M21 7.5V3.6C21 3.26863 20.7314 3 20.4 3H16.5H12H7.5H3.6C3.26863 3 3 3.26863 3 3.6V7.5M21 7.5H16.5H12H7.5H3", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M3 12H 7.5 H 12 H 16.5 H 21", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), fill = false)
-        path("M3 12V 16.5", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), fill = false)
-        path("M3 12V 7.5", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), fill = false)
-        path("M21 12V 16.5", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), fill = false)
-        path("M21 12V 7.5", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), fill = false)
-        path("M3 16.5V 20.4 C 3 20.7314 3.26863 21 3.6 21 H 7.5 H 12 H 16.5 H 20.4 C 20.7314 21 21 20.7314 21 20.4 V 16.5", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), fill = false)
-        path("M3 16.5H 7.5 H 12 H 16.5 H 21", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), fill = false)
-        path("M21 7.5V 3.6 C 21 3.26863 20.7314 3 20.4 3 H 16.5 H 12 H 7.5 H 3.6 C 3.26863 3 3 3.26863 3 3.6 V 7.5", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), fill = false)
-        path("M21 7.5H 16.5 H 12 H 7.5 H 3", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), fill = false)
+        path("M4 4L20 4L20 6.5L4 6.5Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f))
+        path("M4 8.5L20 8.5L20 11L4 11Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f))
+        path("M4 13L20 13L20 15.5L4 15.5Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f))
+        path("M4 17.5L20 17.5L20 20L4 20Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f))
+        path("M3 12H7.5H12H16.5H21M3 12V16.5M3 12V7.5M21 12V16.5M21 12V7.5M3 16.5V20.4C3 20.7314 3.26863 21 3.6 21H7.5H12H16.5H20.4C20.7314 21 21 20.7314 21 20.4V16.5M3 16.5H7.5H12H16.5H21M21 7.5V3.6C21 3.26863 20.7314 3 20.4 3H16.5H12H7.5H3.6C3.26863 3 3 3.26863 3 3.6V7.5M21 7.5H16.5H12H7.5H3", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), fill = false)
+        path("M3.5 12L20.5 12", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M3.5 16.5L20.5 16.5", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M20.5 7.5L3.5 7.5", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _tableRows = it }

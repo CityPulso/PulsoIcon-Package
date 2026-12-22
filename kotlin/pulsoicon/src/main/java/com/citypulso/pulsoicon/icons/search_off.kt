@@ -17,6 +17,6 @@ val PulsoIcons.SearchOff: PulsoIconSpec
         path("M5.039 5.062a7 7 0 0 0 9.91 9.89m1.584 -2.434a7 7 0 0 0 -9.038 -9.057", motion = IconMotion(Recipe.Tilt, ox = 10f, oy = 10f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M14 3.072a8 8 0 0 1 2.32 11.834l5.387 5.387a1 1 0 0 1 -1.414 1.414l-5.388 -5.387a8 8 0 1 1 -.905 -13.249", motion = IconMotion(Recipe.Tilt, ox = 10f, oy = 10f), stroke = false)
+        path("M5.039 5.062a 7 7 0 0 0 9.91 9.89L16.533 12.518a 7 7 0 0 0 -9.038 -9.057Z", motion = IconMotion(Recipe.Tilt, ox = 10f, oy = 10f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _searchOff = it }

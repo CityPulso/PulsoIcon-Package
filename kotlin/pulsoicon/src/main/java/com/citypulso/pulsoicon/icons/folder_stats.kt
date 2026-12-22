@@ -17,7 +17,7 @@ val PulsoIcons.FolderStats: PulsoIconSpec
         path("M13 22l3 -3l2 2l4 -4", motion = IconMotion(Recipe.Draw))
         path("M19 17h3v3", motion = IconMotion(Recipe.Draw, d = 0.35f))
     }, solid = {
-        path("M10.25 19h-5.25a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v3", fill = false)
+        path("M10.25 19h-5.25a2 2 0 0 1 -2 -2v-11a2 2 0 0 1 2 -2h4l3 3h7a2 2 0 0 1 2 2v3L10.25 12Z")
         path("M13 22l3 -3l2 2l4 -4", motion = IconMotion(Recipe.Draw), fill = false)
         path("M19 17h3v3", motion = IconMotion(Recipe.Draw, d = 0.35f), fill = false)
     }).also { _folderStats = it }

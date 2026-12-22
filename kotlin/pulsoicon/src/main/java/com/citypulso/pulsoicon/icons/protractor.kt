@@ -21,7 +21,7 @@ val PulsoIcons.Protractor: PulsoIconSpec
         path("m19.07 9.93-1.41 1.41", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 18.4f, oy = 10.6f))
     }, solid = {
         path("M2 17a10 10 0 0 1 20 0Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 17f))
-        path("M8 17a4 4 0 0 1 8 0", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 15f), role = SolidRole.Cut)
+        path("M8 17a4 4 0 0 1 8 0", motion = IconMotion(Recipe.Fade, ox = 12f, oy = 15f), role = SolidRole.Line)
         path("M12 7v2", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 12f, oy = 8f), role = SolidRole.Line)
         path("m4.93 9.93 1.41 1.41", motion = IconMotion(Recipe.Pop, d = 0.1f, ox = 5.6f, oy = 10.6f), role = SolidRole.Line)
         path("m19.07 9.93-1.41 1.41", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 18.4f, oy = 10.6f), role = SolidRole.Line)

@@ -21,9 +21,9 @@ val PulsoIcons.BrandPrivateInternetAccess: PulsoIconSpec
         path("M12 15v3", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
         rect(4f, 11f, 16f, 11f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.06f, ox = 12f, oy = 22f))
-        path("M7 11V7.5a5 5 0 0 1 10 0V11", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 7f))
-        path("M10 6.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 6.5f), role = SolidRole.Line)
-        path("M14 6.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 6.5f), role = SolidRole.Line)
-        path("M10.5 8.5a2 2 0 0 0 3 0", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 7f), role = SolidRole.Line)
+        path("M7 11V7.5a5 5 0 0 1 10 0V11", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 7f), fill = false)
+        path("M10 6.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 6.5f), fill = false)
+        path("M14 6.5h 0.01", motion = IconMotion(Recipe.Blink, d = 0.2f, ox = 12f, oy = 6.5f), fill = false)
+        path("M10.5 8.5a2 2 0 0 0 3 0", motion = IconMotion(Recipe.Lift, y = -1f, ox = 12f, oy = 7f), fill = false)
         path("M12 15v3", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
     }).also { _brandPrivateInternetAccess = it }

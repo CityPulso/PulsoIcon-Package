@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandMailbox: PulsoIconSpec? = null
@@ -18,8 +19,17 @@ val PulsoIcons.BrandMailbox: PulsoIconSpec
         path("M17.87 12.37L12.37 17.87L14.63 20.13L20.13 14.63z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
         path("M11.63 17.87L6.13 12.37L3.87 14.63L9.37 20.13z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M9.38 5.25L10.25 6.13L6.13 10.25L5.25 9.38Z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
+        path("M14.63 5.25L18.75 9.38L17.88 10.25L13.75 6.13Z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
+        path("M12 7.25L16.75 12L12 16.75L7.25 12Z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
+        path("M6.13 13.75L10.25 17.88L9.38 18.75L5.25 14.63Z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
+        path("M17.88 13.75L18.75 14.63L14.63 18.75L13.75 17.88Z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
         path("M6.13 11.63L11.63 6.13L9.37 3.87L3.87 9.37z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("M6.3 11.46L11.46 6.3", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M12.37 6.13L17.87 11.63L20.13 9.37L14.63 3.87z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("M12.54 6.3L17.7 11.46", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M17.87 12.37L12.37 17.87L14.63 20.13L20.13 14.63z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("M17.7 12.54L12.54 17.7", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), role = SolidRole.Cut)
         path("M11.63 17.87L6.13 12.37L3.87 14.63L9.37 20.13z", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
+        path("M11.46 17.7L6.3 12.54", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _brandMailbox = it }

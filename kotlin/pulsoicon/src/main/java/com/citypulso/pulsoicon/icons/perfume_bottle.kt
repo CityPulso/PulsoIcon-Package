@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _perfumeBottle: PulsoIconSpec? = null
@@ -23,13 +24,15 @@ val PulsoIcons.PerfumeBottle: PulsoIconSpec
         circle(18f, 18f, 4f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 22f))
         rect(9f, 2f, 6f, 5f, 1f, 1f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 22f))
     }, solid = {
+        path("M10 3L14 3L14 6L10 6Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 22f))
+        path("M18 15L18.13 15.13L19.13 15.25L20.13 15.88L20.75 16.88L20.88 17.88L21 18L20.88 18.13L20.75 19.13L20.13 20.13L19.13 20.75L18.13 20.88L18 21L17.88 20.88L16.88 20.75L15.88 20.13L15.25 19.13L15.13 18.13L15 18L15.13 17.88L15.25 16.88L15.88 15.88L16.88 15.25L17.88 15.13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 22f))
         path("M 5 22 H 11.072", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 22f), fill = false)
-        path("M15 5 C 23 4 23.328 12.676 20 14.536", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.15f, ox = 15f, oy = 7f), fill = false)
-        path("M15.802 10.308 C 14.776 9.465 14 8.496 14 7", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.15f, ox = 15f, oy = 7f), fill = false)
+        path("M15 5 C 23 4 23.328 12.676 20 14.536", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.15f, ox = 15f, oy = 7f), role = SolidRole.Line)
+        path("M15.802 10.308 C 14.776 9.465 14 8.496 14 7", motion = IconMotion(Recipe.Press, d = 0.05f, a = 0.15f, ox = 15f, oy = 7f), role = SolidRole.Line)
         path("M2 2h.01", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 2.005f, oy = 2f), fill = false)
         path("M2 7h.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 2.005f, oy = 7f), fill = false)
         path("M5 4.5h.01", motion = IconMotion(Recipe.Pop, d = 0.25f, ox = 5.005f, oy = 4.5f), fill = false)
-        path("M8.127 22 A 8 8 0 0 1 4 15 3 3 0 0 1 4.879 12.879C 6.879 10.879 10 10 10 7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 22f), fill = false)
-        circle(18f, 18f, 4f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 22f))
-        rect(9f, 2f, 6f, 5f, 1f, 1f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 22f))
+        path("M8.127 22 A 8 8 0 0 1 4 15 3 3 0 0 1 4.879 12.879C 6.879 10.879 10 10 10 7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 22f), role = SolidRole.Line)
+        circle(18f, 18f, 4f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 22f), fill = false)
+        rect(9f, 2f, 6f, 5f, 1f, 1f, motion = IconMotion(Recipe.Press, a = 0.04f, ox = 9f, oy = 22f), fill = false)
     }).also { _perfumeBottle = it }

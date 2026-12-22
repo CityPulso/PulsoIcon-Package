@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _globeExclamation: PulsoIconSpec? = null
@@ -21,11 +22,11 @@ val PulsoIcons.GlobeExclamation: PulsoIconSpec
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.1f))
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f))
     }, solid = {
-        path("M20.986 12.51a9 9 0 1 0 -5.71 7.873", fill = false)
-        path("M3.6 9h16.8", fill = false)
-        path("M3.6 15h10.9", fill = false)
-        path("M11.5 3a17 17 0 0 0 0 18", fill = false)
-        path("M12.5 3a17 17 0 0 1 0 18", fill = false)
+        path("M20.986 12.51a9 9 0 1 0 -5.71 7.873L15.276 12.51Z")
+        path("M3.6 9h16.8", role = SolidRole.Line)
+        path("M3.6 15h10.9", role = SolidRole.Line)
+        path("M11.5 3a17 17 0 0 0 0 18", role = SolidRole.Line)
+        path("M12.5 3a17 17 0 0 1 0 18", role = SolidRole.Line)
         path("M19 16v3", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
         path("M19 22v.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 19f, oy = 22f), fill = false)
     }).also { _globeExclamation = it }

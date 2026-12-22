@@ -19,9 +19,9 @@ val PulsoIcons.DeviceNintendoOff: PulsoIconSpec
         path("M5.5 8.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", motion = IconMotion(Recipe.Press, a = 0.3f, ox = 6.5f, oy = 8.5f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M10 20v-16h-3a4 4 0 0 0 -4 4v8a4 4 0 0 0 4 4h3", motion = IconMotion(Recipe.Tilt, a = 4f, ox = 12f, oy = 12f), fill = false)
-        path("M14 20v-16h3a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-3", motion = IconMotion(Recipe.Tilt, a = 4f, ox = 12f, oy = 12f), fill = false)
-        path("M17.5 15.5h.01", motion = IconMotion(Recipe.Tilt, a = 4f, ox = 12f, oy = 12f), fill = false)
-        path("M6.5 8.5h.01", motion = IconMotion(Recipe.Press, a = 0.3f, ox = 6.5f, oy = 8.5f), fill = false)
+        path("M4.713 4.718a 4 4 0 0 0 -1.713 3.282 v 8 a 4 4 0 0 0 4 4 h 3 v -10L4.713 10Z", motion = IconMotion(Recipe.Tilt, a = 4f, ox = 12f, oy = 12f))
+        path("M10 6v -2 h -2", motion = IconMotion(Recipe.Tilt, a = 4f, ox = 12f, oy = 12f), fill = false)
+        path("M14 10v -6 h 3 a 4 4 0 0 1 4 4 v 8 c 0 0.308 -0.035 0.608 -0.1 0.896L19.28 19.286a 3.982 3.982 0 0 1 -2.28 0.714 h -3 v -6Z", motion = IconMotion(Recipe.Tilt, a = 4f, ox = 12f, oy = 12f))
+        path("M5.5 8.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0", motion = IconMotion(Recipe.Press, a = 0.3f, ox = 6.5f, oy = 8.5f), fill = false)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
     }).also { _deviceNintendoOff = it }

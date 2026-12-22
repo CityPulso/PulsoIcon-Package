@@ -19,8 +19,7 @@ val PulsoIcons.BrandDlthub: PulsoIconSpec
         path("M17 6v9.5a2 2 0 0 0 2 2h1M15 9.5h5", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
         path("M9.5 5v12.5", motion = IconMotion(Recipe.Draw), fill = false)
-        circle(6.5f, 14.5f, 3f, motion = IconMotion(Recipe.Draw, d = 0.05f))
+        circle(6.5f, 14.5f, 3f, motion = IconMotion(Recipe.Draw, d = 0.05f), fill = false)
         path("M13 5v12.5", motion = IconMotion(Recipe.Draw, d = 0.12f), fill = false)
-        path("M17 6v 9.5 a 2 2 0 0 0 2 2 h 1", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
-        path("M15 9.5h 5", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
+        path("M17 6v9.5a2 2 0 0 0 2 2h1M15 9.5h5", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _brandDlthub = it }

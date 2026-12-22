@@ -12,4 +12,24 @@ export const Satellite = icon("Satellite", "satellite", {
       { r: "sway", a: 10, o: [12, 12] },
     ],
   ],
+  // Solid drawn from the regions the outline encloses (scripts/solid-regions.ts): fills first, then the strokes.
+  solid: [
+    ["path", { d: "M9.5 4L12.13 6.5L9.5 9.13L7 6.5Z" }, { r: "sway", a: 10, o: [12, 12] }],
+    ["path", { d: "M14.5 7L17 9.5L12.5 14L10 11.5Z" }, { r: "sway", a: 10, o: [12, 12] }],
+    ["path", { d: "M17.5 11.88L20 14.5L17.5 17L14.88 14.5Z" }, { r: "sway", a: 10, o: [12, 12] }],
+    ["path", { d: "m13.5 6.5-3.148-3.148a1.205 1.205 0 0 0-1.704 0L6.352 5.648a1.205 1.205 0 0 0 0 1.704L9.5 10.5", fill: "none" }, { r: "sway", a: 10, o: [12, 12] }],
+    ["path", { d: "M16.5 7.5 19 5", fill: "none" }, { r: "sway", a: 10, o: [12, 12] }],
+    ["path", { d: "m17.5 10.5 3.148 3.148a1.205 1.205 0 0 1 0 1.704l-2.296 2.296a1.205 1.205 0 0 1-1.704 0L13.5 14.5", fill: "none" }, { r: "sway", a: 10, o: [12, 12] }],
+    ["path", { d: "M9 21a6 6 0 0 0-6-6", fill: "none" }, { r: "pulse", d: 0.1, o: [6, 18] }],
+    [
+      "path",
+      {
+        d: "M9.352 10.648a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l4.296-4.296a1.205 1.205 0 0 0 0-1.704l-2.296-2.296a1.205 1.205 0 0 0-1.704 0z",
+        fill: "none",
+      },
+      { r: "sway", a: 10, o: [12, 12] },
+    ],
+    ["path", { d: "M13.7 14.3L17.3 10.7" }, { r: "sway", a: 10, o: [12, 12] }, "cut"],
+    ["path", { d: "M13.3 6.7L9.7 10.3" }, { r: "sway", a: 10, o: [12, 12] }, "cut"],
+  ],
 });

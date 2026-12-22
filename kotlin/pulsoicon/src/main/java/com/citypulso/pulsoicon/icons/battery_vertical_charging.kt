@@ -17,6 +17,7 @@ val PulsoIcons.BatteryVerticalCharging: PulsoIconSpec
         path("M7 18v-11a2 2 0 0 1 2 -2h.5a.5 .5 0 0 0 .5 -.5a.5 .5 0 0 1 .5 -.5h3a.5 .5 0 0 1 .5 .5a.5 .5 0 0 0 .5 .5h.5a2 2 0 0 1 2 2v11a2 2 0 0 1 -2 2h-6a2 2 0 0 1 -2 -2", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f))
         path("M12.667 8l-2.667 4h4l-2.667 4", motion = IconMotion(Recipe.Flicker, d = 0.1f))
     }, solid = {
-        path("M7 18v-11a2 2 0 0 1 2 -2h.5a.5 .5 0 0 0 .5 -.5a.5 .5 0 0 1 .5 -.5h3a.5 .5 0 0 1 .5 .5a.5 .5 0 0 0 .5 .5h.5a2 2 0 0 1 2 2v11a2 2 0 0 1 -2 2h-6a2 2 0 0 1 -2 -2", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f))
-        path("M12.667 8l-2.667 4h4l-2.667 4", motion = IconMotion(Recipe.Flicker, d = 0.1f), role = SolidRole.Line)
+        path("M11 5L13 5L14 6L15.13 6L15.5 6.13L15.88 6.5L16 6.88L16 18.13L15.88 18.5L15.5 18.88L15.13 19L8.88 19L8.5 18.88L8.13 18.5L8 18.13L8 6.88L8.13 6.5L8.5 6.13L8.88 6L10 6Z", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f))
+        path("M7 18v-11a2 2 0 0 1 2 -2h.5a.5 .5 0 0 0 .5 -.5a.5 .5 0 0 1 .5 -.5h3a.5 .5 0 0 1 .5 .5a.5 .5 0 0 0 .5 .5h.5a2 2 0 0 1 2 2v11a2 2 0 0 1 -2 2h-6a2 2 0 0 1 -2 -2", motion = IconMotion(Recipe.Pulse, a = 0.05f, ox = 12f, oy = 12f), fill = false)
+        path("M12.667 8l-2.667 4h4l-2.667 4", motion = IconMotion(Recipe.Flicker, d = 0.1f), role = SolidRole.Cut)
     }).also { _batteryVerticalCharging = it }

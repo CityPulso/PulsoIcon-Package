@@ -21,7 +21,7 @@ val PulsoIcons.FireExtinguisher: PulsoIconSpec
         path("M5 13h4", motion = IconMotion(Recipe.Shake, a = 1f, ox = 11f, oy = 12.5f))
         path("M17 10a4 4 0 0 0-8 0v10a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2Z", motion = IconMotion(Recipe.Shake, a = 1f, ox = 11f, oy = 12.5f))
     }, solid = {
-        path("M15 6.5V3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3.5", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 12f, ox = 11f, oy = 2f))
+        path("M15 6.5V3a1 1 0 0 0-1-1h-2a1 1 0 0 0-1 1v3.5", motion = IconMotion(Recipe.Sway, d = 0.1f, a = 12f, ox = 11f, oy = 2f), fill = false)
         path("M9 18h8", motion = IconMotion(Recipe.Fade, d = 0.15f, ox = 13f, oy = 18f), role = SolidRole.Line)
         path("M18 3h-3", motion = IconMotion(Recipe.Fade, d = 0.1f, ox = 16.5f, oy = 3f), fill = false)
         path("M11 3a6 6 0 0 0-6 6v11", motion = IconMotion(Recipe.Shake, a = 1f, ox = 11f, oy = 12.5f), fill = false)

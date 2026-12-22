@@ -1,6 +1,7 @@
 import { icon } from "../icon.js";
 
 export const WholeWord = icon("WholeWord", "whole-word", {
+  text: true,
   nodes: [
     ["circle", { cx: "7", cy: "12", r: "3" }, { r: "bounce", y: -1, a: 1.5, o: [7, 12] }],
     ["path", { d: "M10 9v6" }, { r: "bounce", y: -1, a: 1.5, o: [7, 12] }],

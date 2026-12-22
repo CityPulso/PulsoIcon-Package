@@ -19,7 +19,7 @@ val PulsoIcons.MailVolume: PulsoIconSpec
         path("M13 15.5v3a.5.5 0 0 0 .5.5h1l2.7 2.2a.5.5 0 0 0 .8-.4v-7.6a.5.5 0 0 0-.8-.4L14.5 15h-1a.5.5 0 0 0-.5.5z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 15.5f, oy = 17f))
         path("M20.5 14.5a3.5 3.5 0 0 1 0 5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 21f, oy = 17f))
     }, solid = {
-        path("M22 10V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
+        path("M22 10V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h7L11 10Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M13 15.5v3a.5.5 0 0 0 .5.5h1l2.7 2.2a.5.5 0 0 0 .8-.4v-7.6a.5.5 0 0 0-.8-.4L14.5 15h-1a.5.5 0 0 0-.5.5z", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 15.5f, oy = 17f))
         path("M20.5 14.5a3.5 3.5 0 0 1 0 5", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 21f, oy = 17f), fill = false)

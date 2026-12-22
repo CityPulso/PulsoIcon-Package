@@ -17,6 +17,9 @@ val PulsoIcons.BrandWasmer: PulsoIconSpec
         path("M10 6l4 1.5V18L10 16.5z", motion = IconMotion(Recipe.Rise, d = 0.08f, a = 2f))
         path("M17 3l4 1.5V15L17 13.5z", motion = IconMotion(Recipe.Rise, d = 0.16f, a = 2f))
     }, solid = {
+        path("M18 4.5L20 5.25L20 13.5L18 12.75Z", motion = IconMotion(Recipe.Rise, d = 0.16f, a = 2f))
+        path("M11 7.5L13 8.25L13 16.5L11 15.75Z", motion = IconMotion(Recipe.Rise, d = 0.08f, a = 2f))
+        path("M4 10.5L6 11.25L6 19.5L4 18.75Z", motion = IconMotion(Recipe.Rise, a = 2f))
         path("M3 9l4 1.5V21L3 19.5z", motion = IconMotion(Recipe.Rise, a = 2f), fill = false)
         path("M10 6l4 1.5V18L10 16.5z", motion = IconMotion(Recipe.Rise, d = 0.08f, a = 2f), fill = false)
         path("M17 3l4 1.5V15L17 13.5z", motion = IconMotion(Recipe.Rise, d = 0.16f, a = 2f), fill = false)

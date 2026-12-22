@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandRenren: PulsoIconSpec? = null
@@ -18,10 +19,16 @@ val PulsoIcons.BrandRenren: PulsoIconSpec
         path("M7.5 6.5V11L5 16M7.5 11l2.5 5", motion = IconMotion(Recipe.Draw, d = 0.15f))
         path("M16.5 6.5V11L14 16M16.5 11l2.5 5", motion = IconMotion(Recipe.Draw, d = 0.25f))
     }, solid = {
+        path("M6.25 7.75L6.5 7.75L6.5 10.88L6.25 11.13L6 11.88L5.75 12.13L5.5 12.88L5.25 13.13L5 13.88L4.25 15.13L4.13 14.75L3.38 13.75L3.13 12.13L3 12L3.13 11.88L3.38 10.25L4.38 8.75L4.75 8.63L5.5 8Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 7.5f, oy = 12f))
+        path("M8.5 7.75L9.25 7.88L10.75 8.88L10.75 9.13L10.38 9.63L10.38 10.13L10 11.5L10 12.5L10.13 12.63L10.38 14.38L10.75 14.88L10.75 15.13L10.5 14.88L10.5 14.63L10 13.88L10 13.63L9.5 12.88L9.5 12.63L9 11.88L8.75 11.13L8.5 10.88Z", motion = IconMotion(Recipe.Draw, d = 0.15f))
+        path("M15.25 7.75L15.5 7.75L15.5 10.88L15.25 11.13L15 11.88L14.75 12.13L14.5 12.88L14.25 13.13L14 13.88L13.25 15.13L13.25 14.88L13.63 14.38L13.63 13.88L14 12.5L14 11.5L13.88 11.38L13.63 9.63L13.25 9.13L13.25 8.88L14.13 8.38L14.5 8Z", motion = IconMotion(Recipe.Draw, d = 0.25f))
+        path("M17.5 7.75L18.25 7.88L19.25 8.63L19.63 8.75L20.63 10.25L20.88 11.88L21 12L20.88 12.13L20.63 13.75L19.88 14.75L19.75 15.13L19.5 14.88L19.5 14.63L19 13.88L19 13.63L18.5 12.88L18.5 12.63L18 11.88L17.75 11.13L17.5 10.88Z", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.05f, ox = 16.5f, oy = 12f))
+        path("M7.5 13.13L7.5 13.38L8 14.13L8 14.38L8.5 15.13L8.75 15.88L9 16.13L7.63 16.38L7.5 16.5L7.38 16.38L6 16.13L6.25 15.88L6.5 15.13L6.75 14.88L7 14.13L7.5 13.38Z", motion = IconMotion(Recipe.Draw, d = 0.15f))
+        path("M16.5 13.13L16.5 13.38L17 14.13L17 14.38L17.5 15.13L17.75 15.88L18 16.13L16.63 16.38L16.5 16.5L16.38 16.38L15 16.13L15.25 15.88L15.5 15.13L15.75 14.88L16 14.13L16.5 13.38Z", motion = IconMotion(Recipe.Draw, d = 0.25f))
         circle(7.5f, 12f, 5.5f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 7.5f, oy = 12f), fill = false)
+        path("M11.65 8.51L12.58 9.9L13 12", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 7.5f, oy = 12f), role = SolidRole.Cut)
         circle(16.5f, 12f, 5.5f, motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.05f, ox = 16.5f, oy = 12f), fill = false)
-        path("M7.5 6.5V 11 L 5 16", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
-        path("M7.5 11l 2.5 5", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
-        path("M16.5 6.5V 11 L 14 16", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
-        path("M16.5 11l 2.5 5", motion = IconMotion(Recipe.Draw, d = 0.25f), fill = false)
+        path("M11.42 14.1L11 12L11.42 9.9L12.35 8.51", motion = IconMotion(Recipe.Press, d = 0.1f, a = 0.05f, ox = 16.5f, oy = 12f), role = SolidRole.Cut)
+        path("M7.5 6.5V11L5 16M7.5 11l2.5 5", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Cut)
+        path("M16.5 6.5V11L14 16M16.5 11l2.5 5", motion = IconMotion(Recipe.Draw, d = 0.25f), role = SolidRole.Cut)
     }).also { _brandRenren = it }

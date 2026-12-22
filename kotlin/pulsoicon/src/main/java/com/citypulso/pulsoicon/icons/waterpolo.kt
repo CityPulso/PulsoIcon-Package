@@ -19,9 +19,11 @@ val PulsoIcons.Waterpolo: PulsoIconSpec
         path("M11.007 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0")
         path("M5.007 3.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f))
     }, solid = {
+        path("M6.5 3L6.88 3.13L7 3.38L6.88 3.88L6.5 4L6 3.5Z", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f))
+        path("M13 8L13.63 8.25L14 9L13.75 9.63L13 10L12.38 9.75L12 9L12.25 8.38Z")
         path("M5 8l3 4l5 1l7 -1", fill = false)
         path("M3 18.75a2.4 2.4 0 0 0 1 .25a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 2 -1a2.4 2.4 0 0 1 2 -1a2.4 2.4 0 0 1 2 1a2.4 2.4 0 0 0 2 1a2.4 2.4 0 0 0 1 -.25", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, a = 1f), fill = false)
         path("M12 16l1 -3", fill = false)
-        path("M11.007 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0")
+        path("M11.007 9a2 2 0 1 0 4 0a2 2 0 1 0 -4 0", fill = false)
         path("M5.007 3.5a1.5 1.5 0 1 0 3 0a1.5 1.5 0 1 0 -3 0", motion = IconMotion(Recipe.Bounce, y = -1f, a = 2f), fill = false)
     }).also { _waterpolo = it }

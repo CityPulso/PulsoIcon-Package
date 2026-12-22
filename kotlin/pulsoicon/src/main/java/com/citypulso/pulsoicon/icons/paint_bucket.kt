@@ -18,8 +18,9 @@ val PulsoIcons.PaintBucket: PulsoIconSpec
         path("M21.145 18.38A3.34 3.34 0 0 1 20 16.5a3.3 3.3 0 0 1-1.145 1.88c-.575.46-.855 1.02-.855 1.595A2 2 0 0 0 20 22a2 2 0 0 0 2-2.025c0-.58-.285-1.13-.855-1.595", motion = IconMotion(Recipe.Drop, d = 0.15f, a = 3f, ox = 20f, oy = 19.25f))
         path("m8.5 4.5 2.148-2.148a1.205 1.205 0 0 1 1.704 0l7.296 7.296a1.205 1.205 0 0 1 0 1.704l-7.592 7.592a3.615 3.615 0 0 1-5.112 0l-3.888-3.888a3.615 3.615 0 0 1 0-5.112L5.67 7.33", motion = IconMotion(Recipe.Tilt, a = -12f, ox = 11f, oy = 12f))
     }, solid = {
+        path("M3.13 13L16.63 13L11.38 18.25L10.88 18.63L9.88 19L9.13 19L8.38 18.75L7.63 18.25L3.75 14.38L3.25 13.63Z", motion = IconMotion(Recipe.Tilt, a = -12f, ox = 11f, oy = 12f))
         path("M11 7 6 2", motion = IconMotion(Recipe.Tilt, a = -12f, ox = 11f, oy = 12f), fill = false)
         path("M18.992 12H2.041", motion = IconMotion(Recipe.Fade, ox = 10.517f, oy = 12f), fill = false)
-        path("M21.145 18.38A3.34 3.34 0 0 1 20 16.5a3.3 3.3 0 0 1-1.145 1.88c-.575.46-.855 1.02-.855 1.595A2 2 0 0 0 20 22a2 2 0 0 0 2-2.025c0-.58-.285-1.13-.855-1.595", motion = IconMotion(Recipe.Drop, d = 0.15f, a = 3f, ox = 20f, oy = 19.25f))
+        path("M21.145 18.38A3.34 3.34 0 0 1 20 16.5a3.3 3.3 0 0 1-1.145 1.88c-.575.46-.855 1.02-.855 1.595A2 2 0 0 0 20 22a2 2 0 0 0 2-2.025c0-.58-.285-1.13-.855-1.595", motion = IconMotion(Recipe.Drop, d = 0.15f, a = 3f, ox = 20f, oy = 19.25f), fill = false)
         path("m8.5 4.5 2.148-2.148a1.205 1.205 0 0 1 1.704 0l7.296 7.296a1.205 1.205 0 0 1 0 1.704l-7.592 7.592a3.615 3.615 0 0 1-5.112 0l-3.888-3.888a3.615 3.615 0 0 1 0-5.112L5.67 7.33", motion = IconMotion(Recipe.Tilt, a = -12f, ox = 11f, oy = 12f), fill = false)
     }).also { _paintBucket = it }

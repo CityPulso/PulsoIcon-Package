@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _cone: PulsoIconSpec? = null
@@ -16,6 +17,9 @@ val PulsoIcons.Cone: PulsoIconSpec
         path("m20.9 18.55-8-15.98a1 1 0 0 0-1.8 0l-8 15.98", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 19f))
         ellipse(12f, 19f, 9f, 3f, motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.1f, ox = 12f, oy = 19f))
     }, solid = {
+        path("M12 3L15.13 9.38L15.38 9.63L15.63 10.38L15.88 10.63L15.88 10.88L17.25 13.63L17.5 13.88L17.75 14.63L18 14.88L18.25 15.63L18.5 15.88L17.13 15.5L16.63 15.5L16 15.25L13.25 15.13L13.13 15L9 15.13L8.88 15.25L8 15.25L7.88 15.38L5.5 15.88L5.75 15.63L6 14.88L6.25 14.63L6.5 13.88L6.75 13.63L8.13 10.88L8.13 10.63L8.38 10.38L8.63 9.63L8.88 9.38Z", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 19f))
+        path("M11.38 17L14.5 17.13L14.63 17.25L15.5 17.25L16.13 17.5L17.75 17.75L19.63 18.63L19.88 19L19.63 19.38L18.13 20.13L17.25 20.25L16.63 20.5L16.13 20.5L15.5 20.75L14.63 20.75L14.5 20.88L12.75 20.88L12.63 21L9.5 20.88L9.38 20.75L8.5 20.75L7.88 20.5L6.25 20.25L4.38 19.38L4.13 19L4.38 18.63L6.25 17.75L6.75 17.75L8.5 17.25L11.25 17.13Z", motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.1f, ox = 12f, oy = 19f))
         path("m20.9 18.55-8-15.98a1 1 0 0 0-1.8 0l-8 15.98", motion = IconMotion(Recipe.Wobble, a = 8f, ox = 12f, oy = 19f), fill = false)
-        ellipse(12f, 19f, 9f, 3f, motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.1f, ox = 12f, oy = 19f))
+        ellipse(12f, 19f, 9f, 3f, motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.1f, ox = 12f, oy = 19f), fill = false)
+        path("M4.12 17.64L5.64 16.88L8.56 16.23L12 16L15.44 16.23L18.36 16.88L19.88 17.64", motion = IconMotion(Recipe.Jelly, d = 0.1f, a = 0.1f, ox = 12f, oy = 19f), role = SolidRole.Cut)
     }).also { _cone = it }

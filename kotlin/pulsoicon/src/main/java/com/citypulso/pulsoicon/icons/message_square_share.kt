@@ -17,7 +17,7 @@ val PulsoIcons.MessageSquareShare: PulsoIconSpec
         path("M16 3h6v6", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1.5f, ox = 19f, oy = 6f))
         path("m16 9 6-6", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1.5f, ox = 19f, oy = 6f))
     }, solid = {
-        path("M12 3H4a2 2 0 0 0-2 2v16.286a.71.71 0 0 0 1.212.502l2.202-2.202A2 2 0 0 1 6.828 19H20a2 2 0 0 0 2-2v-4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12.498f), fill = false)
+        path("M12 3H4a2 2 0 0 0-2 2v16.286a.71.71 0 0 0 1.212.502l2.202-2.202A2 2 0 0 1 6.828 19H20a2 2 0 0 0 2-2v-4L12 13Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12.498f))
         path("M16 3h6v6", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1.5f, ox = 19f, oy = 6f), fill = false)
         path("m16 9 6-6", motion = IconMotion(Recipe.Slide, d = 0.1f, x = 1f, y = -1f, a = 1.5f, ox = 19f, oy = 6f), fill = false)
     }).also { _messageSquareShare = it }

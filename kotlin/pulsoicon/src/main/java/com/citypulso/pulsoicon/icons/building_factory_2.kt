@@ -20,7 +20,7 @@ val PulsoIcons.BuildingFactory2: PulsoIconSpec
         path("M14 17h1", motion = IconMotion(Recipe.Flicker, d = 0.35f, ox = 14.5f, oy = 17f))
     }, solid = {
         path("M3 21h18", fill = false)
-        path("M5 21v-12l5 4v-4l5 4h4", fill = false)
+        path("M5 21v-12l5 4v-4l5 4h4L5 13Z")
         path("M19 21v-8l-1.436 -9.574a.5 .5 0 0 0 -.495 -.426h-1.145a.5 .5 0 0 0 -.494 .418l-1.43 8.582", motion = IconMotion(Recipe.Draw), fill = false)
         path("M9 17h1", motion = IconMotion(Recipe.Flicker, d = 0.2f, ox = 9.5f, oy = 17f), fill = false)
         path("M14 17h1", motion = IconMotion(Recipe.Flicker, d = 0.35f, ox = 14.5f, oy = 17f), fill = false)

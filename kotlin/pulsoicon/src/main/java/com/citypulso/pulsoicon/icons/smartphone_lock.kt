@@ -18,8 +18,8 @@ val PulsoIcons.SmartphoneLock: PulsoIconSpec
         rect(14f, 16f, 8f, 6f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.15f, a = 0.6f, ox = 18f, oy = 19f))
         path("M16 16v-2a2 2 0 0 1 4 0v2", motion = IconMotion(Recipe.Lift, d = 0.1f, y = -1f, ox = 18f, oy = 16f))
     }, solid = {
-        path("M12 21H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f), fill = false)
+        path("M12 21H8a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4L12 9Z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 12f))
         path("M11 18h.01", motion = IconMotion(Recipe.Flicker, d = 0.1f, ox = 11f, oy = 18f), fill = false)
         rect(14f, 16f, 8f, 6f, 1f, 1f, motion = IconMotion(Recipe.Shake, d = 0.15f, a = 0.6f, ox = 18f, oy = 19f))
-        path("M16 16v-2a2 2 0 0 1 4 0v2", motion = IconMotion(Recipe.Lift, d = 0.1f, y = -1f, ox = 18f, oy = 16f))
+        path("M16 16v-2a2 2 0 0 1 4 0v2", motion = IconMotion(Recipe.Lift, d = 0.1f, y = -1f, ox = 18f, oy = 16f), fill = false)
     }).also { _smartphoneLock = it }

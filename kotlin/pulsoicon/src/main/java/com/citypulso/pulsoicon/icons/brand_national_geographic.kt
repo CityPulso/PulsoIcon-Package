@@ -15,5 +15,5 @@ val PulsoIcons.BrandNationalGeographic: PulsoIconSpec
     get() = _brandNationalGeographic ?: icon("BrandNationalGeographic", "brand-national-geographic", outline = {
         path("M7 3h10v18h-10l0 -18", motion = IconMotion(Recipe.Pulse, a = 0.1f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M7 3h10v18h-10l0 -18", motion = IconMotion(Recipe.Pulse, a = 0.1f, ox = 12f, oy = 12f))
+        path("M7 3h10v18h-10l0 -18", motion = IconMotion(Recipe.Pulse, a = 0.1f, ox = 12f, oy = 12f), fill = false)
     }).also { _brandNationalGeographic = it }

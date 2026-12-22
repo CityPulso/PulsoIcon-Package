@@ -18,8 +18,8 @@ val PulsoIcons.SmartphoneMessage: PulsoIconSpec
         path("M15 16v4a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-14a1 1 0 0 1 1 -1h2")
         path("M10 18v.01")
     }, solid = {
+        path("M6 6L7.88 6L7.88 14L8.25 15.13L8.88 15.75L9.38 16L9.88 16L9.88 17L9.5 17.13L9 17.75L9.13 18.5L9.75 19L10.25 19L11 18.25L10.88 17.5L10.25 17L10.25 16.13L14 16.13L14 20L6 20Z")
+        path("M15 16v4a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-14a1 1 0 0 1 1 -1h2", fill = false)
+        path("M10 18v.01", role = SolidRole.Cut)
         path("M11 3h10v8h-3l-4 2v-2h-3l0 -8", motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 14f, oy = 11f))
-        circle(16f, 8f, 7f, motion = IconMotion(Recipe.Pop, d = 0.1f, a = 0.15f, ox = 14f, oy = 11f), role = SolidRole.Cut)
-        path("M15 16v4a1 1 0 0 1 -1 1h-8a1 1 0 0 1 -1 -1v-14a1 1 0 0 1 1 -1h2")
-        path("M10 18v.01", role = SolidRole.Line)
     }).also { _smartphoneMessage = it }

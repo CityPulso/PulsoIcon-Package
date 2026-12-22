@@ -19,9 +19,14 @@ val PulsoIcons.BrandTistory: PulsoIconSpec
         circle(12f, 12f, 2f, motion = IconMotion(Recipe.Pop, d = 0.21f, ox = 12f, oy = 12f))
         circle(12f, 19f, 2f, motion = IconMotion(Recipe.Pop, d = 0.28f, ox = 12f, oy = 19f))
     }, solid = {
+        path("M5 4L5.63 4.25L6 5L5.75 5.63L5 6L4.38 5.75L4 5L4.25 4.38Z", motion = IconMotion(Recipe.Pop, ox = 5f, oy = 5f))
+        path("M12 4L12.63 4.25L13 5L12.75 5.63L12 6L11.38 5.75L11 5L11.25 4.38Z", motion = IconMotion(Recipe.Pop, d = 0.07f, ox = 12f, oy = 5f))
+        path("M19 4L19.63 4.25L20 5L19.75 5.63L19 6L18.38 5.75L18 5L18.25 4.38Z", motion = IconMotion(Recipe.Pop, d = 0.14f, ox = 19f, oy = 5f))
+        path("M12 11L12.63 11.25L13 12L12.75 12.63L12 13L11.38 12.75L11 12L11.25 11.38Z", motion = IconMotion(Recipe.Pop, d = 0.21f, ox = 12f, oy = 12f))
+        path("M12 18L12.63 18.25L13 19L12.75 19.63L12 20L11.38 19.75L11 19L11.25 18.38Z", motion = IconMotion(Recipe.Pop, d = 0.28f, ox = 12f, oy = 19f))
         circle(5f, 5f, 2f, motion = IconMotion(Recipe.Pop, ox = 5f, oy = 5f), fill = false)
         circle(12f, 5f, 2f, motion = IconMotion(Recipe.Pop, d = 0.07f, ox = 12f, oy = 5f), fill = false)
         circle(19f, 5f, 2f, motion = IconMotion(Recipe.Pop, d = 0.14f, ox = 19f, oy = 5f), fill = false)
-        circle(12f, 12f, 2f, motion = IconMotion(Recipe.Pop, d = 0.21f, ox = 12f, oy = 12f))
-        circle(12f, 19f, 2f, motion = IconMotion(Recipe.Pop, d = 0.28f, ox = 12f, oy = 19f))
+        circle(12f, 12f, 2f, motion = IconMotion(Recipe.Pop, d = 0.21f, ox = 12f, oy = 12f), fill = false)
+        circle(12f, 19f, 2f, motion = IconMotion(Recipe.Pop, d = 0.28f, ox = 12f, oy = 19f), fill = false)
     }).also { _brandTistory = it }

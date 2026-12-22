@@ -20,7 +20,7 @@ val PulsoIcons.Can: PulsoIconSpec
         path("M9 16.858a31 31 0 006 0", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 9f, oy = 12.549f))
     }, solid = {
         path("M21 10.5a9 2.5 0 01-18 0v8a9 2.5 0 0018 0z", motion = IconMotion(Recipe.Jelly, a = 0.08f, ox = 12f, oy = 15.75f))
-        path("M21 10.5A9 2.5 25.32 004.59 3.47 9 2.5 25.32 0021 10.5", motion = IconMotion(Recipe.Lift, d = 0.1f, x = 0.3f, a = 8f, ox = 21f, oy = 8f))
+        path("M21 10.5A9 2.5 25.32 004.59 3.47 9 2.5 25.32 0021 10.5", motion = IconMotion(Recipe.Lift, d = 0.1f, x = 0.3f, a = 8f, ox = 21f, oy = 8f), fill = false)
         path("M3 10.5a9 2.5 0 016.527-2.405", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 9f, oy = 12.549f), fill = false)
         path("M9 16.858a31 31 0 006 0", motion = IconMotion(Recipe.Fade, d = 0.2f, ox = 9f, oy = 12.549f), role = SolidRole.Line)
     }).also { _can = it }

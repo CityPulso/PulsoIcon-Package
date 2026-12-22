@@ -17,7 +17,10 @@ val PulsoIcons.ThumbDownOff: PulsoIconSpec
         path("M7 13v-6m-3 -3a1 1 0 0 0 -1 1v7a1 1 0 0 0 1 1h3a4 4 0 0 1 4 4v1a2 2 0 1 0 4 0v-3m2 -2h1a2 2 0 0 0 2 -2l-1 -5c-.295 -1.26 -1.11 -2.076 -2 -2h-7c-.57 0 -1.102 .159 -1.556 .434", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f))
     }, solid = {
-        path("M13 21.008a3 3 0 0 0 2.995 -2.823l.005 -.177v-4h2a3 3 0 0 0 2.98 -2.65l.015 -.173l.005 -.177l-.02 -.196l-1.006 -5.032c-.381 -1.625 -1.502 -2.796 -2.81 -2.78l-.164 .008h-8a1 1 0 0 0 -.993 .884l-.007 .116l.001 9.536a1 1 0 0 0 .5 .866a2.998 2.998 0 0 1 1.492 2.396l.007 .202v1a3 3 0 0 0 3 3z", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 12f), stroke = false)
-        path("M5 14.008a1 1 0 0 0 .993 -.883l.007 -.117v-9a1 1 0 0 0 -.883 -.993l-.117 -.007h-1a2 2 0 0 0 -1.995 1.852l-.005 .15v7a2 2 0 0 0 1.85 1.994l.15 .005h1z", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 12f), stroke = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), role = SolidRole.Line)
+        path("M4 5.38L6 7.38L6 12L4 12Z", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 12f))
+        path("M8 9.38L14 15.38L14 18L13.63 18.75L13 19L12.25 18.63L12 18L12 16.25L11.88 16.13L11.88 15.63L11.25 14.25L10.75 13.63L9.75 12.75L8.75 12.25L8 12.13Z", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 12f))
+        path("M7 13v-6m-3 -3a1 1 0 0 0 -1 1v7a1 1 0 0 0 1 1h3a4 4 0 0 1 4 4v1a2 2 0 1 0 4 0v-3m2 -2h1a2 2 0 0 0 2 -2l-1 -5c-.295 -1.26 -1.11 -2.076 -2 -2h-7c-.57 0 -1.102 .159 -1.556 .434", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 12f), fill = false)
+        path("M7 12.5L7 7.75", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M15 16.75L15 15.75", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.2f), fill = false)
     }).also { _thumbDownOff = it }

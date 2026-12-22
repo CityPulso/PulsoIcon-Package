@@ -17,6 +17,8 @@ val PulsoIcons.Curtain: PulsoIconSpec
         path("M4 3v18h2.5C7 15 10 10 10 3", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.2f, ox = 7f, oy = 12f))
         path("M20 3v18h-2.5C17 15 14 10 14 3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 12f))
     }, solid = {
+        path("M5 4L9 4L8.88 4.13L8.88 5.63L8.75 5.75L8.75 6.5L8.63 6.63L8.38 8.63L8.25 8.75L7.75 11.13L7.5 11.63L7.5 12.13L6.88 13.88L6.63 15.25L6.13 16.75L6 17.88L5.75 18.5L5.63 20L5 20Z", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.2f, ox = 7f, oy = 12f))
+        path("M15 4L19 4L19 20L18.38 20L18.25 18.5L18 17.88L17.88 16.75L15.63 8.63L15.38 6.63L15.25 6.5L15.25 5.75L15.13 5.63L15.13 4.13Z", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 12f))
         path("M2 3h20", motion = IconMotion(Recipe.GrowX, ox = 12f, oy = 3f), fill = false)
         path("M4 3v18h2.5C7 15 10 10 10 3", motion = IconMotion(Recipe.Slide, x = -1f, a = 1.2f, ox = 7f, oy = 12f), fill = false)
         path("M20 3v18h-2.5C17 15 14 10 14 3", motion = IconMotion(Recipe.Slide, x = 1f, a = 1.2f, ox = 17f, oy = 12f), fill = false)

@@ -18,7 +18,10 @@ val PulsoIcons.BucketOff: PulsoIconSpec
         path("M4 7c0 .664 .088 1.324 .263 1.965l2.737 10.035c.5 1.5 2.239 2 5 2s4.5 -.5 5 -2c.1 -.3 .252 -.812 .457 -1.535m.862 -3.146c.262 -.975 .735 -2.76 1.418 -5.354a7.45 7.45 0 0 0 .263 -1.965", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 5f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f))
     }, solid = {
-        path("M4 7a8 4 0 1 0 16 0a8 4 0 1 0 -16 0", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 5f))
-        path("M4 7c0 .664 .088 1.324 .263 1.965l2.737 10.035c.5 1.5 2.239 2 5 2s4.5 -.5 5 -2c.333 -1 1.246 -4.345 2.737 -10.035a7.45 7.45 0 0 0 .263 -1.965", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 5f), fill = false)
-        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), role = SolidRole.Line)
+        path("M5.88 10.75L7.75 11.5L9.25 11.75L9.38 11.88L10.38 11.88L10.63 12L16.38 17.75L15.88 19L15 19.63L14.13 19.88L13.13 19.88L13 20L9.88 19.88L8.5 19.38L7.88 18.5L7.75 17.63L7.5 17.13L7.38 16.25L7.13 15.75L7.13 15.38L6.38 13L6.25 12.13L6 11.63Z", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 5f))
+        path("M5.029 5.036c-.655 .58 -1.029 1.25 -1.029 1.964c0 2.033 3.033 3.712 6.96 3.967m3.788 -.21c3.064 -.559 5.252 -2.029 5.252 -3.757c0 -2.21 -3.582 -4 -8 -4c-1.605 0 -3.1 .236 -4.352 .643", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 5f), fill = false)
+        path("M7.74 10.37L8.44 10.57", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 5f), role = SolidRole.Cut)
+        path("M8.87 10.67L10.01 10.86", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 5f), role = SolidRole.Cut)
+        path("M4 7c0 .664 .088 1.324 .263 1.965l2.737 10.035c.5 1.5 2.239 2 5 2s4.5 -.5 5 -2c.1 -.3 .252 -.812 .457 -1.535m.862 -3.146c.262 -.975 .735 -2.76 1.418 -5.354a7.45 7.45 0 0 0 .263 -1.965", motion = IconMotion(Recipe.Swing, a = 6f, ox = 12f, oy = 5f), fill = false)
+        path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f), fill = false)
     }).also { _bucketOff = it }

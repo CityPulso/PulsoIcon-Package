@@ -21,8 +21,8 @@ val PulsoIcons.ServerBolt: PulsoIconSpec
         path("M20 15l-2 3h3l-2 3", motion = IconMotion(Recipe.Flicker, d = 0.1f))
     }, solid = {
         path("M3 7a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-2")
-        path("M15 20h-9a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h12", fill = false)
+        path("M15 20h-9a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3h12L15 12Z")
         path("M7 8v.01", motion = IconMotion(Recipe.Fade, d = 0.2f), role = SolidRole.Line)
-        path("M7 16v.01", motion = IconMotion(Recipe.Fade, d = 0.3f), fill = false)
+        path("M7 16v.01", motion = IconMotion(Recipe.Fade, d = 0.3f), role = SolidRole.Line)
         path("M20 15l-2 3h3l-2 3", motion = IconMotion(Recipe.Flicker, d = 0.1f), fill = false)
     }).also { _serverBolt = it }

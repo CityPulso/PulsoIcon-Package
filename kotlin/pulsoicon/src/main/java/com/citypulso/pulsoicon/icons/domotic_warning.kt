@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _domoticWarning: PulsoIconSpec? = null
@@ -18,8 +19,8 @@ val PulsoIcons.DomoticWarning: PulsoIconSpec
         path("M2 8L11.7317 3.13416C11.9006 3.04971 12.0994 3.0497 12.2683 3.13416L22 8")
         path("M20 11V19C20 20.1046 19.1046 21 18 21H6C4.89543 21 4 20.1046 4 19V11")
     }, solid = {
-        path("M12 9V12", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 10.5f), fill = false)
-        path("M12 16.01L12.01 15.9989", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 12f, oy = 16f), fill = false)
+        path("M4 7L12 3.1L20 7V19C20 20.1046 19.1046 21 18 21H6C4.89543 21 4 20.1046 4 19Z")
         path("M2 8L11.7317 3.13416C11.9006 3.04971 12.0994 3.0497 12.2683 3.13416L22 8", fill = false)
-        path("M20 11V19C20 20.1046 19.1046 21 18 21H6C4.89543 21 4 20.1046 4 19V11", fill = false)
+        path("M12 9V12", motion = IconMotion(Recipe.Pop, ox = 12f, oy = 10.5f), role = SolidRole.Cut)
+        path("M12 16.01L12.01 15.9989", motion = IconMotion(Recipe.Pop, d = 0.15f, ox = 12f, oy = 16f), role = SolidRole.Cut)
     }).also { _domoticWarning = it }

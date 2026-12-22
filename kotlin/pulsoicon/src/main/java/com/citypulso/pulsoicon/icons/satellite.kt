@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _satellite: PulsoIconSpec? = null
@@ -19,9 +20,14 @@ val PulsoIcons.Satellite: PulsoIconSpec
         path("M9 21a6 6 0 0 0-6-6", motion = IconMotion(Recipe.Pulse, d = 0.1f, ox = 6f, oy = 18f))
         path("M9.352 10.648a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l4.296-4.296a1.205 1.205 0 0 0 0-1.704l-2.296-2.296a1.205 1.205 0 0 0-1.704 0z", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f))
     }, solid = {
+        path("M9.5 4L12.13 6.5L9.5 9.13L7 6.5Z", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f))
+        path("M14.5 7L17 9.5L12.5 14L10 11.5Z", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f))
+        path("M17.5 11.88L20 14.5L17.5 17L14.88 14.5Z", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f))
         path("m13.5 6.5-3.148-3.148a1.205 1.205 0 0 0-1.704 0L6.352 5.648a1.205 1.205 0 0 0 0 1.704L9.5 10.5", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f), fill = false)
         path("M16.5 7.5 19 5", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f), fill = false)
-        path("m17.5 10.5 3.148 3.148a1.205 1.205 0 0 1 0 1.704l-2.296 2.296a1.205 1.205 0 0 1-1.704 0L13.5 14.5", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f))
+        path("m17.5 10.5 3.148 3.148a1.205 1.205 0 0 1 0 1.704l-2.296 2.296a1.205 1.205 0 0 1-1.704 0L13.5 14.5", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f), fill = false)
         path("M9 21a6 6 0 0 0-6-6", motion = IconMotion(Recipe.Pulse, d = 0.1f, ox = 6f, oy = 18f), fill = false)
-        path("M9.352 10.648a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l4.296-4.296a1.205 1.205 0 0 0 0-1.704l-2.296-2.296a1.205 1.205 0 0 0-1.704 0z", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f))
+        path("M9.352 10.648a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l4.296-4.296a1.205 1.205 0 0 0 0-1.704l-2.296-2.296a1.205 1.205 0 0 0-1.704 0z", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f), fill = false)
+        path("M13.7 14.3L17.3 10.7", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f), role = SolidRole.Cut)
+        path("M13.3 6.7L9.7 10.3", motion = IconMotion(Recipe.Sway, a = 10f, ox = 12f, oy = 12f), role = SolidRole.Cut)
     }).also { _satellite = it }

@@ -2,7 +2,6 @@ import { icon } from "../icon.js";
 
 // Adapted from Tabler Icons "code-ai" (MIT, Copyright (c) 2020-2026 Paweł Kuna).
 export const CodeAi = icon("CodeAi", "code-ai", {
-  text: true,
   nodes: [
     ["path", { d: "M7 8l-4 4l4 4" }, { r: "slide", x: -1, y: 0, a: 1 }],
     ["path", { d: "M17 8l3.111 3.111" }, { r: "slide", x: 1, y: 0, a: 1 }],

@@ -18,7 +18,7 @@ val PulsoIcons.HeartShare: PulsoIconSpec
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Shoot, d = 0.1f, x = 1f, y = -1f, a = 2f))
     }, solid = {
         path("M19.5 12.572l -0.468 0.464", motion = IconMotion(Recipe.Beat, a = 0.06f, ox = 12f, oy = 12f), fill = false)
-        path("M12.955 19.055l -0.955 0.945 l -7.5 -7.428 a 5 5 0 1 1 7.5 -6.566 a 5 5 0 1 1 7.5 6.572", motion = IconMotion(Recipe.Beat, a = 0.06f, ox = 12f, oy = 12f), fill = false)
+        path("M12.955 19.055l -0.955 0.945 l -7.5 -7.428 a 5 5 0 1 1 7.5 -6.566 a 5 5 0 1 1 7.5 6.572L12.955 12.578Z", motion = IconMotion(Recipe.Beat, a = 0.06f, ox = 12f, oy = 12f))
         path("M16 22l5 -5", motion = IconMotion(Recipe.Shoot, d = 0.1f, x = 1f, y = -1f, a = 2f), fill = false)
         path("M21 21.5v-4.5h-4.5", motion = IconMotion(Recipe.Shoot, d = 0.1f, x = 1f, y = -1f, a = 2f), fill = false)
     }).also { _heartShare = it }

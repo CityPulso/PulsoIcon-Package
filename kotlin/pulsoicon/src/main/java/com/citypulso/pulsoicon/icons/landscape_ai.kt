@@ -19,6 +19,8 @@ val PulsoIcons.LandscapeAi: PulsoIconSpec
         path("M14 19h4", motion = IconMotion(Recipe.Draw, d = 0.35f, ox = 16f, oy = 19f))
         path("M21 15v6", motion = IconMotion(Recipe.Draw, d = 0.45f, ox = 21f, oy = 18f))
     }, solid = {
+        path("M16 5.5L17 5.88L17.5 7L17.13 8L16 8.5L15 8.13L14.5 7L14.88 6Z", motion = IconMotion(Recipe.Rise, d = 0.1f, a = 3f, ox = 16f, oy = 7f))
+        path("M16 16L16.75 16.38L17 17L17 18L15 18L15 17L15.13 16.63L15.38 16.25Z", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 19f))
         circle(16f, 7f, 2.5f, motion = IconMotion(Recipe.Rise, d = 0.1f, a = 3f, ox = 16f, oy = 7f), fill = false)
         path("M10 20H2L8.5 9l3 5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 7f, oy = 20f), fill = false)
         path("M14 21v-4a2 2 0 1 1 4 0v4", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 16f, oy = 19f), fill = false)

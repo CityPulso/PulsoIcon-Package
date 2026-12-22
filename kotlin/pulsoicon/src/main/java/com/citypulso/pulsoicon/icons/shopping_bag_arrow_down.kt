@@ -7,6 +7,7 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
+import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _shoppingBagArrowDown: PulsoIconSpec? = null
@@ -17,9 +18,9 @@ val PulsoIcons.ShoppingBagArrowDown: PulsoIconSpec
         path("M12 12V19M12 19L15 16M12 19L9 16", motion = IconMotion(Recipe.Slide, y = 1f, a = 2f, ox = 12f, oy = 15.5f))
         path("M14 5C14 3.89543 13.1046 3 12 3C10.8954 3 10 3.89543 10 5")
     }, solid = {
-        path("M16.5 21H18.6688C19.8945 21 20.8319 19.9074 20.6455 18.6959L19.2609 9.69589C19.1108 8.72022 18.2713 8 17.2842 8H6.71584C5.7287 8 4.8892 8.72022 4.73909 9.69589L3.35448 18.6959C3.16809 19.9074 4.10545 21 5.33122 21H7.5", fill = false)
-        path("M12 12V 19", motion = IconMotion(Recipe.Slide, y = 1f, a = 2f, ox = 12f, oy = 15.5f), fill = false)
-        path("M12 19L 15 16", motion = IconMotion(Recipe.Slide, y = 1f, a = 2f, ox = 12f, oy = 15.5f), fill = false)
-        path("M12 19L 9 16", motion = IconMotion(Recipe.Slide, y = 1f, a = 2f, ox = 12f, oy = 15.5f), fill = false)
+        path("M16.5 21H18.6688C19.8945 21 20.8319 19.9074 20.6455 18.6959L19.2609 9.69589C19.1108 8.72022 18.2713 8 17.2842 8H6.71584C5.7287 8 4.8892 8.72022 4.73909 9.69589L3.35448 18.6959C3.16809 19.9074 4.10545 21 5.33122 21H7.5Z")
+        path("M12 12V 19", motion = IconMotion(Recipe.Slide, y = 1f, a = 2f, ox = 12f, oy = 15.5f), role = SolidRole.Line)
+        path("M12 19L 15 16", motion = IconMotion(Recipe.Slide, y = 1f, a = 2f, ox = 12f, oy = 15.5f), role = SolidRole.Line)
+        path("M12 19L 9 16", motion = IconMotion(Recipe.Slide, y = 1f, a = 2f, ox = 12f, oy = 15.5f), role = SolidRole.Line)
         path("M14 5C14 3.89543 13.1046 3 12 3C10.8954 3 10 3.89543 10 5", fill = false)
     }).also { _shoppingBagArrowDown = it }

@@ -15,5 +15,5 @@ val PulsoIcons.CodeVariable: PulsoIconSpec
     get() = _codeVariable ?: icon("CodeVariable", "code-variable", outline = {
         path("M4 10a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -4", motion = IconMotion(Recipe.Jelly, a = 0.12f, ox = 12f, oy = 12f))
     }, solid = {
-        path("M4 10a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -4", motion = IconMotion(Recipe.Jelly, a = 0.12f, ox = 12f, oy = 12f), fill = false)
+        path("M4 10a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v4a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -4", motion = IconMotion(Recipe.Jelly, a = 0.12f, ox = 12f, oy = 12f))
     }).also { _codeVariable = it }

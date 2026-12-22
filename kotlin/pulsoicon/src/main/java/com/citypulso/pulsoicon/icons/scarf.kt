@@ -20,9 +20,12 @@ val PulsoIcons.Scarf: PulsoIconSpec
         path("M12.5 20v2", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 8f, ox = 14.5f, oy = 10f))
         path("M15.5 20v2", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 8f, ox = 14.5f, oy = 10f))
     }, solid = {
-        path("M5 6.5C5 4 8 2 12 2s7 2 7 4.5S16 11 12 11 5 9 5 6.5z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 6.5f))
-        path("M8 6.5c1 .9 2.4 1.5 4 1.5s3-.6 4-1.5", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 6.5f), role = SolidRole.Line)
-        path("M13 11l-1.5 9h5l.5-10", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 8f, ox = 14.5f, oy = 10f))
+        path("M11.25 3L12.75 3L12.88 3.13L14.25 3.25L15.75 3.75L16.75 4.38L17.63 5.25L17.88 5.75L18 6.63L17.63 7.75L16.75 8.63L15.75 9.25L15.13 9.38L14.75 9.63L13.75 9.75L13.63 9.88L12.88 9.88L12.75 10L11.25 10L11.13 9.88L9.75 9.75L8.25 9.25L7.25 8.63L6.38 7.75L6.13 7.25L6 6.38L6.38 5.25L7.25 4.38L8.25 3.75L8.88 3.63L9.25 3.38L10.25 3.25L10.38 3.13L11.13 3.13Z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 6.5f))
+        path("M15.75 11.38L15.88 11.38L15.88 13.5L15.75 13.63L15.75 15.88L15.63 16L15.63 18.38L15.5 18.5L15.5 19L12.75 19L12.75 18.38L12.88 18.25L13.13 16.13L13.38 15.38L13.88 11.88L15.25 11.63Z", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 8f, ox = 14.5f, oy = 10f))
+        path("M5 6.5C5 4 8 2 12 2s7 2 7 4.5S16 11 12 11 5 9 5 6.5z", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 6.5f), fill = false)
+        path("M16.59 9.91L15.97 10.24L14.78 10.65L13.45 10.91L12.72 10.95", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 6.5f), role = SolidRole.Cut)
+        path("M8 6.5c1 .9 2.4 1.5 4 1.5s3-.6 4-1.5", motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 6.5f), role = SolidRole.Cut)
+        path("M13 11l-1.5 9h5l.5-10", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 8f, ox = 14.5f, oy = 10f), fill = false)
         path("M12.5 20v2", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 8f, ox = 14.5f, oy = 10f), fill = false)
         path("M15.5 20v2", motion = IconMotion(Recipe.Swing, d = 0.1f, a = 8f, ox = 14.5f, oy = 10f), fill = false)
     }).also { _scarf = it }

@@ -20,9 +20,10 @@ val PulsoIcons.DiscountOff: PulsoIconSpec
         path("M5.641 5.631a9 9 0 1 0 12.719 12.738m1.68 -2.318a9 9 0 0 0 -12.074 -12.098", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
-        circle(12f, 12f, 10f, motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f))
-        path("m15 9-6 6", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
-        path("M9 9h.01", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 9.5f, oy = 9.5f), role = SolidRole.Line)
-        path("M15 15h.01", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 14.5f, oy = 14.5f), role = SolidRole.Line)
+        path("M9 15l 3 -3", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M14 10l 1 -1", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M9.148 9.145a.498 .498 0 0 0 .352 .855a.5 .5 0 0 0 .35 -.142", motion = IconMotion(Recipe.Pop, d = 0.2f, ox = 9.5f, oy = 9.5f), role = SolidRole.Line)
+        path("M14.148 14.145a.498 .498 0 0 0 .352 .855a.5 .5 0 0 0 .35 -.142", motion = IconMotion(Recipe.Pop, d = 0.3f, ox = 14.5f, oy = 14.5f), role = SolidRole.Line)
+        path("M5.641 5.631a 9 9 0 1 0 12.719 12.738L20.04 16.051a 9 9 0 0 0 -12.074 -12.098Z", motion = IconMotion(Recipe.Wobble, a = 4f, ox = 12f, oy = 12f))
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _discountOff = it }

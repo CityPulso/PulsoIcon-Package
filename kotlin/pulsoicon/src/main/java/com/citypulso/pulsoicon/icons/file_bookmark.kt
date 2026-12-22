@@ -22,7 +22,7 @@ val PulsoIcons.FileBookmark: PulsoIconSpec
     }, solid = {
         path("M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f))
         path("M14 2v5a1 1 0 0 0 1 1h5", motion = IconMotion(Recipe.Press, a = 0.04f, ox = 12f, oy = 22f), role = SolidRole.Line)
-        path("M8 2v7l2-1.5 2 1.5V2", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 10f, oy = 2f), role = SolidRole.Cut)
+        path("M8 2v7l2-1.5 2 1.5V2", motion = IconMotion(Recipe.Grow, d = 0.1f, ox = 10f, oy = 2f), role = SolidRole.Line)
         path("M8 13h8", motion = IconMotion(Recipe.GrowX, d = 0.2f, ox = 8f, oy = 13f), role = SolidRole.Line)
         path("M8 17h6", motion = IconMotion(Recipe.GrowX, d = 0.28f, ox = 8f, oy = 17f), role = SolidRole.Line)
     }).also { _fileBookmark = it }

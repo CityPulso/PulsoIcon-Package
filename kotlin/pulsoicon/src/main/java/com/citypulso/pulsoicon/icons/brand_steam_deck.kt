@@ -7,7 +7,6 @@ import com.citypulso.pulsoicon.IconMotion
 import com.citypulso.pulsoicon.PulsoIconSpec
 import com.citypulso.pulsoicon.PulsoIcons
 import com.citypulso.pulsoicon.Recipe
-import com.citypulso.pulsoicon.SolidRole
 import com.citypulso.pulsoicon.icon
 
 private var _brandSteamDeck: PulsoIconSpec? = null
@@ -18,6 +17,5 @@ val PulsoIcons.BrandSteamDeck: PulsoIconSpec
         path("M11 3a9 9 0 0 1 0 18", motion = IconMotion(Recipe.Draw, d = 0.1f))
     }, solid = {
         circle(8f, 12f, 4f, motion = IconMotion(Recipe.Pop, ox = 8f, oy = 12f))
-        circle(8f, 12f, 6f, motion = IconMotion(Recipe.Pop, ox = 8f, oy = 12f), role = SolidRole.Cut)
-        path("M11 3a9 9 0 0 1 0 18", motion = IconMotion(Recipe.Draw, d = 0.1f))
+        path("M11 3a9 9 0 0 1 0 18", motion = IconMotion(Recipe.Draw, d = 0.1f), fill = false)
     }).also { _brandSteamDeck = it }

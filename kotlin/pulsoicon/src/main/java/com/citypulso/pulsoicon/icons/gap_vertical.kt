@@ -24,6 +24,6 @@ val PulsoIcons.GapVertical: PulsoIconSpec
         path("M8 12h2", motion = IconMotion(Recipe.Fade, d = 0.04f, ox = 12f, oy = 12f), fill = false)
         path("M14 12h2", motion = IconMotion(Recipe.Fade, d = 0.08f, ox = 12f, oy = 12f), fill = false)
         path("M20 12h2", motion = IconMotion(Recipe.Fade, d = 0.12f, ox = 12f, oy = 12f), fill = false)
-        path("M3 21v-3a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 18.5f))
+        path("M3 21v-3a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3", motion = IconMotion(Recipe.Slide, y = 1f, a = 1.5f, ox = 12f, oy = 18.5f), fill = false)
         path("M3 3v3a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V3", motion = IconMotion(Recipe.Slide, y = -1f, a = 1.5f, ox = 12f, oy = 5.5f), fill = false)
     }).also { _gapVertical = it }

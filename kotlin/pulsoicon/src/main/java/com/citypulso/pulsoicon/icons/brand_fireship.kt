@@ -18,5 +18,5 @@ val PulsoIcons.BrandFireship: PulsoIconSpec
         path("M12 21.5a2.5 2.5 0 0 1-2.5-2.5c0-1.5 1.5-2.7 2.5-4.5 1 1.8 2.5 3 2.5 4.5a2.5 2.5 0 0 1-2.5 2.5", motion = IconMotion(Recipe.Flicker, d = 0.1f))
     }, solid = {
         path("M12 2.5c.5 3.5 3.5 5.5 5 8 1 1.5 1.5 3 1.5 4.5a6.5 6.5 0 0 1-13 0c0-2.5 1-4.5 2.5-6 .3 1.5 1 2.5 2 3-.5-3.5.5-7 2-9.5z", motion = IconMotion(Recipe.Sway, a = 5f, ox = 12f, oy = 21.5f))
-        path("M12 21.5a2.5 2.5 0 0 1-2.5-2.5c0-1.5 1.5-2.7 2.5-4.5 1 1.8 2.5 3 2.5 4.5a2.5 2.5 0 0 1-2.5 2.5", motion = IconMotion(Recipe.Flicker, d = 0.1f), role = SolidRole.Cut)
+        path("M12 21.5a2.5 2.5 0 0 1-2.5-2.5c0-1.5 1.5-2.7 2.5-4.5 1 1.8 2.5 3 2.5 4.5a2.5 2.5 0 0 1-2.5 2.5", motion = IconMotion(Recipe.Flicker, d = 0.1f), role = SolidRole.Line)
     }).also { _brandFireship = it }
