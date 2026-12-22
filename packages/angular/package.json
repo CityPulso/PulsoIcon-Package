@@ -45,13 +45,13 @@
   "author": "CityPulso",
   "devDependencies": {
     "@angular/build": "^22.3.1",
-    "@angular/cli": "^22.3.1",
+    "@angular/cli": "^22.3.2",
     "@angular/common": "^22.3.3",
     "@angular/compiler": "^22.3.3",
     "@angular/compiler-cli": "^22.3.3",
     "@angular/core": "^22.3.3",
     "@angular/platform-browser": "^22.3.3",
-    "@angular/platform-server": "^22.3.3",
+    "@angular/platform-server": "^22.3.4",
     "esbuild": "^0.28.2",
     "rxjs": "^7.8.2",
     "typescript": "~6.0.3"

@@ -254,10 +254,10 @@ extension PulsoIcon {
 
     public static let messageCircleCheck = PulsoIcon("MessageCircleCheck", "message-circle-check", nodes: [
         .path("M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 12.001)),
-        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 11.75)),
+        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.drawBack, d: 0.1, ox: 12, oy: 11.75)),
     ], solid: [
         .path("M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 12.001)),
-        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 11.75), role: .line),
+        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.drawBack, d: 0.1, ox: 12, oy: 11.75), role: .line),
     ])
 
     public static let messageCircleCode = PulsoIcon("MessageCircleCode", "message-circle-code", nodes: [
@@ -319,7 +319,7 @@ extension PulsoIcon {
         .path("M21.818 10.1a10 10 0 010 3.8", motion: IconMotion(.spin, a: 60, ox: 12, oy: 12)),
         .path("M3.721 6.391a10 10 0 012.7-2.69", motion: IconMotion(.spin, a: 60, ox: 12, oy: 12)),
         .path("m6.163 21.117-2.906.85a1 1 0 01-1.236-1.169l.965-2.98", motion: IconMotion(.spin, a: 60, ox: 12, oy: 12)),
-        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.draw, d: 0.15, ox: 12, oy: 11.75)),
+        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.drawBack, d: 0.15, ox: 12, oy: 11.75)),
     ], solid: [
         .path("M10.1 2.182a10 10 0 013.8 0", motion: IconMotion(.spin, a: 60, ox: 12, oy: 12), fill: false),
         .path("M13.9 21.818a10 10 0 01-3.8 0", motion: IconMotion(.spin, a: 60, ox: 12, oy: 12), fill: false),
@@ -329,7 +329,7 @@ extension PulsoIcon {
         .path("M21.818 10.1a10 10 0 010 3.8", motion: IconMotion(.spin, a: 60, ox: 12, oy: 12), fill: false),
         .path("M3.721 6.391a10 10 0 012.7-2.69", motion: IconMotion(.spin, a: 60, ox: 12, oy: 12), fill: false),
         .path("m6.163 21.117-2.906.85a1 1 0 01-1.236-1.169l.965-2.98", motion: IconMotion(.spin, a: 60, ox: 12, oy: 12), fill: false),
-        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.draw, d: 0.15, ox: 12, oy: 11.75), fill: false),
+        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.drawBack, d: 0.15, ox: 12, oy: 11.75), fill: false),
     ])
 
     public static let messageCircleDollar = PulsoIcon("MessageCircleDollar", "message-circle-dollar", nodes: [

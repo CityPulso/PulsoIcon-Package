@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- **Check marks draw the way a hand writes them.** A check now starts at the end of its short arm, goes down through
+  the corner and finishes at the top of its long arm. 12 icons drew it backwards, from the top of the long arm:
+  `check`, `check-check`, `check-line`, `circle-check`, `square-check`, `badge-check`, `cloud-check`, `spell-check`,
+  `circle-dashed-check`, `message-circle-check`, `message-circle-dashed-check` and the solid drawing of
+  `rosette-discount-check-off`.
+  - `check-line` draws its check as one stroke; it was two strokes that started apart and met at the corner.
+  - A unit test finds every check mark in both drawings and checks this rule, so new icons follow it too.
+
 ## 6.3.0
 
 ### Fixed

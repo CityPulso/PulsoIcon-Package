@@ -15,8 +15,8 @@ private var _circleCheck: PulsoIconSpec? = null
 val PulsoIcons.CircleCheck: PulsoIconSpec
     get() = _circleCheck ?: icon("CircleCheck", "circle-check", outline = {
         circle(12f, 12f, 10f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
-        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 11.75f))
+        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 12f, oy = 11.75f))
     }, solid = {
         circle(12f, 12f, 10f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
-        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 11.75f), role = SolidRole.Line)
+        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 12f, oy = 11.75f), role = SolidRole.Line)
     }).also { _circleCheck = it }

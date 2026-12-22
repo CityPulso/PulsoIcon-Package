@@ -473,7 +473,7 @@ extension PulsoIcon {
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.15, ox: 12, oy: 12)),
     ], solid: [
         .path("M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z", motion: IconMotion(.spin, a: 45, ox: 12, oy: 12)),
-        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.draw, d: 0.2, ox: 12, oy: 12), role: .line),
+        .path("M8 12l2.5 2.5L16 9", motion: IconMotion(.draw, d: 0.2, ox: 12, oy: 12), role: .line),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.15, ox: 12, oy: 12), role: .line),
     ])
 

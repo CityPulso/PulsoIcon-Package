@@ -15,8 +15,8 @@ private var _badgeCheck: PulsoIconSpec? = null
 val PulsoIcons.BadgeCheck: PulsoIconSpec
     get() = _badgeCheck ?: icon("BadgeCheck", "badge-check", outline = {
         path("M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 11.992f, oy = 12.004f))
-        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 11.75f))
+        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.DrawBack, d = 0.15f, ox = 12f, oy = 11.75f))
     }, solid = {
         path("M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z", motion = IconMotion(Recipe.Press, a = 0.08f, ox = 11.992f, oy = 12.004f))
-        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 11.75f), role = SolidRole.Line)
+        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.DrawBack, d = 0.15f, ox = 12f, oy = 11.75f), role = SolidRole.Line)
     }).also { _badgeCheck = it }

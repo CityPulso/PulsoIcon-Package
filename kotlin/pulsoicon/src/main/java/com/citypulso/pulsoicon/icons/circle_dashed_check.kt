@@ -15,7 +15,7 @@ val PulsoIcons.CircleDashedCheck: PulsoIconSpec
     get() = _circleDashedCheck ?: icon("CircleDashedCheck", "circle-dashed-check", outline = {
         path("M10.1 2.182a10 10 0 013.8 0", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
         path("M13.9 21.818a10 10 0 01-3.8 0", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
-        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 11.75f))
+        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.DrawBack, d = 0.15f, ox = 12f, oy = 11.75f))
         path("M17.609 3.721a10 10 0 012.69 2.7", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
         path("M2.182 13.9a10 10 0 010-3.8", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
         path("M20.279 17.609a10 10 0 01-2.7 2.69", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f))
@@ -25,7 +25,7 @@ val PulsoIcons.CircleDashedCheck: PulsoIconSpec
     }, solid = {
         path("M10.1 2.182a10 10 0 013.8 0", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
         path("M13.9 21.818a10 10 0 01-3.8 0", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
-        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 11.75f), fill = false)
+        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.DrawBack, d = 0.15f, ox = 12f, oy = 11.75f), fill = false)
         path("M17.609 3.721a10 10 0 012.69 2.7", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
         path("M2.182 13.9a10 10 0 010-3.8", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)
         path("M20.279 17.609a10 10 0 01-2.7 2.69", motion = IconMotion(Recipe.Spin, a = 90f, ox = 12f, oy = 12f), fill = false)

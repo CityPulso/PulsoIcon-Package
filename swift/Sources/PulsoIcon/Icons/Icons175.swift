@@ -413,11 +413,11 @@ extension PulsoIcon {
     ])
 
     public static let spellCheck = PulsoIcon("SpellCheck", "spell-check", nodes: [
-        .path("m20 15-5.5 5.5L12 18", motion: IconMotion(.draw, d: 0.1, ox: 16, oy: 17.75)),
+        .path("m20 15-5.5 5.5L12 18", motion: IconMotion(.drawBack, d: 0.1, ox: 16, oy: 17.75)),
         .path("m4 16 6-12 5.115 10.23", motion: IconMotion(.press, a: 0.06, ox: 9.558, oy: 10)),
         .path("M6 12h8", motion: IconMotion(.press, a: 0.06, ox: 9.558, oy: 10)),
     ], solid: [
-        .path("m20 15-5.5 5.5L12 18", motion: IconMotion(.draw, d: 0.1, ox: 16, oy: 17.75), fill: false),
+        .path("m20 15-5.5 5.5L12 18", motion: IconMotion(.drawBack, d: 0.1, ox: 16, oy: 17.75), fill: false),
         .path("m4 16 6-12 5.115 10.23", motion: IconMotion(.press, a: 0.06, ox: 9.558, oy: 10), fill: false),
         .path("M6 12h8", motion: IconMotion(.press, a: 0.06, ox: 9.558, oy: 10), fill: false),
     ])

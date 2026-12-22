@@ -13,7 +13,7 @@ private var _check: PulsoIconSpec? = null
 
 val PulsoIcons.Check: PulsoIconSpec
     get() = _check ?: icon("Check", "check", outline = {
-        path("M20 6 9 17l-5-5", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 11.5f))
+        path("M20 6 9 17l-5-5", motion = IconMotion(Recipe.DrawBack, ox = 12f, oy = 11.5f))
     }, solid = {
-        path("M20.707 6.293a1 1 0 0 1 0 1.414l-10 10a1 1 0 0 1 -1.414 0l-5 -5a1 1 0 0 1 1.414 -1.414l4.293 4.293l9.293 -9.293a1 1 0 0 1 1.414 0", motion = IconMotion(Recipe.Draw, ox = 12f, oy = 11.5f), stroke = false)
+        path("M20.707 6.293a1 1 0 0 1 0 1.414l-10 10a1 1 0 0 1 -1.414 0l-5 -5a1 1 0 0 1 1.414 -1.414l4.293 4.293l9.293 -9.293a1 1 0 0 1 1.414 0", motion = IconMotion(Recipe.DrawBack, ox = 12f, oy = 11.5f), stroke = false)
     }).also { _check = it }

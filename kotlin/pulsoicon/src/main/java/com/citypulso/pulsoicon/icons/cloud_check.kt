@@ -13,9 +13,9 @@ private var _cloudCheck: PulsoIconSpec? = null
 
 val PulsoIcons.CloudCheck: PulsoIconSpec
     get() = _cloudCheck ?: icon("CloudCheck", "cloud-check", outline = {
-        path("m17 15-5.5 5.5L9 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 13f, oy = 17.75f))
+        path("m17 15-5.5 5.5L9 18", motion = IconMotion(Recipe.DrawBack, d = 0.15f, ox = 13f, oy = 17.75f))
         path("M5.516 16.07A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 3.501 7.327", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 12f, oy = 9.535f))
     }, solid = {
-        path("m17 15-5.5 5.5L9 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 13f, oy = 17.75f), fill = false)
+        path("m17 15-5.5 5.5L9 18", motion = IconMotion(Recipe.DrawBack, d = 0.15f, ox = 13f, oy = 17.75f), fill = false)
         path("M5.516 16.07A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 3.501 7.327", motion = IconMotion(Recipe.Float, a = 1.5f, ox = 12f, oy = 9.535f), fill = false)
     }).also { _cloudCheck = it }

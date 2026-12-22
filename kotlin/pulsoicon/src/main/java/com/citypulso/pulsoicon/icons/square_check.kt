@@ -15,8 +15,8 @@ private var _squareCheck: PulsoIconSpec? = null
 val PulsoIcons.SquareCheck: PulsoIconSpec
     get() = _squareCheck ?: icon("SquareCheck", "square-check", outline = {
         rect(3f, 3f, 18f, 18f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
-        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 11.75f))
+        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 12f, oy = 11.75f))
     }, solid = {
         rect(3f, 3f, 18f, 18f, 2f, 2f, motion = IconMotion(Recipe.Press, a = 0.05f, ox = 12f, oy = 12f))
-        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 12f, oy = 11.75f), role = SolidRole.Line)
+        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 12f, oy = 11.75f), role = SolidRole.Line)
     }).also { _squareCheck = it }

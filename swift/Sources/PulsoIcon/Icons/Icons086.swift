@@ -192,10 +192,10 @@ extension PulsoIcon {
 
     public static let circleCheck = PulsoIcon("CircleCheck", "circle-check", nodes: [
         .circle(12, 12, 10, motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12)),
-        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 11.75)),
+        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.drawBack, d: 0.1, ox: 12, oy: 11.75)),
     ], solid: [
         .circle(12, 12, 10, motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12)),
-        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 11.75), role: .line),
+        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.drawBack, d: 0.1, ox: 12, oy: 11.75), role: .line),
     ])
 
     public static let circleCheckBig = PulsoIcon("CircleCheckBig", "circle-check-big", nodes: [
@@ -301,7 +301,7 @@ extension PulsoIcon {
     public static let circleDashedCheck = PulsoIcon("CircleDashedCheck", "circle-dashed-check", nodes: [
         .path("M10.1 2.182a10 10 0 013.8 0", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12)),
         .path("M13.9 21.818a10 10 0 01-3.8 0", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12)),
-        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.draw, d: 0.15, ox: 12, oy: 11.75)),
+        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.drawBack, d: 0.15, ox: 12, oy: 11.75)),
         .path("M17.609 3.721a10 10 0 012.69 2.7", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12)),
         .path("M2.182 13.9a10 10 0 010-3.8", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12)),
         .path("M20.279 17.609a10 10 0 01-2.7 2.69", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12)),
@@ -311,7 +311,7 @@ extension PulsoIcon {
     ], solid: [
         .path("M10.1 2.182a10 10 0 013.8 0", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12), fill: false),
         .path("M13.9 21.818a10 10 0 01-3.8 0", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12), fill: false),
-        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.draw, d: 0.15, ox: 12, oy: 11.75), fill: false),
+        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.drawBack, d: 0.15, ox: 12, oy: 11.75), fill: false),
         .path("M17.609 3.721a10 10 0 012.69 2.7", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12), fill: false),
         .path("M2.182 13.9a10 10 0 010-3.8", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12), fill: false),
         .path("M20.279 17.609a10 10 0 01-2.7 2.69", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12), fill: false),

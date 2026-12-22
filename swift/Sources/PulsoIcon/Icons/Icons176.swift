@@ -508,10 +508,10 @@ extension PulsoIcon {
 
     public static let squareCheck = PulsoIcon("SquareCheck", "square-check", nodes: [
         .rect(3, 3, 18, 18, rx: 2, ry: 2, motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12)),
-        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 11.75)),
+        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.drawBack, d: 0.1, ox: 12, oy: 11.75)),
     ], solid: [
         .rect(3, 3, 18, 18, rx: 2, ry: 2, motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12)),
-        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 11.75), role: .line),
+        .path("m16 9-5.5 5.5L8 12", motion: IconMotion(.drawBack, d: 0.1, ox: 12, oy: 11.75), role: .line),
     ])
 
     public static let squareCheckBig = PulsoIcon("SquareCheckBig", "square-check-big", nodes: [

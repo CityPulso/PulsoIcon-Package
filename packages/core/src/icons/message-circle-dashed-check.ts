@@ -10,6 +10,6 @@ export const MessageCircleDashedCheck = icon("MessageCircleDashedCheck", "messag
     ["path", { d: "M21.818 10.1a10 10 0 010 3.8" }, { r: "spin", a: 60, o: [12, 12] }],
     ["path", { d: "M3.721 6.391a10 10 0 012.7-2.69" }, { r: "spin", a: 60, o: [12, 12] }],
     ["path", { d: "m6.163 21.117-2.906.85a1 1 0 01-1.236-1.169l.965-2.98" }, { r: "spin", a: 60, o: [12, 12] }],
-    ["path", { d: "m16 9-5.5 5.5L8 12" }, { r: "draw", d: 0.15, o: [12, 11.75] }],
+    ["path", { d: "m16 9-5.5 5.5L8 12" }, { r: "drawBack", d: 0.15, o: [12, 11.75] }],
   ],
 });

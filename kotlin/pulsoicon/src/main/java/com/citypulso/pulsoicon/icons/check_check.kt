@@ -13,9 +13,9 @@ private var _checkCheck: PulsoIconSpec? = null
 
 val PulsoIcons.CheckCheck: PulsoIconSpec
     get() = _checkCheck ?: icon("CheckCheck", "check-check", outline = {
-        path("M18 6 7 17l-5-5", motion = IconMotion(Recipe.Draw, ox = 10f, oy = 11.5f))
-        path("m22 10-7.5 7.5L13 16", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 17.5f, oy = 13.75f))
+        path("M18 6 7 17l-5-5", motion = IconMotion(Recipe.DrawBack, ox = 10f, oy = 11.5f))
+        path("m22 10-7.5 7.5L13 16", motion = IconMotion(Recipe.DrawBack, d = 0.2f, ox = 17.5f, oy = 13.75f))
     }, solid = {
-        path("M18 6 7 17l-5-5", motion = IconMotion(Recipe.Draw, ox = 10f, oy = 11.5f), fill = false)
-        path("m22 10-7.5 7.5L13 16", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 17.5f, oy = 13.75f), fill = false)
+        path("M18 6 7 17l-5-5", motion = IconMotion(Recipe.DrawBack, ox = 10f, oy = 11.5f), fill = false)
+        path("m22 10-7.5 7.5L13 16", motion = IconMotion(Recipe.DrawBack, d = 0.2f, ox = 17.5f, oy = 13.75f), fill = false)
     }).also { _checkCheck = it }

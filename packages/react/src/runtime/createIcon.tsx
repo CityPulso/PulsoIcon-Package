@@ -131,7 +131,7 @@ function toPixels(size: number | string): number {
 /**
  * Builds one animated icon from its shapes and choreography (`iconName` is the kebab-case name used in the CSS class).
  * The resting frame is the static icon; hover / focus (or the ref handle) plays the motion.
- * Props match lucide-react, so it is a drop-in replacement.
+ * Names and everyday props match lucide-react; the ref is an `IconHandle`, not the <svg> element.
  */
 export function createIcon(displayName: string, iconName: string, spec: IconSpec): PulsoIcon {
   const outlineSvg = spec.svg ? prepareSvg(spec.svg, false) : undefined;

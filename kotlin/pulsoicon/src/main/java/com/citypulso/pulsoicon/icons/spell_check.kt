@@ -13,11 +13,11 @@ private var _spellCheck: PulsoIconSpec? = null
 
 val PulsoIcons.SpellCheck: PulsoIconSpec
     get() = _spellCheck ?: icon("SpellCheck", "spell-check", outline = {
-        path("m20 15-5.5 5.5L12 18", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 16f, oy = 17.75f))
+        path("m20 15-5.5 5.5L12 18", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 16f, oy = 17.75f))
         path("m4 16 6-12 5.115 10.23", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 9.558f, oy = 10f))
         path("M6 12h8", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 9.558f, oy = 10f))
     }, solid = {
-        path("m20 15-5.5 5.5L12 18", motion = IconMotion(Recipe.Draw, d = 0.1f, ox = 16f, oy = 17.75f), fill = false)
+        path("m20 15-5.5 5.5L12 18", motion = IconMotion(Recipe.DrawBack, d = 0.1f, ox = 16f, oy = 17.75f), fill = false)
         path("m4 16 6-12 5.115 10.23", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 9.558f, oy = 10f), fill = false)
         path("M6 12h8", motion = IconMotion(Recipe.Press, a = 0.06f, ox = 9.558f, oy = 10f), fill = false)
     }).also { _spellCheck = it }

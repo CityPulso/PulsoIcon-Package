@@ -19,6 +19,6 @@ val PulsoIcons.RosetteDiscountCheckOff: PulsoIconSpec
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f))
     }, solid = {
         path("M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z", motion = IconMotion(Recipe.Spin, a = 45f, ox = 12f, oy = 12f))
-        path("m16 9-5.5 5.5L8 12", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), role = SolidRole.Line)
+        path("M8 12l2.5 2.5L16 9", motion = IconMotion(Recipe.Draw, d = 0.2f, ox = 12f, oy = 12f), role = SolidRole.Line)
         path("M3 3l18 18", motion = IconMotion(Recipe.Draw, d = 0.15f, ox = 12f, oy = 12f), role = SolidRole.Line)
     }).also { _rosetteDiscountCheckOff = it }

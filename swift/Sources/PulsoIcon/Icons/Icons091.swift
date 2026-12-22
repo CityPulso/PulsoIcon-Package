@@ -545,10 +545,10 @@ extension PulsoIcon {
     ])
 
     public static let cloudCheck = PulsoIcon("CloudCheck", "cloud-check", nodes: [
-        .path("m17 15-5.5 5.5L9 18", motion: IconMotion(.draw, d: 0.15, ox: 13, oy: 17.75)),
+        .path("m17 15-5.5 5.5L9 18", motion: IconMotion(.drawBack, d: 0.15, ox: 13, oy: 17.75)),
         .path("M5.516 16.07A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 3.501 7.327", motion: IconMotion(.float, a: 1.5, ox: 12, oy: 9.535)),
     ], solid: [
-        .path("m17 15-5.5 5.5L9 18", motion: IconMotion(.draw, d: 0.15, ox: 13, oy: 17.75), fill: false),
+        .path("m17 15-5.5 5.5L9 18", motion: IconMotion(.drawBack, d: 0.15, ox: 13, oy: 17.75), fill: false),
         .path("M5.516 16.07A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 3.501 7.327", motion: IconMotion(.float, a: 1.5, ox: 12, oy: 9.535), fill: false),
     ])
 

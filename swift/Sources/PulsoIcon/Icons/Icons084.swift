@@ -466,17 +466,17 @@ extension PulsoIcon {
     ])
 
     public static let check = PulsoIcon("Check", "check", nodes: [
-        .path("M20 6 9 17l-5-5", motion: IconMotion(.draw, ox: 12, oy: 11.5)),
+        .path("M20 6 9 17l-5-5", motion: IconMotion(.drawBack, ox: 12, oy: 11.5)),
     ], solid: [
-        .path("M20.707 6.293a1 1 0 0 1 0 1.414l-10 10a1 1 0 0 1 -1.414 0l-5 -5a1 1 0 0 1 1.414 -1.414l4.293 4.293l9.293 -9.293a1 1 0 0 1 1.414 0", motion: IconMotion(.draw, ox: 12, oy: 11.5), stroke: false),
+        .path("M20.707 6.293a1 1 0 0 1 0 1.414l-10 10a1 1 0 0 1 -1.414 0l-5 -5a1 1 0 0 1 1.414 -1.414l4.293 4.293l9.293 -9.293a1 1 0 0 1 1.414 0", motion: IconMotion(.drawBack, ox: 12, oy: 11.5), stroke: false),
     ])
 
     public static let checkCheck = PulsoIcon("CheckCheck", "check-check", nodes: [
-        .path("M18 6 7 17l-5-5", motion: IconMotion(.draw, ox: 10, oy: 11.5)),
-        .path("m22 10-7.5 7.5L13 16", motion: IconMotion(.draw, d: 0.2, ox: 17.5, oy: 13.75)),
+        .path("M18 6 7 17l-5-5", motion: IconMotion(.drawBack, ox: 10, oy: 11.5)),
+        .path("m22 10-7.5 7.5L13 16", motion: IconMotion(.drawBack, d: 0.2, ox: 17.5, oy: 13.75)),
     ], solid: [
-        .path("M18 6 7 17l-5-5", motion: IconMotion(.draw, ox: 10, oy: 11.5), fill: false),
-        .path("m22 10-7.5 7.5L13 16", motion: IconMotion(.draw, d: 0.2, ox: 17.5, oy: 13.75), fill: false),
+        .path("M18 6 7 17l-5-5", motion: IconMotion(.drawBack, ox: 10, oy: 11.5), fill: false),
+        .path("m22 10-7.5 7.5L13 16", motion: IconMotion(.drawBack, d: 0.2, ox: 17.5, oy: 13.75), fill: false),
     ])
 
     public static let checkFat = PulsoIcon("CheckFat", "check-fat", nodes: [
@@ -486,13 +486,11 @@ extension PulsoIcon {
     ])
 
     public static let checkLine = PulsoIcon("CheckLine", "check-line", nodes: [
-        .path("M20 4L9 15", motion: IconMotion(.draw, ox: 12, oy: 9.5)),
+        .path("M4 10l5 5L20 4", motion: IconMotion(.draw, ox: 12, oy: 9.5)),
         .path("M21 19L3 19", motion: IconMotion(.growX, d: 0.2, ox: 12, oy: 19)),
-        .path("M9 15L4 10", motion: IconMotion(.draw, ox: 12, oy: 9.5)),
     ], solid: [
-        .path("M20 4L9 15", motion: IconMotion(.draw, ox: 12, oy: 9.5), fill: false),
+        .path("M4 10l5 5L20 4", motion: IconMotion(.draw, ox: 12, oy: 9.5), fill: false),
         .path("M21 19L3 19", motion: IconMotion(.growX, d: 0.2, ox: 12, oy: 19), fill: false),
-        .path("M9 15L4 10", motion: IconMotion(.draw, ox: 12, oy: 9.5), fill: false),
     ])
 
     public static let checkSquareOffset = PulsoIcon("CheckSquareOffset", "check-square-offset", nodes: [

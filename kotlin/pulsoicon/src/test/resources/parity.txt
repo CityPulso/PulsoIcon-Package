@@ -453,7 +453,7 @@ icon badge-ad-off BadgeAdOff - 5 1 0 4 pulse,pulse,pulse,pulse,draw
 icon badge-alert BadgeAlert - 3 1 0 2 shake,grow,pop
 icon badge-ar BadgeAr - 4 1 0 4 press,draw,draw,draw
 icon badge-cent BadgeCent - 3 1 0 2 spin,stamp,stamp
-icon badge-check BadgeCheck - 2 1 0 1 press,draw
+icon badge-check BadgeCheck - 2 1 0 1 press,drawBack
 icon badge-dollar-sign BadgeDollarSign - 3 1 0 2 spin,redraw,grow
 icon badge-dv BadgeDv - 3 1 1 1 press,draw,draw
 icon badge-euro BadgeEuro - 3 1 0 2 spin,growX,redraw
@@ -4236,10 +4236,10 @@ icon chat-teardrop-dots ChatTeardropDots - 4 1 0 3 press,bounce,bounce,bounce
 icon chat-teardrop-off ChatTeardropOff - 3 1 0 1 press,press,draw
 icon chat-teardrop-text ChatTeardropText - 3 1 0 2 press,draw,draw
 icon chats-teardrop ChatsTeardrop - 2 2 1 0 float,float
-icon check Check - 1 1 0 0 draw
-icon check-check CheckCheck - 2 2 0 0 draw,draw
+icon check Check - 1 1 0 0 drawBack
+icon check-check CheckCheck - 2 2 0 0 drawBack,drawBack
 icon check-fat CheckFat - 1 1 0 0 draw
-icon check-line CheckLine - 3 3 0 0 draw,growX,draw
+icon check-line CheckLine - 2 2 0 0 draw,growX
 icon check-square-offset CheckSquareOffset - 2 2 0 0 press,draw
 icon checkerboard Checkerboard - 4 1 0 6 press,press,draw,draw
 icon checklist Checklist - 4 4 0 0 -,draw,growX,growX
@@ -4317,7 +4317,7 @@ icon circle-caret-down CircleCaretDown - 2 1 1 0 -,bounce
 icon circle-caret-left CircleCaretLeft - 2 1 1 0 bounce,-
 icon circle-caret-right CircleCaretRight - 2 1 1 0 bounce,-
 icon circle-caret-up CircleCaretUp - 2 1 1 0 bounce,-
-icon circle-check CircleCheck - 2 1 0 1 press,draw
+icon circle-check CircleCheck - 2 1 0 1 press,drawBack
 icon circle-check-big CircleCheckBig - 2 2 0 0 redraw,draw
 icon circle-chevron-down CircleChevronDown - 2 1 0 1 press,bounce
 icon circle-chevron-left CircleChevronLeft - 2 1 0 1 press,bounce
@@ -4328,7 +4328,7 @@ icon circle-chevrons-left CircleChevronsLeft - 3 1 0 2 slide,slide,press
 icon circle-chevrons-right CircleChevronsRight - 3 1 0 2 slide,slide,press
 icon circle-chevrons-up CircleChevronsUp - 3 1 0 2 slide,slide,press
 icon circle-dashed CircleDashed - 8 8 0 0 spin,spin,spin,spin,spin,spin,spin,spin
-icon circle-dashed-check CircleDashedCheck - 9 9 0 0 spin,spin,draw,spin,spin,spin,spin,spin,spin
+icon circle-dashed-check CircleDashedCheck - 9 9 0 0 spin,spin,drawBack,spin,spin,spin,spin,spin,spin
 icon circle-dashed-letter-a CircleDashedLetterA - 10 10 0 0 draw,draw,spin,spin,spin,spin,spin,spin,spin,spin
 icon circle-dashed-letter-b CircleDashedLetterB - 9 9 0 0 draw,spin,spin,spin,spin,spin,spin,spin,spin
 icon circle-dashed-letter-c CircleDashedLetterC - 9 9 0 0 draw,spin,spin,spin,spin,spin,spin,spin,spin
@@ -4596,7 +4596,7 @@ icon cloud-bitcoin CloudBitcoin - 2 7 0 0 draw,float
 icon cloud-bolt CloudBolt - 2 2 0 0 float,flicker
 icon cloud-bookmark CloudBookmark - 2 2 0 0 drop,-
 icon cloud-cancel CloudCancel - 3 2 0 1 -,pop,draw
-icon cloud-check CloudCheck - 2 2 0 0 draw,float
+icon cloud-check CloudCheck - 2 2 0 0 drawBack,float
 icon cloud-code CloudCode - 3 3 0 0 -,slide,slide
 icon cloud-cog CloudCog - 9 6 0 3 spin,spin,spin,spin,spin,spin,float,spin,spin
 icon cloud-computing CloudComputing - 4 4 0 0 float,draw,draw,draw
@@ -7118,11 +7118,11 @@ icon message-check MessageCheck - 4 4 0 0 -,-,-,draw
 icon message-circle MessageCircle - 1 1 0 0 wobble
 icon message-circle-bolt MessageCircleBolt - 2 2 0 0 -,flicker
 icon message-circle-cancel MessageCircleCancel - 3 2 0 1 -,pop,draw
-icon message-circle-check MessageCircleCheck - 2 1 0 1 press,draw
+icon message-circle-check MessageCircleCheck - 2 1 0 1 press,drawBack
 icon message-circle-code MessageCircleCode - 3 1 0 2 slide,slide,press
 icon message-circle-cog MessageCircleCog - 8 8 0 0 -,spin,spin,spin,spin,spin,spin,spin
 icon message-circle-dashed MessageCircleDashed - 8 8 0 0 spin,spin,spin,spin,spin,spin,spin,spin
-icon message-circle-dashed-check MessageCircleDashedCheck - 9 9 0 0 spin,spin,spin,spin,spin,spin,spin,spin,draw
+icon message-circle-dashed-check MessageCircleDashedCheck - 9 9 0 0 spin,spin,spin,spin,spin,spin,spin,spin,drawBack
 icon message-circle-dollar MessageCircleDollar - 3 4 0 0 -,draw,draw
 icon message-circle-down MessageCircleDown - 3 3 0 0 -,slide,slide
 icon message-circle-exclamation MessageCircleExclamation - 3 3 0 0 -,draw,pop
@@ -8785,7 +8785,7 @@ icon speech Speech - 3 3 0 0 wobble,fade,fade
 icon speech-sparkle SpeechSparkle - 2 2 0 0 wobble,twinkle
 icon speech-to-text SpeechToText - 6 6 0 0 grow,grow,grow,slide,draw,draw
 icon speedboat Speedboat - 3 1 0 0 sway,sway,sway
-icon spell-check SpellCheck - 3 3 0 0 draw,press,press
+icon spell-check SpellCheck - 3 3 0 0 drawBack,press,press
 icon spell-check-2 SpellCheck2 - 3 3 0 0 press,press,draw
 icon sphere Sphere - 2 1 1 0 float,blink
 icon sphere-2 Sphere2 - 3 1 0 2 draw,press,draw
@@ -8840,7 +8840,7 @@ icon square-chart-column SquareChartColumn - 4 1 0 3 fade,grow,grow,grow
 icon square-chart-column-sparkle SquareChartColumnSparkle - 5 2 0 3 fade,grow,grow,grow,twinkle
 icon square-chart-gantt SquareChartGantt - 4 1 0 3 press,growX,growX,growX
 icon square-chart-pie SquareChartPie - 3 1 2 0 press,spin,slide
-icon square-check SquareCheck - 2 1 0 1 press,draw
+icon square-check SquareCheck - 2 1 0 1 press,drawBack
 icon square-check-big SquareCheckBig - 2 2 0 0 redraw,draw
 icon square-chevron-down SquareChevronDown - 2 1 0 1 press,bounce
 icon square-chevron-left SquareChevronLeft - 2 1 0 1 press,bounce

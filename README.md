@@ -53,8 +53,8 @@ Every one of the 9955 motions is written for this set. About 3,700 icons are dra
   - **About 3,700 drawn for this set**: about 2,770 line-art brand logos (CityPulso, GitHub, Slack, Spotify, OpenAI, Claude, TikTok, VS Code, Google Drive, …, most drawn after the logos collected by [Simple Icons](https://simpleicons.org)) and around 900 other icons, including lowercase a–z, animals, sports, 3D tools and icons drawn after [Phosphor](https://phosphoricons.com).
   - **Built on open icon sets**: all 2020 [Lucide](https://lucide.dev) icons (as of 1.68), plus the shapes of [Tabler Icons](https://tabler.io/icons) (3.50, including 264 brand logos) and [Iconoir](https://iconoir.com) (7.12).
   - **3042 brand logos** in all.
-- **Switch in one line** (React): same component names as lucide-react (`Calendar`, `CalendarIcon`, aliases such as `AlertCircle`) and the same props. Usually you only change the import.
-- **Ships only what you use**: every icon is its own module and the package is side-effect free, so bundlers keep the icons you import and drop the rest. Three icons add about 12 kB before minification.
+- **Switch in one line** (React): the component names of lucide-react up to 1.68 (`Calendar`, `CalendarIcon`, aliases such as `AlertCircle`) and its everyday props (`size`, `color`, `strokeWidth`, `absoluteStrokeWidth`, `className`). Usually you only change the import; `ref` gives the animation handle, not the `<svg>` element.
+- **Ships only what you use**: every icon is its own module and the package is side-effect free, so bundlers keep the icons you import and drop the rest. Three React icons add about 16 kB minified (7 kB gzipped). They run on [Motion](https://motion.dev), which adds about 160 kB minified (57 kB gzipped) to an app that does not use it yet.
 - **Plays where people point**: hover or focus anywhere on a button, link, label, tab or menu item and its icon plays.
 - **Respects reduced motion**: nothing moves when the system asks for less motion.
 - **Every platform, one source**: React, Vue, Svelte, Solid, Preact, Angular, Astro, Jetpack Compose and SwiftUI draw the same icons with the same motion and take the same props.
