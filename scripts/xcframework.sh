@@ -24,13 +24,13 @@ appletvsimulator|appletvsimulator|arm64-apple-tvos17.0-simulator x86_64-apple-tv
 watchos|watchos|arm64-apple-watchos10.0 arm64_32-apple-watchos10.0
 watchsimulator|watchsimulator|arm64-apple-watchos10.0-simulator x86_64-apple-watchos10.0-simulator
 xros|xros|arm64-apple-xros1.0
-xrsimulator|xrsimulator|arm64-apple-xros1.0-simulator"
+xrsimulator|xrsimulator|arm64-apple-xros1.0-simulator x86_64-apple-xros1.0-simulator"
 
 compile() {
   local name=$1 sdk target=$3 dir modules sdkpath platform flags
   sdk=$2
   dir="$work/$name/$target"
-  modules="$work/$name/Headers/PulsoIcon.swiftmodule"
+  modules="$work/$name/PulsoIcon.swiftmodule"
   mkdir -p "$dir" "$modules"
   sdkpath=$(xcrun --sdk "$sdk" --show-sdk-path)
   # The triple without its version names the module files: arm64-apple-ios-simulator
@@ -54,7 +54,7 @@ compile() {
   if grep -n "SVGPath" "$dir/PulsoIcon.swiftinterface"; then echo "error: SVGPath is in the public interface" >&2; return 1; fi
   xcrun --sdk "$sdk" swift-frontend -typecheck-module-from-interface "$dir/PulsoIcon.swiftinterface" -module-name PulsoIcon "${platform[@]}"
 
-  for ext in swiftmodule swiftdoc swiftinterface; do cp "$dir/PulsoIcon.$ext" "$modules/$triple.$ext"; done
+  for ext in swiftdoc swiftinterface; do cp "$dir/PulsoIcon.$ext" "$modules/$triple.$ext"; done
   xcrun libtool -static -no_warning_for_no_symbols -o "$dir/libPulsoIcon.a" "$dir"/svg/*.o "$dir"/icon/*.o
   echo "built $target"
 }
@@ -82,10 +82,11 @@ for entry in "${pids[@]}"; do
 done
 [ "$failed" = 0 ] || exit 1
 
+# create-xcframework takes the PulsoIcon.swiftmodule folder next to each library along with it.
 args=()
 for name in $selected; do
   xcrun lipo -create "$work/$name"/*/libPulsoIcon.a -output "$work/$name/libPulsoIcon.a"
-  args+=(-library "$work/$name/libPulsoIcon.a" -headers "$work/$name/Headers")
+  args+=(-library "$work/$name/libPulsoIcon.a")
 done
 xcodebuild -create-xcframework "${args[@]}" -output "$out/PulsoIcon.xcframework"
 cp "$root/.build/checkouts/SVGPath/LICENSE.md" "$out/PulsoIcon.xcframework/SVGPath-LICENSE.md"
