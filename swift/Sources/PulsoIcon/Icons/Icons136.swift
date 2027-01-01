@@ -573,4 +573,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M18 3a3 3 0 0 1 2.443 4.742l-.06 .076l.037 .087c1.269 3.187 .428 7.084 -2.203 9.872l-.217 .223c-2.8 2.8 -6.823 3.723 -10.095 2.42l-.087 -.036l-.133 .098a3 3 0 0 1 -2.11 .488l-.205 -.036a3 3 0 0 1 -1.852 -4.62l.098 -.134l-.036 -.085c-1.269 -3.187 -.428 -7.084 2.203 -9.872l.217 -.223c2.8 -2.8 6.823 -3.723 10.095 -2.42l.085 .037l.124 -.091a3 3 0 0 1 1.493 -.52z", motion: IconMotion(.wobble, a: 8, ox: 12, oy: 12), stroke: false),
     ])
+
+    static func icons136(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6800: .layersMinus
+        case 6801: .layersOff
+        case 6802: .layersPlus
+        case 6803: .layersSelected
+        case 6804: .layersSelectedBottom
+        case 6805: .layout2
+        case 6806: .layoutAlignBottom
+        case 6807: .layoutAlignCenter
+        case 6808: .layoutAlignLeft
+        case 6809: .layoutAlignMiddle
+        case 6810: .layoutAlignRight
+        case 6811: .layoutAlignTop
+        case 6812: .layoutArrowDown
+        case 6813: .layoutArrowRight
+        case 6814: .layoutBoard
+        case 6815: .layoutBoardSplit
+        case 6816: .layoutBottombarInactive
+        case 6817: .layoutCards
+        case 6818: .layoutCollage
+        case 6819: .layoutDashboard
+        case 6820: .layoutDashboardHorizontal
+        case 6821: .layoutDistributeHorizontal
+        case 6822: .layoutDistributeVertical
+        case 6823: .layoutFreeform
+        case 6824: .layoutGrid
+        case 6825: .layoutGridAdd
+        case 6826: .layoutGridCircles
+        case 6827: .layoutGridRemove
+        case 6828: .layoutKanban
+        case 6829: .layoutList
+        case 6830: .layoutMasonry
+        case 6831: .layoutNavbarInactive
+        case 6832: .layoutOff
+        case 6833: .layoutPanelLeft
+        case 6834: .layoutPanelTop
+        case 6835: .layoutRight
+        case 6836: .layoutSidebarInactive
+        case 6837: .layoutSidebarRightInactive
+        case 6838: .layoutTemplate
+        case 6839: .leaderboardStar
+        case 6840: .leaf
+        case 6841: .leaf2
+        case 6842: .leafMaple
+        case 6843: .leafOff
+        case 6844: .leafyGreen
+        case 6845: .learning
+        case 6846: .lectern
+        case 6847: .lego
+        case 6848: .legoOff
+        case 6849: .lemon2
+        default: nil
+        }
+    }
 }

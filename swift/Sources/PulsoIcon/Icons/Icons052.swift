@@ -512,4 +512,60 @@ extension PulsoIcon {
         .path("M14.5 8l 3 5.5", motion: IconMotion(.float, d: 0.15, a: 1.5), fill: false),
         .path("M11.5 11.5l 1.5 2", motion: IconMotion(.float, d: 0.15, a: 1.5), fill: false),
     ])
+
+    static func icons052(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2600: .brandNetbeans
+        case 2601: .brandNetbsd
+        case 2602: .brandNetdata
+        case 2603: .brandNeteaseMusic
+        case 2604: .brandNetflix
+        case 2605: .brandNetgear
+        case 2606: .brandNetim
+        case 2607: .brandNetlify
+        case 2608: .brandNette
+        case 2609: .brandNeutralinojs
+        case 2610: .brandNewBalance
+        case 2611: .brandNewJapanProWrestling
+        case 2612: .brandNewRelic
+        case 2613: .brandNewegg
+        case 2614: .brandNewgrounds
+        case 2615: .brandNewpipe
+        case 2616: .brandNexo
+        case 2617: .brandNexon
+        case 2618: .brandNextbike
+        case 2619: .brandNextbillionAi
+        case 2620: .brandNextcloud
+        case 2621: .brandNextdns
+        case 2622: .brandNextflow
+        case 2623: .brandNextjs
+        case 2624: .brandNextra
+        case 2625: .brandNfCore
+        case 2626: .brandNginx
+        case 2627: .brandNginxProxyManager
+        case 2628: .brandNgrok
+        case 2629: .brandNhl
+        case 2630: .brandNhost
+        case 2631: .brandNicehash
+        case 2632: .brandNiconico
+        case 2633: .brandNike
+        case 2634: .brandNikon
+        case 2635: .brandNim
+        case 2636: .brandNintendoSwitch
+        case 2637: .brandNissan
+        case 2638: .brandNixos
+        case 2639: .brandNobaraLinux
+        case 2640: .brandNodeRed
+        case 2641: .brandNodegui
+        case 2642: .brandNodejs
+        case 2643: .brandNodemon
+        case 2644: .brandNokia
+        case 2645: .brandNorco
+        case 2646: .brandNordVpn
+        case 2647: .brandNormalizeCss
+        case 2648: .brandNorton
+        case 2649: .brandNorwegian
+        default: nil
+        }
+    }
 }

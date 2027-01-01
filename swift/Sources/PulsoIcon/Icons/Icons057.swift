@@ -581,4 +581,60 @@ extension PulsoIcon {
         .path("M3.5 5a2 2 0 0 1 2-2h13a2 2 0 0 1 2 2v6a8.5 8.5 0 0 1-17 0z", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 12)),
         .path("m8 10 4 4 4-4", motion: IconMotion(.bounce, d: 0.05, y: 1, a: 1, ox: 12, oy: 12), role: .line),
     ])
+
+    static func icons057(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2850: .brandPhpbb
+        case 2851: .brandPhpmyadmin
+        case 2852: .brandPhpstorm
+        case 2853: .brandPi
+        case 2854: .brandPiHole
+        case 2855: .brandPicardSurgeles
+        case 2856: .brandPicartoTv
+        case 2857: .brandPicnic
+        case 2858: .brandPicrew
+        case 2859: .brandPicsart
+        case 2860: .brandPicxy
+        case 2861: .brandPimcore
+        case 2862: .brandPinboard
+        case 2863: .brandPineScript
+        case 2864: .brandPingdom
+        case 2865: .brandPinia
+        case 2866: .brandPino
+        case 2867: .brandPinterest
+        case 2868: .brandPioneerDj
+        case 2869: .brandPipecat
+        case 2870: .brandPipx
+        case 2871: .brandPivotalTracker
+        case 2872: .brandPiwigo
+        case 2873: .brandPix
+        case 2874: .brandPixabay
+        case 2875: .brandPixlr
+        case 2876: .brandPkgsrc
+        case 2877: .brandPlane
+        case 2878: .brandPlanetscale
+        case 2879: .brandPlangrid
+        case 2880: .brandPlatformSh
+        case 2881: .brandPlatformio
+        case 2882: .brandPlatzi
+        case 2883: .brandPlaycanvas
+        case 2884: .brandPlayerFm
+        case 2885: .brandPlaystation
+        case 2886: .brandPlaystation2
+        case 2887: .brandPlaystation3
+        case 2888: .brandPlaystation4
+        case 2889: .brandPlaystation5
+        case 2890: .brandPlaystationPortable
+        case 2891: .brandPlaystationVita
+        case 2892: .brandPlex
+        case 2893: .brandPlotly
+        case 2894: .brandPlume
+        case 2895: .brandPluralsight
+        case 2896: .brandPlurk
+        case 2897: .brandPm2
+        case 2898: .brandPnpm
+        case 2899: .brandPocket
+        default: nil
+        }
+    }
 }

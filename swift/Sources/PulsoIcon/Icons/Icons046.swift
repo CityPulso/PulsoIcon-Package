@@ -580,4 +580,60 @@ extension PulsoIcon {
         .path("M8.8 14.5l6.4-2.5", motion: IconMotion(.draw, d: 0.2), role: .line),
         .path("M6 21h12", fill: false),
     ])
+
+    static func icons046(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2300: .brandLabex
+        case 2301: .brandLabview
+        case 2302: .brandLamborghini
+        case 2303: .brandLangchain
+        case 2304: .brandLangchainCorporate
+        case 2305: .brandLangflow
+        case 2306: .brandLanggraph
+        case 2307: .brandLanguagetool
+        case 2308: .brandLapce
+        case 2309: .brandLaragon
+        case 2310: .brandLaravel
+        case 2311: .brandLaravelHorizon
+        case 2312: .brandLaravelNova
+        case 2313: .brandLastfm
+        case 2314: .brandLastpass
+        case 2315: .brandLatex
+        case 2316: .brandLaunchpad
+        case 2317: .brandLazarus
+        case 2318: .brandLazyvim
+        case 2319: .brandLbry
+        case 2320: .brandLeaderPrice
+        case 2321: .brandLeaflet
+        case 2322: .brandLeanpub
+        case 2323: .brandLeetcode
+        case 2324: .brandLefthook
+        case 2325: .brandLegacyGames
+        case 2326: .brandLemonSqueezy
+        case 2327: .brandLenovo
+        case 2328: .brandLens
+        case 2329: .brandLeptos
+        case 2330: .brandLeroyMerlin
+        case 2331: .brandLesLibraires
+        case 2332: .brandLess
+        case 2333: .brandLetterboxd
+        case 2334: .brandLevelsFyi
+        case 2335: .brandLg
+        case 2336: .brandLiNing
+        case 2337: .brandLiberaChat
+        case 2338: .brandLiberapay
+        case 2339: .brandLibrariesIo
+        case 2340: .brandLibreoffice
+        case 2341: .brandLibretranslate
+        case 2342: .brandLibretube
+        case 2343: .brandLibrewolf
+        case 2344: .brandLibuv
+        case 2345: .brandLichess
+        case 2346: .brandLidl
+        case 2347: .brandLifx
+        case 2348: .brandLightburn
+        case 2349: .brandLighthouse
+        default: nil
+        }
+    }
 }

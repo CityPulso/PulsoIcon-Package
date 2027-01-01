@@ -764,4 +764,60 @@ extension PulsoIcon {
         .path("M21 19h-4", motion: IconMotion(.pop, d: 0.25, ox: 19, oy: 19), fill: false),
         .path("M13 19h-2", motion: IconMotion(.fade, d: 0.2), fill: false),
     ])
+
+    static func icons173(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8650: .save
+        case 8651: .saveAll
+        case 8652: .saveCheck
+        case 8653: .saveOff
+        case 8654: .savePen
+        case 8655: .savePlus
+        case 8656: .saw
+        case 8657: .scale
+        case 8658: .scale3D
+        case 8659: .scaleFrameEnlarge
+        case 8660: .scaleFrameReduce
+        case 8661: .scaleOff
+        case 8662: .scaleOutline
+        case 8663: .scaleOutlineOff
+        case 8664: .scaling
+        case 8665: .scan
+        case 8666: .scanBarcode
+        case 8667: .scanBox
+        case 8668: .scanEye
+        case 8669: .scanFace
+        case 8670: .scanHeart
+        case 8671: .scanLetterA
+        case 8672: .scanLetterT
+        case 8673: .scanLine
+        case 8674: .scanPosition
+        case 8675: .scanQrCode
+        case 8676: .scanQrCodeSpark
+        case 8677: .scanSearch
+        case 8678: .scanSquare
+        case 8679: .scanText
+        case 8680: .scanTraces
+        case 8681: .scanning
+        case 8682: .scarf
+        case 8683: .schema
+        case 8684: .schemaOff
+        case 8685: .school
+        case 8686: .schoolBell
+        case 8687: .schoolOff
+        case 8688: .schoolPin
+        case 8689: .scissors
+        case 8690: .scissorsLineDashed
+        case 8691: .scissorsOff
+        case 8692: .scooter
+        case 8693: .scooterElectric
+        case 8694: .scoreboard
+        case 8695: .scratchBlocks
+        case 8696: .screenReader
+        case 8697: .screenShare
+        case 8698: .screenShareOff
+        case 8699: .screenshot
+        default: nil
+        }
+    }
 }

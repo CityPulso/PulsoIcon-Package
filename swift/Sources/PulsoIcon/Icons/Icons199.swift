@@ -580,4 +580,60 @@ extension PulsoIcon {
         .path("M15.3636 17L16.4546 18.0909L18.6364 15.9091", motion: IconMotion(.draw, d: 0.15), role: .line),
         .path("M9 12C11.2091 12 13 10.2091 13 8C13 5.79086 11.2091 4 9 4C6.79086 4 5 5.79086 5 8C5 10.2091 6.79086 12 9 12Z"),
     ])
+
+    static func icons199(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9950: .typeOutline
+        case 9951: .typeface
+        case 9952: .typography
+        case 9953: .typographyOff
+        case 9954: .uTurnLeft
+        case 9955: .uTurnRight
+        case 9956: .ufo
+        case 9957: .ufoOff
+        case 9958: .uhd
+        case 9959: .umbrella
+        case 9960: .umbrella2
+        case 9961: .umbrellaClosed
+        case 9962: .umbrellaClosed2
+        case 9963: .umbrellaOff
+        case 9964: .underline
+        case 9965: .underlineOff
+        case 9966: .underlineSquare
+        case 9967: .undo
+        case 9968: .undo2
+        case 9969: .undoAction
+        case 9970: .undoCircle
+        case 9971: .undoDot
+        case 9972: .unfoldHorizontal
+        case 9973: .unfoldVertical
+        case 9974: .ungroup
+        case 9975: .unicycle
+        case 9976: .uniformDistribution
+        case 9977: .uninstall
+        case 9978: .unionAlt
+        case 9979: .unionHorizAlt
+        case 9980: .unity5
+        case 9981: .universe
+        case 9982: .university
+        case 9983: .unjoin3d
+        case 9984: .unlink
+        case 9985: .unlink2
+        case 9986: .unplug
+        case 9987: .upload
+        case 9988: .uploadDataWindow
+        case 9989: .uploadSquare
+        case 9990: .upvote
+        case 9991: .uranus
+        case 9992: .usb
+        case 9993: .usbCPort
+        case 9994: .usbDrive
+        case 9995: .user
+        case 9996: .userAi
+        case 9997: .userArrowDownLeft
+        case 9998: .userArrowRight
+        case 9999: .userBadgeCheck
+        default: nil
+        }
+    }
 }

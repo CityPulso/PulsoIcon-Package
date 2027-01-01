@@ -448,4 +448,60 @@ extension PulsoIcon {
         .path("M10 22h4", motion: IconMotion(.growX, d: 0.22, ox: 12, oy: 22), fill: false),
         .path("m13 5-2.5 3.5h3.5L11.5 12", motion: IconMotion(.draw, d: 0.05, ox: 12, oy: 8.5), role: .line),
     ])
+
+    static func icons138(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6900: .letterOSmall
+        case 6901: .letterP
+        case 6902: .letterPLowercase
+        case 6903: .letterPSmall
+        case 6904: .letterQ
+        case 6905: .letterQLowercase
+        case 6906: .letterQSmall
+        case 6907: .letterR
+        case 6908: .letterRLowercase
+        case 6909: .letterRSmall
+        case 6910: .letterS
+        case 6911: .letterSLowercase
+        case 6912: .letterSSmall
+        case 6913: .letterSpacing
+        case 6914: .letterT
+        case 6915: .letterTLowercase
+        case 6916: .letterTSmall
+        case 6917: .letterU
+        case 6918: .letterULowercase
+        case 6919: .letterUSmall
+        case 6920: .letterV
+        case 6921: .letterVLowercase
+        case 6922: .letterVSmall
+        case 6923: .letterW
+        case 6924: .letterWLowercase
+        case 6925: .letterWSmall
+        case 6926: .letterX
+        case 6927: .letterXLowercase
+        case 6928: .letterXSmall
+        case 6929: .letterY
+        case 6930: .letterYLowercase
+        case 6931: .letterYSmall
+        case 6932: .letterZ
+        case 6933: .letterZLowercase
+        case 6934: .letterZSmall
+        case 6935: .letters
+        case 6936: .levelUp
+        case 6937: .library
+        case 6938: .libraryBig
+        case 6939: .libraryMinus
+        case 6940: .libraryPhoto
+        case 6941: .libraryPlus
+        case 6942: .license
+        case 6943: .licenseOff
+        case 6944: .lifeBuoy
+        case 6945: .lifebuoyOff
+        case 6946: .ligature
+        case 6947: .lightBulbOn
+        case 6948: .lightbulb
+        case 6949: .lightbulbBolt
+        default: nil
+        }
+    }
 }

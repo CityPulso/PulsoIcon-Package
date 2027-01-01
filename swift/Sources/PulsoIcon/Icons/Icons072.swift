@@ -575,4 +575,60 @@ extension PulsoIcon {
         .path("M3 13h7v3.5a3.5 3.5 0 0 1-7 0z", motion: IconMotion(.press, a: 0.05, ox: 6.5, oy: 20), fill: false),
         .circle(17.5, 16.5, 3.5, motion: IconMotion(.pop, d: 0.15, ox: 17.5, oy: 16.5), fill: false),
     ])
+
+    static func icons072(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3600: .brandTurborepo
+        case 3601: .brandTurbosquid
+        case 3602: .brandTurkishAirlines
+        case 3603: .brandTurso
+        case 3604: .brandTuta
+        case 3605: .brandTuxedoComputers
+        case 3606: .brandTv4Play
+        case 3607: .brandTwenty
+        case 3608: .brandTwilio
+        case 3609: .brandTwinkly
+        case 3610: .brandTwinmotion
+        case 3611: .brandTwitch
+        case 3612: .brandTwitter
+        case 3613: .brandTwitterX
+        case 3614: .brandTypeform
+        case 3615: .brandTypeorm
+        case 3616: .brandTyper
+        case 3617: .brandTypescript
+        case 3618: .brandTypo3
+        case 3619: .brandUSNews
+        case 3620: .brandUber
+        case 3621: .brandUberEats
+        case 3622: .brandUberText
+        case 3623: .brandUbisoft
+        case 3624: .brandUblockOrigin
+        case 3625: .brandUbuntu
+        case 3626: .brandUbuntuMate
+        case 3627: .brandUdemy
+        case 3628: .brandUfc
+        case 3629: .brandUikit
+        case 3630: .brandUipath
+        case 3631: .brandUkca
+        case 3632: .brandUltralytics
+        case 3633: .brandUlule
+        case 3634: .brandUmami
+        case 3635: .brandUmbrel
+        case 3636: .brandUml
+        case 3637: .brandUnacademy
+        case 3638: .brandUnderArmour
+        case 3639: .brandUnderscoreJs
+        case 3640: .brandUndertale
+        case 3641: .brandUnicode
+        case 3642: .brandUnilever
+        case 3643: .brandUniqlo
+        case 3644: .brandUnitedAirlines
+        case 3645: .brandUnitedNations
+        case 3646: .brandUnity
+        case 3647: .brandUnjs
+        case 3648: .brandUnlicense
+        case 3649: .brandUnocss
+        default: nil
+        }
+    }
 }

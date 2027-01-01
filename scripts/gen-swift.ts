@@ -58,6 +58,23 @@ function iconDecl({ data, outline, solid }: NativeIcon): string[] {
   ];
 }
 
+const chunkName = (c: number) => `icons${String(c).padStart(3, "0")}`;
+
+/**
+ * The icons of one file by their position in `iconNames`, for `byKey`. One `switch` over all 10,000 string keys took the
+ * Swift optimizer longer than every icon file together; small switches over integers compile at once.
+ */
+function chunkLookup(chunk: NativeIcon[], c: number): string[] {
+  return [
+    `    static func ${chunkName(c)}(_ index: Int) -> PulsoIcon? {`,
+    "        switch index {",
+    ...chunk.map((icon, i) => `        case ${c * PER_FILE + i}: .${swiftName(icon.data.name)}`),
+    "        default: nil",
+    "        }",
+    "    }",
+  ];
+}
+
 export function genSwift(icons: IconData[], check: boolean): string[] {
   const native = icons.map(nativeIcon);
   const names = new Map<string, string>();
@@ -76,7 +93,7 @@ export function genSwift(icons: IconData[], check: boolean): string[] {
     const chunk = native.slice(c * PER_FILE, (c + 1) * PER_FILE);
     files.set(
       `Icons${String(c).padStart(3, "0")}.swift`,
-      [HEADER, `// ${chunk[0].data.key} … ${chunk[chunk.length - 1].data.key}`, "", "extension PulsoIcon {", ...chunk.flatMap((icon, i) => [...(i ? [""] : []), ...iconDecl(icon)]), "}", ""].join("\n"),
+      [HEADER, `// ${chunk[0].data.key} … ${chunk[chunk.length - 1].data.key}`, "", "extension PulsoIcon {", ...chunk.flatMap((icon) => [...iconDecl(icon), ""]), ...chunkLookup(chunk, c), "}", ""].join("\n"),
     );
   }
   const aliases = icons.flatMap((i) => exportNames(i).filter((n) => n !== i.name).map((n) => `    public static var ${swiftName(n)}: PulsoIcon { .${swiftName(i.name)} }`));
@@ -98,10 +115,13 @@ export function genSwift(icons: IconData[], check: boolean): string[] {
       "    /// Every icon by key. Builds all of them; prefer `byKey` for a single lookup.",
       "    public static var allIcons: [String: PulsoIcon] { Dictionary(uniqueKeysWithValues: iconNames.compactMap { key in byKey(key).map { (key, $0) } }) }",
       "",
+      "    private static let indexByKey = Dictionary(uniqueKeysWithValues: Swift.zip(iconNames, iconNames.indices))",
+      "",
       "    /// The icon stored under `key` (e.g. a venue amenity), or nil for an unknown key.",
       "    public static func byKey(_ key: String) -> PulsoIcon? {",
-      "        switch key {",
-      ...icons.map((i) => `        case ${str(i.key)}: .${swiftName(i.name)}`),
+      "        guard let index = indexByKey[key] else { return nil }",
+      `        return switch index / ${PER_FILE} {`,
+      ...Array.from({ length: Math.ceil(icons.length / PER_FILE) }, (_, c) => `        case ${c}: ${chunkName(c)}(index)`),
       "        default: nil",
       "        }",
       "    }",

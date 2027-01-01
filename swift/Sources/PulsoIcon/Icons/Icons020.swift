@@ -586,4 +586,60 @@ extension PulsoIcon {
         .path("M2 18v-4.5a4.5 4.5 0 0 1 8.2-2.6L12 7l1.8 3.9a4.5 4.5 0 0 1 8.2 2.6V18", motion: IconMotion(.draw, ox: 12, oy: 12), fill: false),
         .path("M7.5 18c0-3 1.5-6 4.5-11 3 5 4.5 8 4.5 11", motion: IconMotion(.draw, d: 0.15, ox: 12, oy: 12), fill: false),
     ])
+
+    static func icons020(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1000: .brandApacheDruid
+        case 1001: .brandApacheEcharts
+        case 1002: .brandApacheFlink
+        case 1003: .brandApacheFreemarker
+        case 1004: .brandApacheGroovy
+        case 1005: .brandApacheGuacamole
+        case 1006: .brandApacheHadoop
+        case 1007: .brandApacheHbase
+        case 1008: .brandApacheHive
+        case 1009: .brandApacheJmeter
+        case 1010: .brandApacheKafka
+        case 1011: .brandApacheKylin
+        case 1012: .brandApacheLucene
+        case 1013: .brandApacheMaven
+        case 1014: .brandApacheNetbeansIde
+        case 1015: .brandApacheNifi
+        case 1016: .brandApacheOpenoffice
+        case 1017: .brandApacheParquet
+        case 1018: .brandApachePdfbox
+        case 1019: .brandApachePulsar
+        case 1020: .brandApacheRocketmq
+        case 1021: .brandApacheSolr
+        case 1022: .brandApacheSpark
+        case 1023: .brandApacheStorm
+        case 1024: .brandApacheSuperset
+        case 1025: .brandApacheTomcat
+        case 1026: .brandAparat
+        case 1027: .brandApifox
+        case 1028: .brandApmTerminals
+        case 1029: .brandApostrophe
+        case 1030: .brandAppStore
+        case 1031: .brandAppgallery
+        case 1032: .brandAppimage
+        case 1033: .brandAppium
+        case 1034: .brandApple
+        case 1035: .brandAppleArcade
+        case 1036: .brandAppleFinder
+        case 1037: .brandAppleIntelligence
+        case 1038: .brandAppleMusic
+        case 1039: .brandAppleNews
+        case 1040: .brandApplePay
+        case 1041: .brandApplePodcast
+        case 1042: .brandAppleReminders
+        case 1043: .brandAppleShortcuts
+        case 1044: .brandAppleStocks
+        case 1045: .brandAppleSwift
+        case 1046: .brandAppleTv
+        case 1047: .brandAppleVisionPro
+        case 1048: .brandAppleWallet
+        case 1049: .brandAppsignal
+        default: nil
+        }
+    }
 }

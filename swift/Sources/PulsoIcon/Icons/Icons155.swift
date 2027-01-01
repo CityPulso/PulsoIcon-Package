@@ -504,4 +504,60 @@ extension PulsoIcon {
         .path("M14 8h4l-2 8", motion: IconMotion(.draw, d: 0.25), fill: false),
         .path("M6 8h2.5a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1 -1.5 1.5h-1.5h1.5a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1 -1.5 1.5h-2.5", motion: IconMotion(.draw), fill: false),
     ])
+
+    static func icons155(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7750: .notepadText
+        case 7751: .notepadTextDashed
+        case 7752: .notes
+        case 7753: .notesAi
+        case 7754: .notesOff
+        case 7755: .notification
+        case 7756: .notificationOff
+        case 7757: .nuclearPlant
+        case 7758: .number
+        case 7759: .number0
+        case 7760: .number0Small
+        case 7761: .number1
+        case 7762: .number1Small
+        case 7763: .number10
+        case 7764: .number10Small
+        case 7765: .number100Dots
+        case 7766: .number100Small
+        case 7767: .number11
+        case 7768: .number11Small
+        case 7769: .number12Small
+        case 7770: .number123
+        case 7771: .number13Small
+        case 7772: .number14Small
+        case 7773: .number15Small
+        case 7774: .number16Small
+        case 7775: .number17Small
+        case 7776: .number18Small
+        case 7777: .number19Small
+        case 7778: .number2
+        case 7779: .number2Small
+        case 7780: .number20Small
+        case 7781: .number21Small
+        case 7782: .number22Small
+        case 7783: .number23Small
+        case 7784: .number24Small
+        case 7785: .number25Small
+        case 7786: .number26Small
+        case 7787: .number27Small
+        case 7788: .number28Small
+        case 7789: .number29Small
+        case 7790: .number3
+        case 7791: .number3Small
+        case 7792: .number30Small
+        case 7793: .number31Small
+        case 7794: .number32Small
+        case 7795: .number33Small
+        case 7796: .number34Small
+        case 7797: .number35Small
+        case 7798: .number36Small
+        case 7799: .number37Small
+        default: nil
+        }
+    }
 }

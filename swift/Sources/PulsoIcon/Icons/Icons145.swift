@@ -560,4 +560,60 @@ extension PulsoIcon {
         .path("M18 12v6", motion: IconMotion(.spin, d: 0.35, a: 90, ox: 18, oy: 15), fill: false),
         .path("M15 15h6", motion: IconMotion(.spin, d: 0.35, a: 90, ox: 18, oy: 15), fill: false),
     ])
+
+    static func icons145(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7250: .mapShield
+        case 7251: .mapSouth
+        case 7252: .mapSpark
+        case 7253: .mapStar
+        case 7254: .mapUp
+        case 7255: .mapWest
+        case 7256: .mapX
+        case 7257: .mapsArrow
+        case 7258: .mapsArrowDiagonal
+        case 7259: .mapsArrowXmark
+        case 7260: .mapsGoStraight
+        case 7261: .mapsTurnBack
+        case 7262: .mapsTurnLeft
+        case 7263: .mapsTurnRight
+        case 7264: .margin
+        case 7265: .marginBottom
+        case 7266: .marginHorizontal
+        case 7267: .marginLeft
+        case 7268: .marginRight
+        case 7269: .marginTop
+        case 7270: .marginVertical
+        case 7271: .markdown
+        case 7272: .markdownOff
+        case 7273: .markerCircle
+        case 7274: .marquee2
+        case 7275: .marqueeOff
+        case 7276: .mars
+        case 7277: .marsStroke
+        case 7278: .martini
+        case 7279: .mask
+        case 7280: .maskHappy
+        case 7281: .maskOff
+        case 7282: .maskSad
+        case 7283: .maskSquare
+        case 7284: .masksTheaterOff
+        case 7285: .massage
+        case 7286: .mastercardCard
+        case 7287: .matchstick
+        case 7288: .math
+        case 7289: .math1Divide2
+        case 7290: .math1Divide3
+        case 7291: .mathAvg
+        case 7292: .mathBook
+        case 7293: .mathCos
+        case 7294: .mathCtg
+        case 7295: .mathEqualGreater
+        case 7296: .mathEqualLower
+        case 7297: .mathFunction
+        case 7298: .mathFunctionOff
+        case 7299: .mathFunctionPlus
+        default: nil
+        }
+    }
 }

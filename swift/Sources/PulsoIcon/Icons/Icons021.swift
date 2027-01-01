@@ -533,4 +533,60 @@ extension PulsoIcon {
         .path("M3.07 8.75A9.5 9.5 0 0 1 20.23 7.25", motion: IconMotion(.spin, a: 180, ox: 12, oy: 12), fill: false),
         .path("M20.93 15.25A9.5 9.5 0 0 1 3.77 16.75", motion: IconMotion(.spin, a: 180, ox: 12, oy: 12), fill: false),
     ])
+
+    static func icons021(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1050: .brandAppveyor
+        case 1051: .brandAppwrite
+        case 1052: .brandAqua
+        case 1053: .brandArangodb
+        case 1054: .brandArc
+        case 1055: .brandArcgis
+        case 1056: .brandArchLinux
+        case 1057: .brandArchicad
+        case 1058: .brandArchiveOfOurOwn
+        case 1059: .brandArdour
+        case 1060: .brandArduino
+        case 1061: .brandArgo
+        case 1062: .brandArgos
+        case 1063: .brandAriakit
+        case 1064: .brandArkEcosystem
+        case 1065: .brandArlo
+        case 1066: .brandArm
+        case 1067: .brandArmKeil
+        case 1068: .brandArsTechnica
+        case 1069: .brandArtifactHub
+        case 1070: .brandArtixLinux
+        case 1071: .brandArtstation
+        case 1072: .brandAsahiLinux
+        case 1073: .brandAsana
+        case 1074: .brandAsciinema
+        case 1075: .brandAsda
+        case 1076: .brandAseprite
+        case 1077: .brandAspire
+        case 1078: .brandAssemblyscript
+        case 1079: .brandAsterisk
+        case 1080: .brandAstonMartin
+        case 1081: .brandAstral
+        case 1082: .brandAstro
+        case 1083: .brandAsus
+        case 1084: .brandAtAndT
+        case 1085: .brandAtari
+        case 1086: .brandAtlasos
+        case 1087: .brandAtlassian
+        case 1088: .brandAuchan
+        case 1089: .brandAudacity
+        case 1090: .brandAudi
+        case 1091: .brandAudible
+        case 1092: .brandAudioTechnica
+        case 1093: .brandAudiobookshelf
+        case 1094: .brandAudioboom
+        case 1095: .brandAudiomack
+        case 1096: .brandAurelia
+        case 1097: .brandAutentique
+        case 1098: .brandAuth0
+        case 1099: .brandAuthelia
+        default: nil
+        }
+    }
 }

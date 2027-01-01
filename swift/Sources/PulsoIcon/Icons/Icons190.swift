@@ -772,4 +772,60 @@ extension PulsoIcon {
         .path("M14 19h4", motion: IconMotion(.draw, d: 0.1), fill: false),
         .path("M21 15v6", motion: IconMotion(.draw, d: 0.3), fill: false),
     ])
+
+    static func icons190(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9500: .sunWind
+        case 9501: .sunglasses
+        case 9502: .sunrise
+        case 9503: .sunset
+        case 9504: .sunset2
+        case 9505: .superscript
+        case 9506: .supersetOf
+        case 9507: .supersetProperOf
+        case 9508: .surgeProtector
+        case 9509: .surroundSound
+        case 9510: .sushi
+        case 9511: .svg
+        case 9512: .svgFormat
+        case 9513: .swap
+        case 9514: .swatchBook
+        case 9515: .sweater
+        case 9516: .sweep3d
+        case 9517: .swimming
+        case 9518: .swipe
+        case 9519: .swipeDown
+        case 9520: .swipeDownGesture
+        case 9521: .swipeLeft
+        case 9522: .swipeLeftGesture
+        case 9523: .swipeRight
+        case 9524: .swipeRightGesture
+        case 9525: .swipeTwoFingersDown
+        case 9526: .swipeTwoFingersDownGesture
+        case 9527: .swipeTwoFingersLeft
+        case 9528: .swipeTwoFingersLeftGesture
+        case 9529: .swipeTwoFingersRight
+        case 9530: .swipeTwoFingersRightGesture
+        case 9531: .swipeTwoFingersUp
+        case 9532: .swipeTwoFingersUpGesture
+        case 9533: .swipeUp
+        case 9534: .swipeUpGesture
+        case 9535: .swissFranc
+        case 9536: .switch2
+        case 9537: .switch3
+        case 9538: .switchCamera
+        case 9539: .sword
+        case 9540: .swordOff
+        case 9541: .swords
+        case 9542: .synagogue
+        case 9543: .syringe
+        case 9544: .systemRestart
+        case 9545: .tabClose
+        case 9546: .table
+        case 9547: .table2
+        case 9548: .table2Columns
+        case 9549: .tableAi
+        default: nil
+        }
+    }
 }

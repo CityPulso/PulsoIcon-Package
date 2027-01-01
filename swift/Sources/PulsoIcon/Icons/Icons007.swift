@@ -609,4 +609,60 @@ extension PulsoIcon {
         .path("M8 20l0 1", motion: IconMotion(.slide, d: 0.1, y: 1, a: 1), fill: false),
         .path("M16 20l0 1", motion: IconMotion(.slide, d: 0.1, y: 1, a: 1), fill: false),
     ])
+
+    static func icons007(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 350: .arrowUpRight
+        case 351: .arrowUpRightCircle
+        case 352: .arrowUpTag
+        case 353: .arrowUpTail
+        case 354: .arrowUpToArc
+        case 355: .arrowUpToLine
+        case 356: .arrowUpWideNarrow
+        case 357: .arrowUpZA
+        case 358: .arrowWaveLeftDown
+        case 359: .arrowWaveLeftUp
+        case 360: .arrowWaveRightDown
+        case 361: .arrowWaveRightUp
+        case 362: .arrowZigZag
+        case 363: .arrowsCross
+        case 364: .arrowsDiagonal2
+        case 365: .arrowsDiagonalMinimize2
+        case 366: .arrowsDiff
+        case 367: .arrowsDoubleNeSw
+        case 368: .arrowsDoubleNwSe
+        case 369: .arrowsDoubleSeNw
+        case 370: .arrowsDoubleSwNe
+        case 371: .arrowsDown
+        case 372: .arrowsExchange
+        case 373: .arrowsExchange2
+        case 374: .arrowsInCardinal
+        case 375: .arrowsInHorizontal
+        case 376: .arrowsInLineHorizontal
+        case 377: .arrowsInLineVertical
+        case 378: .arrowsInVertical
+        case 379: .arrowsJoin
+        case 380: .arrowsJoin2
+        case 381: .arrowsLeft
+        case 382: .arrowsLeftDown
+        case 383: .arrowsMoveHorizontal
+        case 384: .arrowsMoveVertical
+        case 385: .arrowsRandom
+        case 386: .arrowsRight
+        case 387: .arrowsRightDown
+        case 388: .arrowsShuffle2
+        case 389: .arrowsSort
+        case 390: .arrowsSplit
+        case 391: .arrowsSplit2
+        case 392: .arrowsTransferDown
+        case 393: .arrowsTransferUp
+        case 394: .arrowsTransferUpDown
+        case 395: .arrowsUp
+        case 396: .arrowsUpFromLine
+        case 397: .arrowsUpLeft
+        case 398: .arrowsUpRight
+        case 399: .artboard
+        default: nil
+        }
+    }
 }

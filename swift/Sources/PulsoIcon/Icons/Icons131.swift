@@ -718,4 +718,60 @@ extension PulsoIcon {
         .path("M19 16v3", motion: IconMotion(.draw, ox: 19, oy: 17.5), fill: false),
         .path("M19 22v.01", motion: IconMotion(.pop, d: 0.25, ox: 19, oy: 22), fill: false),
     ])
+
+    static func icons131(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6550: .httpOptions
+        case 6551: .httpOptionsOff
+        case 6552: .httpPatch
+        case 6553: .httpPatchOff
+        case 6554: .httpPost
+        case 6555: .httpPostOff
+        case 6556: .httpPut
+        case 6557: .httpPutOff
+        case 6558: .httpQue
+        case 6559: .httpQueOff
+        case 6560: .httpTrace
+        case 6561: .httpTraceOff
+        case 6562: .hulaHoop
+        case 6563: .hurricane
+        case 6564: .iceCreamBowl
+        case 6565: .iceCreamCone
+        case 6566: .iceCreamOff
+        case 6567: .iceSkating
+        case 6568: .iceberg
+        case 6569: .iconoir
+        case 6570: .icons
+        case 6571: .iconsOff
+        case 6572: .icosahedron
+        case 6573: .idBadge
+        case 6574: .idBadge2
+        case 6575: .idBadgeOff
+        case 6576: .idCard
+        case 6577: .idCardCheck
+        case 6578: .idCardClock
+        case 6579: .idCardLanyard
+        case 6580: .idCardX
+        case 6581: .idOff
+        case 6582: .image
+        case 6583: .imageAi
+        case 6584: .imageAlt
+        case 6585: .imageBitcoin
+        case 6586: .imageBolt
+        case 6587: .imageBroken
+        case 6588: .imageCancel
+        case 6589: .imageCheck
+        case 6590: .imageCircle
+        case 6591: .imageCircleAi
+        case 6592: .imageCircleMinus
+        case 6593: .imageCirclePlus
+        case 6594: .imageCode
+        case 6595: .imageCog
+        case 6596: .imageDollar
+        case 6597: .imageDown
+        case 6598: .imageEdit
+        case 6599: .imageExclamation
+        default: nil
+        }
+    }
 }

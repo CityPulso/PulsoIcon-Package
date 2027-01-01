@@ -556,4 +556,60 @@ extension PulsoIcon {
         .path("M8 13V 9.5 a 2 2 0 0 1 4 0 V 12", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 11), role: .line),
         .path("M12 9.5a 2 2 0 0 1 4 0 V 13", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 11), role: .line),
     ])
+
+    static func icons048(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2400: .brandLtspice
+        case 2401: .brandLua
+        case 2402: .brandLuau
+        case 2403: .brandLubuntu
+        case 2404: .brandLucia
+        case 2405: .brandLucid
+        case 2406: .brandLucide
+        case 2407: .brandLudwig
+        case 2408: .brandLufthansa
+        case 2409: .brandLumen
+        case 2410: .brandLunacy
+        case 2411: .brandLuogu
+        case 2412: .brandLutris
+        case 2413: .brandLvgl
+        case 2414: .brandLydia
+        case 2415: .brandLyft
+        case 2416: .brandM5stack
+        case 2417: .brandMacos
+        case 2418: .brandMacpaw
+        case 2419: .brandMacports
+        case 2420: .brandMacyS
+        case 2421: .brandMagic
+        case 2422: .brandMagisk
+        case 2423: .brandMailRu
+        case 2424: .brandMailbox
+        case 2425: .brandMailchimp
+        case 2426: .brandMailgun
+        case 2427: .brandMainwp
+        case 2428: .brandMajorLeagueHacking
+        case 2429: .brandMake
+        case 2430: .brandMalt
+        case 2431: .brandMambaUi
+        case 2432: .brandMamp
+        case 2433: .brandMan
+        case 2434: .brandManageiq
+        case 2435: .brandMangacollec
+        case 2436: .brandManjaro
+        case 2437: .brandMantine
+        case 2438: .brandMapbox
+        case 2439: .brandMapillary
+        case 2440: .brandMaplibre
+        case 2441: .brandMaptiler
+        case 2442: .brandMariadb
+        case 2443: .brandMariadbFoundation
+        case 2444: .brandMarkdown
+        case 2445: .brandMarko
+        case 2446: .brandMaserati
+        case 2447: .brandMastercard
+        case 2448: .brandMastercomfig
+        case 2449: .brandMastodon
+        default: nil
+        }
+    }
 }

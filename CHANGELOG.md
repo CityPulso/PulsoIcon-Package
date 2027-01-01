@@ -1,5 +1,21 @@
 # Changelog
 
+## 7.0.1
+
+### Changed
+
+- **Swift: the package is downloaded already compiled.** Swift Package Manager used to fetch the sources, so every app
+  compiled all 10380 icons again in each release build. A release now carries `PulsoIcon.xcframework` (iOS, Mac Catalyst,
+  macOS, tvOS, watchOS, visionOS) and the package points at it. Installing it and the code that uses it stay the same.
+- **Swift: compiling from source is about ten times faster.** `byKey` was one `switch` over 10,000 strings, which the
+  optimizer alone spent most of the build on; it now finds the icon's position first. The results are the same.
+
+### Fixed
+
+- **Swift: the package builds for tvOS and watchOS.** It used `onHover`, which those two do not have.
+
+The web and Android packages have no changes; they are released under the same version.
+
 ## 7.0.0
 
 ### Solid drawings

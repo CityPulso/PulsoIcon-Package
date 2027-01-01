@@ -564,4 +564,60 @@ extension PulsoIcon {
         .path("M3 8.5v7l4-3.5z", motion: IconMotion(.slide, x: 1, a: 1.5)),
         .path("M9.5 2.5c1-.7 2.3-.6 3.2.2l7.6 7.6a2.4 2.4 0 0 1 0 3.4l-7.6 7.6c-.9.8-2.2.9-3.2.2L7.5 19.5 14.5 12 7.5 4.5z", motion: IconMotion(.press, a: 0.05, ox: 14, oy: 12)),
     ])
+
+    static func icons019(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 950: .brandAlpineLinux
+        case 951: .brandAlternativeto
+        case 952: .brandAlwaysdata
+        case 953: .brandAmazon
+        case 954: .brandAmd
+        case 955: .brandAmeba
+        case 956: .brandAmericanAirlines
+        case 957: .brandAmericanExpress
+        case 958: .brandAmg
+        case 959: .brandAmie
+        case 960: .brandAmigo
+        case 961: .brandAmongUs
+        case 962: .brandAmp
+        case 963: .brandAmul
+        case 964: .brandAna
+        case 965: .brandAnaconda
+        case 966: .brandAnalogue
+        case 967: .brandAndela
+        case 968: .brandAndroid
+        case 969: .brandAndroidAuto
+        case 970: .brandAndroidStudio
+        case 971: .brandAngular
+        case 972: .brandAnichart
+        case 973: .brandAnilist
+        case 974: .brandAnimalPlanet
+        case 975: .brandAnimeJs
+        case 976: .brandAnsible
+        case 977: .brandAnswer
+        case 978: .brandAnsys
+        case 979: .brandAntDesign
+        case 980: .brandAnta
+        case 981: .brandAntena3
+        case 982: .brandAntennapod
+        case 983: .brandAnthropic
+        case 984: .brandAntv
+        case 985: .brandAnycubic
+        case 986: .brandAnydesk
+        case 987: .brandAnytype
+        case 988: .brandAo3
+        case 989: .brandApache
+        case 990: .brandApacheAirflow
+        case 991: .brandApacheAnt
+        case 992: .brandApacheArrow
+        case 993: .brandApacheAvro
+        case 994: .brandApacheCassandra
+        case 995: .brandApacheCloudstack
+        case 996: .brandApacheCordova
+        case 997: .brandApacheCouchdb
+        case 998: .brandApacheDolphinscheduler
+        case 999: .brandApacheDoris
+        default: nil
+        }
+    }
 }

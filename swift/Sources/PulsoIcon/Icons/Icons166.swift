@@ -712,4 +712,60 @@ extension PulsoIcon {
         .path("M11.83 12H20a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h2.17Z", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 16)),
         .path("M16 16h2", motion: IconMotion(.growX, d: 0.15, ox: 17, oy: 16), role: .line),
     ])
+
+    static func icons166(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8300: .policeBadge
+        case 8301: .policeCar
+        case 8302: .polygon
+        case 8303: .polygonOff
+        case 8304: .poo
+        case 8305: .poolOff
+        case 8306: .popcorn
+        case 8307: .popsicle
+        case 8308: .positionAlign
+        case 8309: .post
+        case 8310: .potion
+        case 8311: .poundSterling
+        case 8312: .power
+        case 8313: .powerOff
+        case 8314: .pray
+        case 8315: .precisionTool
+        case 8316: .premiumRights
+        case 8317: .prescription
+        case 8318: .presentation
+        case 8319: .presentationAnalytics
+        case 8320: .presentationChart
+        case 8321: .presentationOff
+        case 8322: .printer
+        case 8323: .printer3d
+        case 8324: .printerCheck
+        case 8325: .printerCloud
+        case 8326: .printerOff
+        case 8327: .printerX
+        case 8328: .printingPage
+        case 8329: .priorityDown
+        case 8330: .priorityHigh
+        case 8331: .priorityLow
+        case 8332: .priorityMedium
+        case 8333: .priorityUp
+        case 8334: .prism
+        case 8335: .prismLight
+        case 8336: .prismOff
+        case 8337: .prismPlus
+        case 8338: .prison
+        case 8339: .privacyPolicy
+        case 8340: .progress
+        case 8341: .progressAlert
+        case 8342: .progressBolt
+        case 8343: .progressCheck
+        case 8344: .progressDown
+        case 8345: .progressHelp
+        case 8346: .progressX
+        case 8347: .prohibitInset
+        case 8348: .projectCurve3d
+        case 8349: .projector
+        default: nil
+        }
+    }
 }

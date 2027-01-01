@@ -480,4 +480,60 @@ extension PulsoIcon {
         .path("M14 14.5h7a3.5 3.5 0 1 0-1 2.5", motion: IconMotion(.draw, d: 0.1, ox: 17.5, oy: 14.5), fill: false),
         .path("M15 7.5h5", motion: IconMotion(.pop, d: 0.25, ox: 17.5, oy: 7.5), fill: false),
     ])
+
+    static func icons022(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1100: .brandAuthentik
+        case 1101: .brandAutocannon
+        case 1102: .brandAutodesk
+        case 1103: .brandAutohotkey
+        case 1104: .brandAutomattic
+        case 1105: .brandAutoprefixer
+        case 1106: .brandAutozone
+        case 1107: .brandAvajs
+        case 1108: .brandAvaloniaui
+        case 1109: .brandAvast
+        case 1110: .brandAvianca
+        case 1111: .brandAvm
+        case 1112: .brandAwait
+        case 1113: .brandAwesomeLists
+        case 1114: .brandAwesomewm
+        case 1115: .brandAws
+        case 1116: .brandAxios
+        case 1117: .brandAxisBank
+        case 1118: .brandAzure
+        case 1119: .brandBAndRAutomation
+        case 1120: .brandB4x
+        case 1121: .brandBabelio
+        case 1122: .brandBabylonJs
+        case 1123: .brandBackblaze
+        case 1124: .brandBackbone
+        case 1125: .brandBackendless
+        case 1126: .brandBadoo
+        case 1127: .brandBaidu
+        case 1128: .brandBamboo
+        case 1129: .brandBambuLab
+        case 1130: .brandBandcamp
+        case 1131: .brandBandlab
+        case 1132: .brandBandsintown
+        case 1133: .brandBankOfAmerica
+        case 1134: .brandBarclays
+        case 1135: .brandBaremetrics
+        case 1136: .brandBaseUi
+        case 1137: .brandBasecamp
+        case 1138: .brandBaserow
+        case 1139: .brandBasicAttentionToken
+        case 1140: .brandBastyon
+        case 1141: .brandBat
+        case 1142: .brandBata
+        case 1143: .brandBattleNet
+        case 1144: .brandBazel
+        case 1145: .brandBeatport
+        case 1146: .brandBeats
+        case 1147: .brandBeatstars
+        case 1148: .brandBebo
+        case 1149: .brandBehance
+        default: nil
+        }
+    }
 }

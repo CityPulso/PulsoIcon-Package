@@ -810,4 +810,60 @@ extension PulsoIcon {
         .path("M18 15v6", motion: IconMotion(.draw, d: 0.35), fill: false),
         .path("M5 12v-7a2 2 0 0 1 2 -2h7l5 5v4", fill: false),
     ])
+
+    static func icons115(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5750: .fileSpreadsheet
+        case 5751: .fileStack
+        case 5752: .fileStar
+        case 5753: .fileSvg
+        case 5754: .fileSymlink
+        case 5755: .fileTerminal
+        case 5756: .fileText
+        case 5757: .fileTextAi
+        case 5758: .fileTextBolt
+        case 5759: .fileTextCancel
+        case 5760: .fileTextCheck
+        case 5761: .fileTextCode
+        case 5762: .fileTextCog
+        case 5763: .fileTextDollar
+        case 5764: .fileTextDown
+        case 5765: .fileTextExclamation
+        case 5766: .fileTextHeart
+        case 5767: .fileTextMinus
+        case 5768: .fileTextPause
+        case 5769: .fileTextPin
+        case 5770: .fileTextPlus
+        case 5771: .fileTextQuestion
+        case 5772: .fileTextSearch
+        case 5773: .fileTextShare
+        case 5774: .fileTextShield
+        case 5775: .fileTextSpark
+        case 5776: .fileTextStar
+        case 5777: .fileTextUp
+        case 5778: .fileTextX
+        case 5779: .fileTiff
+        case 5780: .fileTransfer
+        case 5781: .fileType
+        case 5782: .fileTypeBmp
+        case 5783: .fileTypeC
+        case 5784: .fileTypeCSharp
+        case 5785: .fileTypeCorner
+        case 5786: .fileTypeCpp
+        case 5787: .fileTypeCss
+        case 5788: .fileTypeCsv
+        case 5789: .fileTypeDoc
+        case 5790: .fileTypeDocx
+        case 5791: .fileTypeHtml
+        case 5792: .fileTypeHwp
+        case 5793: .fileTypeIni
+        case 5794: .fileTypeJs
+        case 5795: .fileTypeJsx
+        case 5796: .fileTypeMd
+        case 5797: .fileTypePdf
+        case 5798: .fileTypePhp
+        case 5799: .fileTypePpt
+        default: nil
+        }
+    }
 }

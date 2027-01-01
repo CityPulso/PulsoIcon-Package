@@ -552,4 +552,60 @@ extension PulsoIcon {
         .path("M14.5 4.4A8.5 8.5 0 1 0 19.6 9.5", motion: IconMotion(.press, a: 0.04, ox: 11, oy: 13), fill: false),
         .circle(18.5, 5.5, 2.5, motion: IconMotion(.float, d: 0.1)),
     ])
+
+    static func icons050(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2500: .brandMicrosoftAdmin
+        case 2501: .brandMicrosoftCopilot
+        case 2502: .brandMicrosoftLoop
+        case 2503: .brandMicrostrategy
+        case 2504: .brandMidi
+        case 2505: .brandMidjourney
+        case 2506: .brandMihon
+        case 2507: .brandMihoyo
+        case 2508: .brandMikrotik
+        case 2509: .brandMilanote
+        case 2510: .brandMilvus
+        case 2511: .brandMinecraft
+        case 2512: .brandMingwW64
+        case 2513: .brandMini
+        case 2514: .brandMinio
+        case 2515: .brandMiniprogram
+        case 2516: .brandMintlify
+        case 2517: .brandMinutemailer
+        case 2518: .brandMiraheze
+        case 2519: .brandMiro
+        case 2520: .brandMisskey
+        case 2521: .brandMistral
+        case 2522: .brandMitsubishi
+        case 2523: .brandMix
+        case 2524: .brandMixcloud
+        case 2525: .brandMixpanel
+        case 2526: .brandMlb
+        case 2527: .brandMlflow
+        case 2528: .brandMobxStateTree
+        case 2529: .brandMocha
+        case 2530: .brandMockServiceWorker
+        case 2531: .brandModal
+        case 2532: .brandModelContextProtocol
+        case 2533: .brandModelscope
+        case 2534: .brandModin
+        case 2535: .brandModrinth
+        case 2536: .brandModx
+        case 2537: .brandMoleculer
+        case 2538: .brandMomenteo
+        case 2539: .brandMonday
+        case 2540: .brandMoneygram
+        case 2541: .brandMongodb
+        case 2542: .brandMongoose
+        case 2543: .brandMonica
+        case 2544: .brandMonkeyTie
+        case 2545: .brandMonogame
+        case 2546: .brandMonoprix
+        case 2547: .brandMoo
+        case 2548: .brandMoodle
+        case 2549: .brandMoonrepo
+        default: nil
+        }
+    }
 }

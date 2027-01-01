@@ -497,4 +497,60 @@ extension PulsoIcon {
         .path("M15 10l4 4", motion: IconMotion(.draw, d: 0.1), fill: false),
         .path("M19 10l-4 4", motion: IconMotion(.draw, d: 0.25), fill: false),
     ])
+
+    static func icons091(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4550: .circleMinus
+        case 4551: .circleMinus2
+        case 4552: .circleNumber0
+        case 4553: .circleNumber1
+        case 4554: .circleNumber2
+        case 4555: .circleNumber3
+        case 4556: .circleNumber4
+        case 4557: .circleNumber5
+        case 4558: .circleNumber6
+        case 4559: .circleNumber7
+        case 4560: .circleNumber8
+        case 4561: .circleNumber9
+        case 4562: .circleOff
+        case 4563: .circleOpenArrowDown
+        case 4564: .circleOpenArrowLeft
+        case 4565: .circleOpenArrowRight
+        case 4566: .circleOpenArrowUp
+        case 4567: .circlePause
+        case 4568: .circlePercent
+        case 4569: .circlePile
+        case 4570: .circlePlay
+        case 4571: .circlePlus
+        case 4572: .circlePlus2
+        case 4573: .circlePlusMinus
+        case 4574: .circlePoundSterling
+        case 4575: .circlePower
+        case 4576: .circleQuestionMark
+        case 4577: .circleRectangle
+        case 4578: .circleRectangleOff
+        case 4579: .circleShare
+        case 4580: .circleSlash
+        case 4581: .circleSlash2
+        case 4582: .circleSmall
+        case 4583: .circleSpark
+        case 4584: .circleSquare
+        case 4585: .circleStar
+        case 4586: .circleStop
+        case 4587: .circleTriangle
+        case 4588: .circleUser
+        case 4589: .circleUserRound
+        case 4590: .circleX
+        case 4591: .circles
+        case 4592: .circlesDots
+        case 4593: .circlesRelation
+        case 4594: .circlesThreePlus
+        case 4595: .circuitAmmeter
+        case 4596: .circuitAntenna
+        case 4597: .circuitBattery
+        case 4598: .circuitBoard
+        case 4599: .circuitBreaker
+        default: nil
+        }
+    }
 }

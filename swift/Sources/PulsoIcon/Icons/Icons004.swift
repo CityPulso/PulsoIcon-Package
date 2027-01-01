@@ -473,4 +473,60 @@ extension PulsoIcon {
         .path("M6 14v4h4", motion: IconMotion(.slide, d: 0.05, x: -1, y: 1, a: 1.5, ox: 8, oy: 16), fill: false),
         .path("M15.586 8.414a2 2 0 1 0 2.828 -2.828a2 2 0 0 0 -2.828 2.828", motion: IconMotion(.pop, ox: 17, oy: 7)),
     ])
+
+    static func icons004(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 200: .arrowBadgeLeft
+        case 201: .arrowBadgeRight
+        case 202: .arrowBadgeUp
+        case 203: .arrowBarBoth
+        case 204: .arrowBarBothVertical
+        case 205: .arrowBarToDownDashed
+        case 206: .arrowBarToLeftDashed
+        case 207: .arrowBarToRightDashed
+        case 208: .arrowBarToUpDashed
+        case 209: .arrowBearLeft
+        case 210: .arrowBearLeft2
+        case 211: .arrowBearRight
+        case 212: .arrowBearRight2
+        case 213: .arrowBendDoubleUpLeft
+        case 214: .arrowBendDoubleUpRight
+        case 215: .arrowBendDownLeft
+        case 216: .arrowBendDownRight
+        case 217: .arrowBendLeftDown
+        case 218: .arrowBendLeftUp
+        case 219: .arrowBendRightDown
+        case 220: .arrowBendRightUp
+        case 221: .arrowBendUpLeft
+        case 222: .arrowBendUpRight
+        case 223: .arrowBigDown
+        case 224: .arrowBigDownDash
+        case 225: .arrowBigDownLines
+        case 226: .arrowBigLeft
+        case 227: .arrowBigLeftDash
+        case 228: .arrowBigLeftLines
+        case 229: .arrowBigRight
+        case 230: .arrowBigRightDash
+        case 231: .arrowBigRightLines
+        case 232: .arrowBigUp
+        case 233: .arrowBigUpDash
+        case 234: .arrowBigUpLines
+        case 235: .arrowBounce
+        case 236: .arrowCapsule
+        case 237: .arrowCurveLeft
+        case 238: .arrowCurveRight
+        case 239: .arrowDown
+        case 240: .arrowDown01
+        case 241: .arrowDown10
+        case 242: .arrowDownAZ
+        case 243: .arrowDownBar
+        case 244: .arrowDownDashed
+        case 245: .arrowDownDouble
+        case 246: .arrowDownFromArc
+        case 247: .arrowDownFromLine
+        case 248: .arrowDownLeft
+        case 249: .arrowDownLeftCircle
+        default: nil
+        }
+    }
 }

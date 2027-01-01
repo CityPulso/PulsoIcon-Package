@@ -774,4 +774,60 @@ extension PulsoIcon {
         .path("M19 16v3", motion: IconMotion(.draw, d: 0.1), fill: false),
         .path("M19 22v.01", motion: IconMotion(.pop, d: 0.35, ox: 19, oy: 22), fill: false),
     ])
+
+    static func icons140(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7000: .listCog
+        case 7001: .listCollapse
+        case 7002: .listDashes
+        case 7003: .listDetails
+        case 7004: .listEnd
+        case 7005: .listFilter
+        case 7006: .listFilterPlus
+        case 7007: .listHeart
+        case 7008: .listIndentDecrease
+        case 7009: .listIndentIncrease
+        case 7010: .listLetters
+        case 7011: .listMinus
+        case 7012: .listMusic
+        case 7013: .listOrdered
+        case 7014: .listPlus
+        case 7015: .listRestart
+        case 7016: .listSelect
+        case 7017: .listSortAscending
+        case 7018: .listSortDescending
+        case 7019: .listStar
+        case 7020: .listStart
+        case 7021: .listTodo
+        case 7022: .listTree
+        case 7023: .listVideo
+        case 7024: .listX
+        case 7025: .litecoinRotateOut
+        case 7026: .livePhoto
+        case 7027: .livePhotoOff
+        case 7028: .liveView
+        case 7029: .loadBalancer
+        case 7030: .loader
+        case 7031: .loader3
+        case 7032: .loader4
+        case 7033: .loaderCircle
+        case 7034: .loaderDense
+        case 7035: .loaderPinwheel
+        case 7036: .loaderQuarter
+        case 7037: .loaderSlow
+        case 7038: .locate
+        case 7039: .locateFixed
+        case 7040: .locateOff
+        case 7041: .locationBolt
+        case 7042: .locationCancel
+        case 7043: .locationCheck
+        case 7044: .locationCode
+        case 7045: .locationCog
+        case 7046: .locationDiscount
+        case 7047: .locationDollar
+        case 7048: .locationDown
+        case 7049: .locationExclamation
+        default: nil
+        }
+    }
 }

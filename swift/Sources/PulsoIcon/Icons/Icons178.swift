@@ -856,4 +856,60 @@ extension PulsoIcon {
         .path("M18 9V13", fill: false),
         .path("M15 19L17 21L21 17", motion: IconMotion(.draw), fill: false),
     ])
+
+    static func icons178(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8900: .shoppingBagX
+        case 8901: .shoppingBasket
+        case 8902: .shoppingBasketBolt
+        case 8903: .shoppingBasketCancel
+        case 8904: .shoppingBasketCheck
+        case 8905: .shoppingBasketCode
+        case 8906: .shoppingBasketCog
+        case 8907: .shoppingBasketDiscount
+        case 8908: .shoppingBasketDollar
+        case 8909: .shoppingBasketDown
+        case 8910: .shoppingBasketExclamation
+        case 8911: .shoppingBasketHeart
+        case 8912: .shoppingBasketMinus
+        case 8913: .shoppingBasketOff
+        case 8914: .shoppingBasketPause
+        case 8915: .shoppingBasketPin
+        case 8916: .shoppingBasketPlus
+        case 8917: .shoppingBasketQuestion
+        case 8918: .shoppingBasketSearch
+        case 8919: .shoppingBasketShare
+        case 8920: .shoppingBasketStar
+        case 8921: .shoppingBasketUp
+        case 8922: .shoppingBasketX
+        case 8923: .shoppingCart
+        case 8924: .shoppingCartBolt
+        case 8925: .shoppingCartCancel
+        case 8926: .shoppingCartCheck
+        case 8927: .shoppingCartCode
+        case 8928: .shoppingCartCog
+        case 8929: .shoppingCartCopy
+        case 8930: .shoppingCartDiscount
+        case 8931: .shoppingCartDollar
+        case 8932: .shoppingCartDown
+        case 8933: .shoppingCartExclamation
+        case 8934: .shoppingCartFlame
+        case 8935: .shoppingCartHeart
+        case 8936: .shoppingCartKey
+        case 8937: .shoppingCartMinus
+        case 8938: .shoppingCartOff
+        case 8939: .shoppingCartPause
+        case 8940: .shoppingCartPin
+        case 8941: .shoppingCartPlus
+        case 8942: .shoppingCartQuestion
+        case 8943: .shoppingCartSearch
+        case 8944: .shoppingCartShare
+        case 8945: .shoppingCartSpark
+        case 8946: .shoppingCartStar
+        case 8947: .shoppingCartUp
+        case 8948: .shoppingCartX
+        case 8949: .shoppingCodeCheck
+        default: nil
+        }
+    }
 }

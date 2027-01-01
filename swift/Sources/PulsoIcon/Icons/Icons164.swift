@@ -613,4 +613,60 @@ extension PulsoIcon {
         .path("M14 14H17", motion: IconMotion(.pop, d: 0.2, ox: 15.5, oy: 14), role: .line),
         .path("M7 14H10", motion: IconMotion(.pop, d: 0.1, ox: 8.5, oy: 14), role: .line),
     ])
+
+    static func icons164(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8200: .plantOff
+        case 8201: .plantPot
+        case 8202: .plate
+        case 8203: .play
+        case 8204: .playBasketball
+        case 8205: .playBug
+        case 8206: .playBugs
+        case 8207: .playCard1
+        case 8208: .playCard10
+        case 8209: .playCard2
+        case 8210: .playCard3
+        case 8211: .playCard4
+        case 8212: .playCard5
+        case 8213: .playCard6
+        case 8214: .playCard7
+        case 8215: .playCard8
+        case 8216: .playCard9
+        case 8217: .playCardA
+        case 8218: .playCardJ
+        case 8219: .playCardK
+        case 8220: .playCardOff
+        case 8221: .playCardQ
+        case 8222: .playCardStar
+        case 8223: .playFootball
+        case 8224: .playHandball
+        case 8225: .playOff
+        case 8226: .playPause
+        case 8227: .playReverse
+        case 8228: .playVolleyball
+        case 8229: .playerRecord
+        case 8230: .playerStop
+        case 8231: .playingCard
+        case 8232: .playingCards
+        case 8233: .playingCardsFan
+        case 8234: .playlistOff
+        case 8235: .playstationCircle
+        case 8236: .playstationGamepad
+        case 8237: .playstationSquare
+        case 8238: .playstationTriangle
+        case 8239: .playstationX
+        case 8240: .pliers
+        case 8241: .plug
+        case 8242: .plug2
+        case 8243: .plugCharging
+        case 8244: .plugConnected
+        case 8245: .plugConnectedX
+        case 8246: .plugOff
+        case 8247: .plugTypeA
+        case 8248: .plugTypeC
+        case 8249: .plugTypeG
+        default: nil
+        }
+    }
 }

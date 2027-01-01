@@ -868,4 +868,60 @@ extension PulsoIcon {
         .path("M12 22 12 14.5", motion: IconMotion(.jelly, a: 0.06, ox: 12, oy: 22), role: .line),
         .circle(12, 12, 2, motion: IconMotion(.pop, d: 0.15, ox: 12, oy: 12), role: .cut),
     ])
+
+    static func icons015(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 750: .borderAllOpenTop
+        case 751: .borderAllSplitHorizontal
+        case 752: .borderAllSplitVertical
+        case 753: .borderBl
+        case 754: .borderBottom
+        case 755: .borderBottomPlus
+        case 756: .borderBr
+        case 757: .borderCornerIos
+        case 758: .borderCornerPill
+        case 759: .borderCornerRounded
+        case 760: .borderCornerSquare
+        case 761: .borderCorners
+        case 762: .borderHorizontal
+        case 763: .borderInner
+        case 764: .borderLeft
+        case 765: .borderLeftPlus
+        case 766: .borderNone
+        case 767: .borderOut
+        case 768: .borderOuter
+        case 769: .borderRadius
+        case 770: .borderRight
+        case 771: .borderRightPlus
+        case 772: .borderSides
+        case 773: .borderStyle
+        case 774: .borderStyle2
+        case 775: .borderTl
+        case 776: .borderTop
+        case 777: .borderTopPlus
+        case 778: .borderTr
+        case 779: .borderVertical
+        case 780: .bot
+        case 781: .botId
+        case 782: .botMessageSquare
+        case 783: .botOff
+        case 784: .bottle
+        case 785: .bottleOff
+        case 786: .bottleWine
+        case 787: .boulder
+        case 788: .boules
+        case 789: .bounceLeft
+        case 790: .bounceRight
+        case 791: .bowArrow
+        case 792: .bowl
+        case 793: .bowlChopsticks
+        case 794: .bowlFood
+        case 795: .bowlSpoon
+        case 796: .bowling
+        case 797: .box
+        case 798: .box3dCenter
+        case 799: .box3dPoint
+        default: nil
+        }
+    }
 }

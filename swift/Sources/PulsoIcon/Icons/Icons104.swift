@@ -587,4 +587,60 @@ extension PulsoIcon {
         .path("M18.586 18.414a2 2 0 0 0 2.828 -2.828a2 2 0 1 0 -2.828 2.828", motion: IconMotion(.turn, d: 0.1, a: 45, ox: 20, oy: 17)),
         .path("M14 21l1 1l3.5 -3.5", motion: IconMotion(.turn, d: 0.1, a: 45, ox: 20, oy: 17), fill: false),
     ])
+
+    static func icons104(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5200: .deviceIpadSpark
+        case 5201: .deviceIpadStar
+        case 5202: .deviceIpadUp
+        case 5203: .deviceIpadX
+        case 5204: .deviceLandlinePhone
+        case 5205: .deviceMobileFlame
+        case 5206: .deviceMobileKey
+        case 5207: .deviceMobileSpark
+        case 5208: .deviceNintendo
+        case 5209: .deviceNintendoOff
+        case 5210: .deviceRemote
+        case 5211: .deviceRotate
+        case 5212: .deviceScreen
+        case 5213: .deviceSdCard
+        case 5214: .deviceSim
+        case 5215: .deviceSim1
+        case 5216: .deviceSim2
+        case 5217: .deviceSim3
+        case 5218: .deviceSimExclamation
+        case 5219: .deviceTabletBolt
+        case 5220: .deviceTabletCamera
+        case 5221: .deviceTabletCancel
+        case 5222: .deviceTabletCheck
+        case 5223: .deviceTabletCode
+        case 5224: .deviceTabletCog
+        case 5225: .deviceTabletDollar
+        case 5226: .deviceTabletDown
+        case 5227: .deviceTabletExclamation
+        case 5228: .deviceTabletFlame
+        case 5229: .deviceTabletHeart
+        case 5230: .deviceTabletKey
+        case 5231: .deviceTabletMinus
+        case 5232: .deviceTabletOff
+        case 5233: .deviceTabletPause
+        case 5234: .deviceTabletPin
+        case 5235: .deviceTabletPlus
+        case 5236: .deviceTabletQuestion
+        case 5237: .deviceTabletSearch
+        case 5238: .deviceTabletShare
+        case 5239: .deviceTabletSpark
+        case 5240: .deviceTabletSpeaker
+        case 5241: .deviceTabletStar
+        case 5242: .deviceTabletUp
+        case 5243: .deviceTabletX
+        case 5244: .deviceUnknown
+        case 5245: .deviceUsb
+        case 5246: .deviceVisionPro
+        case 5247: .deviceVisionProWifi
+        case 5248: .deviceWatchFlame
+        case 5249: .deviceWatchKey
+        default: nil
+        }
+    }
 }

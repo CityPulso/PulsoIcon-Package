@@ -542,4 +542,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M10.425 1.414l-6.775 3.996a3.21 3.21 0 0 0 -1.65 2.807v7.285a3.226 3.226 0 0 0 1.678 2.826l6.695 4.237c1.034 .57 2.22 .57 3.2 .032l6.804 -4.302c.98 -.537 1.623 -1.618 1.623 -2.793v-7.284l-.005 -.204a3.223 3.223 0 0 0 -1.284 -2.39l-.107 -.075l-.007 -.007a1.074 1.074 0 0 0 -.181 -.133l-6.776 -3.995a3.33 3.33 0 0 0 -3.216 0z", motion: IconMotion(.spin, a: 60, ox: 12, oy: 12), stroke: false),
     ])
+
+    static func icons127(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6350: .heartCheck
+        case 6351: .heartCode
+        case 6352: .heartCog
+        case 6353: .heartCrack
+        case 6354: .heartDiscount
+        case 6355: .heartDollar
+        case 6356: .heartDown
+        case 6357: .heartExclamation
+        case 6358: .heartFlame
+        case 6359: .heartHalf
+        case 6360: .heartHandshake
+        case 6361: .heartKey
+        case 6362: .heartMinus
+        case 6363: .heartOff
+        case 6364: .heartPause
+        case 6365: .heartPin
+        case 6366: .heartPlus
+        case 6367: .heartPulse
+        case 6368: .heartQuestion
+        case 6369: .heartRateMonitor
+        case 6370: .heartSearch
+        case 6371: .heartShare
+        case 6372: .heartSpark
+        case 6373: .heartStar
+        case 6374: .heartStraight
+        case 6375: .heartStraightBreak
+        case 6376: .heartUp
+        case 6377: .heartX
+        case 6378: .hearts
+        case 6379: .heartsOff
+        case 6380: .heater
+        case 6381: .heatingSquare
+        case 6382: .heatmap
+        case 6383: .heavyRain
+        case 6384: .helicopter
+        case 6385: .helicopterLanding
+        case 6386: .helmet
+        case 6387: .helmetOff
+        case 6388: .helpHexagon
+        case 6389: .helpOctagon
+        case 6390: .helpOff
+        case 6391: .helpSmall
+        case 6392: .helpSquare
+        case 6393: .helpSquareRounded
+        case 6394: .helpTriangle
+        case 6395: .hemisphere
+        case 6396: .hemisphereOff
+        case 6397: .hemispherePlus
+        case 6398: .heptagon
+        case 6399: .hexagon
+        default: nil
+        }
+    }
 }

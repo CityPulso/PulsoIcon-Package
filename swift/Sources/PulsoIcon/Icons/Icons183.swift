@@ -589,4 +589,60 @@ extension PulsoIcon {
         .path("M9 8L12 11L15 8", motion: IconMotion(.slide, y: 1, a: 2, ox: 12, oy: 9.5), role: .line),
         .rect(3, 3, 18, 18, rx: 2, ry: 2, motion: IconMotion(.press, a: 0.04, ox: 12, oy: 12)),
     ])
+
+    static func icons183(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9150: .splinePointer
+        case 9151: .split
+        case 9152: .splitArea
+        case 9153: .splitSquareDashed
+        case 9154: .spool
+        case 9155: .sportBilliard
+        case 9156: .sportShoe
+        case 9157: .spotlight
+        case 9158: .sprayBottle
+        case 9159: .sprayCan
+        case 9160: .sprout
+        case 9161: .spy
+        case 9162: .spyOff
+        case 9163: .sql
+        case 9164: .square
+        case 9165: .square3dCornerToCorner
+        case 9166: .square3dFromCenter
+        case 9167: .square3dThreePoints
+        case 9168: .squareActivity
+        case 9169: .squareArrowDown
+        case 9170: .squareArrowDownLeft
+        case 9171: .squareArrowDownRight
+        case 9172: .squareArrowLeft
+        case 9173: .squareArrowOutDownLeft
+        case 9174: .squareArrowOutDownRight
+        case 9175: .squareArrowOutUpLeft
+        case 9176: .squareArrowOutUpRight
+        case 9177: .squareArrowRight
+        case 9178: .squareArrowRightEnter
+        case 9179: .squareArrowRightExit
+        case 9180: .squareArrowUp
+        case 9181: .squareArrowUpLeft
+        case 9182: .squareArrowUpRight
+        case 9183: .squareAsterisk
+        case 9184: .squareBarcode
+        case 9185: .squareBookmark
+        case 9186: .squareBottomDashedScissors
+        case 9187: .squareCenterlineDashedHorizontal
+        case 9188: .squareCenterlineDashedVertical
+        case 9189: .squareChartColumn
+        case 9190: .squareChartColumnSparkle
+        case 9191: .squareChartGantt
+        case 9192: .squareChartPie
+        case 9193: .squareCheck
+        case 9194: .squareCheckBig
+        case 9195: .squareChevronDown
+        case 9196: .squareChevronLeft
+        case 9197: .squareChevronRight
+        case 9198: .squareChevronUp
+        case 9199: .squareChevronsDown
+        default: nil
+        }
+    }
 }

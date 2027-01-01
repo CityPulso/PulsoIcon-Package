@@ -560,4 +560,60 @@ extension PulsoIcon {
         .path("M9 3h6", motion: IconMotion(.sway, a: 4, ox: 12, oy: 21), fill: false),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.15, ox: 12, oy: 12), role: .line),
     ])
+
+    static func icons117(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5850: .firstAidKitOff
+        case 5851: .fish
+        case 5852: .fishHookOff
+        case 5853: .fishOff
+        case 5854: .fishSymbol
+        case 5855: .fishing
+        case 5856: .fishingHook
+        case 5857: .fishingRod
+        case 5858: .flag
+        case 5859: .flag2
+        case 5860: .flag2Off
+        case 5861: .flag3
+        case 5862: .flagBanner
+        case 5863: .flagBannerFold
+        case 5864: .flagBitcoin
+        case 5865: .flagBolt
+        case 5866: .flagCancel
+        case 5867: .flagCheck
+        case 5868: .flagCheckered
+        case 5869: .flagCode
+        case 5870: .flagCog
+        case 5871: .flagDiscount
+        case 5872: .flagDollar
+        case 5873: .flagDown
+        case 5874: .flagExclamation
+        case 5875: .flagFlame
+        case 5876: .flagHeart
+        case 5877: .flagKey
+        case 5878: .flagMinus
+        case 5879: .flagOff
+        case 5880: .flagPause
+        case 5881: .flagPin
+        case 5882: .flagPlus
+        case 5883: .flagQuestion
+        case 5884: .flagSearch
+        case 5885: .flagShare
+        case 5886: .flagSpark
+        case 5887: .flagStar
+        case 5888: .flagTriangleLeft
+        case 5889: .flagTriangleRight
+        case 5890: .flagUp
+        case 5891: .flagX
+        case 5892: .flame
+        case 5893: .flameKindling
+        case 5894: .flameOff
+        case 5895: .flare
+        case 5896: .flashlight
+        case 5897: .flashlightOff
+        case 5898: .flask2
+        case 5899: .flask2Off
+        default: nil
+        }
+    }
 }

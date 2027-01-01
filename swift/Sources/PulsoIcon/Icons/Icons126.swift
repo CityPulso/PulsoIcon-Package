@@ -632,4 +632,60 @@ extension PulsoIcon {
         .path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion: IconMotion(.pop, d: 0.1, ox: 19, oy: 19)),
         .path("M17 21l4 -4", motion: IconMotion(.draw, d: 0.25), role: .line),
     ])
+
+    static func icons126(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6300: .handSpock
+        case 6301: .handThreeFingers
+        case 6302: .handTwoFingers
+        case 6303: .handWave
+        case 6304: .handWithdraw
+        case 6305: .handbag
+        case 6306: .handleBottomRight
+        case 6307: .handsPraying
+        case 6308: .handshake
+        case 6309: .hanger
+        case 6310: .hanger2
+        case 6311: .hangerOff
+        case 6312: .hardDrive
+        case 6313: .hardDriveDownload
+        case 6314: .hardDriveUpload
+        case 6315: .hardHat
+        case 6316: .hash
+        case 6317: .hashStraight
+        case 6318: .hat
+        case 6319: .hatGlasses
+        case 6320: .haze
+        case 6321: .hazeMoon
+        case 6322: .hd
+        case 6323: .hdmiPort
+        case 6324: .hdr
+        case 6325: .headCircuit
+        case 6326: .headHeart
+        case 6327: .headMessage
+        case 6328: .heading1
+        case 6329: .heading2
+        case 6330: .heading3
+        case 6331: .heading4
+        case 6332: .heading5
+        case 6333: .heading6
+        case 6334: .headingOff
+        case 6335: .headlights
+        case 6336: .headphoneOff
+        case 6337: .headphones
+        case 6338: .headset
+        case 6339: .headsetBolt
+        case 6340: .headsetHelp
+        case 6341: .headsetOff
+        case 6342: .headsetWarning
+        case 6343: .healthBar
+        case 6344: .healthShield
+        case 6345: .healthcare
+        case 6346: .heart
+        case 6347: .heartBitcoin
+        case 6348: .heartBolt
+        case 6349: .heartCancel
+        default: nil
+        }
+    }
 }

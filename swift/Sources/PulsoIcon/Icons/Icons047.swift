@@ -555,4 +555,60 @@ extension PulsoIcon {
         .rect(2, 2, 20, 20, rx: 5, ry: 5, motion: IconMotion(.press, a: 0.04, ox: 12, oy: 12)),
         .path("M7 17c3 0 4-2 5-5s2-5 5-5", motion: IconMotion(.draw, d: 0.1), role: .line),
     ])
+
+    static func icons047(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2350: .brandLightning
+        case 2351: .brandLightroom
+        case 2352: .brandLimesurvey
+        case 2353: .brandLine
+        case 2354: .brandLineageos
+        case 2355: .brandLinear
+        case 2356: .brandLinkedin
+        case 2357: .brandLinkedinSquare
+        case 2358: .brandLinkerd
+        case 2359: .brandLinkfire
+        case 2360: .brandLinktree
+        case 2361: .brandLinkvertise
+        case 2362: .brandLinphone
+        case 2363: .brandLinqpad
+        case 2364: .brandLintcode
+        case 2365: .brandLinux
+        case 2366: .brandLinuxContainers
+        case 2367: .brandLinuxFoundation
+        case 2368: .brandLinuxMint
+        case 2369: .brandLinuxserver
+        case 2370: .brandLionAir
+        case 2371: .brandLiquibase
+        case 2372: .brandListenhub
+        case 2373: .brandListmonk
+        case 2374: .brandLit
+        case 2375: .brandLitecoin
+        case 2376: .brandLiteral
+        case 2377: .brandLivechat
+        case 2378: .brandLivejournal
+        case 2379: .brandLivekit
+        case 2380: .brandLivewire
+        case 2381: .brandLlvm
+        case 2382: .brandLmms
+        case 2383: .brandLmstudio
+        case 2384: .brandLocal
+        case 2385: .brandLocalsend
+        case 2386: .brandLocalxpose
+        case 2387: .brandLocust
+        case 2388: .brandLodash
+        case 2389: .brandLogmein
+        case 2390: .brandLogseq
+        case 2391: .brandLogstash
+        case 2392: .brandLonghorn
+        case 2393: .brandLooker
+        case 2394: .brandLoom
+        case 2395: .brandLoop
+        case 2396: .brandLoopback
+        case 2397: .brandLoops
+        case 2398: .brandLotPolishAirlines
+        case 2399: .brandLottiefiles
+        default: nil
+        }
+    }
 }

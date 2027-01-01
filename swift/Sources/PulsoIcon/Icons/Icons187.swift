@@ -514,4 +514,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M4 16a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v3a1 1 0 0 0 1 1h3a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H10a2 2 0 0 1-2-2v-3a1 1 0 0 0-1-1z", motion: IconMotion(.jelly, a: 0.12, ox: 12, oy: 12)),
     ])
+
+    static func icons187(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9350: .squareRoundedLetterV
+        case 9351: .squareRoundedLetterW
+        case 9352: .squareRoundedLetterX
+        case 9353: .squareRoundedLetterY
+        case 9354: .squareRoundedLetterZ
+        case 9355: .squareRoundedMinus
+        case 9356: .squareRoundedMinus2
+        case 9357: .squareRoundedNumber0
+        case 9358: .squareRoundedNumber1
+        case 9359: .squareRoundedNumber2
+        case 9360: .squareRoundedNumber3
+        case 9361: .squareRoundedNumber4
+        case 9362: .squareRoundedNumber5
+        case 9363: .squareRoundedNumber6
+        case 9364: .squareRoundedNumber7
+        case 9365: .squareRoundedNumber8
+        case 9366: .squareRoundedNumber9
+        case 9367: .squareRoundedPercentage
+        case 9368: .squareRoundedPlus
+        case 9369: .squareRoundedPlus2
+        case 9370: .squareRoundedX
+        case 9371: .squareScissors
+        case 9372: .squareScribble
+        case 9373: .squareShareForward
+        case 9374: .squareSigma
+        case 9375: .squareSlash
+        case 9376: .squareSparkles
+        case 9377: .squareSplitHorizontal
+        case 9378: .squareSplitVertical
+        case 9379: .squareSquare
+        case 9380: .squareStack
+        case 9381: .squareStar
+        case 9382: .squareStop
+        case 9383: .squareTerminal
+        case 9384: .squareText
+        case 9385: .squareToggle
+        case 9386: .squareToggleHorizontal
+        case 9387: .squareTrendingUp
+        case 9388: .squareUser
+        case 9389: .squareUserRound
+        case 9390: .squareWave
+        case 9391: .squareX
+        case 9392: .squareYuan
+        case 9393: .squares
+        case 9394: .squaresDiagonal
+        case 9395: .squaresExclude
+        case 9396: .squaresIntersect
+        case 9397: .squaresSelected
+        case 9398: .squaresSubtract
+        case 9399: .squaresUnite
+        default: nil
+        }
+    }
 }

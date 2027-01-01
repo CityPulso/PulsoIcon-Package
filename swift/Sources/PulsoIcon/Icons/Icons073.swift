@@ -519,4 +519,60 @@ extension PulsoIcon {
         .path("M16 15.5l3.5 -7 1.5 7", motion: IconMotion(.draw, d: 0.24, ox: 18.5, oy: 12), fill: false),
         .path("M17.1 13.5h 3.5", motion: IconMotion(.draw, d: 0.24, ox: 18.5, oy: 12), fill: false),
     ])
+
+    static func icons073(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3650: .brandUnraid
+        case 3651: .brandUnsplash
+        case 3652: .brandUnstop
+        case 3653: .brandUntappd
+        case 3654: .brandUpcloud
+        case 3655: .brandUphold
+        case 3656: .brandUplabs
+        case 3657: .brandUpptime
+        case 3658: .brandUps
+        case 3659: .brandUpstash
+        case 3660: .brandUptimeKuma
+        case 3661: .brandUpwork
+        case 3662: .brandUservoice
+        case 3663: .brandUsps
+        case 3664: .brandV0
+        case 3665: .brandV2ex
+        case 3666: .brandV8
+        case 3667: .brandVaadin
+        case 3668: .brandValorant
+        case 3669: .brandValve
+        case 3670: .brandVanillaExtract
+        case 3671: .brandVapor
+        case 3672: .brandVault
+        case 3673: .brandVaultwarden
+        case 3674: .brandVauxhall
+        case 3675: .brandVechain
+        case 3676: .brandVectary
+        case 3677: .brandVectorLogoZone
+        case 3678: .brandVeeam
+        case 3679: .brandVeepee
+        case 3680: .brandVegas
+        case 3681: .brandVelocity
+        case 3682: .brandVencord
+        case 3683: .brandVercel
+        case 3684: .brandVerizon
+        case 3685: .brandVespa
+        case 3686: .brandVfairs
+        case 3687: .brandViadeo
+        case 3688: .brandViaplay
+        case 3689: .brandViber
+        case 3690: .brandVictoriametrics
+        case 3691: .brandVictronEnergy
+        case 3692: .brandVikunja
+        case 3693: .brandVimeo
+        case 3694: .brandVinted
+        case 3695: .brandVirginAtlantic
+        case 3696: .brandVirginMedia
+        case 3697: .brandVirtualbox
+        case 3698: .brandVirustotal
+        case 3699: .brandVisa
+        default: nil
+        }
+    }
 }

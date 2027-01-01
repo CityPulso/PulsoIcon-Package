@@ -607,4 +607,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M3 4h18v16h-6V10H9v10H3z", motion: IconMotion(.press, a: 0.05, ox: 12, oy: 20)),
     ])
+
+    static func icons051(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2550: .brandMoonshotAi
+        case 2551: .brandMoq
+        case 2552: .brandMorrisons
+        case 2553: .brandMozilla
+        case 2554: .brandMpv
+        case 2555: .brandMqtt
+        case 2556: .brandMsi
+        case 2557: .brandMsiBusiness
+        case 2558: .brandMta
+        case 2559: .brandMtr
+        case 2560: .brandMubi
+        case 2561: .brandMui
+        case 2562: .brandMullvad
+        case 2563: .brandMultisim
+        case 2564: .brandMumble
+        case 2565: .brandMuo
+        case 2566: .brandMusicbrainz
+        case 2567: .brandMyOppo
+        case 2568: .brandMyanimelist
+        case 2569: .brandMyget
+        case 2570: .brandMyob
+        case 2571: .brandMyshows
+        case 2572: .brandMyspace
+        case 2573: .brandMysql
+        case 2574: .brandN26
+        case 2575: .brandN8n
+        case 2576: .brandNamemc
+        case 2577: .brandNamesilo
+        case 2578: .brandNamuWiki
+        case 2579: .brandNano
+        case 2580: .brandNanoStores
+        case 2581: .brandNapster
+        case 2582: .brandNasa
+        case 2583: .brandNationalGeographic
+        case 2584: .brandNationalGrid
+        case 2585: .brandNationalRail
+        case 2586: .brandNba
+        case 2587: .brandNbb
+        case 2588: .brandNbc
+        case 2589: .brandNdi
+        case 2590: .brandNdr
+        case 2591: .brandNebula
+        case 2592: .brandNec
+        case 2593: .brandNederlandseSpoorwegen
+        case 2594: .brandNem
+        case 2595: .brandNeo4j
+        case 2596: .brandNeon
+        case 2597: .brandNeptune
+        case 2598: .brandNestjs
+        case 2599: .brandNetapp
+        default: nil
+        }
+    }
 }

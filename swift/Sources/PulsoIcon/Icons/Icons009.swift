@@ -559,4 +559,60 @@ extension PulsoIcon {
         .path("M4 20l1.768 -1.768", motion: IconMotion(.tilt, a: 8, ox: 5, oy: 19), fill: false),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.15), role: .line),
     ])
+
+    static func icons009(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 450: .bacon
+        case 451: .bacteria
+        case 452: .badge
+        case 453: .badge2k
+        case 454: .badge3d
+        case 455: .badge3k
+        case 456: .badge4k
+        case 457: .badge5k
+        case 458: .badge8k
+        case 459: .badgeAd
+        case 460: .badgeAdOff
+        case 461: .badgeAlert
+        case 462: .badgeAr
+        case 463: .badgeCent
+        case 464: .badgeCheck
+        case 465: .badgeDollarSign
+        case 466: .badgeDv
+        case 467: .badgeEuro
+        case 468: .badgeIndianRupee
+        case 469: .badgeInfo
+        case 470: .badgeJapaneseYen
+        case 471: .badgeMinus
+        case 472: .badgeOff
+        case 473: .badgePercent
+        case 474: .badgePlus
+        case 475: .badgePoundSterling
+        case 476: .badgeQuestionMark
+        case 477: .badgeRussianRuble
+        case 478: .badgeSd
+        case 479: .badgeSwissFranc
+        case 480: .badgeTm
+        case 481: .badgeTurkishLira
+        case 482: .badgeVo
+        case 483: .badgeVr
+        case 484: .badgeWc
+        case 485: .badgeX
+        case 486: .badges
+        case 487: .badgesOff
+        case 488: .bag
+        case 489: .baggageClaim
+        case 490: .baguette
+        case 491: .balcony
+        case 492: .ballAmericanFootballOff
+        case 493: .ballBowling
+        case 494: .ballFootballOff
+        case 495: .ballWave
+        case 496: .balloon
+        case 497: .balloonOff
+        case 498: .ballpen
+        case 499: .ballpenOff
+        default: nil
+        }
+    }
 }

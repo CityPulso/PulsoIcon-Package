@@ -669,4 +669,60 @@ extension PulsoIcon {
         .path("M19 16v6", motion: IconMotion(.slide, y: 1, a: 2), fill: false),
         .path("M22 19l-3 3l-3 -3", motion: IconMotion(.slide, y: 1, a: 2), fill: false),
     ])
+
+    static func icons083(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4150: .carFront
+        case 4151: .carGarage
+        case 4152: .carLifter
+        case 4153: .carOff
+        case 4154: .carOffRoad
+        case 4155: .carPin
+        case 4156: .carProfile
+        case 4157: .carSuspension
+        case 4158: .carSuv
+        case 4159: .carTaxiFront
+        case 4160: .carTurbine
+        case 4161: .carWash
+        case 4162: .carambola
+        case 4163: .caravan
+        case 4164: .cardInfo
+        case 4165: .cardLock
+        case 4166: .cardNoAccess
+        case 4167: .cardReader
+        case 4168: .cardShield
+        case 4169: .cardSim
+        case 4170: .cardWallet
+        case 4171: .cardboards
+        case 4172: .cardboardsOff
+        case 4173: .cardholder
+        case 4174: .cards
+        case 4175: .cardsThree
+        case 4176: .caretCircleUpDown
+        case 4177: .caretDown
+        case 4178: .caretLeft
+        case 4179: .caretLeftRight
+        case 4180: .caretRight
+        case 4181: .caretUp
+        case 4182: .caretUpDown
+        case 4183: .carouselHorizontal
+        case 4184: .carouselVertical
+        case 4185: .carpet
+        case 4186: .carrot
+        case 4187: .carrotOff
+        case 4188: .carton
+        case 4189: .cartonOff
+        case 4190: .caseLower
+        case 4191: .caseSensitive
+        case 4192: .caseUpper
+        case 4193: .cashBanknoteBolt
+        case 4194: .cashBanknoteCancel
+        case 4195: .cashBanknoteCheck
+        case 4196: .cashBanknoteCode
+        case 4197: .cashBanknoteCog
+        case 4198: .cashBanknoteDollar
+        case 4199: .cashBanknoteDown
+        default: nil
+        }
+    }
 }

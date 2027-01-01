@@ -576,4 +576,60 @@ extension PulsoIcon {
         .path("M9 9C9 9 8 10.125 8 12C8 13.875 9 15 9 15", motion: IconMotion(.draw, d: 0.1), role: .line),
         .path("M7 7C7 7 5 8.78571 5 12C5 15.2143 7 17 7 17", motion: IconMotion(.draw, d: 0.2), role: .line),
     ])
+
+    static func icons002(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 100: .alignHorizontalJustifyStart
+        case 101: .alignHorizontalSpaceAround
+        case 102: .alignHorizontalSpaceBetween
+        case 103: .alignLeft2
+        case 104: .alignLeftJustified
+        case 105: .alignRight2
+        case 106: .alignRightJustified
+        case 107: .alignStartHorizontal
+        case 108: .alignStartVertical
+        case 109: .alignTopSimple
+        case 110: .alignVerticalDistributeCenter
+        case 111: .alignVerticalDistributeEnd
+        case 112: .alignVerticalDistributeStart
+        case 113: .alignVerticalJustifyCenter
+        case 114: .alignVerticalJustifyEnd
+        case 115: .alignVerticalJustifyStart
+        case 116: .alignVerticalSpaceAround
+        case 117: .alignVerticalSpaceBetween
+        case 118: .alpha
+        case 119: .alphabetArabic
+        case 120: .alphabetBangla
+        case 121: .alphabetChinese
+        case 122: .alphabetCyrillic
+        case 123: .alphabetDevanagari
+        case 124: .alphabetEthiopic
+        case 125: .alphabetGeorgian
+        case 126: .alphabetGreek
+        case 127: .alphabetHebrew
+        case 128: .alphabetJapanese
+        case 129: .alphabetKorean
+        case 130: .alphabetLatin
+        case 131: .alphabetPolish
+        case 132: .alphabetRunes
+        case 133: .alphabetThai
+        case 134: .alt
+        case 135: .ambulance
+        case 136: .ampersand
+        case 137: .ampersands
+        case 138: .amphora
+        case 139: .analyze
+        case 140: .analyzeOff
+        case 141: .anchor
+        case 142: .anchorOff
+        case 143: .angle
+        case 144: .angleTool
+        case 145: .ankh
+        case 146: .antenna
+        case 147: .antennaBarsOff
+        case 148: .antennaOff
+        case 149: .antennaSignalTag
+        default: nil
+        }
+    }
 }

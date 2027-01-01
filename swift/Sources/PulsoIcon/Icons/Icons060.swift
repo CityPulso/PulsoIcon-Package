@@ -571,4 +571,60 @@ extension PulsoIcon {
         .path("M12.5 6h 3.75 a 3 3 0 0 1 0 6 H 12.5 z", motion: IconMotion(.pop, d: 0.1, ox: 16, oy: 12), fill: false),
         .path("M12.5 12h 4.25 a 3 3 0 0 1 0 6 H 12.5 z", motion: IconMotion(.pop, d: 0.1, ox: 16, oy: 12), fill: false),
     ])
+
+    static func icons060(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3000: .brandQemu
+        case 3001: .brandQgis
+        case 3002: .brandQi
+        case 3003: .brandQiita
+        case 3004: .brandQiskit
+        case 3005: .brandQiwi
+        case 3006: .brandQlik
+        case 3007: .brandQlty
+        case 3008: .brandQmk
+        case 3009: .brandQnap
+        case 3010: .brandQodo
+        case 3011: .brandQq
+        case 3012: .brandQt
+        case 3013: .brandQualtrics
+        case 3014: .brandQualys
+        case 3015: .brandQuantconnect
+        case 3016: .brandQuarkus
+        case 3017: .brandQuarto
+        case 3018: .brandQuickbooks
+        case 3019: .brandQuicktype
+        case 3020: .brandQwant
+        case 3021: .brandQwen
+        case 3022: .brandQwik
+        case 3023: .brandQwiklabs
+        case 3024: .brandQzone
+        case 3025: .brandR3
+        case 3026: .brandRabbitmq
+        case 3027: .brandRadStudio
+        case 3028: .brandRadar
+        case 3029: .brandRadarr
+        case 3030: .brandRadiantEarth
+        case 3031: .brandRadioFrance
+        case 3032: .brandRadixUi
+        case 3033: .brandRailway
+        case 3034: .brandRainmeter
+        case 3035: .brandRainyun
+        case 3036: .brandRakutenKobo
+        case 3037: .brandRam
+        case 3038: .brandRancher
+        case 3039: .brandRapid
+        case 3040: .brandRaspberryPi
+        case 3041: .brandRatatui
+        case 3042: .brandRay
+        case 3043: .brandRaycast
+        case 3044: .brandRaylib
+        case 3045: .brandRazer
+        case 3046: .brandRazorpay
+        case 3047: .brandRclone
+        case 3048: .brandReact
+        case 3049: .brandReactBootstrap
+        default: nil
+        }
+    }
 }

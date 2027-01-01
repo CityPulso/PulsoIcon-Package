@@ -683,4 +683,60 @@ extension PulsoIcon {
         .path("M22 18.5c-1.2 2 -2.5 3 -4.5 3s-3.3 -1 -4.5 -3c1.2 -2 2.5 -3 4.5 -3s3.3 1 4.5 3", motion: IconMotion(.blink, ox: 17.5, oy: 18.5)),
         .path("M17.5 18.5v.01", motion: IconMotion(.blink, ox: 17.5, oy: 18.5), role: .line),
     ])
+
+    static func icons113(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5650: .fenceOff
+        case 5651: .fern
+        case 5652: .ferrisWheel
+        case 5653: .ferry
+        case 5654: .fidgetSpinner
+        case 5655: .file
+        case 5656: .file3d
+        case 5657: .fileAi
+        case 5658: .fileArchive
+        case 5659: .fileArrowLeft
+        case 5660: .fileArrowRight
+        case 5661: .fileAvi
+        case 5662: .fileAxis3D
+        case 5663: .fileBadge
+        case 5664: .fileBan
+        case 5665: .fileBarcode
+        case 5666: .fileBitcoin
+        case 5667: .fileBookmark
+        case 5668: .fileBox
+        case 5669: .fileBraces
+        case 5670: .fileBracesCorner
+        case 5671: .fileBroken
+        case 5672: .fileChartColumn
+        case 5673: .fileChartColumnIncreasing
+        case 5674: .fileChartLine
+        case 5675: .fileChartPie
+        case 5676: .fileCheck
+        case 5677: .fileCheckCorner
+        case 5678: .fileClock
+        case 5679: .fileCloud
+        case 5680: .fileCode
+        case 5681: .fileCodeCorner
+        case 5682: .fileCog
+        case 5683: .fileCurrencyDollar
+        case 5684: .fileCurrencyEuro
+        case 5685: .fileCurrencyPound
+        case 5686: .fileCurrencyRupee
+        case 5687: .fileCurrencyYen
+        case 5688: .fileCv
+        case 5689: .fileDashed
+        case 5690: .fileDatabase
+        case 5691: .fileDelta
+        case 5692: .fileDiff
+        case 5693: .fileDigit
+        case 5694: .fileDislike
+        case 5695: .fileDots
+        case 5696: .fileDown
+        case 5697: .fileExcel
+        case 5698: .fileExclamationPoint
+        case 5699: .fileEye
+        default: nil
+        }
+    }
 }

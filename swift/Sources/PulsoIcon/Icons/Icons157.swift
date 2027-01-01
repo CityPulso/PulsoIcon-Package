@@ -504,4 +504,60 @@ extension PulsoIcon {
         .path("M14 21h-4c0 -4.364 -1 -7 -2 -11q 4 2 8 0c-1 4 -2 6.636 -2 11", motion: IconMotion(.float, d: 0.1, a: 1)),
         .path("M11 2c0 2.5 -1 2.66 -1 4a1.9 1.9 0 0 0 2 2a1.87 1.87 0 0 0 2 -2c0 -1.41 -1 -3 -3 -4", motion: IconMotion(.sway, a: 10, ox: 12, oy: 8)),
     ])
+
+    static func icons157(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7850: .number8
+        case 7851: .number8Small
+        case 7852: .number80Small
+        case 7853: .number81Small
+        case 7854: .number82Small
+        case 7855: .number83Small
+        case 7856: .number84Small
+        case 7857: .number85Small
+        case 7858: .number86Small
+        case 7859: .number87Small
+        case 7860: .number88Small
+        case 7861: .number89Small
+        case 7862: .number9
+        case 7863: .number9Small
+        case 7864: .number90Small
+        case 7865: .number91Small
+        case 7866: .number92Small
+        case 7867: .number93Small
+        case 7868: .number94Small
+        case 7869: .number95Small
+        case 7870: .number96Small
+        case 7871: .number97Small
+        case 7872: .number98Small
+        case 7873: .number99Small
+        case 7874: .numberedListRight
+        case 7875: .numbers
+        case 7876: .nurse
+        case 7877: .nut
+        case 7878: .nutOff
+        case 7879: .objectScan
+        case 7880: .octagon
+        case 7881: .octagonAlert
+        case 7882: .octagonMinus
+        case 7883: .octagonMinus2
+        case 7884: .octagonOff
+        case 7885: .octagonPause
+        case 7886: .octagonPlus
+        case 7887: .octagonPlus2
+        case 7888: .octagonX
+        case 7889: .octahedron
+        case 7890: .octahedronOff
+        case 7891: .octahedronPlus
+        case 7892: .offTag
+        case 7893: .officeChair
+        case 7894: .oilCan
+        case 7895: .oilIndustry
+        case 7896: .okrs
+        case 7897: .old
+        case 7898: .olympicRings
+        case 7899: .olympicTorch
+        default: nil
+        }
+    }
 }

@@ -594,4 +594,60 @@ extension PulsoIcon {
         .path("M21 9l-5 6", motion: IconMotion(.draw, d: 0.25), fill: false),
         .path("M13 9h.01", motion: IconMotion(.pop, d: 0.1, ox: 13, oy: 9), fill: false),
     ])
+
+    static func icons075(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3750: .brandWebassembly
+        case 3751: .brandWebauthn
+        case 3752: .brandWebcomponentsOrg
+        case 3753: .brandWebdriverio
+        case 3754: .brandWebflow
+        case 3755: .brandWebgl
+        case 3756: .brandWebgpu
+        case 3757: .brandWebmin
+        case 3758: .brandWebmoney
+        case 3759: .brandWebrtc
+        case 3760: .brandWebstorm
+        case 3761: .brandWebtoon
+        case 3762: .brandWechat
+        case 3763: .brandWechatChannels
+        case 3764: .brandWechatPay
+        case 3765: .brandWegame
+        case 3766: .brandWeibo
+        case 3767: .brandWeightsAndBiases
+        case 3768: .brandWellsFargo
+        case 3769: .brandWemo
+        case 3770: .brandWeread
+        case 3771: .brandWetransfer
+        case 3772: .brandWezterm
+        case 3773: .brandWgpu
+        case 3774: .brandWhat3words
+        case 3775: .brandWhatsapp
+        case 3776: .brandWhenIWork
+        case 3777: .brandWikiGg
+        case 3778: .brandWikiJs
+        case 3779: .brandWikibooks
+        case 3780: .brandWikidata
+        case 3781: .brandWikimediaCommons
+        case 3782: .brandWikimediaFoundation
+        case 3783: .brandWikipedia
+        case 3784: .brandWikiquote
+        case 3785: .brandWikisource
+        case 3786: .brandWikiversity
+        case 3787: .brandWikivoyage
+        case 3788: .brandWinamp
+        case 3789: .brandWindows
+        case 3790: .brandWindowsClassic
+        case 3791: .brandWindy
+        case 3792: .brandWine
+        case 3793: .brandWipro
+        case 3794: .brandWireguard
+        case 3795: .brandWireshark
+        case 3796: .brandWise
+        case 3797: .brandWish
+        case 3798: .brandWistia
+        case 3799: .brandWix
+        default: nil
+        }
+    }
 }

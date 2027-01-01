@@ -1,6 +1,6 @@
 {
   "name": "pulsoicon-angular",
-  "version": "7.0.0",
+  "version": "7.0.1",
   "description": "10380 animated Angular icons, each with its own hand-written motion: a standalone <pulso-icon> component and svg[pulsoIcon] directive. The same icons, props and motion as pulsoicon-react.",
   "type": "module",
   "sideEffects": false,
@@ -34,7 +34,7 @@
     "prepublishOnly": "node -e \"process.exit(process.cwd().endsWith('dist') ? 0 : (console.error('Publish packages/angular/dist (the library build output), not packages/angular.'), 1))\""
   },
   "dependencies": {
-    "pulsoicon-core": "7.0.0",
+    "pulsoicon-core": "7.0.1",
     "tslib": "^2.3.0"
   },
   "peerDependencies": {

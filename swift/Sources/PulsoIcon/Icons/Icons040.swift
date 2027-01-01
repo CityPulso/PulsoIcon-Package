@@ -672,4 +672,60 @@ extension PulsoIcon {
         .path("M2 11l10-8 10 8", motion: IconMotion(.lift, y: -1, ox: 12, oy: 7), fill: false),
         .path("M6 11.5V19h9.5l3 2.5v-10", motion: IconMotion(.draw, d: 0.15), fill: false),
     ])
+
+    static func icons040(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2000: .brandHal
+        case 2001: .brandHandlebarsJs
+        case 2002: .brandHappycow
+        case 2003: .brandHaproxy
+        case 2004: .brandHarmonyos
+        case 2005: .brandHashcat
+        case 2006: .brandHashnode
+        case 2007: .brandHaskell
+        case 2008: .brandHasura
+        case 2009: .brandHatenaBookmark
+        case 2010: .brandHaveIBeenPwned
+        case 2011: .brandHavells
+        case 2012: .brandHaxe
+        case 2013: .brandHbo
+        case 2014: .brandHboMax
+        case 2015: .brandHcl
+        case 2016: .brandHdfcBank
+        case 2017: .brandHeadlessui
+        case 2018: .brandHeadphoneZone
+        case 2019: .brandHeadspace
+        case 2020: .brandHearth
+        case 2021: .brandHearthisAt
+        case 2022: .brandHelium
+        case 2023: .brandHeliumBrowser
+        case 2024: .brandHelix
+        case 2025: .brandHellofresh
+        case 2026: .brandHellyHansen
+        case 2027: .brandHelm
+        case 2028: .brandHelpScout
+        case 2029: .brandHelpdesk
+        case 2030: .brandHepsiemlak
+        case 2031: .brandHere
+        case 2032: .brandHermes
+        case 2033: .brandHeroicGamesLauncher
+        case 2034: .brandHeroui
+        case 2035: .brandHevy
+        case 2036: .brandHexlet
+        case 2037: .brandHexo
+        case 2038: .brandHey
+        case 2039: .brandHiBob
+        case 2040: .brandHibernate
+        case 2041: .brandHilton
+        case 2042: .brandHipchat
+        case 2043: .brandHitachi
+        case 2044: .brandHive
+        case 2045: .brandHivemq
+        case 2046: .brandHomarr
+        case 2047: .brandHomeAssistant
+        case 2048: .brandHomeAssistantCommunityStore
+        case 2049: .brandHomeadvisor
+        default: nil
+        }
+    }
 }

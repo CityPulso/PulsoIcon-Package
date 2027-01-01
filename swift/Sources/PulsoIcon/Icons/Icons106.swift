@@ -742,4 +742,60 @@ extension PulsoIcon {
         .path("M9 12h.01", motion: IconMotion(.press, a: 0.03, ox: 12, oy: 21), role: .line),
         .circle(18, 18, 3, motion: IconMotion(.spin, d: 0.05, a: 180, ox: 18, oy: 18)),
     ])
+
+    static func icons106(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5300: .dice3
+        case 5301: .dice4
+        case 5302: .dice5
+        case 5303: .dice6
+        case 5304: .dices
+        case 5305: .diff
+        case 5306: .dimensions
+        case 5307: .dimmerSwitch
+        case 5308: .dino
+        case 5309: .directionArrows
+        case 5310: .directionSign
+        case 5311: .directionSignOff
+        case 5312: .directionsOff
+        case 5313: .directorChair
+        case 5314: .disabled
+        case 5315: .disabled2
+        case 5316: .disabledOff
+        case 5317: .disc
+        case 5318: .disc2
+        case 5319: .disc3
+        case 5320: .discAi
+        case 5321: .discAlbum
+        case 5322: .discGolf
+        case 5323: .discOff
+        case 5324: .discoBall
+        case 5325: .discountOff
+        case 5326: .dishwasher
+        case 5327: .display4k
+        case 5328: .divide
+        case 5329: .divideThree
+        case 5330: .dna
+        case 5331: .dna2
+        case 5332: .dna2Off
+        case 5333: .dnaOff
+        case 5334: .dns
+        case 5335: .docMagnifyingGlass
+        case 5336: .docMagnifyingGlassIn
+        case 5337: .docStar
+        case 5338: .docStarIn
+        case 5339: .dock
+        case 5340: .dog
+        case 5341: .dogBowl
+        case 5342: .dogecoinRotateOut
+        case 5343: .dollarSign
+        case 5344: .dome
+        case 5345: .domoticWarning
+        case 5346: .donate
+        case 5347: .donut
+        case 5348: .doorClosed
+        case 5349: .doorClosedCog
+        default: nil
+        }
+    }
 }

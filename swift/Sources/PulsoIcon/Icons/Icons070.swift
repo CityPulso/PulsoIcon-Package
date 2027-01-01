@@ -607,4 +607,60 @@ extension PulsoIcon {
         .path("M12 10c2 1.5 3 4 3 6.5", motion: IconMotion(.sway, a: 4, ox: 12, oy: 22), role: .line),
         .path("M12 7.5c0-2 1-4 3-5.5", motion: IconMotion(.sway, d: 0.1, a: 10, ox: 12, oy: 7.5), fill: false),
     ])
+
+    static func icons070(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3500: .brandTheStorygraph
+        case 3501: .brandTheWashingtonPost
+        case 3502: .brandTheWeatherChannel
+        case 3503: .brandThingiverse
+        case 3504: .brandThings
+        case 3505: .brandThinkpad
+        case 3506: .brandThirdweb
+        case 3507: .brandThreadless
+        case 3508: .brandThreads
+        case 3509: .brandThreejs
+        case 3510: .brandThreema
+        case 3511: .brandThumbtack
+        case 3512: .brandThunderbird
+        case 3513: .brandThunderstore
+        case 3514: .brandThurgauerKantonalbank
+        case 3515: .brandThymeleaf
+        case 3516: .brandTicketTailor
+        case 3517: .brandTicketmaster
+        case 3518: .brandTicktick
+        case 3519: .brandTidal
+        case 3520: .brandTidb
+        case 3521: .brandTiddlywiki
+        case 3522: .brandTide
+        case 3523: .brandTidyverse
+        case 3524: .brandTietoevry
+        case 3525: .brandTiktok
+        case 3526: .brandTile
+        case 3527: .brandTimescale
+        case 3528: .brandTina
+        case 3529: .brandTinder
+        case 3530: .brandTindie
+        case 3531: .brandTinkercad
+        case 3532: .brandTinygrad
+        case 3533: .brandTinyletter
+        case 3534: .brandTistory
+        case 3535: .brandTldraw
+        case 3536: .brandTmux
+        case 3537: .brandTodoist
+        case 3538: .brandToggl
+        case 3539: .brandTogglTrack
+        case 3540: .brandTokio
+        case 3541: .brandToll
+        case 3542: .brandTomorrowland
+        case 3543: .brandTomtom
+        case 3544: .brandTon
+        case 3545: .brandTopbuzz
+        case 3546: .brandTopcoder
+        case 3547: .brandToptal
+        case 3548: .brandTorBrowser
+        case 3549: .brandTorProject
+        default: nil
+        }
+    }
 }

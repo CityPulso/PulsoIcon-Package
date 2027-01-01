@@ -682,4 +682,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M12.4 2a6.33 6.33 0 0 1 5.491 3.176l.09 .162l.126 .027a6.335 6.335 0 0 1 4.889 5.934l.004 .234a6.333 6.333 0 0 1 -6.333 6.334l-.035 -.002l-.035 .05a5.26 5.26 0 0 1 -3.958 2.08l-.239 .005q -.722 0 -1.404 -.19l-.047 -.014l-3.434 2.061a1 1 0 0 1 -1.509 -.743l-.006 -.114v-2.434l-.121 -.06a3.67 3.67 0 0 1 -1.94 -3.042l-.006 -.197q 0 -.365 .07 -.717l.013 -.058l-.113 -.09a5.8 5.8 0 0 1 -2.098 -4.218l-.005 -.25a5.8 5.8 0 0 1 5.8 -5.8l.058 .001l.15 -.163a6.32 6.32 0 0 1 4.328 -1.967z", motion: IconMotion(.jelly, ox: 12, oy: 12), stroke: false),
     ])
+
+    static func icons078(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3900: .brandZyte
+        case 3901: .brandy
+        case 3902: .bread
+        case 3903: .breadOff
+        case 3904: .breadSlice
+        case 3905: .brickWall
+        case 3906: .brickWallFire
+        case 3907: .brickWallShield
+        case 3908: .bridge
+        case 3909: .bridge3d
+        case 3910: .bridgeSurface
+        case 3911: .briefcase
+        case 3912: .briefcase2
+        case 3913: .briefcaseBusiness
+        case 3914: .briefcaseConveyorBelt
+        case 3915: .briefcaseMedical
+        case 3916: .briefcaseMetal
+        case 3917: .briefcaseOff
+        case 3918: .briefcasePin
+        case 3919: .briefcasePlus
+        case 3920: .brightCrown
+        case 3921: .brightStar
+        case 3922: .brightness
+        case 3923: .brightness2
+        case 3924: .brightnessAuto
+        case 3925: .brightnessHalf
+        case 3926: .brightnessOff
+        case 3927: .brightnessUp
+        case 3928: .brightnessWindow
+        case 3929: .bringToFront
+        case 3930: .broadcast
+        case 3931: .broadcastOff
+        case 3932: .broccoli
+        case 3933: .broom
+        case 3934: .broomSparkles
+        case 3935: .browser
+        case 3936: .browserCheck
+        case 3937: .browserMaximize
+        case 3938: .browserMinus
+        case 3939: .browserOff
+        case 3940: .browserPlus
+        case 3941: .browserShare
+        case 3942: .browserX
+        case 3943: .browsers
+        case 3944: .brush
+        case 3945: .brushCleaning
+        case 3946: .brushOff
+        case 3947: .brushPaint
+        case 3948: .brushSparkle
+        case 3949: .bubble
+        default: nil
+        }
+    }
 }

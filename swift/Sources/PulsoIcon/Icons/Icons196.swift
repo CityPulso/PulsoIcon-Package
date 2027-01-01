@@ -816,4 +816,60 @@ extension PulsoIcon {
         .path("m8 18-2 3", motion: IconMotion(.fade, ox: 12, oy: 20.5), fill: false),
         .path("m16 18 2 3", motion: IconMotion(.fade, ox: 12, oy: 20.5), fill: false),
     ])
+
+    static func icons196(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9800: .toolsKitchen
+        case 9801: .toolsKitchen2
+        case 9802: .toolsKitchen2Off
+        case 9803: .toolsKitchen2Pin
+        case 9804: .toolsKitchen3
+        case 9805: .toolsKitchenOff
+        case 9806: .toolsOff
+        case 9807: .tooltip
+        case 9808: .tooth
+        case 9809: .toothbrush
+        case 9810: .toothbrushSparkles
+        case 9811: .topologyBus
+        case 9812: .topologyComplex
+        case 9813: .topologyFull
+        case 9814: .topologyFullHierarchy
+        case 9815: .topologyRing
+        case 9816: .topologyRing2
+        case 9817: .topologyRing3
+        case 9818: .topologyStar
+        case 9819: .topologyStar2
+        case 9820: .topologyStar3
+        case 9821: .topologyStarRing
+        case 9822: .topologyStarRing2
+        case 9823: .topologyStarRing3
+        case 9824: .torii
+        case 9825: .tornado
+        case 9826: .torus
+        case 9827: .toteSimple
+        case 9828: .touchpad
+        case 9829: .touchpadOff
+        case 9830: .tournament
+        case 9831: .towel
+        case 9832: .towelRack
+        case 9833: .tower
+        case 9834: .towerCheck
+        case 9835: .towerControl
+        case 9836: .towerOff
+        case 9837: .towerWarning
+        case 9838: .toyBrick
+        case 9839: .track
+        case 9840: .tractor
+        case 9841: .trademark
+        case 9842: .trafficCone
+        case 9843: .trafficConeOff
+        case 9844: .trafficLights
+        case 9845: .trafficLightsOff
+        case 9846: .trailer
+        case 9847: .trainFront
+        case 9848: .trainFrontTunnel
+        case 9849: .trainRegional
+        default: nil
+        }
+    }
 }

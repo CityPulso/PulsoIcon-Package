@@ -649,4 +649,60 @@ extension PulsoIcon {
         .path("M12 17v-4", motion: IconMotion(.grow, d: 0.15, ox: 12, oy: 17), role: .line),
         .path("M12 10h.01", motion: IconMotion(.pop, d: 0.05, ox: 12, oy: 10), role: .line),
     ])
+
+    static func icons118(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5900: .flaskConical
+        case 5901: .flaskConicalOff
+        case 5902: .flaskRound
+        case 5903: .flip
+        case 5904: .flipReverse
+        case 5905: .floatCenter
+        case 5906: .floatLeft
+        case 5907: .floatNone
+        case 5908: .floatRight
+        case 5909: .flood
+        case 5910: .floppyDiskArrowIn
+        case 5911: .floppyDiskArrowOut
+        case 5912: .floppyDiskBack
+        case 5913: .flowArrow
+        case 5914: .flower
+        case 5915: .flower2
+        case 5916: .flowerLotus
+        case 5917: .flowerOff
+        case 5918: .focus
+        case 5919: .focus2
+        case 5920: .focusAuto
+        case 5921: .focusCentered
+        case 5922: .foldDown
+        case 5923: .foldHorizontal
+        case 5924: .foldUp
+        case 5925: .foldVertical
+        case 5926: .folder
+        case 5927: .folderAi
+        case 5928: .folderArchive
+        case 5929: .folderArrowRight
+        case 5930: .folderBolt
+        case 5931: .folderBookmark
+        case 5932: .folderCancel
+        case 5933: .folderCheck
+        case 5934: .folderClock
+        case 5935: .folderClosed
+        case 5936: .folderCloud
+        case 5937: .folderCode
+        case 5938: .folderCog
+        case 5939: .folderDashed
+        case 5940: .folderDollar
+        case 5941: .folderDot
+        case 5942: .folderDown
+        case 5943: .folderExclamation
+        case 5944: .folderFlame
+        case 5945: .folderGit
+        case 5946: .folderGit2
+        case 5947: .folderHeart
+        case 5948: .folderImage
+        case 5949: .folderInfo
+        default: nil
+        }
+    }
 }

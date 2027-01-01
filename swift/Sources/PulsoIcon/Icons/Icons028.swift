@@ -526,4 +526,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M9 3h5v6h7v5h-7v7H9v-7H3V9h6z", motion: IconMotion(.press, a: 0.06, ox: 12, oy: 12)),
     ])
+
+    static func icons028(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1400: .brandCoffeescript
+        case 1401: .brandCohere
+        case 1402: .brandCohost
+        case 1403: .brandCoinbase
+        case 1404: .brandCollaboraOnline
+        case 1405: .brandComedyCentral
+        case 1406: .brandComicfury
+        case 1407: .brandComma
+        case 1408: .brandCommerzbank
+        case 1409: .brandCommitlint
+        case 1410: .brandCommodore
+        case 1411: .brandCommonWorkflowLanguage
+        case 1412: .brandComposer
+        case 1413: .brandComptia
+        case 1414: .brandComsol
+        case 1415: .brandConcourse
+        case 1416: .brandCondaForge
+        case 1417: .brandConekta
+        case 1418: .brandConfluence
+        case 1419: .brandConstruct3
+        case 1420: .brandConsul
+        case 1421: .brandContabo
+        case 1422: .brandContensis
+        case 1423: .brandContentful
+        case 1424: .brandContributorCovenant
+        case 1425: .brandConventionalCommits
+        case 1426: .brandConvertio
+        case 1427: .brandConvex
+        case 1428: .brandCookiecutter
+        case 1429: .brandCoolerMaster
+        case 1430: .brandCopaAirlines
+        case 1431: .brandCoppel
+        case 1432: .brandCora
+        case 1433: .brandCoreldraw
+        case 1434: .brandCoreos
+        case 1435: .brandCoronaEngine
+        case 1436: .brandCoronaRenderer
+        case 1437: .brandCorsair
+        case 1438: .brandCouchbase
+        case 1439: .brandCouchdb
+        case 1440: .brandCouchsurfing
+        case 1441: .brandCounterStrike
+        case 1442: .brandCountingworksPro
+        case 1443: .brandCoveralls
+        case 1444: .brandCoze
+        case 1445: .brandCpanel
+        case 1446: .brandCpp
+        case 1447: .brandCraft
+        case 1448: .brandCraftsman
+        case 1449: .brandCratedb
+        default: nil
+        }
+    }
 }

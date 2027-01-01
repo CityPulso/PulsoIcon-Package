@@ -613,4 +613,60 @@ extension PulsoIcon {
         .circle(15.5, 9, 2.75, motion: IconMotion(.bounce, d: 0.05, y: -1, a: 1, ox: 15.5, oy: 9), role: .line),
         .path("M10.5 21v-3.5a5 5 0 0 1 10 0V21", motion: IconMotion(.bounce, d: 0.05, y: -1, a: 1, ox: 15.5, oy: 18), role: .line),
     ])
+
+    static func icons038(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1900: .brandGoogleAdsense
+        case 1901: .brandGoogleAnalytics
+        case 1902: .brandGoogleAppsScript
+        case 1903: .brandGoogleAssistant
+        case 1904: .brandGoogleAuthenticator
+        case 1905: .brandGoogleBigQuery
+        case 1906: .brandGoogleBigtable
+        case 1907: .brandGoogleCalendar
+        case 1908: .brandGoogleCampaignManager360
+        case 1909: .brandGoogleCardboard
+        case 1910: .brandGoogleChat
+        case 1911: .brandGoogleChronicle
+        case 1912: .brandGoogleClassroom
+        case 1913: .brandGoogleCloud
+        case 1914: .brandGoogleCloudComposer
+        case 1915: .brandGoogleCloudSpanner
+        case 1916: .brandGoogleCloudStorage
+        case 1917: .brandGoogleColab
+        case 1918: .brandGoogleContainerOptimizedOs
+        case 1919: .brandGoogleDataflow
+        case 1920: .brandGoogleDataproc
+        case 1921: .brandGoogleDisplayAndVideo360
+        case 1922: .brandGoogleDocs
+        case 1923: .brandGoogleDrive
+        case 1924: .brandGoogleEarth
+        case 1925: .brandGoogleEarthEngine
+        case 1926: .brandGoogleFit
+        case 1927: .brandGoogleFonts
+        case 1928: .brandGoogleForms
+        case 1929: .brandGoogleHome
+        case 1930: .brandGoogleJules
+        case 1931: .brandGoogleKeep
+        case 1932: .brandGoogleLens
+        case 1933: .brandGoogleMaps
+        case 1934: .brandGoogleMarketingPlatform
+        case 1935: .brandGoogleMeet
+        case 1936: .brandGoogleMessages
+        case 1937: .brandGoogleNearby
+        case 1938: .brandGoogleNews
+        case 1939: .brandGoogleOne
+        case 1940: .brandGooglePay
+        case 1941: .brandGooglePhotos
+        case 1942: .brandGooglePlay
+        case 1943: .brandGooglePodcasts
+        case 1944: .brandGooglePubSub
+        case 1945: .brandGoogleScholar
+        case 1946: .brandGoogleSearchConsole
+        case 1947: .brandGoogleSheets
+        case 1948: .brandGoogleSlides
+        case 1949: .brandGoogleStreetView
+        default: nil
+        }
+    }
 }

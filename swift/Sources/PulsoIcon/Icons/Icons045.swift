@@ -637,4 +637,60 @@ extension PulsoIcon {
         .path("M13.5 12.2h 5", motion: IconMotion(.draw, d: 0.2), fill: false),
         .path("M16 4.5l2.5-1.5", motion: IconMotion(.pop, d: 0.35, ox: 17.2, oy: 3.7), fill: false),
     ])
+
+    static func icons045(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2250: .brandKfc
+        case 2251: .brandKhanAcademy
+        case 2252: .brandKhronosGroup
+        case 2253: .brandKia
+        case 2254: .brandKibana
+        case 2255: .brandKick
+        case 2256: .brandKickstarter
+        case 2257: .brandKik
+        case 2258: .brandKimi
+        case 2259: .brandKingstonTechnology
+        case 2260: .brandKinopoisk
+        case 2261: .brandKinsta
+        case 2262: .brandKit
+        case 2263: .brandKitsu
+        case 2264: .brandKleinanzeigen
+        case 2265: .brandKlm
+        case 2266: .brandKlook
+        case 2267: .brandKnexJs
+        case 2268: .brandKnime
+        case 2269: .brandKnip
+        case 2270: .brandKnowledgebase
+        case 2271: .brandKoFi
+        case 2272: .brandKoa
+        case 2273: .brandKoc
+        case 2274: .brandKodak
+        case 2275: .brandKodi
+        case 2276: .brandKoenigsegg
+        case 2277: .brandKofax
+        case 2278: .brandKomoot
+        case 2279: .brandKonami
+        case 2280: .brandKong
+        case 2281: .brandKoreader
+        case 2282: .brandKotlin
+        case 2283: .brandKoyeb
+        case 2284: .brandKred
+        case 2285: .brandKrita
+        case 2286: .brandKtm
+        case 2287: .brandKtor
+        case 2288: .brandKuaishou
+        case 2289: .brandKubernetes
+        case 2290: .brandKubespray
+        case 2291: .brandKubuntu
+        case 2292: .brandKucoin
+        case 2293: .brandKueski
+        case 2294: .brandKuma
+        case 2295: .brandKununu
+        case 2296: .brandKuula
+        case 2297: .brandKx
+        case 2298: .brandKyocera
+        case 2299: .brandLEquipe
+        default: nil
+        }
+    }
 }

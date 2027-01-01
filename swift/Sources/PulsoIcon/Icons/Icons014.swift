@@ -572,4 +572,60 @@ extension PulsoIcon {
         .path("M4 12h13", motion: IconMotion(.growX, d: 0.15, ox: 4, oy: 12), fill: false),
         .path("M12 4v16", motion: IconMotion(.grow, d: 0.25, ox: 12, oy: 12), fill: false),
     ])
+
+    static func icons014(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 700: .bookOpen
+        case 701: .bookOpenCheck
+        case 702: .bookOpenText
+        case 703: .bookOpenUser
+        case 704: .bookPlus
+        case 705: .bookSearch
+        case 706: .bookSpark
+        case 707: .bookStack
+        case 708: .bookText
+        case 709: .bookType
+        case 710: .bookUp
+        case 711: .bookUp2
+        case 712: .bookUser
+        case 713: .bookX
+        case 714: .booklet
+        case 715: .bookmark
+        case 716: .bookmarkAi
+        case 717: .bookmarkBolt
+        case 718: .bookmarkCancel
+        case 719: .bookmarkCheck
+        case 720: .bookmarkCircle
+        case 721: .bookmarkCode
+        case 722: .bookmarkCog
+        case 723: .bookmarkDollar
+        case 724: .bookmarkDown
+        case 725: .bookmarkEdit
+        case 726: .bookmarkExclamation
+        case 727: .bookmarkHeart
+        case 728: .bookmarkMinus
+        case 729: .bookmarkOff
+        case 730: .bookmarkPause
+        case 731: .bookmarkPin
+        case 732: .bookmarkPlus
+        case 733: .bookmarkQuestion
+        case 734: .bookmarkSearch
+        case 735: .bookmarkShare
+        case 736: .bookmarkStar
+        case 737: .bookmarkUp
+        case 738: .bookmarkX
+        case 739: .bookmarks
+        case 740: .bookmarksOff
+        case 741: .books
+        case 742: .booksOff
+        case 743: .bookshelf
+        case 744: .boom
+        case 745: .boomBox
+        case 746: .boot
+        case 747: .borderAllOpenBottom
+        case 748: .borderAllOpenLeft
+        case 749: .borderAllOpenRight
+        default: nil
+        }
+    }
 }

@@ -591,4 +591,60 @@ extension PulsoIcon {
         .path("M9.1 9a3 3 0 0 1 5.82 1c0 2-3 3-3 3", motion: IconMotion(.draw, d: 0.1, ox: 12.01, oy: 10.012), role: .line),
         .path("M12 17h.01", motion: IconMotion(.drop, d: 0.3, ox: 12.005, oy: 17), role: .line),
     ])
+
+    static func icons176(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8800: .settingsSpark
+        case 8801: .settingsStar
+        case 8802: .settingsUp
+        case 8803: .settingsX
+        case 8804: .shadow
+        case 8805: .shadowOff
+        case 8806: .shape
+        case 8807: .shape2
+        case 8808: .shape3
+        case 8809: .shapeOff
+        case 8810: .shapes
+        case 8811: .share
+        case 8812: .share2
+        case 8813: .share3
+        case 8814: .shareFat
+        case 8815: .shareOff
+        case 8816: .shareplay
+        case 8817: .sheet
+        case 8818: .shell
+        case 8819: .shelvingUnit
+        case 8820: .shield
+        case 8821: .shieldAlert
+        case 8822: .shieldBan
+        case 8823: .shieldBolt
+        case 8824: .shieldBroken
+        case 8825: .shieldCheck
+        case 8826: .shieldCheckered
+        case 8827: .shieldChevron
+        case 8828: .shieldCode
+        case 8829: .shieldCog
+        case 8830: .shieldCogCorner
+        case 8831: .shieldDollar
+        case 8832: .shieldDown
+        case 8833: .shieldDownload
+        case 8834: .shieldEllipsis
+        case 8835: .shieldEye
+        case 8836: .shieldFlame
+        case 8837: .shieldHalf
+        case 8838: .shieldHeart
+        case 8839: .shieldHouse
+        case 8840: .shieldKey
+        case 8841: .shieldKeyhole
+        case 8842: .shieldLoading
+        case 8843: .shieldLock
+        case 8844: .shieldMinus
+        case 8845: .shieldOff
+        case 8846: .shieldPause
+        case 8847: .shieldPin
+        case 8848: .shieldPlus
+        case 8849: .shieldQuestionMark
+        default: nil
+        }
+    }
 }

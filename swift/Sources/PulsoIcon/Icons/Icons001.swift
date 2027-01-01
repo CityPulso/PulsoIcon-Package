@@ -608,4 +608,60 @@ extension PulsoIcon {
         .rect(12, 7, 6, 10, rx: 2, ry: 2, motion: IconMotion(.slide, d: 0.08, x: 1, a: 2.5, ox: 10, oy: 12)),
         .path("M22 2v20", motion: IconMotion(.grow, ox: 22, oy: 12), fill: false),
     ])
+
+    static func icons001(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 50: .alarmClockAlert
+        case 51: .alarmClockCheck
+        case 52: .alarmClockMinus
+        case 53: .alarmClockOff
+        case 54: .alarmClockPlus
+        case 55: .alarmSmoke
+        case 56: .alarmSnooze
+        case 57: .albumCarousel
+        case 58: .albumList
+        case 59: .albumOff
+        case 60: .albumOpen
+        case 61: .alertCircleOff
+        case 62: .alertHexagon
+        case 63: .alertHexagonOff
+        case 64: .alertSmall
+        case 65: .alertSmallOff
+        case 66: .alertSquare
+        case 67: .alertSquareRounded
+        case 68: .alertSquareRoundedOff
+        case 69: .alertTriangleOff
+        case 70: .alien
+        case 71: .alignBottomSimple
+        case 72: .alignBoxBottomCenter
+        case 73: .alignBoxBottomLeft
+        case 74: .alignBoxBottomRight
+        case 75: .alignBoxCenterBottom
+        case 76: .alignBoxCenterMiddle
+        case 77: .alignBoxCenterStretch
+        case 78: .alignBoxCenterTop
+        case 79: .alignBoxLeftBottom
+        case 80: .alignBoxLeftMiddle
+        case 81: .alignBoxLeftStretch
+        case 82: .alignBoxLeftTop
+        case 83: .alignBoxRightBottom
+        case 84: .alignBoxRightMiddle
+        case 85: .alignBoxRightStretch
+        case 86: .alignBoxRightTop
+        case 87: .alignBoxTopCenter
+        case 88: .alignBoxTopLeft
+        case 89: .alignBoxTopRight
+        case 90: .alignCenterHorizontal
+        case 91: .alignCenterJustified
+        case 92: .alignCenterVertical
+        case 93: .alignEndHorizontal
+        case 94: .alignEndVertical
+        case 95: .alignHorizontalDistributeCenter
+        case 96: .alignHorizontalDistributeEnd
+        case 97: .alignHorizontalDistributeStart
+        case 98: .alignHorizontalJustifyCenter
+        case 99: .alignHorizontalJustifyEnd
+        default: nil
+        }
+    }
 }

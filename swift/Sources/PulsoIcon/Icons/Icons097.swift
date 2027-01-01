@@ -683,4 +683,60 @@ extension PulsoIcon {
         .rect(8, 8, 14, 14, rx: 2, ry: 2, motion: IconMotion(.press, a: 0.05, ox: 15, oy: 15)),
         .path("M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2", motion: IconMotion(.slide, x: -1, y: -1, a: 1, ox: 9, oy: 9), fill: false),
     ])
+
+    static func icons097(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4850: .comet
+        case 4851: .command
+        case 4852: .commandOff
+        case 4853: .commodity
+        case 4854: .community
+        case 4855: .compass
+        case 4856: .compassOff
+        case 4857: .compassRose
+        case 4858: .component
+        case 4859: .componentsOff
+        case 4860: .compressLines
+        case 4861: .computer
+        case 4862: .conciergeBell
+        case 4863: .cone
+        case 4864: .cone2
+        case 4865: .coneOff
+        case 4866: .conePlus
+        case 4867: .confetti
+        case 4868: .confettiOff
+        case 4869: .confucius
+        case 4870: .congruentTo
+        case 4871: .conjunction
+        case 4872: .connect
+        case 4873: .connection
+        case 4874: .constrainedSurface
+        case 4875: .construction
+        case 4876: .consumable
+        case 4877: .contact
+        case 4878: .contactRound
+        case 4879: .contactlessPayment
+        case 4880: .container
+        case 4881: .containerOff
+        case 4882: .contract
+        case 4883: .contrast
+        case 4884: .contrast2
+        case 4885: .contrast2Off
+        case 4886: .contrastOff
+        case 4887: .control
+        case 4888: .controlSlider
+        case 4889: .cooker
+        case 4890: .cookie
+        case 4891: .cookieMan
+        case 4892: .cookieOff
+        case 4893: .cookingPot
+        case 4894: .coolingSquare
+        case 4895: .copy
+        case 4896: .copyCheck
+        case 4897: .copyMinus
+        case 4898: .copyOff
+        case 4899: .copyPlus
+        default: nil
+        }
+    }
 }

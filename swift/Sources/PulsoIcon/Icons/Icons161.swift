@@ -527,4 +527,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0", motion: IconMotion(.pulse, a: 0.1, ox: 12, oy: 12), fill: true),
     ])
+
+    static func icons161(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8050: .pencilDollar
+        case 8051: .pencilDown
+        case 8052: .pencilExclamation
+        case 8053: .pencilFlame
+        case 8054: .pencilHeart
+        case 8055: .pencilKey
+        case 8056: .pencilLine
+        case 8057: .pencilMinus
+        case 8058: .pencilOff
+        case 8059: .pencilPause
+        case 8060: .pencilPin
+        case 8061: .pencilPlus
+        case 8062: .pencilQuestion
+        case 8063: .pencilRuler
+        case 8064: .pencilScribble
+        case 8065: .pencilSearch
+        case 8066: .pencilShare
+        case 8067: .pencilSpark
+        case 8068: .pencilSparkles
+        case 8069: .pencilStar
+        case 8070: .pencilUp
+        case 8071: .pencilX
+        case 8072: .pendulum
+        case 8073: .pennant
+        case 8074: .pennant2
+        case 8075: .pennantOff
+        case 8076: .pentagon
+        case 8077: .pentagonMinus
+        case 8078: .pentagonNumber0
+        case 8079: .pentagonNumber1
+        case 8080: .pentagonNumber2
+        case 8081: .pentagonNumber3
+        case 8082: .pentagonNumber4
+        case 8083: .pentagonNumber5
+        case 8084: .pentagonNumber6
+        case 8085: .pentagonNumber7
+        case 8086: .pentagonNumber8
+        case 8087: .pentagonNumber9
+        case 8088: .pentagonOff
+        case 8089: .pentagonPlus
+        case 8090: .pentagonX
+        case 8091: .pentagram
+        case 8092: .peopleTag
+        case 8093: .pepper
+        case 8094: .pepperOff
+        case 8095: .percent
+        case 8096: .percentRotateOut
+        case 8097: .percentage0
+        case 8098: .percentage10
+        case 8099: .percentage100
+        default: nil
+        }
+    }
 }

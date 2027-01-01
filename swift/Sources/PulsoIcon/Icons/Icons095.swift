@@ -604,4 +604,60 @@ extension PulsoIcon {
         .path("M14 19h4", motion: IconMotion(.draw, d: 0.3), fill: false),
         .path("M21 15v6", motion: IconMotion(.draw, d: 0.4), fill: false),
     ])
+
+    static func icons095(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4750: .cloudCheck
+        case 4751: .cloudCode
+        case 4752: .cloudCog
+        case 4753: .cloudComputing
+        case 4754: .cloudDataConnection
+        case 4755: .cloudDesync
+        case 4756: .cloudDollar
+        case 4757: .cloudDown
+        case 4758: .cloudDownload
+        case 4759: .cloudDrizzle
+        case 4760: .cloudExclamation
+        case 4761: .cloudFlame
+        case 4762: .cloudFog
+        case 4763: .cloudHail
+        case 4764: .cloudHeart
+        case 4765: .cloudKey
+        case 4766: .cloudLightning
+        case 4767: .cloudLock
+        case 4768: .cloudLockOpen
+        case 4769: .cloudMinus
+        case 4770: .cloudMoon
+        case 4771: .cloudMoonRain
+        case 4772: .cloudNetwork
+        case 4773: .cloudOff
+        case 4774: .cloudPause
+        case 4775: .cloudPin
+        case 4776: .cloudPlus
+        case 4777: .cloudQuestion
+        case 4778: .cloudRain
+        case 4779: .cloudRainWind
+        case 4780: .cloudSearch
+        case 4781: .cloudShare
+        case 4782: .cloudSnow
+        case 4783: .cloudSpark
+        case 4784: .cloudSquare
+        case 4785: .cloudStar
+        case 4786: .cloudSun
+        case 4787: .cloudSunRain
+        case 4788: .cloudSync
+        case 4789: .cloudUp
+        case 4790: .cloudUpload
+        case 4791: .cloudWind
+        case 4792: .cloudX
+        case 4793: .cloudy
+        case 4794: .clover
+        case 4795: .clover2
+        case 4796: .club
+        case 4797: .coat
+        case 4798: .code
+        case 4799: .codeAi
+        default: nil
+        }
+    }
 }

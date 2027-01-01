@@ -554,4 +554,60 @@ extension PulsoIcon {
         .path("M10 8.5A4.5 4.5 0 1 0 10 15.5", motion: IconMotion(.draw), fill: false),
         .path("M20.5 8.5A4.5 4.5 0 1 0 21 13h-3.5", motion: IconMotion(.draw, d: 0.15), fill: false),
     ])
+
+    static func icons027(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1350: .brandCloudflare
+        case 1351: .brandCloudflarePages
+        case 1352: .brandCloudflareWorkers
+        case 1353: .brandCloudinary
+        case 1354: .brandCloudsmith
+        case 1355: .brandCloudways
+        case 1356: .brandClubhouse
+        case 1357: .brandClyp
+        case 1358: .brandCmake
+        case 1359: .brandCncf
+        case 1360: .brandCnes
+        case 1361: .brandCnet
+        case 1362: .brandCnn
+        case 1363: .brandCoOp
+        case 1364: .brandCobalt
+        case 1365: .brandCocaCola
+        case 1366: .brandCockpit
+        case 1367: .brandCockroachLabs
+        case 1368: .brandCocos
+        case 1369: .brandCoda
+        case 1370: .brandCodacy
+        case 1371: .brandCodeBlocks
+        case 1372: .brandCodeClimate
+        case 1373: .brandCodeberg
+        case 1374: .brandCodebuddy
+        case 1375: .brandCodeceptjs
+        case 1376: .brandCodechef
+        case 1377: .brandCodecov
+        case 1378: .brandCodecrafters
+        case 1379: .brandCodefactor
+        case 1380: .brandCodeforces
+        case 1381: .brandCodefresh
+        case 1382: .brandCodeigniter
+        case 1383: .brandCodemagic
+        case 1384: .brandCodementor
+        case 1385: .brandCodemirror
+        case 1386: .brandCodenewbie
+        case 1387: .brandCodepen
+        case 1388: .brandCodeproject
+        case 1389: .brandCoder
+        case 1390: .brandCoderabbit
+        case 1391: .brandCodersrank
+        case 1392: .brandCoderwall
+        case 1393: .brandCodesandbox
+        case 1394: .brandCodeship
+        case 1395: .brandCodesignal
+        case 1396: .brandCodestream
+        case 1397: .brandCodewars
+        case 1398: .brandCodingNinjas
+        case 1399: .brandCodingame
+        default: nil
+        }
+    }
 }

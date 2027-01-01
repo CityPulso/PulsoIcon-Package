@@ -784,4 +784,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M10.708 2.372a2.382 2.382 0 0 0 -.71 .686l-4.892 7.26c-1.981 3.314 -1.22 7.466 1.767 9.882c2.969 2.402 7.286 2.402 10.254 0c2.987 -2.416 3.748 -6.569 1.795 -9.836l-4.919 -7.306c-.722 -1.075 -2.192 -1.376 -3.295 -.686z", motion: IconMotion(.drop, a: 4, ox: 12, oy: 12.5), stroke: false),
     ])
+
+    static func icons107(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5350: .doorClosedLocked
+        case 5351: .doorClosedPackage
+        case 5352: .doorEnter
+        case 5353: .doorExit
+        case 5354: .doorHanger
+        case 5355: .doorLock
+        case 5356: .doorOff
+        case 5357: .doorOpen
+        case 5358: .doorStairwell
+        case 5359: .dot
+        case 5360: .dotArrowDown
+        case 5361: .dotArrowLeft
+        case 5362: .dotArrowRight
+        case 5363: .dotArrowUp
+        case 5364: .dotOutline
+        case 5365: .dotsDiagonal
+        case 5366: .dotsDiagonal2
+        case 5367: .dotsThreeCircleVertical
+        case 5368: .dotsThreeOutline
+        case 5369: .dotsThreeOutlineVertical
+        case 5370: .download
+        case 5371: .downloadCircle
+        case 5372: .downloadDataWindow
+        case 5373: .downloadOff
+        case 5374: .downloadSquare
+        case 5375: .downvote
+        case 5376: .draftingCompass
+        case 5377: .drag
+        case 5378: .dragDrop
+        case 5379: .dragDrop2
+        case 5380: .dragHandGesture
+        case 5381: .dragon
+        case 5382: .drama
+        case 5383: .drawbarTrailer
+        case 5384: .drawer
+        case 5385: .dress
+        case 5386: .dresser
+        case 5387: .drill
+        case 5388: .drone
+        case 5389: .droneChargeFull
+        case 5390: .droneChargeHalf
+        case 5391: .droneChargeLow
+        case 5392: .droneCheck
+        case 5393: .droneLanding
+        case 5394: .droneOff
+        case 5395: .droneRefresh
+        case 5396: .droneTakeOff
+        case 5397: .droneXmark
+        case 5398: .dropCircle
+        case 5399: .droplet
+        default: nil
+        }
+    }
 }

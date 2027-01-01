@@ -642,4 +642,60 @@ extension PulsoIcon {
         .path("M22 4h-4a2 2 0 0 0 0 4a2 2 0 0 0 0 4a2 2 0 0 0 0 4a2 2 0 0 0 0 4h4", motion: IconMotion(.draw, d: 0.15), fill: false),
         .path("M12 4v16", fill: false),
     ])
+
+    static func icons092(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4600: .circuitBulb
+        case 4601: .circuitBuzzer
+        case 4602: .circuitCapacitor
+        case 4603: .circuitCapacitorPolarized
+        case 4604: .circuitCapacitorVariable
+        case 4605: .circuitCell
+        case 4606: .circuitCellPlus
+        case 4607: .circuitChangeover
+        case 4608: .circuitCrystal
+        case 4609: .circuitDiode
+        case 4610: .circuitDiodeSchottky
+        case 4611: .circuitDiodeZener
+        case 4612: .circuitFuse
+        case 4613: .circuitGalvanometer
+        case 4614: .circuitGenerator
+        case 4615: .circuitGround
+        case 4616: .circuitGroundChassis
+        case 4617: .circuitGroundDigital
+        case 4618: .circuitHeater
+        case 4619: .circuitInductor
+        case 4620: .circuitInductorCore
+        case 4621: .circuitJunction
+        case 4622: .circuitLed
+        case 4623: .circuitMicrophone
+        case 4624: .circuitMosfetN
+        case 4625: .circuitMosfetP
+        case 4626: .circuitMotor
+        case 4627: .circuitOhmmeter
+        case 4628: .circuitOpamp
+        case 4629: .circuitOscilloscope
+        case 4630: .circuitPhotodiode
+        case 4631: .circuitPhotoresistor
+        case 4632: .circuitPotentiometer
+        case 4633: .circuitPushbutton
+        case 4634: .circuitPushbuttonNc
+        case 4635: .circuitRelay
+        case 4636: .circuitResistor
+        case 4637: .circuitResistorIec
+        case 4638: .circuitResistorVariable
+        case 4639: .circuitSourceAc
+        case 4640: .circuitSourceCurrent
+        case 4641: .circuitSourceDc
+        case 4642: .circuitSpeaker
+        case 4643: .circuitSwitchClosed
+        case 4644: .circuitSwitchDpst
+        case 4645: .circuitSwitchOpen
+        case 4646: .circuitTerminal
+        case 4647: .circuitThermistor
+        case 4648: .circuitThyristor
+        case 4649: .circuitTransformer
+        default: nil
+        }
+    }
 }

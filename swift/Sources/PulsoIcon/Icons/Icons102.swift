@@ -748,4 +748,60 @@ extension PulsoIcon {
         .path("M17 18h-10", fill: false),
         .path("M12 10.02v.01", motion: IconMotion(.blink, d: 0.15, ox: 12, oy: 10), role: .line),
     ])
+
+    static func icons102(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5100: .databaseOff
+        case 5101: .databasePause
+        case 5102: .databasePin
+        case 5103: .databasePlus
+        case 5104: .databaseQuestion
+        case 5105: .databaseRestore
+        case 5106: .databaseScript
+        case 5107: .databaseScriptMinus
+        case 5108: .databaseScriptPlus
+        case 5109: .databaseSearch
+        case 5110: .databaseSettings
+        case 5111: .databaseShare
+        case 5112: .databaseSmile
+        case 5113: .databaseStar
+        case 5114: .databaseStats
+        case 5115: .databaseTag
+        case 5116: .databaseUp
+        case 5117: .databaseWarning
+        case 5118: .databaseX
+        case 5119: .databaseZap
+        case 5120: .deaf
+        case 5121: .decagram
+        case 5122: .decimal
+        case 5123: .decimalsArrowLeft
+        case 5124: .decimalsArrowRight
+        case 5125: .deer
+        case 5126: .defibrillator
+        case 5127: .defibrillatorPads
+        case 5128: .delete
+        case 5129: .delivery
+        case 5130: .deliveryTracking
+        case 5131: .delta
+        case 5132: .dentalBroken
+        case 5133: .dentalOff
+        case 5134: .depth
+        case 5135: .deselect
+        case 5136: .desert
+        case 5137: .designPencil
+        case 5138: .desk
+        case 5139: .dessert
+        case 5140: .details
+        case 5141: .detailsOff
+        case 5142: .developer
+        case 5143: .device3dCamera
+        case 5144: .device3dLens
+        case 5145: .deviceAirpodsCase
+        case 5146: .deviceAirtag
+        case 5147: .deviceAnalytics
+        case 5148: .deviceCameraPhone
+        case 5149: .deviceComputerCamera2
+        default: nil
+        }
+    }
 }

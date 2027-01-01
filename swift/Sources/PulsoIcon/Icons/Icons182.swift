@@ -565,4 +565,60 @@ extension PulsoIcon {
         .circle(5, 19, 2, motion: IconMotion(.pop, d: 0.05, ox: 5, oy: 19)),
         .path("M5 17A12 12 0 0 1 17 5", motion: IconMotion(.redraw, ox: 11, oy: 11), fill: false),
     ])
+
+    static func icons182(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9100: .sort09
+        case 9101: .sort90
+        case 9102: .sortAZ
+        case 9103: .sortAscending2
+        case 9104: .sortAscendingOff
+        case 9105: .sortAscendingShapes
+        case 9106: .sortAscendingSmallBig
+        case 9107: .sortDescending2
+        case 9108: .sortDescendingOff
+        case 9109: .sortDescendingShapes
+        case 9110: .sortDescendingSmallBig
+        case 9111: .sortOff
+        case 9112: .sortZA
+        case 9113: .sos
+        case 9114: .soundMin
+        case 9115: .soundModule
+        case 9116: .soup
+        case 9117: .soupOff
+        case 9118: .sourceCode
+        case 9119: .space
+        case 9120: .spaceOff
+        case 9121: .spaces
+        case 9122: .spacingHorizontal
+        case 9123: .spacingVertical
+        case 9124: .spade
+        case 9125: .sparkle
+        case 9126: .sparkle2
+        case 9127: .sparkleHighlight
+        case 9128: .sparkles
+        case 9129: .sparkles2
+        case 9130: .sparkles2Off
+        case 9131: .spatula
+        case 9132: .speaker
+        case 9133: .speakerOff
+        case 9134: .speech
+        case 9135: .speechSparkle
+        case 9136: .speechToText
+        case 9137: .speedboat
+        case 9138: .spellCheck
+        case 9139: .spellCheck2
+        case 9140: .sphere
+        case 9141: .sphere2
+        case 9142: .sphereOff
+        case 9143: .spherePlus
+        case 9144: .spider
+        case 9145: .spinnerBall
+        case 9146: .spinnerGap
+        case 9147: .spiral
+        case 9148: .spiralOff
+        case 9149: .spline
+        default: nil
+        }
+    }
 }

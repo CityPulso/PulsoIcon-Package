@@ -778,4 +778,60 @@ extension PulsoIcon {
         .path("M3 15h7", fill: false),
         .path("M15 3v7", role: .line),
     ])
+
+    static func icons116(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5800: .fileTypePy
+        case 5801: .fileTypeRs
+        case 5802: .fileTypeSql
+        case 5803: .fileTypeTs
+        case 5804: .fileTypeTsx
+        case 5805: .fileTypeTxt
+        case 5806: .fileTypeVue
+        case 5807: .fileTypeXls
+        case 5808: .fileTypeXml
+        case 5809: .fileTypeZip
+        case 5810: .fileUp
+        case 5811: .fileUser
+        case 5812: .fileVector
+        case 5813: .fileVideoCamera
+        case 5814: .fileVolume
+        case 5815: .fileWebp
+        case 5816: .fileWord
+        case 5817: .fileX
+        case 5818: .fileXCorner
+        case 5819: .files
+        case 5820: .filesOff
+        case 5821: .fillet3d
+        case 5822: .film
+        case 5823: .filmAi
+        case 5824: .filmReel
+        case 5825: .filmScript
+        case 5826: .filter2Flame
+        case 5827: .filter2Key
+        case 5828: .filterFlame
+        case 5829: .filterKey
+        case 5830: .filterListCircle
+        case 5831: .filters
+        case 5832: .fingerprintCheck
+        case 5833: .fingerprintCheckCircle
+        case 5834: .fingerprintCircle
+        case 5835: .fingerprintLockCircle
+        case 5836: .fingerprintMinus
+        case 5837: .fingerprintOff
+        case 5838: .fingerprintPattern
+        case 5839: .fingerprintPlus
+        case 5840: .fingerprintScan
+        case 5841: .fingerprintSquare
+        case 5842: .fingerprintWindow
+        case 5843: .fingerprintXmarkCircle
+        case 5844: .fireExtinguisher
+        case 5845: .fireHydrant
+        case 5846: .fireHydrantOff
+        case 5847: .fireTruck
+        case 5848: .firewallCheck
+        case 5849: .firewallFlame
+        default: nil
+        }
+    }
 }

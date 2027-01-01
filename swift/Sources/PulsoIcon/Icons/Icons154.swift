@@ -632,4 +632,60 @@ extension PulsoIcon {
         .path("M9.5 12H16", motion: IconMotion(.growX, d: 0.2, ox: 9.5, oy: 12), role: .line),
         .path("M9.5 16H14", motion: IconMotion(.growX, d: 0.25, ox: 9.5, oy: 12), role: .line),
     ])
+
+    static func icons154(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7700: .navigationPin
+        case 7701: .navigationPlus
+        case 7702: .navigationQuestion
+        case 7703: .navigationSearch
+        case 7704: .navigationShare
+        case 7705: .navigationSouth
+        case 7706: .navigationSpark
+        case 7707: .navigationStar
+        case 7708: .navigationTop
+        case 7709: .navigationUp
+        case 7710: .navigationWest
+        case 7711: .navigationX
+        case 7712: .navigatorAlt
+        case 7713: .necklace
+        case 7714: .needle
+        case 7715: .needleThread
+        case 7716: .neighbourhood
+        case 7717: .nepaliRupee
+        case 7718: .neptune
+        case 7719: .network
+        case 7720: .networkAlert
+        case 7721: .networkLeft
+        case 7722: .networkOff
+        case 7723: .networkReverse
+        case 7724: .networkRight
+        case 7725: .networkX
+        case 7726: .newsOff
+        case 7727: .newspaper
+        case 7728: .newspaperClipping
+        case 7729: .nfc
+        case 7730: .nfcOff
+        case 7731: .nft
+        case 7732: .noCopyright
+        case 7733: .noCreativeCommons
+        case 7734: .noDerivatives
+        case 7735: .noiseReduction
+        case 7736: .nonBinary
+        case 7737: .noodles
+        case 7738: .northStar
+        case 7739: .notMemberOf
+        case 7740: .notSubsetOf
+        case 7741: .notSupersetOf
+        case 7742: .notches
+        case 7743: .notdef
+        case 7744: .notebook
+        case 7745: .notebookDot
+        case 7746: .notebookOff
+        case 7747: .notebookPen
+        case 7748: .notebookTabs
+        case 7749: .notebookText
+        default: nil
+        }
+    }
 }

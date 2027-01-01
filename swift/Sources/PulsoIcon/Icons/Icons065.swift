@@ -575,4 +575,60 @@ extension PulsoIcon {
         .path("M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z", motion: IconMotion(.turn, a: 60, ox: 12, oy: 12)),
         .path("M12 7.5l3.9 2.25v4.5L12 16.5l-3.9-2.25v-4.5z", motion: IconMotion(.pop, d: 0.1, ox: 12, oy: 12), role: .cut),
     ])
+
+    static func icons065(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3250: .brandSimpleIconsCdn
+        case 3251: .brandSimplelocalize
+        case 3252: .brandSimplelogin
+        case 3253: .brandSimplenote
+        case 3254: .brandSimplex
+        case 3255: .brandSingaporeAirlines
+        case 3256: .brandSinglestore
+        case 3257: .brandSiri
+        case 3258: .brandSitecore
+        case 3259: .brandSitepoint
+        case 3260: .brandSiyuan
+        case 3261: .brandSkeleton
+        case 3262: .brandSketch
+        case 3263: .brandSketchfab
+        case 3264: .brandSkoda
+        case 3265: .brandSky
+        case 3266: .brandSkype
+        case 3267: .brandSlack
+        case 3268: .brandSlackware
+        case 3269: .brandSlashdot
+        case 3270: .brandSlickpic
+        case 3271: .brandSlideshare
+        case 3272: .brandSmart
+        case 3273: .brandSmartthings
+        case 3274: .brandSmoothcomp
+        case 3275: .brandSmrt
+        case 3276: .brandSmugmug
+        case 3277: .brandSnapchat
+        case 3278: .brandSnapdragon
+        case 3279: .brandSnapseed
+        case 3280: .brandSnort
+        case 3281: .brandSnowflake
+        case 3282: .brandSnowpack
+        case 3283: .brandSnyk
+        case 3284: .brandSocialBlade
+        case 3285: .brandSociety6
+        case 3286: .brandSocket
+        case 3287: .brandSocketIo
+        case 3288: .brandSolana
+        case 3289: .brandSolidity
+        case 3290: .brandSolidjs
+        case 3291: .brandSololearn
+        case 3292: .brandSolus
+        case 3293: .brandSolvedAc
+        case 3294: .brandSonar
+        case 3295: .brandSonarqubeCloud
+        case 3296: .brandSonarqubeForIde
+        case 3297: .brandSonarqubeServer
+        case 3298: .brandSonarr
+        case 3299: .brandSonatype
+        default: nil
+        }
+    }
 }

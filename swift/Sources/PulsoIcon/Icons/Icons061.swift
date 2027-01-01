@@ -577,4 +577,60 @@ extension PulsoIcon {
         .rect(3, 9, 18, 6, rx: 2, ry: 2, motion: IconMotion(.press, a: 0.06, ox: 12, oy: 12)),
         .rect(11, 17.5, 10, 3.5, rx: 1.75, ry: 1.75, motion: IconMotion(.slide, x: 1)),
     ])
+
+    static func icons061(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3050: .brandReactHookForm
+        case 3051: .brandReactQuery
+        case 3052: .brandReactRouter
+        case 3053: .brandReactTable
+        case 3054: .brandReactiveResume
+        case 3055: .brandReactivex
+        case 3056: .brandReactos
+        case 3057: .brandReadCv
+        case 3058: .brandReadTheDocs
+        case 3059: .brandReadme
+        case 3060: .brandReason
+        case 3061: .brandReasonStudios
+        case 3062: .brandRecoil
+        case 3063: .brandRed
+        case 3064: .brandRedBull
+        case 3065: .brandRedCandleGames
+        case 3066: .brandRedHatOpenShift
+        case 3067: .brandRedash
+        case 3068: .brandRedbubble
+        case 3069: .brandReddit
+        case 3070: .brandRedhat
+        case 3071: .brandRedragon
+        case 3072: .brandRedsys
+        case 3073: .brandRedux
+        case 3074: .brandReduxSaga
+        case 3075: .brandRedwoodjs
+        case 3076: .brandReebok
+        case 3077: .brandRefine
+        case 3078: .brandRefinedGithub
+        case 3079: .brandReflex
+        case 3080: .brandRekaUi
+        case 3081: .brandRelay
+        case 3082: .brandRelianceIndustriesLimited
+        case 3083: .brandRemark
+        case 3084: .brandRemedyEntertainment
+        case 3085: .brandRemoveBg
+        case 3086: .brandRenPy
+        case 3087: .brandRenault
+        case 3088: .brandRender
+        case 3089: .brandRenovate
+        case 3090: .brandRenren
+        case 3091: .brandReplicate
+        case 3092: .brandReplit
+        case 3093: .brandRepublicOfGamers
+        case 3094: .brandRescript
+        case 3095: .brandRescuetime
+        case 3096: .brandResearchgate
+        case 3097: .brandResharper
+        case 3098: .brandResurrectionRemixOs
+        case 3099: .brandRetool
+        default: nil
+        }
+    }
 }

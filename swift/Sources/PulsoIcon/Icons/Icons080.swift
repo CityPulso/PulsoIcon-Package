@@ -914,4 +914,60 @@ extension PulsoIcon {
         .path("M8 2v3", motion: IconMotion(.lift, d: 0.06, ox: 12, oy: 3.5), role: .line),
         .circle(16, 16, 6, motion: IconMotion(.pulse, d: 0.1, a: 0.06, ox: 16, oy: 16)),
     ])
+
+    static func icons080(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4000: .buildingPin
+        case 4001: .buildingPlus
+        case 4002: .buildingQuestion
+        case 4003: .buildingSearch
+        case 4004: .buildingShare
+        case 4005: .buildingSkyscraper
+        case 4006: .buildingStadium
+        case 4007: .buildingStar
+        case 4008: .buildingStorePin
+        case 4009: .buildingTunnel
+        case 4010: .buildingUp
+        case 4011: .buildingWindTurbine
+        case 4012: .buildingX
+        case 4013: .buildings
+        case 4014: .bulldozer
+        case 4015: .bus
+        case 4016: .busFront
+        case 4017: .busGreen
+        case 4018: .busOff
+        case 4019: .busPin
+        case 4020: .busStop
+        case 4021: .busWifi
+        case 4022: .businessplan
+        case 4023: .butterfly
+        case 4024: .cSquare
+        case 4025: .cable
+        case 4026: .cableCar
+        case 4027: .cableTag
+        case 4028: .cactus
+        case 4029: .cactusOff
+        case 4030: .cake
+        case 4031: .cakeOff
+        case 4032: .cakeRoll
+        case 4033: .cakeSlice
+        case 4034: .calculator
+        case 4035: .calculatorOff
+        case 4036: .calendar
+        case 4037: .calendar1
+        case 4038: .calendarAi
+        case 4039: .calendarArrowDown
+        case 4040: .calendarArrowLeft
+        case 4041: .calendarArrowRight
+        case 4042: .calendarArrowUp
+        case 4043: .calendarBolt
+        case 4044: .calendarCancel
+        case 4045: .calendarCheck
+        case 4046: .calendarCheck2
+        case 4047: .calendarChevronsLeft
+        case 4048: .calendarChevronsRight
+        case 4049: .calendarClock
+        default: nil
+        }
+    }
 }

@@ -696,4 +696,60 @@ extension PulsoIcon {
         .circle(12, 10, 2, motion: IconMotion(.pop, d: 0.05, ox: 12, oy: 10), role: .cut),
         .path("M14 10h2.5", motion: IconMotion(.growX, d: 0.25, ox: 14, oy: 10), role: .line),
     ])
+
+    static func icons169(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8450: .recycle
+        case 8451: .recycleOff
+        case 8452: .redEnvelope
+        case 8453: .redo
+        case 8454: .redo2
+        case 8455: .redoAction
+        case 8456: .redoCircle
+        case 8457: .redoDot
+        case 8458: .reducedMotion
+        case 8459: .referenceImage
+        case 8460: .refreshAlert
+        case 8461: .refreshCcw
+        case 8462: .refreshCcwDot
+        case 8463: .refreshCircle
+        case 8464: .refreshCw
+        case 8465: .refreshCwOff
+        case 8466: .refreshOff
+        case 8467: .refrigerator
+        case 8468: .regex
+        case 8469: .regexOff
+        case 8470: .registered
+        case 8471: .relationManyToMany
+        case 8472: .relationOneToMany
+        case 8473: .relationOneToOne
+        case 8474: .reload
+        case 8475: .reloadWindow
+        case 8476: .reminderHandGesture
+        case 8477: .remoteControl
+        case 8478: .removeFormatting
+        case 8479: .reorder
+        case 8480: .`repeat`
+        case 8481: .repeat1
+        case 8482: .repeat2
+        case 8483: .repeatOff
+        case 8484: .replace
+        case 8485: .replaceAll
+        case 8486: .replaceOff
+        case 8487: .replaceUser
+        case 8488: .reply
+        case 8489: .replyAll
+        case 8490: .replyToMessage
+        case 8491: .report
+        case 8492: .reportAnalytics
+        case 8493: .reportMedical
+        case 8494: .reportMoney
+        case 8495: .reportOff
+        case 8496: .reportSearch
+        case 8497: .reports
+        case 8498: .repository
+        case 8499: .repositoryCommits
+        default: nil
+        }
+    }
 }

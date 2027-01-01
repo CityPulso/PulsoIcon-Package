@@ -694,4 +694,60 @@ extension PulsoIcon {
         .path("M21 21v.01", motion: IconMotion(.pop, d: 0.3, ox: 21, oy: 21), fill: false),
         .path("M16 16v.01", motion: IconMotion(.pop, d: 0.2, ox: 16, oy: 16), fill: false),
     ])
+
+    static func icons160(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8000: .parentChild
+        case 8001: .parentheses
+        case 8002: .parenthesesOff
+        case 8003: .park
+        case 8004: .parking
+        case 8005: .parkingMeter
+        case 8006: .parkingOff
+        case 8007: .parkingPin
+        case 8008: .partyPopper
+        case 8009: .passport
+        case 8010: .password
+        case 8011: .passwordCursor
+        case 8012: .passwordFingerprint
+        case 8013: .passwordMobilePhone
+        case 8014: .passwordUser
+        case 8015: .passwordXmark
+        case 8016: .path
+        case 8017: .pathArrow
+        case 8018: .pause
+        case 8019: .pauseWindow
+        case 8020: .pawOff
+        case 8021: .pawPrint
+        case 8022: .paywall
+        case 8023: .pcCase
+        case 8024: .pcCheck
+        case 8025: .pcFirewall
+        case 8026: .pcNoEntry
+        case 8027: .pdf
+        case 8028: .peace
+        case 8029: .pebbles
+        case 8030: .peerToPeer
+        case 8031: .pen
+        case 8032: .penConnectBluetooth
+        case 8033: .penConnectWifi
+        case 8034: .penLine
+        case 8035: .penNibStraight
+        case 8036: .penOff
+        case 8037: .penTablet
+        case 8038: .penTabletConnectUsb
+        case 8039: .penTabletConnectWifi
+        case 8040: .penTool
+        case 8041: .pencil
+        case 8042: .pencilAi
+        case 8043: .pencilBolt
+        case 8044: .pencilCancel
+        case 8045: .pencilCheck
+        case 8046: .pencilCircle
+        case 8047: .pencilCode
+        case 8048: .pencilCog
+        case 8049: .pencilDiscount
+        default: nil
+        }
+    }
 }

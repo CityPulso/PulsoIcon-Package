@@ -537,4 +537,60 @@ extension PulsoIcon {
         .path("M16 6v10.5a2.5 2.5 0 0 0 2.5 2.5h1", motion: IconMotion(.draw, d: 0.15, ox: 17, oy: 12), fill: false),
         .path("M13.5 10h6", motion: IconMotion(.draw, d: 0.3, ox: 16.5, oy: 10), fill: false),
     ])
+
+    static func icons054(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2700: .brandOkta
+        case 2701: .brandOkx
+        case 2702: .brandOllama
+        case 2703: .brandOmadaCloud
+        case 2704: .brandOmarchy
+        case 2705: .brandOnedrive
+        case 2706: .brandOneplus
+        case 2707: .brandOnestream
+        case 2708: .brandOnlyfans
+        case 2709: .brandOnlyoffice
+        case 2710: .brandOnnx
+        case 2711: .brandOnstar
+        case 2712: .brandOomol
+        case 2713: .brandOpel
+        case 2714: .brandOpenAccess
+        case 2715: .brandOpenBadges
+        case 2716: .brandOpenBugBounty
+        case 2717: .brandOpenCollective
+        case 2718: .brandOpenContainersInitiative
+        case 2719: .brandOpenSource
+        case 2720: .brandOpenVpn
+        case 2721: .brandOpen3d
+        case 2722: .brandOpenai
+        case 2723: .brandOpenaiGym
+        case 2724: .brandOpenapiInitiative
+        case 2725: .brandOpenbsd
+        case 2726: .brandOpencage
+        case 2727: .brandOpencode
+        case 2728: .brandOpencritic
+        case 2729: .brandOpencv
+        case 2730: .brandOpenfaas
+        case 2731: .brandOpengl
+        case 2732: .brandOpenhab
+        case 2733: .brandOpenid
+        case 2734: .brandOpenjdk
+        case 2735: .brandOpenjsFoundation
+        case 2736: .brandOpenlayers
+        case 2737: .brandOpenmediavault
+        case 2738: .brandOpenmined
+        case 2739: .brandOpennebula
+        case 2740: .brandOpenproject
+        case 2741: .brandOpenrouter
+        case 2742: .brandOpenscad
+        case 2743: .brandOpensea
+        case 2744: .brandOpenssl
+        case 2745: .brandOpenstack
+        case 2746: .brandOpenstreetmap
+        case 2747: .brandOpensuse
+        case 2748: .brandOpentelemetry
+        case 2749: .brandOpentext
+        default: nil
+        }
+    }
 }

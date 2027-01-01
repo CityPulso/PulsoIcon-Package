@@ -657,4 +657,60 @@ extension PulsoIcon {
         .path("M8 10l1.5-1v6", motion: IconMotion(.pop, d: 0.15, ox: 8.75, oy: 12), fill: false),
         .path("M16 9h-3v2.5h1.5a1.75 1.75 0 0 1 0 3.5H12.5", motion: IconMotion(.pop, d: 0.22, ox: 14.25, oy: 12), fill: false),
     ])
+
+    static func icons008(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 400: .artboardOff
+        case 401: .article
+        case 402: .articleMedium
+        case 403: .articleNyTimes
+        case 404: .articleOff
+        case 405: .asclepius
+        case 406: .aspectRatio
+        case 407: .aspectRatioOff
+        case 408: .assembly
+        case 409: .assemblyOff
+        case 410: .asset
+        case 411: .asterisk
+        case 412: .asteriskSimple
+        case 413: .astroid
+        case 414: .atOff
+        case 415: .atSign
+        case 416: .atSignCircle
+        case 417: .atom
+        case 418: .atom2
+        case 419: .atomOff
+        case 420: .audioDescription
+        case 421: .audioLines
+        case 422: .audioLinesOff
+        case 423: .audioLinesSparkle
+        case 424: .audioLinesX
+        case 425: .audioWaveform
+        case 426: .augmentedReality
+        case 427: .augmentedReality2
+        case 428: .augmentedRealityOff
+        case 429: .auth2fa
+        case 430: .autoFlash
+        case 431: .automaticGearbox
+        case 432: .automation
+        case 433: .aviFormat
+        case 434: .avocado
+        case 435: .award
+        case 436: .awardOff
+        case 437: .axe
+        case 438: .axis3D
+        case 439: .axisX
+        case 440: .axisY
+        case 441: .azerbaijaniManat
+        case 442: .baby
+        case 443: .babyBottle
+        case 444: .background
+        case 445: .backhoe
+        case 446: .backpack
+        case 447: .backpackOff
+        case 448: .backslash
+        case 449: .backward15
+        default: nil
+        }
+    }
 }

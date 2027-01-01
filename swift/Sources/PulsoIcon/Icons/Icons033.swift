@@ -564,4 +564,60 @@ extension PulsoIcon {
         .path("M6.5 11.5H10.5", motion: IconMotion(.draw, d: 0.15, ox: 8.5, oy: 11.5), role: .line),
         .path("M17.5 7h-3.5l-.5 3.5c2.5-.8 4.5.5 4.5 2.5s-1.5 3-3 3c-.8 0-1.5-.3-2-.8", motion: IconMotion(.draw, d: 0.25, ox: 15.5, oy: 11.5), role: .line),
     ])
+
+    static func icons033(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1650: .brandElk
+        case 1651: .brandElm
+        case 1652: .brandElsevier
+        case 1653: .brandEmbark
+        case 1654: .brandEmber
+        case 1655: .brandEmby
+        case 1656: .brandEmirates
+        case 1657: .brandEmlakjet
+        case 1658: .brandEndeavouros
+        case 1659: .brandEnpass
+        case 1660: .brandEns
+        case 1661: .brandEnte
+        case 1662: .brandEnterprisedb
+        case 1663: .brandEnvato
+        case 1664: .brandEnvoyProxy
+        case 1665: .brandEpel
+        case 1666: .brandEpson
+        case 1667: .brandEquinixMetal
+        case 1668: .brandEraser
+        case 1669: .brandEricsson
+        case 1670: .brandEsbuild
+        case 1671: .brandEsea
+        case 1672: .brandEslgaming
+        case 1673: .brandEslint
+        case 1674: .brandEsphome
+        case 1675: .brandEspressif
+        case 1676: .brandEsri
+        case 1677: .brandEtcd
+        case 1678: .brandEthereum
+        case 1679: .brandEthers
+        case 1680: .brandEthiopianAirlines
+        case 1681: .brandEtihadAirways
+        case 1682: .brandEtsy
+        case 1683: .brandEuropeanUnion
+        case 1684: .brandEventStore
+        case 1685: .brandEvernote
+        case 1686: .brandEveryOrg
+        case 1687: .brandExcalidraw
+        case 1688: .brandExercism
+        case 1689: .brandExordo
+        case 1690: .brandExoscale
+        case 1691: .brandExpedia
+        case 1692: .brandExpertsExchange
+        case 1693: .brandExpo
+        case 1694: .brandExpress
+        case 1695: .brandExpressCom
+        case 1696: .brandExpressvpn
+        case 1697: .brandEyeem
+        case 1698: .brandF1
+        case 1699: .brandF5
+        default: nil
+        }
+    }
 }

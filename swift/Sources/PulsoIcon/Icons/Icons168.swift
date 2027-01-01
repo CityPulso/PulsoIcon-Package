@@ -640,4 +640,60 @@ extension PulsoIcon {
         .path("M16 19h6", motion: IconMotion(.spin, d: 0.15, a: 180, ox: 19, oy: 19), fill: false),
         .path("M19 16v6", motion: IconMotion(.spin, d: 0.15, a: 180, ox: 19, oy: 19), fill: false),
     ])
+
+    static func icons168(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8400: .rake
+        case 8401: .ranking
+        case 8402: .rat
+        case 8403: .rating12Plus
+        case 8404: .rating14Plus
+        case 8405: .rating16Plus
+        case 8406: .rating18Plus
+        case 8407: .rating21Plus
+        case 8408: .ratio
+        case 8409: .rawFormat
+        case 8410: .razor
+        case 8411: .razorElectric
+        case 8412: .receipt
+        case 8413: .receipt2
+        case 8414: .receiptBitcoin
+        case 8415: .receiptCent
+        case 8416: .receiptCheck
+        case 8417: .receiptEuro
+        case 8418: .receiptIndianRupee
+        case 8419: .receiptJapaneseYen
+        case 8420: .receiptOff
+        case 8421: .receiptPoundSterling
+        case 8422: .receiptRefund
+        case 8423: .receiptRussianRuble
+        case 8424: .receiptSwissFranc
+        case 8425: .receiptTax
+        case 8426: .receiptText
+        case 8427: .receiptTurkishLira
+        case 8428: .receiptX
+        case 8429: .receiptYuan
+        case 8430: .receiveDollars
+        case 8431: .receiveEuros
+        case 8432: .receiveMoney
+        case 8433: .receivePounds
+        case 8434: .receiveYens
+        case 8435: .recharging
+        case 8436: .record
+        case 8437: .recordMailOff
+        case 8438: .rectangleCircle
+        case 8439: .rectangleDashed
+        case 8440: .rectangleEllipsis
+        case 8441: .rectangleEllipsisCheck
+        case 8442: .rectangleGoggles
+        case 8443: .rectangleHorizontal
+        case 8444: .rectangleRoundedBottom
+        case 8445: .rectangleRoundedTop
+        case 8446: .rectangleVertical
+        case 8447: .rectangularPrism
+        case 8448: .rectangularPrismOff
+        case 8449: .rectangularPrismPlus
+        default: nil
+        }
+    }
 }

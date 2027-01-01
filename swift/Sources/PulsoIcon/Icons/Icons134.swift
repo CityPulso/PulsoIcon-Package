@@ -589,4 +589,60 @@ extension PulsoIcon {
         .path("M16.52 6a2 2 0 0 1 1.561 .75l3.7 4.625a1 1 0 0 1 0 1.25l-3.7 4.624a2 2 0 0 1 -1.561 .751h-10.52a3 3 0 0 1 -3 -3v-6a3 3 0 0 1 3 -3z", motion: IconMotion(.swing, ox: 4, oy: 12), stroke: false),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.2), role: .line),
     ])
+
+    static func icons134(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6700: .joinRound
+        case 6701: .joinStraight
+        case 6702: .joker
+        case 6703: .journal
+        case 6704: .journalPage
+        case 6705: .joystick
+        case 6706: .jpegFormat
+        case 6707: .jpg
+        case 6708: .json
+        case 6709: .jumpRope
+        case 6710: .jupiter
+        case 6711: .kanban
+        case 6712: .karate
+        case 6713: .kayak
+        case 6714: .kazakhTenge
+        case 6715: .kerning
+        case 6716: .kettle
+        case 6717: .key
+        case 6718: .keyBack
+        case 6719: .keyMinus
+        case 6720: .keyOff
+        case 6721: .keyPlus
+        case 6722: .keyReturn
+        case 6723: .keyRound
+        case 6724: .keySquare
+        case 6725: .keyXmark
+        case 6726: .keyboard
+        case 6727: .keyboardHide
+        case 6728: .keyboardMusic
+        case 6729: .keyboardOff
+        case 6730: .keyboardShow
+        case 6731: .keyframe
+        case 6732: .keyframeAlignCenter
+        case 6733: .keyframeAlignHorizontal
+        case 6734: .keyframeAlignVertical
+        case 6735: .keyframeMinus
+        case 6736: .keyframeMinusIn
+        case 6737: .keyframePlus
+        case 6738: .keyframePlusIn
+        case 6739: .keyframePosition
+        case 6740: .keyframes
+        case 6741: .keyframesCouple
+        case 6742: .keyframesMinus
+        case 6743: .keyframesPlus
+        case 6744: .keyhole
+        case 6745: .knife
+        case 6746: .knifeBlood
+        case 6747: .label
+        case 6748: .labelImportant
+        case 6749: .labelOff
+        default: nil
+        }
+    }
 }

@@ -607,4 +607,60 @@ extension PulsoIcon {
         .path("M12 12l-8 -8v16l16 -16v16l-4 -4", motion: IconMotion(.draw), fill: false),
         .path("M20 12l-8 8l-4 -4", motion: IconMotion(.slide, d: 0.2, x: 1, y: 1, a: 1.2), fill: false),
     ])
+
+    static func icons035(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1750: .brandFireflyIii
+        case 1751: .brandFirefox
+        case 1752: .brandFireship
+        case 1753: .brandFirewalla
+        case 1754: .brandFirst
+        case 1755: .brandFishAudio
+        case 1756: .brandFitbit
+        case 1757: .brandFivem
+        case 1758: .brandFiverr
+        case 1759: .brandFizz
+        case 1760: .brandFlashforge
+        case 1761: .brandFlask
+        case 1762: .brandFlathub
+        case 1763: .brandFlatpak
+        case 1764: .brandFlickr
+        case 1765: .brandFlightaware
+        case 1766: .brandFlightradar24
+        case 1767: .brandFlipboard
+        case 1768: .brandFloatplane
+        case 1769: .brandFlood
+        case 1770: .brandFlower
+        case 1771: .brandFluentBit
+        case 1772: .brandFluentd
+        case 1773: .brandFluke
+        case 1774: .brandFlutter
+        case 1775: .brandFluxer
+        case 1776: .brandFlyIo
+        case 1777: .brandFmod
+        case 1778: .brandFnac
+        case 1779: .brandFolium
+        case 1780: .brandFolo
+        case 1781: .brandFonoma
+        case 1782: .brandFontAwesome
+        case 1783: .brandFontbase
+        case 1784: .brandFontforge
+        case 1785: .brandFoobar2000
+        case 1786: .brandFoodpanda
+        case 1787: .brandFormik
+        case 1788: .brandFormspree
+        case 1789: .brandFormstack
+        case 1790: .brandFortinet
+        case 1791: .brandFortnite
+        case 1792: .brandFossa
+        case 1793: .brandFossilScm
+        case 1794: .brandFoundryVirtualTabletop
+        case 1795: .brandFoursquare
+        case 1796: .brandFox
+        case 1797: .brandFoxtel
+        case 1798: .brandFramer
+        case 1799: .brandFramerMotion
+        default: nil
+        }
+    }
 }

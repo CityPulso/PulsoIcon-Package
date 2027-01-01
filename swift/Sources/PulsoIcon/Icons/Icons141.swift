@@ -619,4 +619,60 @@ extension PulsoIcon {
         .path("M22 22l-5 -5", motion: IconMotion(.draw, d: 0.1), fill: false),
         .path("M17 22l5 -5", motion: IconMotion(.draw, d: 0.25), fill: false),
     ])
+
+    static func icons141(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7050: .locationFlame
+        case 7051: .locationHeart
+        case 7052: .locationKey
+        case 7053: .locationMinus
+        case 7054: .locationPause
+        case 7055: .locationPin
+        case 7056: .locationPlus
+        case 7057: .locationQuestion
+        case 7058: .locationSearch
+        case 7059: .locationShare
+        case 7060: .locationSpark
+        case 7061: .locationStar
+        case 7062: .locationUp
+        case 7063: .locationX
+        case 7064: .lock
+        case 7065: .lockAccess
+        case 7066: .lockAccessOff
+        case 7067: .lockBitcoin
+        case 7068: .lockBolt
+        case 7069: .lockCancel
+        case 7070: .lockCheck
+        case 7071: .lockCode
+        case 7072: .lockCog
+        case 7073: .lockDollar
+        case 7074: .lockDown
+        case 7075: .lockExclamation
+        case 7076: .lockFlame
+        case 7077: .lockHeart
+        case 7078: .lockKeyhole
+        case 7079: .lockKeyholeOpen
+        case 7080: .lockLaminated
+        case 7081: .lockLaminatedOpen
+        case 7082: .lockMinus
+        case 7083: .lockOff
+        case 7084: .lockOpen
+        case 7085: .lockOpen2
+        case 7086: .lockOpenOff
+        case 7087: .lockPassword
+        case 7088: .lockPause
+        case 7089: .lockPin
+        case 7090: .lockPlus
+        case 7091: .lockQuestion
+        case 7092: .lockSearch
+        case 7093: .lockShare
+        case 7094: .lockSpark
+        case 7095: .lockSquare
+        case 7096: .lockSquareRounded
+        case 7097: .lockStar
+        case 7098: .lockUp
+        case 7099: .lockX
+        default: nil
+        }
+    }
 }

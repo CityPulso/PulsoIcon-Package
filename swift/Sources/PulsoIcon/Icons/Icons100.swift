@@ -552,4 +552,60 @@ extension PulsoIcon {
         .path("M6 18v-12h4a4 4 0 0 1 4 4v4", motion: IconMotion(.draw), fill: false),
         .path("M18 6v12h-4a4 4 0 0 1 -4 -4v-4", motion: IconMotion(.draw, d: 0.1), fill: false),
     ])
+
+    static func icons100(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5000: .curling
+        case 5001: .curlyLoop
+        case 5002: .currency
+        case 5003: .currencyAfghani
+        case 5004: .currencyBahraini
+        case 5005: .currencyBaht
+        case 5006: .currencyCent
+        case 5007: .currencyDinar
+        case 5008: .currencyDirham
+        case 5009: .currencyDogecoin
+        case 5010: .currencyDollarAustralian
+        case 5011: .currencyDollarBrunei
+        case 5012: .currencyDollarCanadian
+        case 5013: .currencyDollarGuyanese
+        case 5014: .currencyDollarOff
+        case 5015: .currencyDollarSingapore
+        case 5016: .currencyDollarZimbabwean
+        case 5017: .currencyDong
+        case 5018: .currencyDram
+        case 5019: .currencyEthereum
+        case 5020: .currencyEuroOff
+        case 5021: .currencyFlorin
+        case 5022: .currencyForint
+        case 5023: .currencyGuarani
+        case 5024: .currencyHryvnia
+        case 5025: .currencyHusd
+        case 5026: .currencyIranianRial
+        case 5027: .currencyKip
+        case 5028: .currencyKroneCzech
+        case 5029: .currencyKroneDanish
+        case 5030: .currencyKroneSwedish
+        case 5031: .currencyLari
+        case 5032: .currencyLeu
+        case 5033: .currencyLitecoin
+        case 5034: .currencyLyd
+        case 5035: .currencyManat
+        case 5036: .currencyMonero
+        case 5037: .currencyNaira
+        case 5038: .currencyNano
+        case 5039: .currencyOff
+        case 5040: .currencyPaanga
+        case 5041: .currencyPoundOff
+        case 5042: .currencyQuetzal
+        case 5043: .currencyReal
+        case 5044: .currencyRenminbi
+        case 5045: .currencyRipple
+        case 5046: .currencyRiyal
+        case 5047: .currencyRufiyaa
+        case 5048: .currencyRupeeNepalese
+        case 5049: .currencyShekel
+        default: nil
+        }
+    }
 }

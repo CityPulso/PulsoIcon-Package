@@ -653,4 +653,60 @@ extension PulsoIcon {
         .path("M14 3v4a1 1 0 0 0 1 1h4", role: .line),
         .path("M12 21h-5a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v3.5L12 11.5Z"),
     ])
+
+    static func icons114(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5700: .fileFunction
+        case 5701: .fileGif
+        case 5702: .fileHeadphone
+        case 5703: .fileHeart
+        case 5704: .fileHorizontal
+        case 5705: .fileImage
+        case 5706: .fileInfinity
+        case 5707: .fileInfo
+        case 5708: .fileInput
+        case 5709: .fileInvoice
+        case 5710: .fileIsr
+        case 5711: .fileJpg
+        case 5712: .fileKey
+        case 5713: .fileLambda
+        case 5714: .fileLike
+        case 5715: .fileList
+        case 5716: .fileLock
+        case 5717: .fileMinus
+        case 5718: .fileMinusCorner
+        case 5719: .fileMpeg
+        case 5720: .fileMusic
+        case 5721: .fileNeutral
+        case 5722: .fileNotFound
+        case 5723: .fileOff
+        case 5724: .fileOrientation
+        case 5725: .fileOutput
+        case 5726: .filePen
+        case 5727: .filePenLine
+        case 5728: .filePercent
+        case 5729: .filePhone
+        case 5730: .filePlay
+        case 5731: .filePlus
+        case 5732: .filePlusCorner
+        case 5733: .filePng
+        case 5734: .filePower
+        case 5735: .fileQuestionMark
+        case 5736: .fileRaw
+        case 5737: .fileReport
+        case 5738: .fileRss
+        case 5739: .fileSad
+        case 5740: .fileScan
+        case 5741: .fileScissors
+        case 5742: .fileSearch
+        case 5743: .fileSearchCorner
+        case 5744: .fileShield
+        case 5745: .fileShredder
+        case 5746: .fileSignal
+        case 5747: .fileSliders
+        case 5748: .fileSmile
+        case 5749: .fileSpark
+        default: nil
+        }
+    }
 }

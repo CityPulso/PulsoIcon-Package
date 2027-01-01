@@ -664,4 +664,60 @@ extension PulsoIcon {
         .path("M8.5 22 7 13", motion: IconMotion(.press, d: 0.2, a: 0.04, ox: 12, oy: 22), role: .cut),
         .circle(12, 4, 2, motion: IconMotion(.drop, a: 3, ox: 12, oy: 4), fill: false),
     ])
+
+    static func icons099(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4950: .creditCardRefund
+        case 4951: .creditCardX
+        case 4952: .creditCards
+        case 4953: .creditcardNumbers
+        case 4954: .credits
+        case 4955: .crib
+        case 4956: .cricket
+        case 4957: .croissant
+        case 4958: .crop
+        case 4959: .crop11
+        case 4960: .crop169
+        case 4961: .crop32
+        case 4962: .crop54
+        case 4963: .crop75
+        case 4964: .cropLandscape
+        case 4965: .cropPortrait
+        case 4966: .cropRotateBl
+        case 4967: .cropRotateBr
+        case 4968: .cropRotateTl
+        case 4969: .cropRotateTr
+        case 4970: .cross
+        case 4971: .crossOff
+        case 4972: .crosshair
+        case 4973: .crown
+        case 4974: .crownCircle
+        case 4975: .crownCross
+        case 4976: .crownOff
+        case 4977: .crutches
+        case 4978: .crutchesOff
+        case 4979: .crystalBall
+        case 4980: .csv
+        case 4981: .cube3dSphere
+        case 4982: .cube3dSphereOff
+        case 4983: .cubeBandage
+        case 4984: .cubeCutCurve
+        case 4985: .cubeCutWithCurve
+        case 4986: .cubeDots
+        case 4987: .cubeHole
+        case 4988: .cubeOff
+        case 4989: .cubePlus
+        case 4990: .cubeReplaceFace
+        case 4991: .cubeScan
+        case 4992: .cubeSend
+        case 4993: .cubeSpark
+        case 4994: .cubeTransparent
+        case 4995: .cubeUnfolded
+        case 4996: .cuboid
+        case 4997: .cupOff
+        case 4998: .cupSoda
+        case 4999: .cupcake
+        default: nil
+        }
+    }
 }

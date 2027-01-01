@@ -576,4 +576,60 @@ extension PulsoIcon {
         .path("M12 7.5l-1 5.5", motion: IconMotion(.draw, d: 0.15), role: .line),
         .path("M11.6 10h2.4l-.5 3", motion: IconMotion(.draw, d: 0.15), role: .line),
     ])
+
+    static func icons056(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2800: .brandPandas
+        case 2801: .brandPangolin
+        case 2802: .brandPantheon
+        case 2803: .brandPaperlessNgx
+        case 2804: .brandPapersWithCode
+        case 2805: .brandParadoxInteractive
+        case 2806: .brandParamountPlus
+        case 2807: .brandParitySubstrate
+        case 2808: .brandParrotSecurity
+        case 2809: .brandParseLy
+        case 2810: .brandParsinta
+        case 2811: .brandPassbolt
+        case 2812: .brandPastebin
+        case 2813: .brandPatreon
+        case 2814: .brandPayback
+        case 2815: .brandPaychex
+        case 2816: .brandPayhip
+        case 2817: .brandPayloadCms
+        case 2818: .brandPayoneer
+        case 2819: .brandPaypal
+        case 2820: .brandPaypay
+        case 2821: .brandPaysafe
+        case 2822: .brandPaytm
+        case 2823: .brandPcgamingwiki
+        case 2824: .brandPdm
+        case 2825: .brandPdq
+        case 2826: .brandPeakDesign
+        case 2827: .brandPeanut
+        case 2828: .brandPeerlist
+        case 2829: .brandPelican
+        case 2830: .brandPeloton
+        case 2831: .brandPenpot
+        case 2832: .brandPepsi
+        case 2833: .brandPercy
+        case 2834: .brandPerforce
+        case 2835: .brandPerl
+        case 2836: .brandPerplexity
+        case 2837: .brandPersistent
+        case 2838: .brandPetsAtHome
+        case 2839: .brandPeugeot
+        case 2840: .brandPfsense
+        case 2841: .brandPhabricator
+        case 2842: .brandPhilipsHue
+        case 2843: .brandPhoenixFramework
+        case 2844: .brandPhosphorIcons
+        case 2845: .brandPhotobucket
+        case 2846: .brandPhotocrowd
+        case 2847: .brandPhoton
+        case 2848: .brandPhotoshop
+        case 2849: .brandPhp
+        default: nil
+        }
+    }
 }

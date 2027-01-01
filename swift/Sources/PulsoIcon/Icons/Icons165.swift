@@ -614,4 +614,60 @@ extension PulsoIcon {
         .path("M13 12l2 -2c.928 -.893 2.072 -.893 3 0l2 2", motion: IconMotion(.draw, d: 0.25), role: .line),
         .path("M14 7l.01 0", motion: IconMotion(.pop, d: 0.3, ox: 14, oy: 7), role: .line),
     ])
+
+    static func icons165(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8250: .plugTypeL
+        case 8251: .plugX
+        case 8252: .plugZap
+        case 8253: .plugs
+        case 8254: .plugsConnected
+        case 8255: .plunger
+        case 8256: .plus
+        case 8257: .plusEqual
+        case 8258: .plusMinus
+        case 8259: .pluto
+        case 8260: .png
+        case 8261: .pocketKnife
+        case 8262: .podium
+        case 8263: .podiumOff
+        case 8264: .point
+        case 8265: .pointDown
+        case 8266: .pointLeft
+        case 8267: .pointOff
+        case 8268: .pointRight
+        case 8269: .pointUp
+        case 8270: .pointer
+        case 8271: .pointer2
+        case 8272: .pointerBolt
+        case 8273: .pointerCheck
+        case 8274: .pointerCode
+        case 8275: .pointerCog
+        case 8276: .pointerCollaboration
+        case 8277: .pointerCollaboration2
+        case 8278: .pointerDollar
+        case 8279: .pointerDown
+        case 8280: .pointerExclamation
+        case 8281: .pointerFlame
+        case 8282: .pointerHeart
+        case 8283: .pointerKey
+        case 8284: .pointerMinus
+        case 8285: .pointerOff
+        case 8286: .pointerPause
+        case 8287: .pointerPin
+        case 8288: .pointerPlus
+        case 8289: .pointerQuestion
+        case 8290: .pointerSearch
+        case 8291: .pointerShare
+        case 8292: .pointerSpark
+        case 8293: .pointerStar
+        case 8294: .pointerUp
+        case 8295: .pointerX
+        case 8296: .pokeball
+        case 8297: .pokeballOff
+        case 8298: .pokerChip
+        case 8299: .polaroid
+        default: nil
+        }
+    }
 }

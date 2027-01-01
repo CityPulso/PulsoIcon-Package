@@ -583,4 +583,60 @@ extension PulsoIcon {
         .path("M12 12.5l -5.29 7.28", motion: IconMotion(.spin, a: 72, ox: 12, oy: 12.5), fill: false),
         .path("M12 12.5L3.44 9.72", motion: IconMotion(.spin, a: 72, ox: 12, oy: 12.5), fill: false),
     ])
+
+    static func icons030(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1500: .brandDatadog
+        case 1501: .brandDatagrip
+        case 1502: .brandDataiku
+        case 1503: .brandDatastax
+        case 1504: .brandDateFns
+        case 1505: .brandDatev
+        case 1506: .brandDatto
+        case 1507: .brandDavinciResolve
+        case 1508: .brandDaysCounter
+        case 1509: .brandDazhongDianping
+        case 1510: .brandDazn
+        case 1511: .brandDbeaver
+        case 1512: .brandDblp
+        case 1513: .brandDcEntertainment
+        case 1514: .brandDcos
+        case 1515: .brandDeLonghi
+        case 1516: .brandDebian
+        case 1517: .brandDebridLink
+        case 1518: .brandDecentraland
+        case 1519: .brandDeepcool
+        case 1520: .brandDeepin
+        case 1521: .brandDeepl
+        case 1522: .brandDeepmind
+        case 1523: .brandDeepnote
+        case 1524: .brandDeepseek
+        case 1525: .brandDeezer
+        case 1526: .brandDeliveroo
+        case 1527: .brandDelphi
+        case 1528: .brandDelta
+        case 1529: .brandDeno
+        case 1530: .brandDenoDeploy
+        case 1531: .brandDenodo
+        case 1532: .brandDenon
+        case 1533: .brandDependabot
+        case 1534: .brandDepositphotos
+        case 1535: .brandDeutscheBahn
+        case 1536: .brandDeutscheBank
+        case 1537: .brandDeutschePost
+        case 1538: .brandDeutscheWelle
+        case 1539: .brandDevTo
+        case 1540: .brandDevbox
+        case 1541: .brandDevelopmentContainers
+        case 1542: .brandDevexpress
+        case 1543: .brandDeviantart
+        case 1544: .brandDevrant
+        case 1545: .brandDgraph
+        case 1546: .brandDhl
+        case 1547: .brandDiagramsNet
+        case 1548: .brandDialogflow
+        case 1549: .brandDiaspora
+        default: nil
+        }
+    }
 }

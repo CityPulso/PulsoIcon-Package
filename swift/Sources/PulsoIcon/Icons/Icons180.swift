@@ -872,4 +872,60 @@ extension PulsoIcon {
         .path("M11 4h2", fill: false),
         .path("M12 17v.01", role: .line),
     ])
+
+    static func icons180(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9000: .skateboardOff
+        case 9001: .skateboarding
+        case 9002: .sketching
+        case 9003: .skewX
+        case 9004: .skewY
+        case 9005: .skiJumping
+        case 9006: .skiing
+        case 9007: .skipBack
+        case 9008: .skipBackCircle
+        case 9009: .skipDown
+        case 9010: .skipForward
+        case 9011: .skipForwardCircle
+        case 9012: .skipUp
+        case 9013: .skull
+        case 9014: .slash
+        case 9015: .slashes
+        case 9016: .sleeperChair
+        case 9017: .sleigh
+        case 9018: .slice
+        case 9019: .slidersHorizontal
+        case 9020: .slidersVertical
+        case 9021: .slidersVerticalAlt
+        case 9022: .slidersVerticalBolt
+        case 9023: .slidersVerticalCancel
+        case 9024: .slidersVerticalCheck
+        case 9025: .slidersVerticalCode
+        case 9026: .slidersVerticalCog
+        case 9027: .slidersVerticalDollar
+        case 9028: .slidersVerticalDown
+        case 9029: .slidersVerticalExclamation
+        case 9030: .slidersVerticalHeart
+        case 9031: .slidersVerticalMinus
+        case 9032: .slidersVerticalOff
+        case 9033: .slidersVerticalPause
+        case 9034: .slidersVerticalPin
+        case 9035: .slidersVerticalPlus
+        case 9036: .slidersVerticalQuestion
+        case 9037: .slidersVerticalSearch
+        case 9038: .slidersVerticalShare
+        case 9039: .slidersVerticalSpark
+        case 9040: .slidersVerticalStar
+        case 9041: .slidersVerticalUp
+        case 9042: .slidersVerticalX
+        case 9043: .slideshow
+        case 9044: .slips
+        case 9045: .smartHome
+        case 9046: .smartHomeOff
+        case 9047: .smartLock
+        case 9048: .smartphone
+        case 9049: .smartphoneBolt
+        default: nil
+        }
+    }
 }

@@ -708,4 +708,60 @@ extension PulsoIcon {
         .path("M10 6.5a5.5 5.5 0 0 0-5.5 5.5", motion: IconMotion(.roll, x: -1, a: 1.5, ox: 10, oy: 12), role: .line),
         .circle(10, 12, 2, motion: IconMotion(.roll, x: -1, a: 1.5, ox: 10, oy: 12), role: .cut),
     ])
+
+    static func icons202(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 10100: .vector
+        case 10101: .vectorBezier
+        case 10102: .vectorBezier2
+        case 10103: .vectorBezierArc
+        case 10104: .vectorBezierCircle
+        case 10105: .vectorOff
+        case 10106: .vectorPolygon
+        case 10107: .vectorSquare
+        case 10108: .vectorThree
+        case 10109: .vectorTriangle
+        case 10110: .vectorTriangleOff
+        case 10111: .vectorTwo
+        case 10112: .vegan
+        case 10113: .veganSquare
+        case 10114: .vehicleGreen
+        case 10115: .venetianMask
+        case 10116: .venus
+        case 10117: .venusAndMars
+        case 10118: .versions
+        case 10119: .versionsOff
+        case 10120: .verticalMerge
+        case 10121: .verticalSplit
+        case 10122: .vibrate
+        case 10123: .vibrateOff
+        case 10124: .video
+        case 10125: .videoAi
+        case 10126: .videoConference
+        case 10127: .videoDown
+        case 10128: .videoLive
+        case 10129: .videoMinus
+        case 10130: .videoOff
+        case 10131: .videoPlus
+        case 10132: .videoSparkle
+        case 10133: .videoUp
+        case 10134: .videotape
+        case 10135: .view
+        case 10136: .view360
+        case 10137: .view360Arrow
+        case 10138: .view360Number
+        case 10139: .view360Off
+        case 10140: .viewStructureDown
+        case 10141: .viewStructureUp
+        case 10142: .viewfinder
+        case 10143: .viewfinderOff
+        case 10144: .viewportNarrow
+        case 10145: .viewportShort
+        case 10146: .viewportTall
+        case 10147: .viewportWide
+        case 10148: .vignette
+        case 10149: .vinyl
+        default: nil
+        }
+    }
 }

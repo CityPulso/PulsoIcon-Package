@@ -576,4 +576,60 @@ extension PulsoIcon {
         .path("M14.5 12.5v5.5", fill: false),
         .path("M4 21h16", fill: false),
     ])
+
+    static func icons064(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3200: .brandScylladb
+        case 3201: .brandSeafile
+        case 3202: .brandSeagate
+        case 3203: .brandSearxng
+        case 3204: .brandSeat
+        case 3205: .brandSeatgeek
+        case 3206: .brandSecurityscorecard
+        case 3207: .brandSefaria
+        case 3208: .brandSelenium
+        case 3209: .brandSemanticRelease
+        case 3210: .brandSemanticScholar
+        case 3211: .brandSemanticUiReact
+        case 3212: .brandSemanticWeb
+        case 3213: .brandSemaphoreCi
+        case 3214: .brandSemrush
+        case 3215: .brandSencha
+        case 3216: .brandSennheiser
+        case 3217: .brandSensu
+        case 3218: .brandSentry
+        case 3219: .brandSepa
+        case 3220: .brandSequelize
+        case 3221: .brandServbay
+        case 3222: .brandServerFault
+        case 3223: .brandServerless
+        case 3224: .brandSessionize
+        case 3225: .brandSetapp
+        case 3226: .brandSetuptools
+        case 3227: .brandSfml
+        case 3228: .brandShadcnUi
+        case 3229: .brandShadow
+        case 3230: .brandShanghaiMetro
+        case 3231: .brandSharex
+        case 3232: .brandSharik
+        case 3233: .brandSharp
+        case 3234: .brandShazam
+        case 3235: .brandShell
+        case 3236: .brandShenzhenMetro
+        case 3237: .brandShopee
+        case 3238: .brandShopify
+        case 3239: .brandShopware
+        case 3240: .brandShortcut
+        case 3241: .brandShowpad
+        case 3242: .brandShowtime
+        case 3243: .brandShowwcase
+        case 3244: .brandSidequest
+        case 3245: .brandSignalMessenger
+        case 3246: .brandSilverAirways
+        case 3247: .brandSimilarweb
+        case 3248: .brandSimpleAnalytics
+        case 3249: .brandSimpleIcons
+        default: nil
+        }
+    }
 }

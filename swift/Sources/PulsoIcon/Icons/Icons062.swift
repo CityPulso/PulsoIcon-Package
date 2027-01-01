@@ -581,4 +581,60 @@ extension PulsoIcon {
         .path("M12.5 7v 10", motion: IconMotion(.flip, d: 0.1, ox: 12.5, oy: 12), fill: false),
         .path("M17.5 7v10h4", motion: IconMotion(.flip, d: 0.2, ox: 19.5, oy: 12), fill: false),
     ])
+
+    static func icons062(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3100: .brandRetroAchievements
+        case 3101: .brandRetroarch
+        case 3102: .brandRetropie
+        case 3103: .brandRevanced
+        case 3104: .brandRevealJs
+        case 3105: .brandRevenuecat
+        case 3106: .brandReverbnation
+        case 3107: .brandRevolut
+        case 3108: .brandRewe
+        case 3109: .brandRezgo
+        case 3110: .brandRhinoceros
+        case 3111: .brandRich
+        case 3112: .brandRider
+        case 3113: .brandRing
+        case 3114: .brandRiotGames
+        case 3115: .brandRipple
+        case 3116: .brandRiscV
+        case 3117: .brandRiseup
+        case 3118: .brandRitzCarlton
+        case 3119: .brandRoamResearch
+        case 3120: .brandRobinhood
+        case 3121: .brandRoblox
+        case 3122: .brandRobloxStudio
+        case 3123: .brandRoboflow
+        case 3124: .brandRocket
+        case 3125: .brandRocketChat
+        case 3126: .brandRocksdb
+        case 3127: .brandRockstarGames
+        case 3128: .brandRockwellAutomation
+        case 3129: .brandRoku
+        case 3130: .brandRoll20
+        case 3131: .brandRollbar
+        case 3132: .brandRolldown
+        case 3133: .brandRollsRoyce
+        case 3134: .brandRollupJs
+        case 3135: .brandRook
+        case 3136: .brandRoon
+        case 3137: .brandRoot
+        case 3138: .brandRootMe
+        case 3139: .brandRoots
+        case 3140: .brandRootsBedrock
+        case 3141: .brandRootsSage
+        case 3142: .brandRos
+        case 3143: .brandRossmann
+        case 3144: .brandRotaryInternational
+        case 3145: .brandRottenTomatoes
+        case 3146: .brandRoundcube
+        case 3147: .brandRsocket
+        case 3148: .brandRte
+        case 3149: .brandRtl
+        default: nil
+        }
+    }
 }

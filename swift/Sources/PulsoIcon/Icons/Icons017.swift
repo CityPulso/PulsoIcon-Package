@@ -685,4 +685,60 @@ extension PulsoIcon {
         .path("M10 7h1a3.75 5 0 0 1 0 10h-1z", motion: IconMotion(.draw, d: 0.18), fill: false),
         .path("M17 17V7h2a2.5 2.5 0 0 1 0 5h-2", motion: IconMotion(.draw, d: 0.3), fill: false),
     ])
+
+    static func icons017(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 850: .brainOff
+        case 851: .brainResearch
+        case 852: .brainSparkle
+        case 853: .brainWarning
+        case 854: .brand1111
+        case 855: .brand1And1
+        case 856: .brand1001tracklists
+        case 857: .brand1password
+        case 858: .brand2fas
+        case 859: .brand2k
+        case 860: .brand30SecondsOfCode
+        case 861: .brand365DataScience
+        case 862: .brand3m
+        case 863: .brand42
+        case 864: .brand4chan
+        case 865: .brand4d
+        case 866: .brand500px
+        case 867: .brand7zip
+        case 868: .brand99designs
+        case 869: .brand9gag
+        case 870: .brandAbDownloadManager
+        case 871: .brandAbb
+        case 872: .brandAbbott
+        case 873: .brandAboutMe
+        case 874: .brandAbstract
+        case 875: .brandAbuseCh
+        case 876: .brandAccenture
+        case 877: .brandAccusoft
+        case 878: .brandAccuweather
+        case 879: .brandAcer
+        case 880: .brandAcm
+        case 881: .brandAcode
+        case 882: .brandActiveloop
+        case 883: .brandActivision
+        case 884: .brandActivitypub
+        case 885: .brandActix
+        case 886: .brandAcura
+        case 887: .brandAda
+        case 888: .brandAdafruit
+        case 889: .brandAdaway
+        case 890: .brandAdblock
+        case 891: .brandAdblockPlus
+        case 892: .brandAddyIo
+        case 893: .brandAdguard
+        case 894: .brandAdidas
+        case 895: .brandAdminer
+        case 896: .brandAdobe
+        case 897: .brandAdobePremiere
+        case 898: .brandAdonisJs
+        case 899: .brandAdp
+        default: nil
+        }
+    }
 }

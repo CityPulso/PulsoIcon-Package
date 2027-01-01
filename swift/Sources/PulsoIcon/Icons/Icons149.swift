@@ -605,4 +605,60 @@ extension PulsoIcon {
         .path("M15 12.9l-3.902 -3.899l-7.513 8.584a2 2 0 1 0 2.827 2.83l8.588 -7.515", motion: IconMotion(.tilt, a: -8, ox: 5, oy: 19)),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.15, ox: 12, oy: 12), role: .line),
     ])
+
+    static func icons149(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7450: .messageSquareDot
+        case 7451: .messageSquareHeart
+        case 7452: .messageSquareLock
+        case 7453: .messageSquareMore
+        case 7454: .messageSquareOff
+        case 7455: .messageSquarePlus
+        case 7456: .messageSquareQuote
+        case 7457: .messageSquareRefresh
+        case 7458: .messageSquareReply
+        case 7459: .messageSquareShare
+        case 7460: .messageSquareSmile
+        case 7461: .messageSquareSmileSparkle
+        case 7462: .messageSquareText
+        case 7463: .messageSquareVideo
+        case 7464: .messageSquareVoice
+        case 7465: .messageSquareVoiceSparkle
+        case 7466: .messageSquareWarning
+        case 7467: .messageSquareX
+        case 7468: .messageStar
+        case 7469: .messageThread
+        case 7470: .messageUp
+        case 7471: .messageUser
+        case 7472: .messageX
+        case 7473: .messagesCircle
+        case 7474: .messagesOff
+        case 7475: .messagesQuestion
+        case 7476: .messagesSquare
+        case 7477: .meteor
+        case 7478: .meteorOff
+        case 7479: .meterArrowDownRight
+        case 7480: .meterCube
+        case 7481: .meterSquare
+        case 7482: .metro
+        case 7483: .metronome
+        case 7484: .mic
+        case 7485: .micAi
+        case 7486: .micAudioLines
+        case 7487: .micOff
+        case 7488: .micSignal
+        case 7489: .micVocal
+        case 7490: .michelinBibGourmand
+        case 7491: .michelinStar
+        case 7492: .michelinStarGreen
+        case 7493: .mickey
+        case 7494: .microSdCard
+        case 7495: .microchip
+        case 7496: .microfrontends
+        case 7497: .microphone2
+        case 7498: .microphone2Ai
+        case 7499: .microphone2Off
+        default: nil
+        }
+    }
 }

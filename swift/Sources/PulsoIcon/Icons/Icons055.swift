@@ -532,4 +532,60 @@ extension PulsoIcon {
         .path("M12.5 19L16 5 h 1 l 3.5 14", motion: IconMotion(.draw, d: 0.15, ox: 16.5, oy: 12), fill: false),
         .path("M13.6 14.5h 5.8", motion: IconMotion(.draw, d: 0.15, ox: 16.5, oy: 12), fill: false),
     ])
+
+    static func icons055(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2750: .brandOpentofu
+        case 2751: .brandOpentui
+        case 2752: .brandOpenverse
+        case 2753: .brandOpenwrt
+        case 2754: .brandOpenzfs
+        case 2755: .brandOpera
+        case 2756: .brandOperaGx
+        case 2757: .brandOpnsense
+        case 2758: .brandOppo
+        case 2759: .brandOpsgenie
+        case 2760: .brandOpslevel
+        case 2761: .brandOptimism
+        case 2762: .brandOptuna
+        case 2763: .brandOrange
+        case 2764: .brandOrchardCore
+        case 2765: .brandOrcid
+        case 2766: .brandOrg
+        case 2767: .brandOrganicMaps
+        case 2768: .brandOrigin
+        case 2769: .brandOry
+        case 2770: .brandOsano
+        case 2771: .brandOsf
+        case 2772: .brandOsgeo
+        case 2773: .brandOsmand
+        case 2774: .brandOsmc
+        case 2775: .brandOsu
+        case 2776: .brandOtto
+        case 2777: .brandOutline
+        case 2778: .brandOvercast
+        case 2779: .brandOverleaf
+        case 2780: .brandOvh
+        case 2781: .brandOwasp
+        case 2782: .brandOwncloud
+        case 2783: .brandOxc
+        case 2784: .brandOxygen
+        case 2785: .brandOyo
+        case 2786: .brandP5Js
+        case 2787: .brandPackagist
+        case 2788: .brandPacker
+        case 2789: .brandPaddle
+        case 2790: .brandPaddlepaddle
+        case 2791: .brandPaddyPower
+        case 2792: .brandPadlet
+        case 2793: .brandPagekit
+        case 2794: .brandPagespeedInsights
+        case 2795: .brandPagseguro
+        case 2796: .brandPalantir
+        case 2797: .brandPaloAltoNetworks
+        case 2798: .brandPaloAltoSoftware
+        case 2799: .brandPanasonic
+        default: nil
+        }
+    }
 }

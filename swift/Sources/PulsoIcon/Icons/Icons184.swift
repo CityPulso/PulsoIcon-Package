@@ -721,4 +721,60 @@ extension PulsoIcon {
         .path("M9 12h4", motion: IconMotion(.growX, d: 0.25, ox: 9, oy: 12), role: .line),
         .rect(3, 3, 18, 18, rx: 2, ry: 2, motion: IconMotion(.press, a: 0.04, ox: 12, oy: 12)),
     ])
+
+    static func icons184(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9200: .squareChevronsLeft
+        case 9201: .squareChevronsRight
+        case 9202: .squareChevronsUp
+        case 9203: .squareCode
+        case 9204: .squareCornerBottomLeft
+        case 9205: .squareCornerBottomRight
+        case 9206: .squareCornerTopLeft
+        case 9207: .squareCornerTopRight
+        case 9208: .squareDashed
+        case 9209: .squareDashedBottom
+        case 9210: .squareDashedBottomCode
+        case 9211: .squareDashedKanban
+        case 9212: .squareDashedMousePointer
+        case 9213: .squareDashedPlus
+        case 9214: .squareDashedSparkle
+        case 9215: .squareDashedText
+        case 9216: .squareDashedTopSolid
+        case 9217: .squareDashedX
+        case 9218: .squareDashedXCorner
+        case 9219: .squareDimensions
+        case 9220: .squareDivide
+        case 9221: .squareDot
+        case 9222: .squareEqual
+        case 9223: .squareExchange
+        case 9224: .squareExclamationPoint
+        case 9225: .squareF0
+        case 9226: .squareF1
+        case 9227: .squareF2
+        case 9228: .squareF3
+        case 9229: .squareF4
+        case 9230: .squareF5
+        case 9231: .squareF6
+        case 9232: .squareF7
+        case 9233: .squareF8
+        case 9234: .squareF9
+        case 9235: .squareForbid2
+        case 9236: .squareFunction
+        case 9237: .squareHalf
+        case 9238: .squareHalfBottom
+        case 9239: .squareInfo
+        case 9240: .squareKanban
+        case 9241: .squareKanbanPlus
+        case 9242: .squareKey
+        case 9243: .squareKeyboard
+        case 9244: .squareLetterA
+        case 9245: .squareLetterB
+        case 9246: .squareLetterC
+        case 9247: .squareLetterD
+        case 9248: .squareLetterE
+        case 9249: .squareLetterF
+        default: nil
+        }
+    }
 }

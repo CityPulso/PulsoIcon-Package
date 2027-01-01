@@ -676,4 +676,60 @@ extension PulsoIcon {
         .path("m3 12 3.553-7.724a.5.5 0 0 1 .894 0L11 12", motion: IconMotion(.stamp, ox: 7, oy: 8), fill: false),
         .path("M3.92 10h6.16", motion: IconMotion(.stamp, ox: 7, oy: 8), fill: false),
     ])
+
+    static func icons193(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9650: .tankTop
+        case 9651: .tapeMeasure
+        case 9652: .target
+        case 9653: .target2
+        case 9654: .targetArrow
+        case 9655: .targetOff
+        case 9656: .tax
+        case 9657: .taxEuro
+        case 9658: .taxPound
+        case 9659: .taxiWifi
+        case 9660: .teaBag
+        case 9661: .telescope
+        case 9662: .telescopeOff
+        case 9663: .temperatureDown
+        case 9664: .temperatureHigh
+        case 9665: .temperatureLow
+        case 9666: .temperatureUp
+        case 9667: .template
+        case 9668: .templateOff
+        case 9669: .tennisBall
+        case 9670: .tent
+        case 9671: .tentOff
+        case 9672: .tentPin
+        case 9673: .tentTree
+        case 9674: .terminal
+        case 9675: .terminal2
+        case 9676: .terminalAi
+        case 9677: .testPipe2
+        case 9678: .testPipeOff
+        case 9679: .testTube
+        case 9680: .testTubeDiagonal
+        case 9681: .testTubes
+        case 9682: .tex
+        case 9683: .textAlignCenter
+        case 9684: .textAlignEnd
+        case 9685: .textAlignJustify
+        case 9686: .textAlignJustifyCenter
+        case 9687: .textAlignJustifyEnd
+        case 9688: .textAlignJustifyStart
+        case 9689: .textAlignStart
+        case 9690: .textArrowsUpDown
+        case 9691: .textBox
+        case 9692: .textCaption
+        case 9693: .textColor
+        case 9694: .textColumns
+        case 9695: .textCursor
+        case 9696: .textCursorInput
+        case 9697: .textGrammar
+        case 9698: .textHeight
+        case 9699: .textInitial
+        default: nil
+        }
+    }
 }

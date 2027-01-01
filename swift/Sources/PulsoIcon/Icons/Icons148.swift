@@ -592,4 +592,60 @@ extension PulsoIcon {
         .path("M10 9h4", motion: IconMotion(.spin, d: 0.1, a: 90, ox: 12, oy: 9), role: .line),
         .path("M12 7v4", motion: IconMotion(.spin, d: 0.1, a: 90, ox: 12, oy: 9), role: .line),
     ])
+
+    static func icons148(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7400: .messageCircleDashedCheck
+        case 7401: .messageCircleDollar
+        case 7402: .messageCircleDown
+        case 7403: .messageCircleExclamation
+        case 7404: .messageCircleFlame
+        case 7405: .messageCircleHeart
+        case 7406: .messageCircleKey
+        case 7407: .messageCircleMinus
+        case 7408: .messageCircleMore
+        case 7409: .messageCircleOff
+        case 7410: .messageCirclePause
+        case 7411: .messageCirclePin
+        case 7412: .messageCirclePlus
+        case 7413: .messageCircleQuestionMark
+        case 7414: .messageCircleReply
+        case 7415: .messageCircleSearch
+        case 7416: .messageCircleShare
+        case 7417: .messageCircleSpark
+        case 7418: .messageCircleStar
+        case 7419: .messageCircleText
+        case 7420: .messageCircleUp
+        case 7421: .messageCircleUser
+        case 7422: .messageCircleWarning
+        case 7423: .messageCircleX
+        case 7424: .messageCode
+        case 7425: .messageCog
+        case 7426: .messageDollar
+        case 7427: .messageDown
+        case 7428: .messageExclamation
+        case 7429: .messageFlame
+        case 7430: .messageForward
+        case 7431: .messageHeart
+        case 7432: .messageKey
+        case 7433: .messageLanguage
+        case 7434: .messageMinus
+        case 7435: .messagePause
+        case 7436: .messagePin
+        case 7437: .messagePlus
+        case 7438: .messageQuestion
+        case 7439: .messageSearch
+        case 7440: .messageShare
+        case 7441: .messageSpark
+        case 7442: .messageSparkle
+        case 7443: .messageSquare
+        case 7444: .messageSquareChart
+        case 7445: .messageSquareCheck
+        case 7446: .messageSquareClock
+        case 7447: .messageSquareCode
+        case 7448: .messageSquareDashed
+        case 7449: .messageSquareDiff
+        default: nil
+        }
+    }
 }

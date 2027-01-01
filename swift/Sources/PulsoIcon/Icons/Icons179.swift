@@ -657,4 +657,60 @@ extension PulsoIcon {
         .circle(7, 17, 2, motion: IconMotion(.roll, x: 1, a: 1.5, ox: 7, oy: 17)),
         .circle(17, 17, 2, motion: IconMotion(.roll, x: 1, a: 1.5, ox: 17, oy: 17)),
     ])
+
+    static func icons179(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8950: .shoppingCodeXmark
+        case 8951: .shortPantsPockets
+        case 8952: .shortcutSquare
+        case 8953: .shorts
+        case 8954: .shovel
+        case 8955: .shovelPitchforks
+        case 8956: .shower
+        case 8957: .showerHead
+        case 8958: .shredder
+        case 8959: .shrimp
+        case 8960: .shrimpOff
+        case 8961: .shrink
+        case 8962: .shrub
+        case 8963: .shuffle
+        case 8964: .shuffleAngular
+        case 8965: .sigma
+        case 8966: .signLanguage
+        case 8967: .signLeft
+        case 8968: .signRight
+        case 8969: .signal
+        case 8970: .signal2g
+        case 8971: .signal3g
+        case 8972: .signal4g
+        case 8973: .signal4gPlus
+        case 8974: .signal5g
+        case 8975: .signal6g
+        case 8976: .signalE
+        case 8977: .signalG
+        case 8978: .signalH
+        case 8979: .signalHPlus
+        case 8980: .signalHigh
+        case 8981: .signalLow
+        case 8982: .signalLte
+        case 8983: .signalMedium
+        case 8984: .signalZero
+        case 8985: .signature
+        case 8986: .signatureOff
+        case 8987: .signpost
+        case 8988: .signpostBig
+        case 8989: .singleTap
+        case 8990: .singleTapGesture
+        case 8991: .sink
+        case 8992: .siren
+        case 8993: .sirenOff
+        case 8994: .sitemap
+        case 8995: .sitemapMinus
+        case 8996: .sitemapOff
+        case 8997: .sitemapPlus
+        case 8998: .sixteenthNotes
+        case 8999: .skateboard
+        default: nil
+        }
+    }
 }

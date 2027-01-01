@@ -701,4 +701,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M21.864 3.549l-6.454 17.868a1.55 1.55 0 0 1 -1.41 .903a1.54 1.54 0 0 1 -1.394 -.874l-2.88 -5.759zm-1.414 -1.414l-12.139 12.138l-5.728 -2.864a1.55 1.55 0 0 1 -.903 -1.409c0 -.606 .353 -1.157 .981 -1.44z", motion: IconMotion(.shoot, x: 1, y: -1, a: 5, ox: 12.001, oy: 11.999), stroke: false),
     ])
+
+    static func icons174(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8700: .screw
+        case 8701: .screwdriver
+        case 8702: .scribble
+        case 8703: .scribbleOff
+        case 8704: .script
+        case 8705: .scriptMinus
+        case 8706: .scriptPlus
+        case 8707: .scriptX
+        case 8708: .scroll
+        case 8709: .scrollText
+        case 8710: .scubaDiving
+        case 8711: .scubaDivingTank
+        case 8712: .scubaMask
+        case 8713: .scubaMaskOff
+        case 8714: .sdk
+        case 8715: .seaAndSun
+        case 8716: .search
+        case 8717: .searchAlert
+        case 8718: .searchCheck
+        case 8719: .searchCode
+        case 8720: .searchEngine
+        case 8721: .searchEye
+        case 8722: .searchOff
+        case 8723: .searchSlash
+        case 8724: .searchSparkle
+        case 8725: .searchWindow
+        case 8726: .searchX
+        case 8727: .seat
+        case 8728: .seatbelt
+        case 8729: .seaweed
+        case 8730: .secretPhrases
+        case 8731: .section
+        case 8732: .secureWindow
+        case 8733: .seedlingOff
+        case 8734: .segway
+        case 8735: .selectAll
+        case 8736: .selectEdge3d
+        case 8737: .selectFace3d
+        case 8738: .selectPoint3d
+        case 8739: .selectWindow
+        case 8740: .selectionBackground
+        case 8741: .selectionForeground
+        case 8742: .selectionInverse
+        case 8743: .selectionOff
+        case 8744: .selectionPlus
+        case 8745: .selectiveTool
+        case 8746: .selectorOff
+        case 8747: .selfHosting
+        case 8748: .semiTrailer
+        case 8749: .send
+        default: nil
+        }
+    }
 }

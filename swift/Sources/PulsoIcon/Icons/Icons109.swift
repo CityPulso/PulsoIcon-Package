@@ -582,4 +582,60 @@ extension PulsoIcon {
         .path("M21 21H8a2 2 0 0 1-1.42-.587l-3.994-3.999a2 2 0 0 1 0-2.828l10-10a2 2 0 0 1 2.829 0l5.999 6a2 2 0 0 1 0 2.828L12.834 21", fill: false),
         .path("m5.082 11.09 8.828 8.828", motion: IconMotion(.fade, d: 0.1, ox: 9.496, oy: 15.504), role: .cut),
     ])
+
+    static func icons109(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5450: .ecologyBook
+        case 5451: .editBulk
+        case 5452: .editCircle
+        case 5453: .editCircleOff
+        case 5454: .editOff
+        case 5455: .egg
+        case 5456: .eggCracked
+        case 5457: .eggFried
+        case 5458: .eggOff
+        case 5459: .eggs
+        case 5460: .eighthNote
+        case 5461: .eighthNotes
+        case 5462: .eject
+        case 5463: .electronicsTransistor
+        case 5464: .elephant
+        case 5465: .elevator
+        case 5466: .elevatorOff
+        case 5467: .ellipse
+        case 5468: .ellipse3d
+        case 5469: .ellipse3dThreePoints
+        case 5470: .ellipsis
+        case 5471: .ellipsisVertical
+        case 5472: .emailStamp
+        case 5473: .emergencyBed
+        case 5474: .emiratiDirham
+        case 5475: .emojiBall
+        case 5476: .emojiBlinkLeft
+        case 5477: .emojiBlinkRight
+        case 5478: .emojiSatisfied
+        case 5479: .emojiSingLeft
+        case 5480: .emojiSingLeftNote
+        case 5481: .emojiSingRight
+        case 5482: .emojiSingRightNote
+        case 5483: .emojiTalkingAngry
+        case 5484: .emojiTalkingHappy
+        case 5485: .emojiThinkLeft
+        case 5486: .emojiThinkRight
+        case 5487: .empathize
+        case 5488: .empathizeOff
+        case 5489: .emphasis
+        case 5490: .energyUsageWindow
+        case 5491: .engine
+        case 5492: .engineOff
+        case 5493: .equal
+        case 5494: .equalApproximately
+        case 5495: .equalApproximatelyNot
+        case 5496: .equalDouble
+        case 5497: .equalNot
+        case 5498: .equalizer
+        case 5499: .eraser
+        default: nil
+        }
+    }
 }

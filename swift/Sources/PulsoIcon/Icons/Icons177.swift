@@ -650,4 +650,60 @@ extension PulsoIcon {
         .path("M17.5 22.01L17.51 21.9989", motion: IconMotion(.pop, d: 0.3, ox: 17.5, oy: 22), fill: false),
         .path("M14 5C14 3.89543 13.1046 3 12 3C10.8954 3 10 3.89543 10 5", fill: false),
     ])
+
+    static func icons177(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8850: .shieldSearch
+        case 8851: .shieldShare
+        case 8852: .shieldSpark
+        case 8853: .shieldStar
+        case 8854: .shieldUp
+        case 8855: .shieldUpload
+        case 8856: .shieldUser
+        case 8857: .shieldX
+        case 8858: .ship
+        case 8859: .shipCargo
+        case 8860: .shipOff
+        case 8861: .shipWheel
+        case 8862: .shippingContainer
+        case 8863: .shippingFast
+        case 8864: .shirt
+        case 8865: .shirtFolded
+        case 8866: .shirtOff
+        case 8867: .shirtSport
+        case 8868: .shirtWind
+        case 8869: .shoe
+        case 8870: .shoeOff
+        case 8871: .shopFourTiles
+        case 8872: .shopFourTilesWindow
+        case 8873: .shopWindow
+        case 8874: .shoppingBag
+        case 8875: .shoppingBagArrowDown
+        case 8876: .shoppingBagArrowUp
+        case 8877: .shoppingBagBolt
+        case 8878: .shoppingBagCancel
+        case 8879: .shoppingBagCheck
+        case 8880: .shoppingBagCode
+        case 8881: .shoppingBagCog
+        case 8882: .shoppingBagDiscount
+        case 8883: .shoppingBagDollar
+        case 8884: .shoppingBagDown
+        case 8885: .shoppingBagEdit
+        case 8886: .shoppingBagExclamation
+        case 8887: .shoppingBagHeart
+        case 8888: .shoppingBagMinus
+        case 8889: .shoppingBagOpen
+        case 8890: .shoppingBagPause
+        case 8891: .shoppingBagPin
+        case 8892: .shoppingBagPlus
+        case 8893: .shoppingBagPocket
+        case 8894: .shoppingBagQuestion
+        case 8895: .shoppingBagSearch
+        case 8896: .shoppingBagShare
+        case 8897: .shoppingBagStar
+        case 8898: .shoppingBagUp
+        case 8899: .shoppingBagWarning
+        default: nil
+        }
+    }
 }

@@ -578,4 +578,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M6 4h3a2 2 0 0 1 2 2v6a1 1 0 0 0 1 1h6a2 2 0 0 1 2 2v3a2 2 0 0 1 -2 2h-6.586a1 1 0 0 1 -.707 -.293l-6.414 -6.414a1 1 0 0 1 -.293 -.707v-6.586a2 2 0 0 1 2 -2", motion: IconMotion(.draw)),
     ])
+
+    static func icons133(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6650: .innerShadowLeft
+        case 6651: .innerShadowRight
+        case 6652: .innerShadowTop
+        case 6653: .innerShadowTopLeft
+        case 6654: .innerShadowTopRight
+        case 6655: .inputAi
+        case 6656: .inputCheck
+        case 6657: .inputMethod
+        case 6658: .inputOutput
+        case 6659: .inputSearch
+        case 6660: .inputSpark
+        case 6661: .inputX
+        case 6662: .inspectionPanel
+        case 6663: .install
+        case 6664: .instance
+        case 6665: .internet
+        case 6666: .intersectThree
+        case 6667: .intersection
+        case 6668: .invoice
+        case 6669: .iosSettings
+        case 6670: .ipAddressTag
+        case 6671: .ironing
+        case 6672: .ironing1
+        case 6673: .ironing2
+        case 6674: .ironing3
+        case 6675: .ironingOff
+        case 6676: .ironingSteam
+        case 6677: .ironingSteamOff
+        case 6678: .irregularPolyhedron
+        case 6679: .irregularPolyhedronOff
+        case 6680: .irregularPolyhedronPlus
+        case 6681: .island
+        case 6682: .issueReopen
+        case 6683: .italic
+        case 6684: .italicOff
+        case 6685: .italicSquare
+        case 6686: .iterationCcw
+        case 6687: .iterationCw
+        case 6688: .ivBag
+        case 6689: .ivy
+        case 6690: .jacket
+        case 6691: .japaneseYen
+        case 6692: .jar
+        case 6693: .jarLabel
+        case 6694: .jeep
+        case 6695: .jellyfish
+        case 6696: .jetpack
+        case 6697: .jetski
+        case 6698: .jewishStar
+        case 6699: .joinBevel
+        default: nil
+        }
+    }
 }

@@ -524,4 +524,60 @@ extension PulsoIcon {
         .path("M15 6l-3 -3l-3 3", motion: IconMotion(.bounce, d: 0.1, y: -1, a: 1.5, ox: 12, oy: 4.5), fill: false),
         .path("M14.5 18.5l-2.5 2.5l-2.5 -2.5l2.5 -2.5l2.5 2.5", motion: IconMotion(.spin, a: 90, ox: 12, oy: 18.5)),
     ])
+
+    static func icons006(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 300: .arrowRampLeft2
+        case 301: .arrowRampLeft3
+        case 302: .arrowRampRight
+        case 303: .arrowRampRight2
+        case 304: .arrowRampRight3
+        case 305: .arrowReduceTag
+        case 306: .arrowRight
+        case 307: .arrowRightBar
+        case 308: .arrowRightDashed
+        case 309: .arrowRightDouble
+        case 310: .arrowRightFromArc
+        case 311: .arrowRightFromLine
+        case 312: .arrowRightLeft
+        case 313: .arrowRightRhombus
+        case 314: .arrowRightTag
+        case 315: .arrowRightTail
+        case 316: .arrowRightToArc
+        case 317: .arrowRightToLine
+        case 318: .arrowRotaryFirstLeft
+        case 319: .arrowRotaryFirstRight
+        case 320: .arrowRotaryLastLeft
+        case 321: .arrowRotaryLastRight
+        case 322: .arrowRotaryLeft
+        case 323: .arrowRotaryRight
+        case 324: .arrowRotaryStraight
+        case 325: .arrowRoundaboutLeft
+        case 326: .arrowRoundaboutRight
+        case 327: .arrowSharpTurnLeft
+        case 328: .arrowSharpTurnRight
+        case 329: .arrowSquareIn
+        case 330: .arrowUDownLeft
+        case 331: .arrowUDownRight
+        case 332: .arrowULeftUp
+        case 333: .arrowURightUp
+        case 334: .arrowUp
+        case 335: .arrowUp01
+        case 336: .arrowUp10
+        case 337: .arrowUpAZ
+        case 338: .arrowUpBar
+        case 339: .arrowUpDashed
+        case 340: .arrowUpDouble
+        case 341: .arrowUpDown
+        case 342: .arrowUpDownToLines
+        case 343: .arrowUpFromArc
+        case 344: .arrowUpFromDot
+        case 345: .arrowUpFromLine
+        case 346: .arrowUpLeft
+        case 347: .arrowUpLeftCircle
+        case 348: .arrowUpNarrowWide
+        case 349: .arrowUpRhombus
+        default: nil
+        }
+    }
 }

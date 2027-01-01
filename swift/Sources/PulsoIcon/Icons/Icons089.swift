@@ -1241,4 +1241,60 @@ extension PulsoIcon {
         .path("M16.5 4.21v.01", motion: IconMotion(.spin, a: 45, ox: 12, oy: 12), fill: false),
         .path("M12 3v.01", motion: IconMotion(.spin, a: 45, ox: 12, oy: 12), fill: false),
     ])
+
+    static func icons089(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4450: .circleDashedLetterM
+        case 4451: .circleDashedLetterN
+        case 4452: .circleDashedLetterO
+        case 4453: .circleDashedLetterP
+        case 4454: .circleDashedLetterQ
+        case 4455: .circleDashedLetterR
+        case 4456: .circleDashedLetterS
+        case 4457: .circleDashedLetterT
+        case 4458: .circleDashedLetterU
+        case 4459: .circleDashedLetterV
+        case 4460: .circleDashedLetterW
+        case 4461: .circleDashedLetterX
+        case 4462: .circleDashedLetterY
+        case 4463: .circleDashedLetterZ
+        case 4464: .circleDashedMinus
+        case 4465: .circleDashedNumber0
+        case 4466: .circleDashedNumber1
+        case 4467: .circleDashedNumber2
+        case 4468: .circleDashedNumber3
+        case 4469: .circleDashedNumber4
+        case 4470: .circleDashedNumber5
+        case 4471: .circleDashedNumber6
+        case 4472: .circleDashedNumber7
+        case 4473: .circleDashedNumber8
+        case 4474: .circleDashedNumber9
+        case 4475: .circleDashedPercentage
+        case 4476: .circleDashedPlus
+        case 4477: .circleDashedX
+        case 4478: .circleDivide
+        case 4479: .circleDollarSign
+        case 4480: .circleDot
+        case 4481: .circleDotDashed
+        case 4482: .circleDotted
+        case 4483: .circleDottedLetterA
+        case 4484: .circleDottedLetterB
+        case 4485: .circleDottedLetterC
+        case 4486: .circleDottedLetterD
+        case 4487: .circleDottedLetterE
+        case 4488: .circleDottedLetterF
+        case 4489: .circleDottedLetterG
+        case 4490: .circleDottedLetterH
+        case 4491: .circleDottedLetterI
+        case 4492: .circleDottedLetterJ
+        case 4493: .circleDottedLetterK
+        case 4494: .circleDottedLetterL
+        case 4495: .circleDottedLetterM
+        case 4496: .circleDottedLetterN
+        case 4497: .circleDottedLetterO
+        case 4498: .circleDottedLetterP
+        case 4499: .circleDottedLetterQ
+        default: nil
+        }
+    }
 }

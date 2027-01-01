@@ -553,4 +553,60 @@ extension PulsoIcon {
         .path("M20.425 5.299a10 10 0 0 0-16.941 9.78c.183.563.843.774 1.355.478L20.16 6.711c.512-.296.66-.973.264-1.413", motion: IconMotion(.swing, a: 8, ox: 15, oy: 21)),
         .path("M21 21H3", motion: IconMotion(.fade, ox: 12, oy: 21), fill: false),
     ])
+
+    static func icons159(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7950: .paintRoller
+        case 7951: .paintbrush
+        case 7952: .paintbrushVertical
+        case 7953: .painting
+        case 7954: .paintingAi
+        case 7955: .palette
+        case 7956: .paletteOff
+        case 7957: .pan
+        case 7958: .panda
+        case 7959: .panelBottom
+        case 7960: .panelBottomClose
+        case 7961: .panelBottomDashed
+        case 7962: .panelBottomOpen
+        case 7963: .panelBottomSplit
+        case 7964: .panelLeft
+        case 7965: .panelLeftClose
+        case 7966: .panelLeftDashed
+        case 7967: .panelLeftOpen
+        case 7968: .panelLeftRightDashed
+        case 7969: .panelRight
+        case 7970: .panelRightClose
+        case 7971: .panelRightDashed
+        case 7972: .panelRightOpen
+        case 7973: .panelTop
+        case 7974: .panelTopBottomDashed
+        case 7975: .panelTopClose
+        case 7976: .panelTopDashed
+        case 7977: .panelTopOpen
+        case 7978: .panelTopSplit
+        case 7979: .panelsLeftBottom
+        case 7980: .panelsRightBottom
+        case 7981: .panelsTopLeft
+        case 7982: .panorama
+        case 7983: .panoramaEnlarge
+        case 7984: .panoramaHorizontal
+        case 7985: .panoramaHorizontalOff
+        case 7986: .panoramaReduce
+        case 7987: .panoramaVertical
+        case 7988: .panoramaVerticalOff
+        case 7989: .pants
+        case 7990: .paperBag
+        case 7991: .paperBagOff
+        case 7992: .paperCurl
+        case 7993: .paperPlane
+        case 7994: .paperclip
+        case 7995: .paperclipHorizontal
+        case 7996: .parachute
+        case 7997: .parachuteOff
+        case 7998: .parallelogram
+        case 7999: .parasol
+        default: nil
+        }
+    }
 }

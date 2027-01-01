@@ -618,4 +618,60 @@ extension PulsoIcon {
         .path("M2.678 8.5A2 2 0 012 7V5a2 2 0 012-2h16a2 2 0 012 2v2a2 2 0 01-.676 1.499", motion: IconMotion(.slide, y: -1, a: 2, ox: 12, oy: 5.75), fill: false),
         .path("m9 21 2-14", motion: IconMotion(.press, d: 0.1, a: 0.04, ox: 12, oy: 14), role: .line),
     ])
+
+    static func icons098(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4900: .copySlash
+        case 4901: .copyX
+        case 4902: .copyleft
+        case 4903: .copyleftOff
+        case 4904: .copyrightOff
+        case 4905: .coral
+        case 4906: .cornerBottomLeft
+        case 4907: .cornerBottomRight
+        case 4908: .cornerDownLeft
+        case 4909: .cornerDownLeftDouble
+        case 4910: .cornerDownRight
+        case 4911: .cornerDownRightDouble
+        case 4912: .cornerLeftDown
+        case 4913: .cornerLeftDownDouble
+        case 4914: .cornerLeftUp
+        case 4915: .cornerLeftUpDouble
+        case 4916: .cornerRightDown
+        case 4917: .cornerRightDownDouble
+        case 4918: .cornerRightUp
+        case 4919: .cornerRightUpDouble
+        case 4920: .cornerTopLeft
+        case 4921: .cornerTopRight
+        case 4922: .cornerUpLeft
+        case 4923: .cornerUpLeftDouble
+        case 4924: .cornerUpRight
+        case 4925: .cornerUpRightDouble
+        case 4926: .cow
+        case 4927: .cowboyHat
+        case 4928: .cpu
+        case 4929: .cpu2
+        case 4930: .cpuAi
+        case 4931: .cpuOff
+        case 4932: .cpuWarning
+        case 4933: .crane
+        case 4934: .craneOff
+        case 4935: .creativeCommons
+        case 4936: .creativeCommonsBy
+        case 4937: .creativeCommonsNc
+        case 4938: .creativeCommonsNd
+        case 4939: .creativeCommonsOff
+        case 4940: .creativeCommonsSa
+        case 4941: .creativeCommonsZero
+        case 4942: .creditCard
+        case 4943: .creditCardCheck
+        case 4944: .creditCardHand
+        case 4945: .creditCardMinus
+        case 4946: .creditCardOff
+        case 4947: .creditCardPay
+        case 4948: .creditCardPlus
+        case 4949: .creditCardReader
+        default: nil
+        }
+    }
 }

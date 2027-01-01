@@ -653,4 +653,60 @@ extension PulsoIcon {
         .path("M11 12h-1a2 2 0 1 0 0 4h1", motion: IconMotion(.draw, d: 0.1), role: .line),
         .path("M14 12v4h2", motion: IconMotion(.draw, d: 0.25), role: .line),
     ])
+
+    static func icons012(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 600: .bellFilled
+        case 601: .bellFlame
+        case 602: .bellHeart
+        case 603: .bellKey
+        case 604: .bellMinus
+        case 605: .bellOff
+        case 606: .bellPause
+        case 607: .bellPin
+        case 608: .bellPlus
+        case 609: .bellQuestion
+        case 610: .bellRing
+        case 611: .bellRinging2
+        case 612: .bellSchool
+        case 613: .bellSearch
+        case 614: .bellShare
+        case 615: .bellSnooze
+        case 616: .bellSpark
+        case 617: .bellStar
+        case 618: .bellUp
+        case 619: .bellX
+        case 620: .belt
+        case 621: .beta
+        case 622: .betweenHorizontalEnd
+        case 623: .betweenHorizontalStart
+        case 624: .betweenVerticalEnd
+        case 625: .betweenVerticalStart
+        case 626: .bible
+        case 627: .bicepsFlexed
+        case 628: .bike
+        case 629: .bikeElectric
+        case 630: .bikeOff
+        case 631: .bikePin
+        case 632: .binFull
+        case 633: .binHalf
+        case 634: .binMinusIn
+        case 635: .binPlusIn
+        case 636: .binary
+        case 637: .binaryOff
+        case 638: .binaryTree
+        case 639: .binaryTree2
+        case 640: .binoculars
+        case 641: .biohazard
+        case 642: .biohazardOff
+        case 643: .bird
+        case 644: .birdhouse
+        case 645: .bitcoin
+        case 646: .bitcoinRotateOut
+        case 647: .blade
+        case 648: .bleach
+        case 649: .bleachChlorine
+        default: nil
+        }
+    }
 }

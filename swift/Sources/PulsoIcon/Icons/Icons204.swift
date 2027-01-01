@@ -612,4 +612,60 @@ extension PulsoIcon {
         .path("M12 14v-1", motion: IconMotion(.grow, d: 0.2, ox: 12, oy: 14), role: .line),
         .path("M15 14v-3", motion: IconMotion(.grow, d: 0.3, ox: 15, oy: 14), role: .line),
     ])
+
+    static func icons204(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 10200: .wash
+        case 10201: .washDry
+        case 10202: .washDry1
+        case 10203: .washDry2
+        case 10204: .washDry3
+        case 10205: .washDryA
+        case 10206: .washDryDip
+        case 10207: .washDryF
+        case 10208: .washDryFlat
+        case 10209: .washDryHang
+        case 10210: .washDryOff
+        case 10211: .washDryP
+        case 10212: .washDryShade
+        case 10213: .washDryW
+        case 10214: .washDryclean
+        case 10215: .washDrycleanOff
+        case 10216: .washEco
+        case 10217: .washGentle
+        case 10218: .washHand
+        case 10219: .washOff
+        case 10220: .washPress
+        case 10221: .washTemperature1
+        case 10222: .washTemperature2
+        case 10223: .washTemperature3
+        case 10224: .washTemperature4
+        case 10225: .washTemperature5
+        case 10226: .washTemperature6
+        case 10227: .washTumbleDry
+        case 10228: .washTumbleOff
+        case 10229: .washingMachine
+        case 10230: .watch
+        case 10231: .watchBolt
+        case 10232: .watchCancel
+        case 10233: .watchCheck
+        case 10234: .watchCode
+        case 10235: .watchCog
+        case 10236: .watchDollar
+        case 10237: .watchDown
+        case 10238: .watchExclamation
+        case 10239: .watchHeart
+        case 10240: .watchMinus
+        case 10241: .watchOff
+        case 10242: .watchPause
+        case 10243: .watchPin
+        case 10244: .watchPlus
+        case 10245: .watchQuestion
+        case 10246: .watchSearch
+        case 10247: .watchShare
+        case 10248: .watchStar
+        case 10249: .watchStats
+        default: nil
+        }
+    }
 }

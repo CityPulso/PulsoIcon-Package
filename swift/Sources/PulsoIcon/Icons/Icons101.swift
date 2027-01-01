@@ -741,4 +741,60 @@ extension PulsoIcon {
         .path("M11 21C4 21 4 18 4 18V12", fill: false),
         .path("M18 22H19.5H21M19.5 19.4286H21.8333V16H17.1666V19.4286H19.5Z", motion: IconMotion(.pop, ox: 19.5, oy: 19), fill: false),
     ])
+
+    static func icons101(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5050: .currencySolana
+        case 5051: .currencySom
+        case 5052: .currencyTaka
+        case 5053: .currencyTenge
+        case 5054: .currencyTether
+        case 5055: .currencyTezos
+        case 5056: .currencyTugrik
+        case 5057: .currencyWon
+        case 5058: .currencyXrp
+        case 5059: .currencyYenOff
+        case 5060: .currencyYuan
+        case 5061: .currencyZcash
+        case 5062: .currencyZloty
+        case 5063: .cursorOff
+        case 5064: .curtain
+        case 5065: .curveArray
+        case 5066: .customs
+        case 5067: .cycling
+        case 5068: .cylinder
+        case 5069: .cylinderOff
+        case 5070: .cylinderPlus
+        case 5071: .dam
+        case 5072: .dashFlag
+        case 5073: .dashboard
+        case 5074: .dashboardDots
+        case 5075: .dashboardOff
+        case 5076: .dataTransferCheck
+        case 5077: .dataTransferDown
+        case 5078: .dataTransferUp
+        case 5079: .dataTransferWarning
+        case 5080: .database
+        case 5081: .databaseAi
+        case 5082: .databaseArrowDown
+        case 5083: .databaseArrowUp
+        case 5084: .databaseBackup
+        case 5085: .databaseBolt
+        case 5086: .databaseCancel
+        case 5087: .databaseCheck
+        case 5088: .databaseCode
+        case 5089: .databaseCog
+        case 5090: .databaseDollar
+        case 5091: .databaseDown
+        case 5092: .databaseEdit
+        case 5093: .databaseExclamation
+        case 5094: .databaseExport
+        case 5095: .databaseHeart
+        case 5096: .databaseImport
+        case 5097: .databaseLeak
+        case 5098: .databaseMinus
+        case 5099: .databaseMonitor
+        default: nil
+        }
+    }
 }

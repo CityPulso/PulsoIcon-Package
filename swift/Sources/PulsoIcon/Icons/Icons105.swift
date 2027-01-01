@@ -673,4 +673,60 @@ extension PulsoIcon {
         .path("M15 9h.01", motion: IconMotion(.pop, d: 0.2, ox: 15.005, oy: 9), role: .line),
         .path("M9 15h.01", motion: IconMotion(.pop, d: 0.28, ox: 9.005, oy: 15), role: .line),
     ])
+
+    static func icons105(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5250: .deviceWatchSpark
+        case 5251: .deviceWorkstation
+        case 5252: .devices
+        case 5253: .devices2
+        case 5254: .devicesBolt
+        case 5255: .devicesCancel
+        case 5256: .devicesCheck
+        case 5257: .devicesCode
+        case 5258: .devicesCog
+        case 5259: .devicesDollar
+        case 5260: .devicesDown
+        case 5261: .devicesExclamation
+        case 5262: .devicesFlame
+        case 5263: .devicesHeart
+        case 5264: .devicesKey
+        case 5265: .devicesMinus
+        case 5266: .devicesOff
+        case 5267: .devicesPause
+        case 5268: .devicesPc
+        case 5269: .devicesPcOff
+        case 5270: .devicesPin
+        case 5271: .devicesPlus
+        case 5272: .devicesQuestion
+        case 5273: .devicesSearch
+        case 5274: .devicesShare
+        case 5275: .devicesSpark
+        case 5276: .devicesStar
+        case 5277: .devicesUp
+        case 5278: .devicesX
+        case 5279: .dewPoint
+        case 5280: .diabolo
+        case 5281: .diaboloOff
+        case 5282: .diaboloPlus
+        case 5283: .diagramFlowHorizontal
+        case 5284: .diagramFlowVertical
+        case 5285: .dialpad
+        case 5286: .dialpadOff
+        case 5287: .diameter
+        case 5288: .diamond
+        case 5289: .diamondExclamationPoint
+        case 5290: .diamondInfo
+        case 5291: .diamondMinus
+        case 5292: .diamondOff
+        case 5293: .diamondPercent
+        case 5294: .diamondPlus
+        case 5295: .diamonds
+        case 5296: .diamondsFour
+        case 5297: .diaper
+        case 5298: .dice1
+        case 5299: .dice2
+        default: nil
+        }
+    }
 }

@@ -635,4 +635,60 @@ extension PulsoIcon {
         .rect(15, 5, 4, 12, rx: 1, ry: 1, motion: IconMotion(.grow, d: 0.1, ox: 17, oy: 17)),
         .rect(7, 8, 4, 9, rx: 1, ry: 1, motion: IconMotion(.grow, ox: 9, oy: 17)),
     ])
+
+    static func icons085(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4250: .cave
+        case 4251: .cctv
+        case 4252: .cctvOff
+        case 4253: .ce
+        case 4254: .ceOff
+        case 4255: .cell
+        case 4256: .cellSignal1
+        case 4257: .cellSignal2
+        case 4258: .cellSignal3
+        case 4259: .cellSignal4
+        case 4260: .cellSignal5
+        case 4261: .cellSignalOff
+        case 4262: .cellSignalX
+        case 4263: .cellar
+        case 4264: .cellphone
+        case 4265: .centerAlign
+        case 4266: .certificate
+        case 4267: .certificate2
+        case 4268: .certificate2Off
+        case 4269: .certificateOff
+        case 4270: .chair
+        case 4271: .chairDirector
+        case 4272: .chalkboard
+        case 4273: .chalkboardOff
+        case 4274: .chalkboardTeacher
+        case 4275: .chargingPile
+        case 4276: .chartArcs
+        case 4277: .chartArcs3
+        case 4278: .chartArea
+        case 4279: .chartAreaLine
+        case 4280: .chartArrows
+        case 4281: .chartArrowsVertical
+        case 4282: .chartBar
+        case 4283: .chartBarBig
+        case 4284: .chartBarDecreasing
+        case 4285: .chartBarIncreasing
+        case 4286: .chartBarOff
+        case 4287: .chartBarPopular
+        case 4288: .chartBarStacked
+        case 4289: .chartBellCurve
+        case 4290: .chartBubble
+        case 4291: .chartCandlestick
+        case 4292: .chartCircles
+        case 4293: .chartCohort
+        case 4294: .chartColumn
+        case 4295: .chartColumnBig
+        case 4296: .chartColumnDecreasing
+        case 4297: .chartColumnGrouped
+        case 4298: .chartColumnIncreasing
+        case 4299: .chartColumnStacked
+        default: nil
+        }
+    }
 }

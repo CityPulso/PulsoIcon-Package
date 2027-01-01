@@ -487,4 +487,60 @@ extension PulsoIcon {
         .path("M16 19h6", motion: IconMotion(.spin, d: 0.15, a: 180, ox: 19, oy: 19), fill: false),
         .path("M19 16v6", motion: IconMotion(.spin, d: 0.15, a: 180, ox: 19, oy: 19), fill: false),
     ])
+
+    static func icons128(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6400: .hexagon3d
+        case 6401: .hexagonAsterisk
+        case 6402: .hexagonDice
+        case 6403: .hexagonLetterA
+        case 6404: .hexagonLetterB
+        case 6405: .hexagonLetterC
+        case 6406: .hexagonLetterD
+        case 6407: .hexagonLetterE
+        case 6408: .hexagonLetterF
+        case 6409: .hexagonLetterG
+        case 6410: .hexagonLetterH
+        case 6411: .hexagonLetterI
+        case 6412: .hexagonLetterJ
+        case 6413: .hexagonLetterK
+        case 6414: .hexagonLetterL
+        case 6415: .hexagonLetterM
+        case 6416: .hexagonLetterN
+        case 6417: .hexagonLetterO
+        case 6418: .hexagonLetterP
+        case 6419: .hexagonLetterQ
+        case 6420: .hexagonLetterR
+        case 6421: .hexagonLetterS
+        case 6422: .hexagonLetterT
+        case 6423: .hexagonLetterU
+        case 6424: .hexagonLetterV
+        case 6425: .hexagonLetterW
+        case 6426: .hexagonLetterX
+        case 6427: .hexagonLetterY
+        case 6428: .hexagonLetterZ
+        case 6429: .hexagonMinus
+        case 6430: .hexagonMinus2
+        case 6431: .hexagonNumber0
+        case 6432: .hexagonNumber1
+        case 6433: .hexagonNumber2
+        case 6434: .hexagonNumber3
+        case 6435: .hexagonNumber4
+        case 6436: .hexagonNumber5
+        case 6437: .hexagonNumber6
+        case 6438: .hexagonNumber7
+        case 6439: .hexagonNumber8
+        case 6440: .hexagonNumber9
+        case 6441: .hexagonOff
+        case 6442: .hexagonPlus
+        case 6443: .hexagonPlus2
+        case 6444: .hexagonalPrism
+        case 6445: .hexagonalPrismOff
+        case 6446: .hexagonalPrismPlus
+        case 6447: .hexagonalPyramid
+        case 6448: .hexagonalPyramidOff
+        case 6449: .hexagonalPyramidPlus
+        default: nil
+        }
+    }
 }

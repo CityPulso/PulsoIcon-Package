@@ -741,4 +741,60 @@ extension PulsoIcon {
         .path("M19 4L 22 7", motion: IconMotion(.fold, ox: 19, oy: 12), fill: false),
         .path("M19 4L 16 7", motion: IconMotion(.fold, ox: 19, oy: 12), fill: false),
     ])
+
+    static func icons181(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9050: .smartphoneCamera
+        case 9051: .smartphoneCancel
+        case 9052: .smartphoneCharging
+        case 9053: .smartphoneCheck
+        case 9054: .smartphoneCode
+        case 9055: .smartphoneCog
+        case 9056: .smartphoneDollar
+        case 9057: .smartphoneDown
+        case 9058: .smartphoneExclamation
+        case 9059: .smartphoneHeart
+        case 9060: .smartphoneHotspot
+        case 9061: .smartphoneLock
+        case 9062: .smartphoneMessage
+        case 9063: .smartphoneMinus
+        case 9064: .smartphoneNfc
+        case 9065: .smartphoneOff
+        case 9066: .smartphonePause
+        case 9067: .smartphonePin
+        case 9068: .smartphonePlus
+        case 9069: .smartphoneQuestion
+        case 9070: .smartphoneRestore
+        case 9071: .smartphoneRotated
+        case 9072: .smartphoneSearch
+        case 9073: .smartphoneShare
+        case 9074: .smartphoneSpeaker
+        case 9075: .smartphoneStar
+        case 9076: .smartphoneUp
+        case 9077: .smartphoneUserRound
+        case 9078: .smartphoneX
+        case 9079: .snail
+        case 9080: .snowboarding
+        case 9081: .snowflake
+        case 9082: .snowflakeOff
+        case 9083: .snowflakeSun
+        case 9084: .snowman
+        case 9085: .soap
+        case 9086: .soapDispenserDroplet
+        case 9087: .soccerBall
+        case 9088: .soccerField
+        case 9089: .social
+        case 9090: .socialOff
+        case 9091: .sock
+        case 9092: .sofa
+        case 9093: .sofaOff
+        case 9094: .soil
+        case 9095: .solarElectricity
+        case 9096: .solarPanel
+        case 9097: .solarPanel2
+        case 9098: .solarRoof
+        case 9099: .sort
+        default: nil
+        }
+    }
 }

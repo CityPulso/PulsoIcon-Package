@@ -618,4 +618,60 @@ extension PulsoIcon {
         .path("M15 7v4", role: .line),
         .path("M18 22l3.35 -3.284a2.143 2.143 0 0 0 .005 -3.071a2.242 2.242 0 0 0 -3.129 -.006l-.224 .22l-.223 -.22a2.242 2.242 0 0 0 -3.128 -.006a2.143 2.143 0 0 0 -.006 3.071l3.355 3.296", motion: IconMotion(.beat, ox: 18, oy: 18.5)),
     ])
+
+    static func icons143(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7150: .mailDollar
+        case 7151: .mailDot
+        case 7152: .mailDown
+        case 7153: .mailExclamation
+        case 7154: .mailFast
+        case 7155: .mailFilled
+        case 7156: .mailFlame
+        case 7157: .mailForward
+        case 7158: .mailHeart
+        case 7159: .mailIn
+        case 7160: .mailKey
+        case 7161: .mailLock
+        case 7162: .mailMinus
+        case 7163: .mailOff
+        case 7164: .mailOpen
+        case 7165: .mailOut
+        case 7166: .mailPause
+        case 7167: .mailPen
+        case 7168: .mailPin
+        case 7169: .mailPlus
+        case 7170: .mailQuestionMark
+        case 7171: .mailSearch
+        case 7172: .mailShare
+        case 7173: .mailSpark
+        case 7174: .mailStar
+        case 7175: .mailUp
+        case 7176: .mailVolume
+        case 7177: .mailWarning
+        case 7178: .mailX
+        case 7179: .mailbox
+        case 7180: .mailboxOff
+        case 7181: .mails
+        case 7182: .man
+        case 7183: .manaBar
+        case 7184: .mango
+        case 7185: .manualGearbox
+        case 7186: .map
+        case 7187: .map2
+        case 7188: .mapBolt
+        case 7189: .mapCancel
+        case 7190: .mapCheck
+        case 7191: .mapCode
+        case 7192: .mapCog
+        case 7193: .mapDiscount
+        case 7194: .mapDollar
+        case 7195: .mapDown
+        case 7196: .mapEast
+        case 7197: .mapExclamation
+        case 7198: .mapFlame
+        case 7199: .mapHeart
+        default: nil
+        }
+    }
 }

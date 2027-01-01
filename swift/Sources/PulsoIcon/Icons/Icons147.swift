@@ -648,4 +648,60 @@ extension PulsoIcon {
         .path("M3.721 6.391a10 10 0 0 1 2.7-2.69", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12), fill: false),
         .path("m6.163 21.117-2.906.85a1 1 0 0 1-1.236-1.169l.965-2.98", motion: IconMotion(.spin, a: 90, ox: 12, oy: 12), fill: false),
     ])
+
+    static func icons147(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7350: .melon
+        case 7351: .memberOf
+        case 7352: .memoryStick
+        case 7353: .menorah
+        case 7354: .menu
+        case 7355: .menu3
+        case 7356: .menu4
+        case 7357: .menuDeep
+        case 7358: .menuOrder
+        case 7359: .menuScale
+        case 7360: .mercury
+        case 7361: .merge
+        case 7362: .mesh
+        case 7363: .message2
+        case 7364: .message2Ai
+        case 7365: .message2Bolt
+        case 7366: .message2Cancel
+        case 7367: .message2Check
+        case 7368: .message2Code
+        case 7369: .message2Cog
+        case 7370: .message2Dollar
+        case 7371: .message2Down
+        case 7372: .message2Exclamation
+        case 7373: .message2Flame
+        case 7374: .message2Heart
+        case 7375: .message2Key
+        case 7376: .message2Minus
+        case 7377: .message2Off
+        case 7378: .message2Pause
+        case 7379: .message2Pin
+        case 7380: .message2Plus
+        case 7381: .message2Question
+        case 7382: .message2Search
+        case 7383: .message2Share
+        case 7384: .message2Spark
+        case 7385: .message2Sparkle
+        case 7386: .message2Star
+        case 7387: .message2Up
+        case 7388: .message2X
+        case 7389: .messageAi
+        case 7390: .messageBolt
+        case 7391: .messageCancel
+        case 7392: .messageCheck
+        case 7393: .messageCircle
+        case 7394: .messageCircleBolt
+        case 7395: .messageCircleCancel
+        case 7396: .messageCircleCheck
+        case 7397: .messageCircleCode
+        case 7398: .messageCircleCog
+        case 7399: .messageCircleDashed
+        default: nil
+        }
+    }
 }

@@ -641,4 +641,60 @@ extension PulsoIcon {
         .circle(19.07, 19.07, 1.5, motion: IconMotion(.pop, d: 0.25, ox: 19.07, oy: 19.07)),
         .circle(4.93, 19.07, 1.5, motion: IconMotion(.pop, d: 0.25, ox: 4.93, oy: 19.07)),
     ])
+
+    static func icons044(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2200: .brandJinja
+        case 2201: .brandJio
+        case 2202: .brandJira
+        case 2203: .brandJitpack
+        case 2204: .brandJitsi
+        case 2205: .brandJohnDeere
+        case 2206: .brandJoomla
+        case 2207: .brandJordan
+        case 2208: .brandJouav
+        case 2209: .brandJovian
+        case 2210: .brandJquery
+        case 2211: .brandJrGroup
+        case 2212: .brandJsdelivr
+        case 2213: .brandJsfiddle
+        case 2214: .brandJson
+        case 2215: .brandJsonWebTokens
+        case 2216: .brandJsr
+        case 2217: .brandJss
+        case 2218: .brandJuce
+        case 2219: .brandJuejin
+        case 2220: .brandJuke
+        case 2221: .brandJulia
+        case 2222: .brandJuniperNetworks
+        case 2223: .brandJupyter
+        case 2224: .brandJust
+        case 2225: .brandJustEat
+        case 2226: .brandK3s
+        case 2227: .brandK6
+        case 2228: .brandKakao
+        case 2229: .brandKakaoTalk
+        case 2230: .brandKaliLinux
+        case 2231: .brandKando
+        case 2232: .brandKarakeep
+        case 2233: .brandKarlsruherVerkehrsverbund
+        case 2234: .brandKasaSmart
+        case 2235: .brandKashflow
+        case 2236: .brandKaspersky
+        case 2237: .brandKatana
+        case 2238: .brandKbin
+        case 2239: .brandKde
+        case 2240: .brandKdeNeon
+        case 2241: .brandKdePlasma
+        case 2242: .brandKdenlive
+        case 2243: .brandKeepassxc
+        case 2244: .brandKeeweb
+        case 2245: .brandKenmei
+        case 2246: .brandKentico
+        case 2247: .brandKeploy
+        case 2248: .brandKeybase
+        case 2249: .brandKeycdn
+        default: nil
+        }
+    }
 }

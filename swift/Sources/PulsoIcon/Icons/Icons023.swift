@@ -576,4 +576,60 @@ extension PulsoIcon {
         .path("M7 12h14", motion: IconMotion(.slide, d: 0.06, x: 1, a: 1.5), fill: false),
         .path("M3 20h8c4 0 7.5-3 10-8", motion: IconMotion(.slide, d: 0.12, x: 1, a: 1.5), fill: false),
     ])
+
+    static func icons023(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1150: .brandBeijingSubway
+        case 1151: .brandBem
+        case 1152: .brandBentley
+        case 1153: .brandBento
+        case 1154: .brandBentobox
+        case 1155: .brandBentoml
+        case 1156: .brandBereal
+        case 1157: .brandBetfair
+        case 1158: .brandBetterAuth
+        case 1159: .brandBetterStack
+        case 1160: .brandBetterdiscord
+        case 1161: .brandBevy
+        case 1162: .brandBigCartel
+        case 1163: .brandBigbasket
+        case 1164: .brandBilibili
+        case 1165: .brandBim
+        case 1166: .brandBinance
+        case 1167: .brandBing
+        case 1168: .brandBioLink
+        case 1169: .brandBiome
+        case 1170: .brandBisecthosting
+        case 1171: .brandBit
+        case 1172: .brandBitbucket
+        case 1173: .brandBitcomet
+        case 1174: .brandBitrise
+        case 1175: .brandBitsy
+        case 1176: .brandBittorrent
+        case 1177: .brandBitwarden
+        case 1178: .brandBitwig
+        case 1179: .brandBlackberry
+        case 1180: .brandBlackmagicDesign
+        case 1181: .brandBlazemeter
+        case 1182: .brandBlazor
+        case 1183: .brandBlender
+        case 1184: .brandBlibli
+        case 1185: .brandBlockbench
+        case 1186: .brandBlockchainCom
+        case 1187: .brandBlogger
+        case 1188: .brandBlueprint
+        case 1189: .brandBluesky
+        case 1190: .brandBluesound
+        case 1191: .brandBmcSoftware
+        case 1192: .brandBmw
+        case 1193: .brandBnbChain
+        case 1194: .brandBoardgamegeek
+        case 1195: .brandBoat
+        case 1196: .brandBoehringerIngelheim
+        case 1197: .brandBoeing
+        case 1198: .brandBohemiaInteractive
+        case 1199: .brandBombardier
+        default: nil
+        }
+    }
 }

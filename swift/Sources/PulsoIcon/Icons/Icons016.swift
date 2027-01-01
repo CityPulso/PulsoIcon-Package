@@ -859,4 +859,60 @@ extension PulsoIcon {
         .path("M14 22C12.8954 22 12 21.1046 12 20", fill: false),
         .path("M18.6667 16L17 19H21L19.3333 22", motion: IconMotion(.flicker), fill: false),
     ])
+
+    static func icons016(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 800: .box3dThreePoints
+        case 801: .boxAlignBottom
+        case 802: .boxAlignBottomLeft
+        case 803: .boxAlignBottomRight
+        case 804: .boxAlignLeft
+        case 805: .boxAlignRight
+        case 806: .boxAlignTop
+        case 807: .boxAlignTopLeft
+        case 808: .boxAlignTopRight
+        case 809: .boxArrowDown
+        case 810: .boxArrowUp
+        case 811: .boxIso
+        case 812: .boxMargin
+        case 813: .boxModel
+        case 814: .boxModel2
+        case 815: .boxModel2Off
+        case 816: .boxModelOff
+        case 817: .boxMultiple
+        case 818: .boxMultiple0
+        case 819: .boxMultiple1
+        case 820: .boxMultiple2
+        case 821: .boxMultiple3
+        case 822: .boxMultiple4
+        case 823: .boxMultiple5
+        case 824: .boxMultiple6
+        case 825: .boxMultiple7
+        case 826: .boxMultiple8
+        case 827: .boxMultiple9
+        case 828: .boxOff
+        case 829: .boxPadding
+        case 830: .boxShapes
+        case 831: .boxes
+        case 832: .boxesLinked
+        case 833: .boxingGlove
+        case 834: .braces
+        case 835: .bracesIf
+        case 836: .bracesOff
+        case 837: .brackets
+        case 838: .bracketsAngle
+        case 839: .bracketsAngleOff
+        case 840: .bracketsContain
+        case 841: .bracketsContainEnd
+        case 842: .bracketsContainStart
+        case 843: .bracketsOff
+        case 844: .braille
+        case 845: .brain
+        case 846: .brainAi
+        case 847: .brainCircuit
+        case 848: .brainCog
+        case 849: .brainElectricity
+        default: nil
+        }
+    }
 }

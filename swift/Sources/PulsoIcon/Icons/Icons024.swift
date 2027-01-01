@@ -557,4 +557,60 @@ extension PulsoIcon {
         .path("M13.5 12h 4", motion: IconMotion(.pop, d: 0.35, ox: 15.5, oy: 12), fill: false),
         .path("M15.5 10v 4", motion: IconMotion(.pop, d: 0.35, ox: 15.5, oy: 12), fill: false),
     ])
+
+    static func icons024(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1200: .brandBookbub
+        case 1201: .brandBooking
+        case 1202: .brandBookmeter
+        case 1203: .brandBookmyshow
+        case 1204: .brandBookstack
+        case 1205: .brandBoost
+        case 1206: .brandBoosty
+        case 1207: .brandBootstrap
+        case 1208: .brandBorgbackup
+        case 1209: .brandBosch
+        case 1210: .brandBose
+        case 1211: .brandBotbleCms
+        case 1212: .brandBower
+        case 1213: .brandBox
+        case 1214: .brandBoxySvg
+        case 1215: .brandBraintrust
+        case 1216: .brandBrandfolder
+        case 1217: .brandBrave
+        case 1218: .brandBreaker
+        case 1219: .brandBrex
+        case 1220: .brandBritishAirways
+        case 1221: .brandBruno
+        case 1222: .brandBsd
+        case 1223: .brandBspwm
+        case 1224: .brandBt
+        case 1225: .brandBuddy
+        case 1226: .brandBudibase
+        case 1227: .brandBuffer
+        case 1228: .brandBugatti
+        case 1229: .brandBuhl
+        case 1230: .brandBuildkite
+        case 1231: .brandBuiltbybit
+        case 1232: .brandBukalapak
+        case 1233: .brandBulma
+        case 1234: .brandBumble
+        case 1235: .brandBun
+        case 1236: .brandBungie
+        case 1237: .brandBunnyNet
+        case 1238: .brandBunpo
+        case 1239: .brandBunq
+        case 1240: .brandBurgerKing
+        case 1241: .brandBurpSuite
+        case 1242: .brandBurton
+        case 1243: .brandBuyMeACoffee
+        case 1244: .brandBuysellads
+        case 1245: .brandBuzzfeed
+        case 1246: .brandBvg
+        case 1247: .brandBytedance
+        case 1248: .brandCPlusPlus
+        case 1249: .brandCPlusPlusBuilder
+        default: nil
+        }
+    }
 }

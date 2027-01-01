@@ -639,4 +639,60 @@ extension PulsoIcon {
         .path("M19 16v3", motion: IconMotion(.draw, d: 0.05), fill: false),
         .path("M19 22v.01", motion: IconMotion(.pop, d: 0.3, ox: 19, oy: 22), fill: false),
     ])
+
+    static func icons011(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 550: .batteryPlusVertical
+        case 551: .batteryShare
+        case 552: .batterySpark
+        case 553: .batteryVertical
+        case 554: .batteryVertical1
+        case 555: .batteryVertical2
+        case 556: .batteryVertical3
+        case 557: .batteryVertical4
+        case 558: .batteryVerticalCharging
+        case 559: .batteryVerticalCharging2
+        case 560: .batteryVerticalEco
+        case 561: .batteryVerticalExclamation
+        case 562: .batteryVerticalOff
+        case 563: .batteryWarning
+        case 564: .bbq
+        case 565: .beach
+        case 566: .beachBag
+        case 567: .beachBall
+        case 568: .beachOff
+        case 569: .beaker
+        case 570: .bean
+        case 571: .beanOff
+        case 572: .beanie
+        case 573: .bear
+        case 574: .bearSmile
+        case 575: .bed
+        case 576: .bedDouble
+        case 577: .bedFlat
+        case 578: .bedOff
+        case 579: .bedPin
+        case 580: .bedReady
+        case 581: .bedSingle
+        case 582: .bee
+        case 583: .beef
+        case 584: .beefOff
+        case 585: .beer
+        case 586: .beerBottle
+        case 587: .beerOff
+        case 588: .belarusianRuble
+        case 589: .bell
+        case 590: .bellBolt
+        case 591: .bellCancel
+        case 592: .bellCheck
+        case 593: .bellCode
+        case 594: .bellCog
+        case 595: .bellDollar
+        case 596: .bellDot
+        case 597: .bellDown
+        case 598: .bellElectric
+        case 599: .bellExclamation
+        default: nil
+        }
+    }
 }

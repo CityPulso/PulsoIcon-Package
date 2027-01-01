@@ -464,4 +464,60 @@ extension PulsoIcon {
         .path("M9 9h.01", motion: IconMotion(.pop, d: 0.2, ox: 9.005, oy: 9), role: .line),
         .path("M15 15h.01", motion: IconMotion(.pop, d: 0.3, ox: 15.005, oy: 15), role: .line),
     ])
+
+    static func icons185(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9250: .squareLetterG
+        case 9251: .squareLetterH
+        case 9252: .squareLetterI
+        case 9253: .squareLetterJ
+        case 9254: .squareLetterK
+        case 9255: .squareLetterL
+        case 9256: .squareLetterM
+        case 9257: .squareLetterN
+        case 9258: .squareLetterO
+        case 9259: .squareLetterP
+        case 9260: .squareLetterPOff
+        case 9261: .squareLetterQ
+        case 9262: .squareLetterR
+        case 9263: .squareLetterS
+        case 9264: .squareLetterT
+        case 9265: .squareLetterU
+        case 9266: .squareLetterV
+        case 9267: .squareLetterW
+        case 9268: .squareLetterX
+        case 9269: .squareLetterY
+        case 9270: .squareLetterZ
+        case 9271: .squareLibrary
+        case 9272: .squareMaximize2
+        case 9273: .squareMenu
+        case 9274: .squareMinus
+        case 9275: .squareMinus2
+        case 9276: .squareMousePointer
+        case 9277: .squareMoveHorizontal
+        case 9278: .squareMoveVertical
+        case 9279: .squareNumber0
+        case 9280: .squareNumber1
+        case 9281: .squareNumber2
+        case 9282: .squareNumber3
+        case 9283: .squareNumber4
+        case 9284: .squareNumber5
+        case 9285: .squareNumber6
+        case 9286: .squareNumber7
+        case 9287: .squareNumber8
+        case 9288: .squareNumber9
+        case 9289: .squareOff
+        case 9290: .squarePadding
+        case 9291: .squarePaddingBottom
+        case 9292: .squarePaddingHorizontal
+        case 9293: .squarePaddingLeft
+        case 9294: .squarePaddingRight
+        case 9295: .squarePaddingTop
+        case 9296: .squarePaddingVertical
+        case 9297: .squarePause
+        case 9298: .squarePen
+        case 9299: .squarePercent
+        default: nil
+        }
+    }
 }

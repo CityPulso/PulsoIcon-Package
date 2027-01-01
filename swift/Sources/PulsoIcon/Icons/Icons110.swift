@@ -666,4 +666,60 @@ extension PulsoIcon {
         .path("M11.192 17.966c-3.242 -.28 -5.972 -2.269 -8.192 -5.966c2.4 -4 5.4 -6 9 -6c3.326 0 6.14 1.707 8.442 5.122L11.192 11.122Z"),
         .path("M18.42 15.61a2.1 2.1 0 0 1 2.97 2.97l-3.39 3.42h-3v-3l3.42 -3.39", motion: IconMotion(.tilt, a: 10, ox: 16, oy: 20)),
     ])
+
+    static func icons110(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5500: .eraserOff
+        case 5501: .error404
+        case 5502: .error404Off
+        case 5503: .escalator
+        case 5504: .escalatorDown
+        case 5505: .escalatorUp
+        case 5506: .ethereumRotateOut
+        case 5507: .ethernetPort
+        case 5508: .euro
+        case 5509: .euroSquare
+        case 5510: .evChargeAlt
+        case 5511: .evCharger
+        case 5512: .evTag
+        case 5513: .exam
+        case 5514: .exchange
+        case 5515: .exchangeChart
+        case 5516: .exchangeDollar
+        case 5517: .exchangeOff
+        case 5518: .exchangeYuan
+        case 5519: .exclamationMark
+        case 5520: .exclamationMarkOff
+        case 5521: .exerciseBall
+        case 5522: .expand
+        case 5523: .expandLines
+        case 5524: .explicit
+        case 5525: .explicitOff
+        case 5526: .exposure
+        case 5527: .exposure0
+        case 5528: .exposureMinus1
+        case 5529: .exposureMinus2
+        case 5530: .exposureOff
+        case 5531: .exposurePlus1
+        case 5532: .exposurePlus2
+        case 5533: .externalLink
+        case 5534: .externalLinkOff
+        case 5535: .extrude
+        case 5536: .eye
+        case 5537: .eyeBitcoin
+        case 5538: .eyeBolt
+        case 5539: .eyeCancel
+        case 5540: .eyeCheck
+        case 5541: .eyeClosed
+        case 5542: .eyeCode
+        case 5543: .eyeCog
+        case 5544: .eyeDashed
+        case 5545: .eyeDiscount
+        case 5546: .eyeDollar
+        case 5547: .eyeDotted
+        case 5548: .eyeDown
+        case 5549: .eyeEdit
+        default: nil
+        }
+    }
 }

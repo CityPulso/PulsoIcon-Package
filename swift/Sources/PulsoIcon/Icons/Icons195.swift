@@ -768,4 +768,60 @@ extension PulsoIcon {
         .path("M16 12l5 5l-4 4l-5 -5", motion: IconMotion(.tilt, d: 0.15, a: -8, ox: 5, oy: 5)),
         .path("M16 17l-1.5 1.5", motion: IconMotion(.tilt, d: 0.15, a: -8, ox: 5, oy: 5), role: .line),
     ])
+
+    static func icons195(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9750: .ticketOff
+        case 9751: .ticketPercent
+        case 9752: .ticketPlus
+        case 9753: .ticketSlash
+        case 9754: .ticketX
+        case 9755: .tickets
+        case 9756: .ticketsPlane
+        case 9757: .tie
+        case 9758: .tifFormat
+        case 9759: .tiffFormat
+        case 9760: .tilde
+        case 9761: .tiltShift
+        case 9762: .tiltShiftOff
+        case 9763: .timeDuration0
+        case 9764: .timeDuration10
+        case 9765: .timeDuration15
+        case 9766: .timeDuration30
+        case 9767: .timeDuration45
+        case 9768: .timeDuration5
+        case 9769: .timeDuration60
+        case 9770: .timeDuration90
+        case 9771: .timeDurationOff
+        case 9772: .timeline
+        case 9773: .timelineEvent
+        case 9774: .timelineEventExclamation
+        case 9775: .timelineEventMinus
+        case 9776: .timelineEventPlus
+        case 9777: .timelineEventText
+        case 9778: .timelineEventX
+        case 9779: .timer
+        case 9780: .timerBolt
+        case 9781: .timerOff
+        case 9782: .timerReset
+        case 9783: .timezone
+        case 9784: .tipJar
+        case 9785: .tipJarEuro
+        case 9786: .tipJarPound
+        case 9787: .tir
+        case 9788: .tire
+        case 9789: .toaster
+        case 9790: .toggleLeft
+        case 9791: .toggleRight
+        case 9792: .toilet
+        case 9793: .toiletPaper
+        case 9794: .toiletPaperOff
+        case 9795: .tombstone
+        case 9796: .toml
+        case 9797: .toolCase
+        case 9798: .toolbox
+        case 9799: .tools
+        default: nil
+        }
+    }
 }

@@ -673,4 +673,60 @@ extension PulsoIcon {
         .path("M15.97 17.25l1.3 .75", motion: IconMotion(.spin, a: 180, ox: 19, oy: 19), fill: false),
         .path("M20.733 20l1.3 .75", motion: IconMotion(.spin, a: 180, ox: 19, oy: 19), fill: false),
     ])
+
+    static func icons142(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7100: .lockers
+        case 7101: .loft3d
+        case 7102: .log
+        case 7103: .logIn
+        case 7104: .logNoAccess
+        case 7105: .logOut
+        case 7106: .logicAnd
+        case 7107: .logicBuffer
+        case 7108: .logicNand
+        case 7109: .logicNor
+        case 7110: .logicNot
+        case 7111: .logicOr
+        case 7112: .logicXnor
+        case 7113: .logicXor
+        case 7114: .login2
+        case 7115: .logout2
+        case 7116: .logs
+        case 7117: .lollipop
+        case 7118: .lollipopOff
+        case 7119: .loop
+        case 7120: .lotOfCash
+        case 7121: .luggage
+        case 7122: .luggageCart
+        case 7123: .luggageLock
+        case 7124: .luggageOff
+        case 7125: .lullaby
+        case 7126: .lunarNode
+        case 7127: .lungs
+        case 7128: .lungsOff
+        case 7129: .macControlKey
+        case 7130: .macDock
+        case 7131: .macOptionKey
+        case 7132: .macOsWindow
+        case 7133: .macro
+        case 7134: .macroOff
+        case 7135: .magnet
+        case 7136: .magnetEnergy
+        case 7137: .magnetOff
+        case 7138: .magnetStraight
+        case 7139: .magnetic
+        case 7140: .mail
+        case 7141: .mailAi
+        case 7142: .mailBadge
+        case 7143: .mailBitcoin
+        case 7144: .mailBolt
+        case 7145: .mailCancel
+        case 7146: .mailCheck
+        case 7147: .mailClock
+        case 7148: .mailCode
+        case 7149: .mailCog
+        default: nil
+        }
+    }
 }

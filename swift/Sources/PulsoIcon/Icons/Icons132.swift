@@ -605,4 +605,60 @@ extension PulsoIcon {
         .path("M12 21a9 9 0 1 1 0 -18a9 9 0 0 1 0 18"),
         .path("M18 12a6 6 0 0 1 -6 6", motion: IconMotion(.draw, d: 0.1), role: .line),
     ])
+
+    static func icons132(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6600: .imageGeneration
+        case 6601: .imageHeart
+        case 6602: .imageHexagon
+        case 6603: .imageInPicture
+        case 6604: .imageMinus
+        case 6605: .imageOff
+        case 6606: .imagePause
+        case 6607: .imagePentagon
+        case 6608: .imagePin
+        case 6609: .imagePlay
+        case 6610: .imagePlus
+        case 6611: .imageQuestion
+        case 6612: .imageScan
+        case 6613: .imageSearch
+        case 6614: .imageSensor
+        case 6615: .imageSensor2
+        case 6616: .imageSensor3
+        case 6617: .imageShare
+        case 6618: .imageShield
+        case 6619: .imageSpark
+        case 6620: .imageSquareRounded
+        case 6621: .imageStar
+        case 6622: .imageUp
+        case 6623: .imageUpscale
+        case 6624: .imageVideo
+        case 6625: .imageX
+        case 6626: .images
+        case 6627: .imagesHeart
+        case 6628: .imagesUp
+        case 6629: .`import`
+        case 6630: .inbox
+        case 6631: .inboxArrowDown
+        case 6632: .inboxArrowUp
+        case 6633: .inboxOff
+        case 6634: .inclination
+        case 6635: .indianRupee
+        case 6636: .infinity
+        case 6637: .infinity2
+        case 6638: .infinityOff
+        case 6639: .info
+        case 6640: .infoHexagon
+        case 6641: .infoOctagon
+        case 6642: .infoOff
+        case 6643: .infoSmall
+        case 6644: .infoSquareRounded
+        case 6645: .infoTriangle
+        case 6646: .inkBottle
+        case 6647: .innerShadowBottom
+        case 6648: .innerShadowBottomLeft
+        case 6649: .innerShadowBottomRight
+        default: nil
+        }
+    }
 }

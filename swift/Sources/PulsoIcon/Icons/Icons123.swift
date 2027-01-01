@@ -787,4 +787,60 @@ extension PulsoIcon {
         .path("M16 22l5 -5", motion: IconMotion(.slide, d: 0.1, x: 1, y: -1, a: 2), fill: false),
         .path("M21 21.5v-4.5h-4.5", motion: IconMotion(.slide, d: 0.1, x: 1, y: -1, a: 2), fill: false),
     ])
+
+    static func icons123(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6150: .gitMergeAi
+        case 6151: .gitMergeConflict
+        case 6152: .gitMergeQueue
+        case 6153: .gitPullRequest
+        case 6154: .gitPullRequestArrow
+        case 6155: .gitPullRequestClosed
+        case 6156: .gitPullRequestClosedAi
+        case 6157: .gitPullRequestConflict
+        case 6158: .gitPullRequestCreate
+        case 6159: .gitPullRequestCreateArrow
+        case 6160: .gitPullRequestDraft
+        case 6161: .gitPullRequestDraftAi
+        case 6162: .gitPullRequestLocked
+        case 6163: .gitPullRequestLockedAi
+        case 6164: .gitPullRequestUnlisted
+        case 6165: .gizmo
+        case 6166: .glassChampagne
+        case 6167: .glassEmpty
+        case 6168: .glassFragile
+        case 6169: .glassFull
+        case 6170: .glassGin
+        case 6171: .glassHalfAlt
+        case 6172: .glassOff
+        case 6173: .glassWater
+        case 6174: .glasses
+        case 6175: .globe
+        case 6176: .globeBan
+        case 6177: .globeBolt
+        case 6178: .globeCheck
+        case 6179: .globeCode
+        case 6180: .globeCog
+        case 6181: .globeDollar
+        case 6182: .globeDown
+        case 6183: .globeDownload
+        case 6184: .globeExclamation
+        case 6185: .globeHeart
+        case 6186: .globeHemisphereEast
+        case 6187: .globeHemisphereWest
+        case 6188: .globeLatitude
+        case 6189: .globeLock
+        case 6190: .globeLongitude
+        case 6191: .globeMapOff
+        case 6192: .globeMinus
+        case 6193: .globeOff
+        case 6194: .globePause
+        case 6195: .globePin
+        case 6196: .globePlus
+        case 6197: .globeQuestion
+        case 6198: .globeSearch
+        case 6199: .globeShare
+        default: nil
+        }
+    }
 }

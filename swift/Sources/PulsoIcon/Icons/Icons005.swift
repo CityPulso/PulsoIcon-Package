@@ -534,4 +534,60 @@ extension PulsoIcon {
         .path("M7 14l-4 -4l4 -4", motion: IconMotion(.slide, d: 0.2, x: -1, a: 1.5, ox: 5, oy: 10), fill: false),
         .path("M17 21a11 11 0 0 0 -11 -11h-3", motion: IconMotion(.draw, d: 0.1, ox: 10, oy: 15), fill: false),
     ])
+
+    static func icons005(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 250: .arrowDownNarrowWide
+        case 251: .arrowDownRhombus
+        case 252: .arrowDownRight
+        case 253: .arrowDownRightCircle
+        case 254: .arrowDownTag
+        case 255: .arrowDownTail
+        case 256: .arrowDownToArc
+        case 257: .arrowDownToDot
+        case 258: .arrowDownToLine
+        case 259: .arrowDownUp
+        case 260: .arrowDownWideNarrow
+        case 261: .arrowDownZA
+        case 262: .arrowElbowLeft
+        case 263: .arrowElbowRight
+        case 264: .arrowEnlargeTag
+        case 265: .arrowForkTriple
+        case 266: .arrowForward
+        case 267: .arrowForwardUpDouble
+        case 268: .arrowGuide
+        case 269: .arrowLeft
+        case 270: .arrowLeftBar
+        case 271: .arrowLeftDashed
+        case 272: .arrowLeftDouble
+        case 273: .arrowLeftFromArc
+        case 274: .arrowLeftFromLine
+        case 275: .arrowLeftRhombus
+        case 276: .arrowLeftRight
+        case 277: .arrowLeftRightToLines
+        case 278: .arrowLeftTag
+        case 279: .arrowLeftTail
+        case 280: .arrowLeftToArc
+        case 281: .arrowLeftToLine
+        case 282: .arrowLoopLeft
+        case 283: .arrowLoopLeft2
+        case 284: .arrowLoopRight
+        case 285: .arrowLoopRight2
+        case 286: .arrowMergeAltLeft
+        case 287: .arrowMergeAltRight
+        case 288: .arrowMergeBoth
+        case 289: .arrowMergeLeft
+        case 290: .arrowMergeRight
+        case 291: .arrowMoveDown
+        case 292: .arrowMoveDownX
+        case 293: .arrowMoveLeft
+        case 294: .arrowMoveLeftX
+        case 295: .arrowMoveRight
+        case 296: .arrowMoveRightX
+        case 297: .arrowMoveUp
+        case 298: .arrowMoveUpX
+        case 299: .arrowRampLeft
+        default: nil
+        }
+    }
 }

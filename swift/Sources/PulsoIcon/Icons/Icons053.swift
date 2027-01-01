@@ -566,4 +566,60 @@ extension PulsoIcon {
         .path("M15 11l-4.5 3 4.5 3", motion: IconMotion(.draw, d: 0.12), fill: false),
         .path("M21.5 12.3a3 3 0 1 0 0 3.4", motion: IconMotion(.draw, d: 0.24), fill: false),
     ])
+
+    static func icons053(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2650: .brandNotebooklm
+        case 2651: .brandNotepadPlusPlus
+        case 2652: .brandNotesnook
+        case 2653: .brandNotion
+        case 2654: .brandNounProject
+        case 2655: .brandNow
+        case 2656: .brandNpm
+        case 2657: .brandNrwl
+        case 2658: .brandNsis
+        case 2659: .brandNtfy
+        case 2660: .brandNubank
+        case 2661: .brandNucleo
+        case 2662: .brandNuget
+        case 2663: .brandNuke
+        case 2664: .brandNumba
+        case 2665: .brandNumpy
+        case 2666: .brandNunjucks
+        case 2667: .brandNushell
+        case 2668: .brandNutanix
+        case 2669: .brandNuxt
+        case 2670: .brandNvidia
+        case 2671: .brandNvm
+        case 2672: .brandNx
+        case 2673: .brandNxp
+        case 2674: .brandNytimes
+        case 2675: .brandNzxt
+        case 2676: .brandO2
+        case 2677: .brandOauth
+        case 2678: .brandObb
+        case 2679: .brandObsStudio
+        case 2680: .brandObservable
+        case 2681: .brandObsidian
+        case 2682: .brandObtainium
+        case 2683: .brandOcaml
+        case 2684: .brandOclc
+        case 2685: .brandOclif
+        case 2686: .brandOctaneRender
+        case 2687: .brandOctave
+        case 2688: .brandOctoberCms
+        case 2689: .brandOctoprint
+        case 2690: .brandOctopusDeploy
+        case 2691: .brandOculus
+        case 2692: .brandOdido
+        case 2693: .brandOdin
+        case 2694: .brandOdoo
+        case 2695: .brandOdysee
+        case 2696: .brandOffice365
+        case 2697: .brandOhDear
+        case 2698: .brandOkRu
+        case 2699: .brandOkcupid
+        default: nil
+        }
+    }
 }

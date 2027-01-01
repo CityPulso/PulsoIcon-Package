@@ -522,4 +522,60 @@ extension PulsoIcon {
         .path("M8 20h7l1 -4l4 -2", fill: false),
         .path("M18 20h3", fill: false),
     ])
+
+    static func icons162(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8100: .percentage20
+        case 8101: .percentage25
+        case 8102: .percentage30
+        case 8103: .percentage33
+        case 8104: .percentage40
+        case 8105: .percentage50
+        case 8106: .percentage60
+        case 8107: .percentage66
+        case 8108: .percentage70
+        case 8109: .percentage75
+        case 8110: .percentage80
+        case 8111: .percentage90
+        case 8112: .perfumeBottle
+        case 8113: .personArmsSpread
+        case 8114: .personMindBody
+        case 8115: .personSimpleCircle
+        case 8116: .personSimpleTaiChi
+        case 8117: .personSimpleThrow
+        case 8118: .personStanding
+        case 8119: .perspective
+        case 8120: .perspectiveOff
+        case 8121: .perspectiveView
+        case 8122: .petriDish
+        case 8123: .pharmacyCrossTag
+        case 8124: .phi
+        case 8125: .philippinePeso
+        case 8126: .phone
+        case 8127: .phoneCall
+        case 8128: .phoneCalling
+        case 8129: .phoneCheck
+        case 8130: .phoneDisconnect
+        case 8131: .phoneDone
+        case 8132: .phoneEnd
+        case 8133: .phoneForwarded
+        case 8134: .phoneIncoming
+        case 8135: .phoneList
+        case 8136: .phoneLog
+        case 8137: .phoneMinus
+        case 8138: .phoneMissed
+        case 8139: .phoneOff
+        case 8140: .phoneOutgoing
+        case 8141: .phonePause
+        case 8142: .phonePin
+        case 8143: .phonePlus
+        case 8144: .phoneSpark
+        case 8145: .phoneX
+        case 8146: .photoCompare
+        case 8147: .photoFlame
+        case 8148: .photoKey
+        case 8149: .physiotherapist
+        default: nil
+        }
+    }
 }

@@ -672,4 +672,60 @@ extension PulsoIcon {
         .path("M7 12h6", motion: IconMotion(.spin, d: 0.05, a: 90, ox: 10, oy: 12), fill: false),
         .path("M7.606 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h3.606", motion: IconMotion(.pulse, a: 0.04, ox: 12, oy: 12), fill: false),
     ])
+
+    static func icons010(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 500: .ban
+        case 501: .banana
+        case 502: .bandage
+        case 503: .bandageOff
+        case 504: .bandaids
+        case 505: .bangladeshiTaka
+        case 506: .banknote
+        case 507: .banknoteArrowDown
+        case 508: .banknoteArrowUp
+        case 509: .banknoteCheck
+        case 510: .banknoteX
+        case 511: .barbell
+        case 512: .barbellOff
+        case 513: .barcode
+        case 514: .barcodeBars
+        case 515: .barcodeOff
+        case 516: .barrel
+        case 517: .barrelOff
+        case 518: .barrierBlock
+        case 519: .barrierBlockOff
+        case 520: .baseball
+        case 521: .baseballHelmet
+        case 522: .baseline
+        case 523: .baselineDensityLarge
+        case 524: .baselineDensityMedium
+        case 525: .baselineDensitySmall
+        case 526: .basketFlame
+        case 527: .basketKey
+        case 528: .basketSpark
+        case 529: .basketball
+        case 530: .basketballCourt
+        case 531: .bat
+        case 532: .bath
+        case 533: .bathOff
+        case 534: .battery
+        case 535: .battery1
+        case 536: .battery2
+        case 537: .battery3
+        case 538: .battery4
+        case 539: .batteryCharging
+        case 540: .batteryCharging2
+        case 541: .batteryEco
+        case 542: .batteryExclamation
+        case 543: .batteryFull
+        case 544: .batteryIndicator
+        case 545: .batteryLow
+        case 546: .batteryMedium
+        case 547: .batteryOff
+        case 548: .batteryPause
+        case 549: .batteryPlus
+        default: nil
+        }
+    }
 }

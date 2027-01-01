@@ -703,4 +703,60 @@ extension PulsoIcon {
         .path("M16 22l5 -5", motion: IconMotion(.slide, d: 0.1, x: 1, y: -1, a: 1.2, ox: 18.5, oy: 19.5), fill: false),
         .path("M21 21.5v-4.5h-4.5", motion: IconMotion(.slide, d: 0.1, x: 1, y: -1, a: 1.2, ox: 19, oy: 19), fill: false),
     ])
+
+    static func icons103(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5150: .deviceDesktopFlame
+        case 5151: .deviceDesktopKey
+        case 5152: .deviceDesktopSpark
+        case 5153: .deviceHeartMonitor
+        case 5154: .deviceImac
+        case 5155: .deviceImacBolt
+        case 5156: .deviceImacCancel
+        case 5157: .deviceImacCheck
+        case 5158: .deviceImacCode
+        case 5159: .deviceImacCog
+        case 5160: .deviceImacDollar
+        case 5161: .deviceImacDown
+        case 5162: .deviceImacExclamation
+        case 5163: .deviceImacFlame
+        case 5164: .deviceImacHeart
+        case 5165: .deviceImacKey
+        case 5166: .deviceImacMinus
+        case 5167: .deviceImacOff
+        case 5168: .deviceImacPause
+        case 5169: .deviceImacPin
+        case 5170: .deviceImacPlus
+        case 5171: .deviceImacQuestion
+        case 5172: .deviceImacSearch
+        case 5173: .deviceImacShare
+        case 5174: .deviceImacSpark
+        case 5175: .deviceImacStar
+        case 5176: .deviceImacUp
+        case 5177: .deviceImacX
+        case 5178: .deviceIpadBolt
+        case 5179: .deviceIpadCancel
+        case 5180: .deviceIpadCheck
+        case 5181: .deviceIpadCode
+        case 5182: .deviceIpadCog
+        case 5183: .deviceIpadDollar
+        case 5184: .deviceIpadDown
+        case 5185: .deviceIpadExclamation
+        case 5186: .deviceIpadFlame
+        case 5187: .deviceIpadHeart
+        case 5188: .deviceIpadHorizontalFlame
+        case 5189: .deviceIpadHorizontalKey
+        case 5190: .deviceIpadHorizontalSpark
+        case 5191: .deviceIpadKey
+        case 5192: .deviceIpadMinus
+        case 5193: .deviceIpadOff
+        case 5194: .deviceIpadPause
+        case 5195: .deviceIpadPin
+        case 5196: .deviceIpadPlus
+        case 5197: .deviceIpadQuestion
+        case 5198: .deviceIpadSearch
+        case 5199: .deviceIpadShare
+        default: nil
+        }
+    }
 }

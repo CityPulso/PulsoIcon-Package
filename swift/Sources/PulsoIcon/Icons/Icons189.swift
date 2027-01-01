@@ -654,4 +654,60 @@ extension PulsoIcon {
         .path("m3.64 18.36.7-.7", motion: IconMotion(.twinkle, d: 0.17, ox: 3.99, oy: 18.01), fill: false),
         .path("m4.34 6.34-.7-.7", motion: IconMotion(.twinkle, d: 0.21, ox: 3.99, oy: 5.99), fill: false),
     ])
+
+    static func icons189(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9450: .sticker2
+        case 9451: .stickyNote
+        case 9452: .stickyNoteCheck
+        case 9453: .stickyNoteMinus
+        case 9454: .stickyNoteOff
+        case 9455: .stickyNotePlus
+        case 9456: .stickyNoteX
+        case 9457: .stickyNotes
+        case 9458: .stone
+        case 9459: .stool
+        case 9460: .store
+        case 9461: .storeMinus
+        case 9462: .storePlus
+        case 9463: .storm
+        case 9464: .stormOff
+        case 9465: .strategy
+        case 9466: .stretchHorizontal
+        case 9467: .stretchVertical
+        case 9468: .stretching
+        case 9469: .stretching2
+        case 9470: .strikethrough
+        case 9471: .strokeCurved
+        case 9472: .strokeDynamic
+        case 9473: .strokeStraight
+        case 9474: .stroller
+        case 9475: .student
+        case 9476: .styleBorder
+        case 9477: .submarine
+        case 9478: .submitDocument
+        case 9479: .`subscript`
+        case 9480: .subsetOf
+        case 9481: .subsetProperOf
+        case 9482: .subtask
+        case 9483: .subtitlesAi
+        case 9484: .subtitlesEdit
+        case 9485: .subtract
+        case 9486: .subwayWifi
+        case 9487: .suggestion
+        case 9488: .sumOff
+        case 9489: .summary
+        case 9490: .sun
+        case 9491: .sunArrowUp
+        case 9492: .sunDim
+        case 9493: .sunElectricity
+        case 9494: .sunHigh
+        case 9495: .sunHorizon
+        case 9496: .sunMedium
+        case 9497: .sunMoon
+        case 9498: .sunOff
+        case 9499: .sunSnow
+        default: nil
+        }
+    }
 }

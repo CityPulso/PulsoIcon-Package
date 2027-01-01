@@ -1,7 +1,8 @@
 # Pull requests test every platform. A push first checks what of the root package.json version is already out, then
 # tests and releases only the platforms still missing it, each on its own: Web tests → npm (pulsoicon-core, -react, -vue,
 # -svelte, -solid, -preact, -angular, -astro), Kotlin tests → Maven Central (com.citypulso:pulsoicon-compose), Swift
-# tests → the git tag SwiftPM installs from (last, once npm and Maven are out). Releases happen on main only.
+# tests → the compiled PulsoIcon.xcframework on a GitHub release and the git tag SwiftPM installs from (last, once npm and
+# Maven are out). Releases happen on main only.
 # Changing that version is how a release starts (only there: the workflow copies it into the eight package.json files); pushing a version that is already out runs only the status check.
 #
 # npm uses Trusted Publishing (OIDC), no NPM_TOKEN. A package's first version is published by hand (npm can only
@@ -104,16 +105,23 @@ jobs:
       - run: swift test
 
   swift-apple:
-    name: Swift (iOS, SwiftUI)
+    name: Swift (compiled for every Apple platform)
     needs: status
     # Only while the SwiftPM tag of this version is missing; pull requests are always tested.
     if: github.event_name == 'pull_request' || needs.status.outputs.tag != 'true'
     runs-on: macos-26
     steps:
       - uses: actions/checkout@v5
-      - name: Build for iOS
-        # -quiet prints only warnings and errors, so the compiler's messages are never cut off.
-        run: xcodebuild -quiet -scheme PulsoIcon -destination 'generic/platform=iOS' -skipPackagePluginValidation build
+      - name: Build PulsoIcon.xcframework
+        run: JOBS=3 scripts/xcframework.sh
+      - name: Use it from an app
+        run: tests/tools/check-xcframework.sh
+      - uses: actions/upload-artifact@v5
+        with:
+          name: xcframework
+          path: dist/PulsoIcon.xcframework.zip
+          if-no-files-found: error
+          compression-level: 0
 
   # Each platform releases on its own once its tests pass: npm after Web, Maven Central after Kotlin. The SwiftPM tag
   # comes last, after both (or once they were already out), so a SwiftPM version always has its npm and Maven twins.
@@ -193,8 +201,23 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v5
-      - name: Tag for SwiftPM
+      - uses: actions/download-artifact@v5
+        with:
+          name: xcframework
+          path: dist
+      # The tag is a commit of its own on top of main: the same sources, with the Package.swift that downloads the release.
+      # The zip is uploaded to a draft first, so the tag never points at a file that is not there.
+      - name: Release the XCFramework and tag for SwiftPM
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           v="${{ needs.status.outputs.version }}"
+          node scripts/swift-manifest.mjs "$v" "$(sha256sum dist/PulsoIcon.xcframework.zip | cut -d' ' -f1)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Swift package $v" Package.swift
           git tag "$v"
+          gh release delete "$v" --yes 2>/dev/null || true
+          gh release create "$v" dist/PulsoIcon.xcframework.zip --draft --title "$v" --notes "See CHANGELOG.md. PulsoIcon.xcframework.zip is the compiled Swift package; Swift Package Manager downloads it."
           git push origin "refs/tags/$v"
+          gh release edit "$v" --draft=false --latest

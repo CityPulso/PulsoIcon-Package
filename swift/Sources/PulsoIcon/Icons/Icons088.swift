@@ -697,4 +697,60 @@ extension PulsoIcon {
         .path("M20.31 8.56a9 9 0 0 0 -1.95 -2.92", motion: IconMotion(.spin, a: 45, ox: 12, oy: 12), fill: false),
         .path("M15.44 3.69a9 9 0 0 0 -3.44 -.69", motion: IconMotion(.spin, a: 45, ox: 12, oy: 12), fill: false),
     ])
+
+    static func icons088(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4400: .chromecastActive
+        case 4401: .church
+        case 4402: .churchSide
+        case 4403: .cigarette
+        case 4404: .cigaretteOff
+        case 4405: .cinemaOld
+        case 4406: .circle
+        case 4407: .circleAlert
+        case 4408: .circleArrowDown
+        case 4409: .circleArrowDownLeft
+        case 4410: .circleArrowDownRight
+        case 4411: .circleArrowLeft
+        case 4412: .circleArrowOutDownLeft
+        case 4413: .circleArrowOutDownRight
+        case 4414: .circleArrowOutUpLeft
+        case 4415: .circleArrowOutUpRight
+        case 4416: .circleArrowRight
+        case 4417: .circleArrowUp
+        case 4418: .circleArrowUpLeft
+        case 4419: .circleArrowUpRight
+        case 4420: .circleAsterisk
+        case 4421: .circleBitcoin
+        case 4422: .circleCaretDown
+        case 4423: .circleCaretLeft
+        case 4424: .circleCaretRight
+        case 4425: .circleCaretUp
+        case 4426: .circleCheck
+        case 4427: .circleCheckBig
+        case 4428: .circleChevronDown
+        case 4429: .circleChevronLeft
+        case 4430: .circleChevronRight
+        case 4431: .circleChevronUp
+        case 4432: .circleChevronsDown
+        case 4433: .circleChevronsLeft
+        case 4434: .circleChevronsRight
+        case 4435: .circleChevronsUp
+        case 4436: .circleDashed
+        case 4437: .circleDashedCheck
+        case 4438: .circleDashedLetterA
+        case 4439: .circleDashedLetterB
+        case 4440: .circleDashedLetterC
+        case 4441: .circleDashedLetterD
+        case 4442: .circleDashedLetterE
+        case 4443: .circleDashedLetterF
+        case 4444: .circleDashedLetterG
+        case 4445: .circleDashedLetterH
+        case 4446: .circleDashedLetterI
+        case 4447: .circleDashedLetterJ
+        case 4448: .circleDashedLetterK
+        case 4449: .circleDashedLetterL
+        default: nil
+        }
+    }
 }

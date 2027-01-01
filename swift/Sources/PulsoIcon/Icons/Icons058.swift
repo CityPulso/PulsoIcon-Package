@@ -559,4 +559,60 @@ extension PulsoIcon {
         .path("M16.5 7.5l 2.9 -2.9", motion: IconMotion(.draw, d: 0.2), role: .line),
         .path("M7.5 16.5l -2.9 2.9", motion: IconMotion(.draw, d: 0.2), role: .line),
     ])
+
+    static func icons058(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2900: .brandPocketCasts
+        case 2901: .brandPocketbase
+        case 2902: .brandPodcastAddict
+        case 2903: .brandPodcastIndex
+        case 2904: .brandPodman
+        case 2905: .brandPoe
+        case 2906: .brandPoetry
+        case 2907: .brandPolarSh
+        case 2908: .brandPolars
+        case 2909: .brandPolestar
+        case 2910: .brandPolkadot
+        case 2911: .brandPoly
+        case 2912: .brandPolygon
+        case 2913: .brandPolymer
+        case 2914: .brandPolymerProject
+        case 2915: .brandPolywork
+        case 2916: .brandPond5
+        case 2917: .brandPopOs
+        case 2918: .brandPorkbun
+        case 2919: .brandPorsche
+        case 2920: .brandPortableappsCom
+        case 2921: .brandPortainer
+        case 2922: .brandPortswigger
+        case 2923: .brandPosit
+        case 2924: .brandPostcss
+        case 2925: .brandPostgresql
+        case 2926: .brandPosthog
+        case 2927: .brandPostman
+        case 2928: .brandPostmates
+        case 2929: .brandPowershell
+        case 2930: .brandPrCo
+        case 2931: .brandPreact
+        case 2932: .brandPrefect
+        case 2933: .brandPrek
+        case 2934: .brandPremid
+        case 2935: .brandPremierLeague
+        case 2936: .brandPrepbytes
+        case 2937: .brandPrestashop
+        case 2938: .brandPresto
+        case 2939: .brandPrettier
+        case 2940: .brandPretzel
+        case 2941: .brandPrevention
+        case 2942: .brandPrezi
+        case 2943: .brandPrimefaces
+        case 2944: .brandPrimeng
+        case 2945: .brandPrimereact
+        case 2946: .brandPrimevue
+        case 2947: .brandPrintables
+        case 2948: .brandPrisma
+        case 2949: .brandPrismic
+        default: nil
+        }
+    }
 }

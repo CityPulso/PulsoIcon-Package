@@ -689,4 +689,60 @@ extension PulsoIcon {
         .path("M21 21v.01", motion: IconMotion(.pop, d: 0.35, ox: 21, oy: 21), fill: false),
         .path("M16 16v.01", motion: IconMotion(.pop, d: 0.25, ox: 16, oy: 16), fill: false),
     ])
+
+    static func icons120(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6000: .fourK
+        case 6001: .fox
+        case 6002: .frame
+        case 6003: .frameCorners
+        case 6004: .frameMinusIn
+        case 6005: .frameOff
+        case 6006: .framePlusIn
+        case 6007: .frameSelect
+        case 6008: .frameTool
+        case 6009: .freeRights
+        case 6010: .freezeColumn
+        case 6011: .freezeRow
+        case 6012: .freezeRowColumn
+        case 6013: .fridgeOff
+        case 6014: .friends
+        case 6015: .friendsOff
+        case 6016: .frustum
+        case 6017: .frustumOff
+        case 6018: .frustumPlus
+        case 6019: .fuel
+        case 6020: .fullscreen
+        case 6021: .functionOff
+        case 6022: .funnel
+        case 6023: .funnel2
+        case 6024: .funnel2Bolt
+        case 6025: .funnel2Cancel
+        case 6026: .funnel2Check
+        case 6027: .funnel2Code
+        case 6028: .funnel2Cog
+        case 6029: .funnel2Discount
+        case 6030: .funnel2Dollar
+        case 6031: .funnel2Down
+        case 6032: .funnel2Edit
+        case 6033: .funnel2Exclamation
+        case 6034: .funnel2Minus
+        case 6035: .funnel2Pause
+        case 6036: .funnel2Pin
+        case 6037: .funnel2Plus
+        case 6038: .funnel2Question
+        case 6039: .funnel2Search
+        case 6040: .funnel2Share
+        case 6041: .funnel2Spark
+        case 6042: .funnel2Up
+        case 6043: .funnel2X
+        case 6044: .funnelBolt
+        case 6045: .funnelCancel
+        case 6046: .funnelCheck
+        case 6047: .funnelCode
+        case 6048: .funnelCog
+        case 6049: .funnelDiscount
+        default: nil
+        }
+    }
 }

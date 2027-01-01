@@ -506,4 +506,60 @@ extension PulsoIcon {
         .path("M14 17v3a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-3", motion: IconMotion(.press, ox: 12, oy: 20), fill: false),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.2), role: .line),
     ])
+
+    static func icons087(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4350: .checkerboard
+        case 4351: .checklist
+        case 4352: .checkupList
+        case 4353: .cheers
+        case 4354: .cheese
+        case 4355: .chefHat
+        case 4356: .chefHatOff
+        case 4357: .cherry
+        case 4358: .chessBishop
+        case 4359: .chessKing
+        case 4360: .chessKnight
+        case 4361: .chessPawn
+        case 4362: .chessQueen
+        case 4363: .chessRook
+        case 4364: .chevronCompactDown
+        case 4365: .chevronCompactLeft
+        case 4366: .chevronCompactRight
+        case 4367: .chevronCompactUp
+        case 4368: .chevronDown
+        case 4369: .chevronDownLeft
+        case 4370: .chevronDownRight
+        case 4371: .chevronFirst
+        case 4372: .chevronLast
+        case 4373: .chevronLeft
+        case 4374: .chevronRight
+        case 4375: .chevronUp
+        case 4376: .chevronUpLeft
+        case 4377: .chevronUpRight
+        case 4378: .chevronsDown
+        case 4379: .chevronsDownLeft
+        case 4380: .chevronsDownRight
+        case 4381: .chevronsDownToLine
+        case 4382: .chevronsDownUp
+        case 4383: .chevronsLeft
+        case 4384: .chevronsLeftRight
+        case 4385: .chevronsLeftRightEllipsis
+        case 4386: .chevronsRight
+        case 4387: .chevronsRightLeft
+        case 4388: .chevronsUp
+        case 4389: .chevronsUpDown
+        case 4390: .chevronsUpLeft
+        case 4391: .chevronsUpRight
+        case 4392: .chicken
+        case 4393: .chimney
+        case 4394: .chisel
+        case 4395: .chocolate
+        case 4396: .chopsticks
+        case 4397: .christmasBall
+        case 4398: .christmasTree
+        case 4399: .christmasTreeOff
+        default: nil
+        }
+    }
 }

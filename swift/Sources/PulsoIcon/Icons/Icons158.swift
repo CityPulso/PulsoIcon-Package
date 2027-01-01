@@ -663,4 +663,60 @@ extension PulsoIcon {
         .path("M10 16a1 1 0 0 1 1 -1h2a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1l0 -4", motion: IconMotion(.swing, a: 6, ox: 12, oy: 20)),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.15), role: .line),
     ])
+
+    static func icons158(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7900: .olympicsOff
+        case 7901: .om
+        case 7902: .omega
+        case 7903: .onTag
+        case 7904: .oneFingerSelect
+        case 7905: .oneFingerSelectHandGesture
+        case 7906: .onePointCircle
+        case 7907: .onigiri
+        case 7908: .opacity
+        case 7909: .openInBrowser
+        case 7910: .openInWindow
+        case 7911: .openSelect
+        case 7912: .openSelectHandGesture
+        case 7913: .opposition
+        case 7914: .option
+        case 7915: .orange
+        case 7916: .orangeHalf
+        case 7917: .orangeSlice
+        case 7918: .orbit
+        case 7919: .orbitVertical
+        case 7920: .orbits
+        case 7921: .organicFood
+        case 7922: .organicFoodSquare
+        case 7923: .origami
+        case 7924: .orthogonalView
+        case 7925: .outbound
+        case 7926: .oval
+        case 7927: .oven
+        case 7928: .overline
+        case 7929: .oxygen
+        case 7930: .package
+        case 7931: .package2
+        case 7932: .packageCheck
+        case 7933: .packageExport
+        case 7934: .packageImport
+        case 7935: .packageLock
+        case 7936: .packageMinus
+        case 7937: .packageOff
+        case 7938: .packageOpen
+        case 7939: .packagePin
+        case 7940: .packagePlus
+        case 7941: .packageSearch
+        case 7942: .packageX
+        case 7943: .pacman
+        case 7944: .pageBreak
+        case 7945: .pageFlip
+        case 7946: .paifang
+        case 7947: .paintBrushBroad
+        case 7948: .paintBucket
+        case 7949: .paintOff
+        default: nil
+        }
+    }
 }

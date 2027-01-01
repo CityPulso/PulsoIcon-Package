@@ -1,6 +1,6 @@
 {
   "name": "pulsoicon-workspace",
-  "version": "7.0.0",
+  "version": "7.0.1",
   "private": true,
   "type": "module",
   "description": "PulsoIcon for every platform. The version here is the release version of every package (npm, Maven, SwiftPM tag).",

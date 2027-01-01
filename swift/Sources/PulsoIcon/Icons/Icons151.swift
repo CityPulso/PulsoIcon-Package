@@ -678,4 +678,60 @@ extension PulsoIcon {
         .path("m8 3 4 8 5-5 5 15H2L8 3z", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 21)),
         .path("M4.14 15.08c2.62-1.57 5.24-1.43 7.86.42 2.74 1.94 5.49 2 8.23.19", motion: IconMotion(.drop, d: 0.1, a: 2, ox: 12.185, oy: 15.501), role: .line),
     ])
+
+    static func icons151(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7550: .monitorCloud
+        case 7551: .monitorCode
+        case 7552: .monitorCog
+        case 7553: .monitorDollar
+        case 7554: .monitorDot
+        case 7555: .monitorDown
+        case 7556: .monitorExclamation
+        case 7557: .monitorHeart
+        case 7558: .monitorMinus
+        case 7559: .monitorOff
+        case 7560: .monitorPause
+        case 7561: .monitorPc
+        case 7562: .monitorPin
+        case 7563: .monitorPlay
+        case 7564: .monitorPlus
+        case 7565: .monitorQuestion
+        case 7566: .monitorSearch
+        case 7567: .monitorShare
+        case 7568: .monitorSmartphone
+        case 7569: .monitorSpeaker
+        case 7570: .monitorStar
+        case 7571: .monitorStop
+        case 7572: .monitorUp
+        case 7573: .monitorX
+        case 7574: .monkeybar
+        case 7575: .moon
+        case 7576: .moon2
+        case 7577: .moonFirstQuarter
+        case 7578: .moonFull
+        case 7579: .moonLastQuarter
+        case 7580: .moonNew
+        case 7581: .moonOff
+        case 7582: .moonSat
+        case 7583: .moonStar
+        case 7584: .moonWaningCrescent
+        case 7585: .moonWaningGibbous
+        case 7586: .moonWaxingCrescent
+        case 7587: .moonWaxingGibbous
+        case 7588: .mop
+        case 7589: .mopSparkles
+        case 7590: .moped
+        case 7591: .mopedFront
+        case 7592: .moreVertCircle
+        case 7593: .mosaic
+        case 7594: .mosque
+        case 7595: .moss
+        case 7596: .motorbike
+        case 7597: .mountain
+        case 7598: .mountainOff
+        case 7599: .mountainSnow
+        default: nil
+        }
+    }
 }

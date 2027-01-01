@@ -558,4 +558,60 @@ extension PulsoIcon {
         .path("M11.26 11.16 7.86 18.58A2.6 2.6 0 0 1 3.14 16.42L8.64 4.42", motion: IconMotion(.draw, d: 0.1, ox: 7, oy: 12), fill: false),
         .path("M11.26 11.16L10.85 12.06", motion: IconMotion(.draw, d: 0.1, ox: 7, oy: 12), role: .cut),
     ])
+
+    static func icons037(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1850: .brandGhostty
+        case 1851: .brandGin
+        case 1852: .brandGiphy
+        case 1853: .brandGit
+        case 1854: .brandGitExtensions
+        case 1855: .brandGitForWindows
+        case 1856: .brandGitLfs
+        case 1857: .brandGitbook
+        case 1858: .brandGitcode
+        case 1859: .brandGitconnected
+        case 1860: .brandGitea
+        case 1861: .brandGithub
+        case 1862: .brandGithubActions
+        case 1863: .brandGithubCopilot
+        case 1864: .brandGithubPages
+        case 1865: .brandGithubSponsors
+        case 1866: .brandGitignoreIo
+        case 1867: .brandGitkraken
+        case 1868: .brandGitlab
+        case 1869: .brandGitter
+        case 1870: .brandGlInet
+        case 1871: .brandGlance
+        case 1872: .brandGlass
+        case 1873: .brandGlassdoor
+        case 1874: .brandGleam
+        case 1875: .brandGlide
+        case 1876: .brandGlitch
+        case 1877: .brandGlobus
+        case 1878: .brandGlovo
+        case 1879: .brandGltf
+        case 1880: .brandGmail
+        case 1881: .brandGmx
+        case 1882: .brandGnome
+        case 1883: .brandGnomeTerminal
+        case 1884: .brandGnuBash
+        case 1885: .brandGnuIcecat
+        case 1886: .brandGocd
+        case 1887: .brandGodaddy
+        case 1888: .brandGodotEngine
+        case 1889: .brandGodox
+        case 1890: .brandGofundme
+        case 1891: .brandGogCom
+        case 1892: .brandGojek
+        case 1893: .brandGoland
+        case 1894: .brandGolang
+        case 1895: .brandGoldmanSachs
+        case 1896: .brandGoodreads
+        case 1897: .brandGoogle
+        case 1898: .brandGoogleAdmob
+        case 1899: .brandGoogleAds
+        default: nil
+        }
+    }
 }

@@ -571,4 +571,60 @@ extension PulsoIcon {
         .rect(3, 13.5, 7.5, 7.5, rx: 0, ry: 0, motion: IconMotion(.pop, d: 0.06, ox: 6.75, oy: 17.25), fill: false),
         .rect(13.5, 13.5, 7.5, 7.5, rx: 0, ry: 0, motion: IconMotion(.pop, d: 0.12, ox: 17.25, oy: 17.25), fill: false),
     ])
+
+    static func icons049(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2450: .brandMaterialDesign
+        case 2451: .brandMaterialDesignIcons
+        case 2452: .brandMaterialForMkdocs
+        case 2453: .brandMatillion
+        case 2454: .brandMatomo
+        case 2455: .brandMatrix
+        case 2456: .brandMatterJs
+        case 2457: .brandMattermost
+        case 2458: .brandMatternet
+        case 2459: .brandMautic
+        case 2460: .brandMax
+        case 2461: .brandMaxPlanckGesellschaft
+        case 2462: .brandMazda
+        case 2463: .brandMaze
+        case 2464: .brandMcdonalds
+        case 2465: .brandMclaren
+        case 2466: .brandMdbook
+        case 2467: .brandMdnWebDocs
+        case 2468: .brandMdx
+        case 2469: .brandMealie
+        case 2470: .brandMediafire
+        case 2471: .brandMediamarkt
+        case 2472: .brandMediapipe
+        case 2473: .brandMedibangPaint
+        case 2474: .brandMedium
+        case 2475: .brandMedusa
+        case 2476: .brandMeetup
+        case 2477: .brandMeilisearch
+        case 2478: .brandMeituan
+        case 2479: .brandMendeley
+        case 2480: .brandMentorcruise
+        case 2481: .brandMercadoPago
+        case 2482: .brandMercedes
+        case 2483: .brandMerck
+        case 2484: .brandMermaid
+        case 2485: .brandMessenger
+        case 2486: .brandMeta
+        case 2487: .brandMetaAi
+        case 2488: .brandMetabase
+        case 2489: .brandMetabrainz
+        case 2490: .brandMetafilter
+        case 2491: .brandMetager
+        case 2492: .brandMeteor
+        case 2493: .brandMetro
+        case 2494: .brandMetroDeMadrid
+        case 2495: .brandMewe
+        case 2496: .brandMg
+        case 2497: .brandMicroBit
+        case 2498: .brandMicroBlog
+        case 2499: .brandMicrosoft
+        default: nil
+        }
+    }
 }

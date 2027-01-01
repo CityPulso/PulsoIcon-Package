@@ -554,4 +554,60 @@ extension PulsoIcon {
         .path("M8.5 7h7L12 11.5z", role: .cut),
         .path("M8.5 17h7L12 12.5z", role: .cut),
     ])
+
+    static func icons077(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3850: .brandYcombinator
+        case 3851: .brandYelp
+        case 3852: .brandYeti
+        case 3853: .brandYew
+        case 3854: .brandYii
+        case 3855: .brandYoast
+        case 3856: .brandYolo
+        case 3857: .brandYoutube
+        case 3858: .brandYoutubeGaming
+        case 3859: .brandYoutubeKids
+        case 3860: .brandYoutubeMusic
+        case 3861: .brandYoutubeShorts
+        case 3862: .brandYoutubeStudio
+        case 3863: .brandYoutubeTv
+        case 3864: .brandYr
+        case 3865: .brandYunohost
+        case 3866: .brandYuque
+        case 3867: .brandZaim
+        case 3868: .brandZalando
+        case 3869: .brandZalo
+        case 3870: .brandZap
+        case 3871: .brandZapier
+        case 3872: .brandZara
+        case 3873: .brandZcool
+        case 3874: .brandZdf
+        case 3875: .brandZebpay
+        case 3876: .brandZebraTechnologies
+        case 3877: .brandZeit
+        case 3878: .brandZenBrowser
+        case 3879: .brandZend
+        case 3880: .brandZendesk
+        case 3881: .brandZenn
+        case 3882: .brandZenodo
+        case 3883: .brandZensical
+        case 3884: .brandZerodha
+        case 3885: .brandZerotier
+        case 3886: .brandZhihu
+        case 3887: .brandZigbee2mqtt
+        case 3888: .brandZilch
+        case 3889: .brandZillow
+        case 3890: .brandZingat
+        case 3891: .brandZod
+        case 3892: .brandZoho
+        case 3893: .brandZoiper
+        case 3894: .brandZomato
+        case 3895: .brandZoom
+        case 3896: .brandZsh
+        case 3897: .brandZulip
+        case 3898: .brandZwift
+        case 3899: .brandZx
+        default: nil
+        }
+    }
 }

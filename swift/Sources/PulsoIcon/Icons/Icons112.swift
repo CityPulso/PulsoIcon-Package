@@ -710,4 +710,60 @@ extension PulsoIcon {
         .path("M14 18h4", motion: IconMotion(.growX, d: 0.32, ox: 16, oy: 18), fill: false),
         .path("m20 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z", motion: IconMotion(.grow, d: 0.12, ox: 20, oy: 12)),
     ])
+
+    static func icons112(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5600: .faceMinus
+        case 5601: .faceNerd
+        case 5602: .faceNervous
+        case 5603: .faceNeutral
+        case 5604: .faceOff
+        case 5605: .facePin
+        case 5606: .facePlus
+        case 5607: .facePuzzled
+        case 5608: .faceSad
+        case 5609: .faceSad2
+        case 5610: .faceSadDizzy
+        case 5611: .faceSadSquint
+        case 5612: .faceSearch
+        case 5613: .faceShare
+        case 5614: .faceSick
+        case 5615: .faceSilence
+        case 5616: .faceSing
+        case 5617: .faceSlightlyFrowning
+        case 5618: .faceSlightlySmiling
+        case 5619: .faceSlightlySmilingPlus
+        case 5620: .faceSmileBeam
+        case 5621: .faceSmileDizzy
+        case 5622: .faceSpark
+        case 5623: .faceSticker
+        case 5624: .faceSurprised
+        case 5625: .faceTongue
+        case 5626: .faceTongueWink
+        case 5627: .faceTongueWink2
+        case 5628: .faceUnamused
+        case 5629: .faceUp
+        case 5630: .faceWink
+        case 5631: .faceWink2
+        case 5632: .faceWrrr
+        case 5633: .faceX
+        case 5634: .faceXEyes
+        case 5635: .faceXd
+        case 5636: .factory
+        case 5637: .fall
+        case 5638: .falloutShelter
+        case 5639: .fan
+        case 5640: .farm
+        case 5641: .fastForward
+        case 5642: .fastForwardCircle
+        case 5643: .faucet
+        case 5644: .favicon
+        case 5645: .favouriteWindow
+        case 5646: .fax
+        case 5647: .feather
+        case 5648: .featherOff
+        case 5649: .fence
+        default: nil
+        }
+    }
 }

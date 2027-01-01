@@ -696,4 +696,60 @@ extension PulsoIcon {
         .circle(6, 6, 3, motion: IconMotion(.pop, ox: 6, oy: 6)),
         .path("M6 21V9a9 9 0 0 0 9 9", motion: IconMotion(.draw, d: 0.08, ox: 10.5, oy: 15), fill: false),
     ])
+
+    static func icons122(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6100: .gavel
+        case 6101: .gem
+        case 6102: .genderAgender
+        case 6103: .genderAndrogyne
+        case 6104: .genderBigender
+        case 6105: .genderDemiboy
+        case 6106: .genderDemigirl
+        case 6107: .genderEpicene
+        case 6108: .genderFemme
+        case 6109: .genderGenderfluid
+        case 6110: .genderGenderless
+        case 6111: .genderGenderqueer
+        case 6112: .genderHermaphrodite
+        case 6113: .genderIntergender
+        case 6114: .genderIntersex
+        case 6115: .genderNeutrois
+        case 6116: .genderNonbinary
+        case 6117: .genderThird
+        case 6118: .genderTravesti
+        case 6119: .generator
+        case 6120: .geometry
+        case 6121: .georgianLari
+        case 6122: .germ
+        case 6123: .germOff
+        case 6124: .geyser
+        case 6125: .ghost
+        case 6126: .ghost2
+        case 6127: .ghost3
+        case 6128: .ghostOff
+        case 6129: .ghostSmile
+        case 6130: .gif
+        case 6131: .gift
+        case 6132: .giftCard
+        case 6133: .giftOff
+        case 6134: .giftOpen
+        case 6135: .gitBranch
+        case 6136: .gitBranchCheck
+        case 6137: .gitBranchDeleted
+        case 6138: .gitBranchMinus
+        case 6139: .gitBranchPlus
+        case 6140: .gitBranchX
+        case 6141: .gitCherryPick
+        case 6142: .gitCherryPickCommit
+        case 6143: .gitCommitHorizontal
+        case 6144: .gitCommitVertical
+        case 6145: .gitCompare
+        case 6146: .gitCompareArrows
+        case 6147: .gitFork
+        case 6148: .gitGraph
+        case 6149: .gitMerge
+        default: nil
+        }
+    }
 }

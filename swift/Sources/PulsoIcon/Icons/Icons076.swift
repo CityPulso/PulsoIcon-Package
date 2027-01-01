@@ -538,4 +538,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M7 3l5 2.876v5.088l4.197 -2.73l4.803 2.731l-9.281 5.478l-2.383 1.41l-2.334 1.377l-3 1.77v-5.565l3 -1.771l-.002 -10.664", motion: IconMotion(.draw)),
     ])
+
+    static func icons076(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3800: .brandWizzAir
+        case 3801: .brandWolfram
+        case 3802: .brandWolframLanguage
+        case 3803: .brandWolframMathematica
+        case 3804: .brandWondershare
+        case 3805: .brandWondershareFilmora
+        case 3806: .brandWoo
+        case 3807: .brandWoocommerce
+        case 3808: .brandWordpress
+        case 3809: .brandWorldHealthOrganization
+        case 3810: .brandWpEngine
+        case 3811: .brandWpRocket
+        case 3812: .brandWpexplorer
+        case 3813: .brandWpsOffice
+        case 3814: .brandWwise
+        case 3815: .brandWxt
+        case 3816: .brandWyze
+        case 3817: .brandXOrg
+        case 3818: .brandXai
+        case 3819: .brandXamarin
+        case 3820: .brandXampp
+        case 3821: .brandXbox
+        case 3822: .brandXboxA
+        case 3823: .brandXboxB
+        case 3824: .brandXboxX
+        case 3825: .brandXboxY
+        case 3826: .brandXcode
+        case 3827: .brandXd
+        case 3828: .brandXdaDevelopers
+        case 3829: .brandXdeep
+        case 3830: .brandXendit
+        case 3831: .brandXfce
+        case 3832: .brandXiaomi
+        case 3833: .brandXing
+        case 3834: .brandXml
+        case 3835: .brandXmpp
+        case 3836: .brandXo
+        case 3837: .brandXsplit
+        case 3838: .brandXubuntu
+        case 3839: .brandXyflow
+        case 3840: .brandYaak
+        case 3841: .brandYabai
+        case 3842: .brandYahoo
+        case 3843: .brandYamahaCorporation
+        case 3844: .brandYamahaMotorCorporation
+        case 3845: .brandYaml
+        case 3846: .brandYandex
+        case 3847: .brandYandexCloud
+        case 3848: .brandYarn
+        case 3849: .brandYatse
+        default: nil
+        }
+    }
 }

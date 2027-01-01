@@ -690,4 +690,60 @@ extension PulsoIcon {
         .path("M18 15h2a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-1a1 1 0 0 0 -1 1v1a1 1 0 0 0 1 1h2", motion: IconMotion(.draw, d: 0.15), fill: false),
         .path("M15 21v-6", motion: IconMotion(.draw, d: 0.25), fill: false),
     ])
+
+    static func icons129(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6450: .hexagons
+        case 6451: .hexagonsOff
+        case 6452: .hierarchy
+        case 6453: .hierarchy2
+        case 6454: .hierarchy3
+        case 6455: .hierarchyOff
+        case 6456: .highHeel
+        case 6457: .highlightOff
+        case 6458: .highlighter
+        case 6459: .highlighterCircle
+        case 6460: .hiking
+        case 6461: .hikingStick
+        case 6462: .historicShieldAlt
+        case 6463: .historyOff
+        case 6464: .hockey
+        case 6465: .hockeyStick
+        case 6466: .homeAltSlim
+        case 6467: .homeAltSlimHoriz
+        case 6468: .homeFlame
+        case 6469: .homeHospital
+        case 6470: .homeKey
+        case 6471: .homePin
+        case 6472: .homeSimpleDoor
+        case 6473: .homeTable
+        case 6474: .homeTemperatureIn
+        case 6475: .homeTemperatureOut
+        case 6476: .homeUser
+        case 6477: .hoodie
+        case 6478: .hop
+        case 6479: .hopOff
+        case 6480: .horizDistributionLeft
+        case 6481: .horizDistributionRight
+        case 6482: .horizontalMerge
+        case 6483: .horizontalSplit
+        case 6484: .horse
+        case 6485: .horseToy
+        case 6486: .horseshoe
+        case 6487: .hospital
+        case 6488: .hospitalCircle
+        case 6489: .hotAirBalloon
+        case 6490: .hotdog
+        case 6491: .hotel
+        case 6492: .hourglass
+        case 6493: .hourglassCog
+        case 6494: .hourglassEmpty
+        case 6495: .hourglassHigh
+        case 6496: .hourglassLow
+        case 6497: .hourglassMedium
+        case 6498: .hourglassOff
+        case 6499: .hours12
+        default: nil
+        }
+    }
 }

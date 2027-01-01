@@ -665,4 +665,60 @@ extension PulsoIcon {
         .path("M9.447 9.415l -1.447 1.085 l -1.8 -0.5 l -0.2 -2 l 1.139 -0.854", motion: IconMotion(.slide, d: 0.05, x: 1, y: 1, a: 1.5), fill: false),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.15), fill: false),
     ])
+
+    static func icons170(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8500: .repositoryLock
+        case 8501: .reservedLine
+        case 8502: .resize
+        case 8503: .restart
+        case 8504: .restore
+        case 8505: .rewind
+        case 8506: .rewindBackward10
+        case 8507: .rewindBackward15
+        case 8508: .rewindBackward20
+        case 8509: .rewindBackward30
+        case 8510: .rewindBackward40
+        case 8511: .rewindBackward5
+        case 8512: .rewindBackward50
+        case 8513: .rewindBackward60
+        case 8514: .rewindCircle
+        case 8515: .rewindForward10
+        case 8516: .rewindForward15
+        case 8517: .rewindForward20
+        case 8518: .rewindForward30
+        case 8519: .rewindForward40
+        case 8520: .rewindForward5
+        case 8521: .rewindForward50
+        case 8522: .rewindForward60
+        case 8523: .rewindStart
+        case 8524: .rfid
+        case 8525: .rhythm
+        case 8526: .ribbon
+        case 8527: .ribbonHealth
+        case 8528: .ringDiamond
+        case 8529: .rings
+        case 8530: .rippleDown
+        case 8531: .rippleOff
+        case 8532: .rippleUp
+        case 8533: .river
+        case 8534: .road
+        case 8535: .roadHorizon
+        case 8536: .roadOff
+        case 8537: .roadSign
+        case 8538: .robot
+        case 8539: .robotAi
+        case 8540: .robotArm
+        case 8541: .robotFace
+        case 8542: .robotUser
+        case 8543: .robotVacuum
+        case 8544: .rocket
+        case 8545: .rocketOff
+        case 8546: .rockingChair
+        case 8547: .rollerCoaster
+        case 8548: .rollerSkating
+        case 8549: .rollercoasterOff
+        default: nil
+        }
+    }
 }

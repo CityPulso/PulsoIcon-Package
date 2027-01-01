@@ -561,4 +561,60 @@ extension PulsoIcon {
         .path("M14.277 16l3.252 -3.252a1.61 1.61 0 0 0 -2.277 -2.276l-3.252 3.251l-3.252 -3.251a1.61 1.61 0 0 0 -2.276 2.276l3.251 3.252l-3.251 3.252a1.61 1.61 0 1 0 2.276 2.277l3.252 -3.252l3.252 3.252a1.61 1.61 0 1 0 2.277 -2.277l-3.252 -3.252", motion: IconMotion(.wobble, d: 0.1, ox: 12, oy: 16)),
         .path("M9 5a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion: IconMotion(.bounce, y: -1, a: 1.5)),
     ])
+
+    static func icons067(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3350: .brandStadia
+        case 3351: .brandStaffbase
+        case 3352: .brandStagetimer
+        case 3353: .brandStandardResume
+        case 3354: .brandStandardjs
+        case 3355: .brandStarTrek
+        case 3356: .brandStarbucks
+        case 3357: .brandStardock
+        case 3358: .brandStarship
+        case 3359: .brandStartpage
+        case 3360: .brandStarz
+        case 3361: .brandStatista
+        case 3362: .brandStatuspage
+        case 3363: .brandStatuspal
+        case 3364: .brandSteam
+        case 3365: .brandSteamDeck
+        case 3366: .brandSteamdb
+        case 3367: .brandSteamworks
+        case 3368: .brandSteelseries
+        case 3369: .brandSteem
+        case 3370: .brandSteinberg
+        case 3371: .brandStellar
+        case 3372: .brandStencil
+        case 3373: .brandStencyl
+        case 3374: .brandStimulus
+        case 3375: .brandStmicroelectronics
+        case 3376: .brandStocktwits
+        case 3377: .brandStorj
+        case 3378: .brandStorybook
+        case 3379: .brandStorytel
+        case 3380: .brandStrapi
+        case 3381: .brandStrava
+        case 3382: .brandStreamlabs
+        case 3383: .brandStreamlit
+        case 3384: .brandStreamrunners
+        case 3385: .brandStremio
+        case 3386: .brandStripe
+        case 3387: .brandStrongswan
+        case 3388: .brandStryker
+        case 3389: .brandStubhub
+        case 3390: .brandStudio3t
+        case 3391: .brandStyledComponents
+        case 3392: .brandStylelint
+        case 3393: .brandStyleshare
+        case 3394: .brandSubaru
+        case 3395: .brandSublimeText
+        case 3396: .brandSubreddit
+        case 3397: .brandSubstack
+        case 3398: .brandSubtitleEdit
+        case 3399: .brandSugarizer
+        default: nil
+        }
+    }
 }

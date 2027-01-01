@@ -672,4 +672,60 @@ extension PulsoIcon {
         .path("M16.5 12h.01", motion: IconMotion(.blink, d: 0.1, ox: 16.5, oy: 12), role: .line),
         .path("M7.5 9.5c0 3.5 2.5 6 5.5 6.5c1.5.3 1.5 2.5 0 2.5h-2c-1.5 0-1.5 3 0 3H15", motion: IconMotion(.draw, d: 0.1, ox: 12, oy: 15), role: .line),
     ])
+
+    static func icons111(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5550: .eyeExclamation
+        case 5551: .eyeFile
+        case 5552: .eyeFlame
+        case 5553: .eyeHeart
+        case 5554: .eyeKey
+        case 5555: .eyeMinus
+        case 5556: .eyeOff
+        case 5557: .eyePause
+        case 5558: .eyePin
+        case 5559: .eyePlus
+        case 5560: .eyeQuestion
+        case 5561: .eyeSearch
+        case 5562: .eyeShare
+        case 5563: .eyeSpark
+        case 5564: .eyeStar
+        case 5565: .eyeTable
+        case 5566: .eyeUp
+        case 5567: .eyeX
+        case 5568: .eyedropperSample
+        case 5569: .eyeglass2
+        case 5570: .eyeglassOff
+        case 5571: .eyes
+        case 5572: .face3dDraft
+        case 5573: .faceAngry
+        case 5574: .faceAnnoyed
+        case 5575: .faceAnnoyed2
+        case 5576: .faceBitcoin
+        case 5577: .faceBlank
+        case 5578: .faceBoy
+        case 5579: .faceCheck
+        case 5580: .faceCog
+        case 5581: .faceConfused
+        case 5582: .faceCool
+        case 5583: .faceCrazyHappy
+        case 5584: .faceCry
+        case 5585: .faceDollar
+        case 5586: .faceEdit
+        case 5587: .faceExpressionless
+        case 5588: .faceGrinning
+        case 5589: .faceHeart
+        case 5590: .faceIdError
+        case 5591: .faceKid
+        case 5592: .faceLaughing
+        case 5593: .faceLookDown
+        case 5594: .faceLookLeft
+        case 5595: .faceLookRight
+        case 5596: .faceLookUp
+        case 5597: .faceMask
+        case 5598: .faceMaskOff
+        case 5599: .faceMelting
+        default: nil
+        }
+    }
 }

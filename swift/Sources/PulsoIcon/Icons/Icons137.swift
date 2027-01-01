@@ -374,4 +374,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M7 15a5 5 0 1 0 10 0a5 5 0 1 0-10 0", motion: IconMotion(.draw, ox: 12, oy: 15), fill: false),
     ])
+
+    static func icons137(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6850: .lens
+        case 6851: .lensConcave
+        case 6852: .lensConvex
+        case 6853: .lensPlus
+        case 6854: .lessThan
+        case 6855: .letterA
+        case 6856: .letterALowercase
+        case 6857: .letterASmall
+        case 6858: .letterB
+        case 6859: .letterBLowercase
+        case 6860: .letterBSmall
+        case 6861: .letterC
+        case 6862: .letterCLowercase
+        case 6863: .letterCSmall
+        case 6864: .letterCaseToggle
+        case 6865: .letterD
+        case 6866: .letterDLowercase
+        case 6867: .letterDSmall
+        case 6868: .letterE
+        case 6869: .letterELowercase
+        case 6870: .letterESmall
+        case 6871: .letterF
+        case 6872: .letterFLowercase
+        case 6873: .letterFSmall
+        case 6874: .letterG
+        case 6875: .letterGLowercase
+        case 6876: .letterGSmall
+        case 6877: .letterH
+        case 6878: .letterHLowercase
+        case 6879: .letterHSmall
+        case 6880: .letterI
+        case 6881: .letterILowercase
+        case 6882: .letterISmall
+        case 6883: .letterJ
+        case 6884: .letterJLowercase
+        case 6885: .letterJSmall
+        case 6886: .letterK
+        case 6887: .letterKLowercase
+        case 6888: .letterKSmall
+        case 6889: .letterL
+        case 6890: .letterLLowercase
+        case 6891: .letterLSmall
+        case 6892: .letterM
+        case 6893: .letterMLowercase
+        case 6894: .letterMSmall
+        case 6895: .letterN
+        case 6896: .letterNLowercase
+        case 6897: .letterNSmall
+        case 6898: .letterO
+        case 6899: .letterOLowercase
+        default: nil
+        }
+    }
 }

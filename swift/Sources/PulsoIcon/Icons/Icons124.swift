@@ -762,4 +762,60 @@ extension PulsoIcon {
         .circle(19, 15, 1, motion: IconMotion(.bounce, d: 0.18, y: 1, a: 1, ox: 19, oy: 15)),
         .circle(5, 15, 1, motion: IconMotion(.bounce, d: 0.08, y: 1, a: 1, ox: 5, oy: 15)),
     ])
+
+    static func icons124(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6200: .globeStand
+        case 6201: .globeStar
+        case 6202: .globeUp
+        case 6203: .globeUpload
+        case 6204: .globeWww
+        case 6205: .globeX
+        case 6206: .glue
+        case 6207: .goGame
+        case 6208: .goal
+        case 6209: .goblet
+        case 6210: .gobletCrack
+        case 6211: .goggles
+        case 6212: .golf
+        case 6213: .golfBall
+        case 6214: .golfOff
+        case 6215: .googleDriveCheck
+        case 6216: .googleDriveSync
+        case 6217: .googleDriveWarning
+        case 6218: .gps
+        case 6219: .gpu
+        case 6220: .gpu2
+        case 6221: .gradient
+        case 6222: .gradienter
+        case 6223: .graduationCap
+        case 6224: .grain
+        case 6225: .grape
+        case 6226: .graph
+        case 6227: .graphDown
+        case 6228: .graphHub
+        case 6229: .graphOff
+        case 6230: .graphStar
+        case 6231: .grave
+        case 6232: .grave2
+        case 6233: .greaterThan
+        case 6234: .grid2X2
+        case 6235: .grid2X2Check
+        case 6236: .grid2X2Plus
+        case 6237: .grid2x2Sparkle
+        case 6238: .grid2X2X
+        case 6239: .grid3x2
+        case 6240: .grid3X3
+        case 6241: .grid4x4
+        case 6242: .gridGoldenratio
+        case 6243: .gridPattern
+        case 6244: .gridScan
+        case 6245: .grillFork
+        case 6246: .grillOff
+        case 6247: .grillSpatula
+        case 6248: .grip
+        case 6249: .gripHorizontal
+        default: nil
+        }
+    }
 }

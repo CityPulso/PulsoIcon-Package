@@ -704,4 +704,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M20.048 11.762l-10.5 11.25a0.75 0.75 0 0 1-1.283-0.656l1.374-6.875L4.237 13.452a0.75 0.75 0 0 1-0.281-1.219l10.5-11.25a0.75 0.75 0 0 1 1.283 0.656L14.361 8.522l5.403 2.026a0.75 0.75 0 0 1 0.281 1.214Z", motion: IconMotion(.flicker, ox: 12, oy: 12), stroke: false),
     ])
+
+    static func icons206(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 10300: .windArrowDown
+        case 10301: .windArrowUp
+        case 10302: .windElectricity
+        case 10303: .windOff
+        case 10304: .windmill
+        case 10305: .windmillOff
+        case 10306: .window
+        case 10307: .windowCheck
+        case 10308: .windowLock
+        case 10309: .windowMaximize
+        case 10310: .windowMinimize
+        case 10311: .windowOff
+        case 10312: .windowTabs
+        case 10313: .windowXmark
+        case 10314: .windsock
+        case 10315: .wine
+        case 10316: .wineOff
+        case 10317: .wiper
+        case 10318: .wiperWash
+        case 10319: .wirelessCharging
+        case 10320: .wolf
+        case 10321: .woman
+        case 10322: .wood
+        case 10323: .workflow
+        case 10324: .worldAi
+        case 10325: .worldFlame
+        case 10326: .worldKey
+        case 10327: .worldSpark
+        case 10328: .worm
+        case 10329: .wreckingBall
+        case 10330: .wrench
+        case 10331: .wrenchOff
+        case 10332: .writing
+        case 10333: .writingOff
+        case 10334: .writingSign
+        case 10335: .writingSignOff
+        case 10336: .www
+        case 10337: .x
+        case 10338: .xLineTop
+        case 10339: .xMark
+        case 10340: .xPowerY
+        case 10341: .xpBar
+        case 10342: .xray
+        case 10343: .xrayView
+        case 10344: .xxx
+        case 10345: .yarn
+        case 10346: .yenSquare
+        case 10347: .yinYang
+        case 10348: .yoga
+        case 10349: .zap
+        default: nil
+        }
+    }
 }

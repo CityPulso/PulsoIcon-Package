@@ -662,4 +662,60 @@ extension PulsoIcon {
         .path("M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2", motion: IconMotion(.growX, ox: 12, oy: 5.5), fill: false),
         .path("M9 20h6", motion: IconMotion(.growX, d: 0.18, ox: 12, oy: 20), fill: false),
     ])
+
+    static func icons198(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9900: .triangle
+        case 9901: .triangleAlert
+        case 9902: .triangleDashed
+        case 9903: .triangleFlagCircle
+        case 9904: .triangleFlagTwoStripes
+        case 9905: .triangleInverted
+        case 9906: .triangleMinus
+        case 9907: .triangleMinus2
+        case 9908: .triangleOff
+        case 9909: .trianglePlus
+        case 9910: .trianglePlus2
+        case 9911: .triangleRight
+        case 9912: .triangles
+        case 9913: .trianglesCenterlineDashedHorizontal
+        case 9914: .trianglesCenterlineDashedVertical
+        case 9915: .triangularDistribution
+        case 9916: .trident
+        case 9917: .trolley
+        case 9918: .trolleySuitcase
+        case 9919: .trophy
+        case 9920: .trophyOff
+        case 9921: .trowel
+        case 9922: .truck
+        case 9923: .truckDelivery
+        case 9924: .truckDeliveryPin
+        case 9925: .truckElectric
+        case 9926: .truckGreen
+        case 9927: .truckLength
+        case 9928: .truckLoading
+        case 9929: .truckOff
+        case 9930: .truckReturn
+        case 9931: .truckTrailer
+        case 9932: .tubeLotion
+        case 9933: .tulip
+        case 9934: .tunnel
+        case 9935: .turkishLira
+        case 9936: .turntable
+        case 9937: .turtle
+        case 9938: .tv
+        case 9939: .tv4k
+        case 9940: .tvFix
+        case 9941: .tvMinimal
+        case 9942: .tvMinimalPlay
+        case 9943: .tvOff
+        case 9944: .tvOld
+        case 9945: .tvWarning
+        case 9946: .twig
+        case 9947: .twoPointsCircle
+        case 9948: .txt
+        case 9949: .type
+        default: nil
+        }
+    }
 }

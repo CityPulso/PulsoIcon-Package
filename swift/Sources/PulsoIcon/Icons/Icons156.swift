@@ -417,4 +417,60 @@ extension PulsoIcon {
         .path("M14 15a1 1 0 0 0 1 1h2a1 1 0 0 0 1 -1v-6a1 1 0 0 0 -1 -1h-2a1 1 0 0 0 -1 1v2a1 1 0 0 0 1 1h3", motion: IconMotion(.draw, d: 0.25), fill: false),
         .path("M6 8h4l-2 8", motion: IconMotion(.draw), fill: false),
     ])
+
+    static func icons156(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7800: .number38Small
+        case 7801: .number39Small
+        case 7802: .number4
+        case 7803: .number4Small
+        case 7804: .number40Small
+        case 7805: .number41Small
+        case 7806: .number42Small
+        case 7807: .number43Small
+        case 7808: .number44Small
+        case 7809: .number45Small
+        case 7810: .number46Small
+        case 7811: .number47Small
+        case 7812: .number48Small
+        case 7813: .number49Small
+        case 7814: .number5
+        case 7815: .number5Small
+        case 7816: .number50Small
+        case 7817: .number51Small
+        case 7818: .number52Small
+        case 7819: .number53Small
+        case 7820: .number54Small
+        case 7821: .number55Small
+        case 7822: .number56Small
+        case 7823: .number57Small
+        case 7824: .number58Small
+        case 7825: .number59Small
+        case 7826: .number6
+        case 7827: .number6Small
+        case 7828: .number60Small
+        case 7829: .number61Small
+        case 7830: .number62Small
+        case 7831: .number63Small
+        case 7832: .number64Small
+        case 7833: .number65Small
+        case 7834: .number66Small
+        case 7835: .number67Small
+        case 7836: .number68Small
+        case 7837: .number69Small
+        case 7838: .number7
+        case 7839: .number7Small
+        case 7840: .number70Small
+        case 7841: .number71Small
+        case 7842: .number72Small
+        case 7843: .number73Small
+        case 7844: .number74Small
+        case 7845: .number75Small
+        case 7846: .number76Small
+        case 7847: .number77Small
+        case 7848: .number78Small
+        case 7849: .number79Small
+        default: nil
+        }
+    }
 }

@@ -590,4 +590,60 @@ extension PulsoIcon {
         .path("M11.1 10.44L 12.37 7.72", motion: IconMotion(.spin, a: 360, ox: 12, oy: 12), role: .line),
         .path("M12.9 10.44L 15.9 10.18", motion: IconMotion(.spin, a: 360, ox: 12, oy: 12), role: .line),
     ])
+
+    static func icons071(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3550: .brandTorchain
+        case 3551: .brandTorizon
+        case 3552: .brandTotvs
+        case 3553: .brandTourbox
+        case 3554: .brandTower
+        case 3555: .brandToyota
+        case 3556: .brandTpLink
+        case 3557: .brandTqdm
+        case 3558: .brandTraccar
+        case 3559: .brandTradingview
+        case 3560: .brandTrae
+        case 3561: .brandTraefikMesh
+        case 3562: .brandTraefikProxy
+        case 3563: .brandTrailforks
+        case 3564: .brandTrainerroad
+        case 3565: .brandTrakt
+        case 3566: .brandTransifex
+        case 3567: .brandTransmission
+        case 3568: .brandTransportForIreland
+        case 3569: .brandTransportForLondon
+        case 3570: .brandTravisCi
+        case 3571: .brandTraxsource
+        case 3572: .brandTreehouse
+        case 3573: .brandTrello
+        case 3574: .brandTrendMicro
+        case 3575: .brandTresorit
+        case 3576: .brandTreyarch
+        case 3577: .brandTrezor
+        case 3578: .brandTricentis
+        case 3579: .brandTrilium
+        case 3580: .brandTrillertv
+        case 3581: .brandTrimble
+        case 3582: .brandTrino
+        case 3583: .brandTripCom
+        case 3584: .brandTripadvisor
+        case 3585: .brandTrivago
+        case 3586: .brandTrivy
+        case 3587: .brandTrmnl
+        case 3588: .brandTrpc
+        case 3589: .brandTruenas
+        case 3590: .brandTrueup
+        case 3591: .brandTrulia
+        case 3592: .brandTrustpilot
+        case 3593: .brandTryItOnline
+        case 3594: .brandTryhackme
+        case 3595: .brandTsNode
+        case 3596: .brandTubi
+        case 3597: .brandTui
+        case 3598: .brandTumblr
+        case 3599: .brandTurbo
+        default: nil
+        }
+    }
 }

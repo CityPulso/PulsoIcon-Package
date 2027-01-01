@@ -598,4 +598,60 @@ extension PulsoIcon {
         .path("M3 12V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-7L12 12Z", motion: IconMotion(.press, a: 0.04, ox: 12, oy: 12)),
         .path("m3.5 17.5 3 3 6-6", motion: IconMotion(.draw, d: 0.2, ox: 8, oy: 17.5), fill: false),
     ])
+
+    static func icons086(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4300: .chartCovariate
+        case 4301: .chartDonut
+        case 4302: .chartDonut2
+        case 4303: .chartDonut3
+        case 4304: .chartDonut4
+        case 4305: .chartDots
+        case 4306: .chartDots2
+        case 4307: .chartDots3
+        case 4308: .chartFunnel
+        case 4309: .chartGantt
+        case 4310: .chartGridDots
+        case 4311: .chartInfographic
+        case 4312: .chartLine
+        case 4313: .chartLineDown
+        case 4314: .chartLineUp
+        case 4315: .chartNetwork
+        case 4316: .chartNoAxesColumn
+        case 4317: .chartNoAxesColumnDecreasing
+        case 4318: .chartNoAxesColumnIncreasing
+        case 4319: .chartNoAxesCombined
+        case 4320: .chartNoAxesGantt
+        case 4321: .chartPie
+        case 4322: .chartPie2
+        case 4323: .chartPie3
+        case 4324: .chartPie4
+        case 4325: .chartPieOff
+        case 4326: .chartPolar
+        case 4327: .chartPpf
+        case 4328: .chartQuadrant
+        case 4329: .chartRadar
+        case 4330: .chartSankey
+        case 4331: .chartScatter
+        case 4332: .chartScatter3d
+        case 4333: .chartSpline
+        case 4334: .chartTreemap
+        case 4335: .chatCentered
+        case 4336: .chatCenteredDots
+        case 4337: .chatCenteredOff
+        case 4338: .chatCenteredText
+        case 4339: .chatLines
+        case 4340: .chatTeardrop
+        case 4341: .chatTeardropDots
+        case 4342: .chatTeardropOff
+        case 4343: .chatTeardropText
+        case 4344: .chatsTeardrop
+        case 4345: .check
+        case 4346: .checkCheck
+        case 4347: .checkFat
+        case 4348: .checkLine
+        case 4349: .checkSquareOffset
+        default: nil
+        }
+    }
 }

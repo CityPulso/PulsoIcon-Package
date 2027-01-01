@@ -735,4 +735,60 @@ extension PulsoIcon {
         .path("M6.38 18.7 4 21", motion: IconMotion(.ring, a: 10, ox: 12, oy: 13), fill: false),
         .path("M17.64 18.67 20 21", motion: IconMotion(.ring, a: 10, ox: 12, oy: 13), fill: false),
     ])
+
+    static func icons000(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 0: .aArrowDown
+        case 1: .aArrowUp
+        case 2: .aB
+        case 3: .aB2
+        case 4: .aBOff
+        case 5: .aLargeSmall
+        case 6: .abTest
+        case 7: .abacus
+        case 8: .abacusOff
+        case 9: .abc
+        case 10: .accessPoint
+        case 11: .accessPointOff
+        case 12: .accessibility
+        case 13: .accessibilityTech
+        case 14: .accessible
+        case 15: .accessibleOff
+        case 16: .acorn
+        case 17: .acrobatic
+        case 18: .activity
+        case 19: .activitySparkle
+        case 20: .ad
+        case 21: .ad2
+        case 22: .adCircle
+        case 23: .adCircleOff
+        case 24: .adOff
+        case 25: .addressBook
+        case 26: .addressBookOff
+        case 27: .addressBookTabs
+        case 28: .addressBookUp
+        case 29: .adjustmentsFlame
+        case 30: .adjustmentsKey
+        case 31: .aerialLift
+        case 32: .affiliate
+        case 33: .africanTree
+        case 34: .agile
+        case 35: .ai
+        case 36: .aiAgent
+        case 37: .aiAgents
+        case 38: .aiGateway
+        case 39: .airBalloon
+        case 40: .airConditioning
+        case 41: .airConditioningDisabled
+        case 42: .airVent
+        case 43: .airplaneRotation
+        case 44: .airplaneTaxiing
+        case 45: .airplay
+        case 46: .airpodsL
+        case 47: .airpodsR
+        case 48: .alarmAverage
+        case 49: .alarmClock
+        default: nil
+        }
+    }
 }

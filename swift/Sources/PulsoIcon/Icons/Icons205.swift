@@ -692,4 +692,60 @@ extension PulsoIcon {
         .path("M17.5 8a2.5 2.5 0 1 1 2 4H2", motion: IconMotion(.slide, d: 0.06, x: 1, a: 1.5, ox: 12, oy: 9.5), fill: false),
         .path("M9.8 4.4A2 2 0 1 1 11 8H2", motion: IconMotion(.slide, x: 1, a: 1.5, ox: 7.5, oy: 6), fill: false),
     ])
+
+    static func icons205(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 10250: .watchStats2
+        case 10251: .watchUp
+        case 10252: .watchX
+        case 10253: .waterfall
+        case 10254: .wateringCan
+        case 10255: .wateringSoil
+        case 10256: .waterpolo
+        case 10257: .waveSawTool
+        case 10258: .waveSine
+        case 10259: .waveTriangle
+        case 10260: .wavesArrowDown
+        case 10261: .wavesArrowUp
+        case 10262: .wavesElectricity
+        case 10263: .wavesHorizontal
+        case 10264: .wavesLadder
+        case 10265: .wavesVertical
+        case 10266: .waypoints
+        case 10267: .webWindowEnergyConsumption
+        case 10268: .webWindowXmark
+        case 10269: .webcam
+        case 10270: .webcamOff
+        case 10271: .webhook
+        case 10272: .webhookOff
+        case 10273: .webpFormat
+        case 10274: .weight
+        case 10275: .weightTilde
+        case 10276: .wheat
+        case 10277: .wheatOff
+        case 10278: .wheel
+        case 10279: .wheelchair
+        case 10280: .wheelchairOff
+        case 10281: .whirl
+        case 10282: .whisk
+        case 10283: .whistle
+        case 10284: .whiteFlag
+        case 10285: .wholeWord
+        case 10286: .wifi
+        case 10287: .wifiCog
+        case 10288: .wifiHigh
+        case 10289: .wifiLock
+        case 10290: .wifiLow
+        case 10291: .wifiOff
+        case 10292: .wifiPen
+        case 10293: .wifiSignalNone
+        case 10294: .wifiSync
+        case 10295: .wifiTag
+        case 10296: .wifiWarning
+        case 10297: .wifiXmark
+        case 10298: .wifiZero
+        case 10299: .wind
+        default: nil
+        }
+    }
 }

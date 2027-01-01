@@ -654,4 +654,60 @@ extension PulsoIcon {
         .path("M16 22l5 -5", motion: IconMotion(.slide, x: 1, y: -1, a: 1.5), fill: false),
         .path("M21 21.5v-4.5h-4.5", motion: IconMotion(.slide, x: 1, y: -1, a: 1.5), fill: false),
     ])
+
+    static func icons175(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8750: .send2
+        case 8751: .sendDollars
+        case 8752: .sendEuros
+        case 8753: .sendHorizontal
+        case 8754: .sendMoney
+        case 8755: .sendOff
+        case 8756: .sendPounds
+        case 8757: .sendToBack
+        case 8758: .sendYens
+        case 8759: .sensor
+        case 8760: .seo
+        case 8761: .separator
+        case 8762: .separatorHorizontal
+        case 8763: .separatorVertical
+        case 8764: .server
+        case 8765: .server2
+        case 8766: .serverBolt
+        case 8767: .serverCog
+        case 8768: .serverConnection
+        case 8769: .serverCrash
+        case 8770: .serverNas
+        case 8771: .serverOff
+        case 8772: .serverPlus
+        case 8773: .serverSpark
+        case 8774: .serverless
+        case 8775: .servicemark
+        case 8776: .setSquare
+        case 8777: .settings
+        case 8778: .settings2
+        case 8779: .settingsAi
+        case 8780: .settingsAutomation
+        case 8781: .settingsBolt
+        case 8782: .settingsCancel
+        case 8783: .settingsCheck
+        case 8784: .settingsCode
+        case 8785: .settingsCog
+        case 8786: .settingsDollar
+        case 8787: .settingsDown
+        case 8788: .settingsExclamation
+        case 8789: .settingsFlame
+        case 8790: .settingsHeart
+        case 8791: .settingsKey
+        case 8792: .settingsMinus
+        case 8793: .settingsOff
+        case 8794: .settingsPause
+        case 8795: .settingsPin
+        case 8796: .settingsPlus
+        case 8797: .settingsQuestion
+        case 8798: .settingsSearch
+        case 8799: .settingsShare
+        default: nil
+        }
+    }
 }

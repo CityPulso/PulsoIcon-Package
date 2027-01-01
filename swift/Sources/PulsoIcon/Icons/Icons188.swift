@@ -587,4 +587,60 @@ extension PulsoIcon {
         .path("M16 13h.01", motion: IconMotion(.blink, d: 0.1, ox: 12, oy: 13), role: .line),
         .path("M10 16s.8 1 2 1c1.3 0 2-1 2-1", motion: IconMotion(.draw, d: 0.15, ox: 12, oy: 16.5), role: .line),
     ])
+
+    static func icons188(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9400: .squircle
+        case 9401: .squircleDashed
+        case 9402: .squirrel
+        case 9403: .stack2
+        case 9404: .stackBack
+        case 9405: .stackBackward
+        case 9406: .stackCheck
+        case 9407: .stackForward
+        case 9408: .stackFront
+        case 9409: .stackMiddle
+        case 9410: .stackMinus
+        case 9411: .stackPlus
+        case 9412: .stackPop
+        case 9413: .stackPush
+        case 9414: .stackX
+        case 9415: .stairs
+        case 9416: .stairsDown
+        case 9417: .stairsUp
+        case 9418: .stamp
+        case 9419: .star
+        case 9420: .starAndCrescent
+        case 9421: .starCheck
+        case 9422: .starDashed
+        case 9423: .starHalf
+        case 9424: .starHalfDashed
+        case 9425: .starMinus
+        case 9426: .starOff
+        case 9427: .starPlus
+        case 9428: .starSmile
+        case 9429: .starX
+        case 9430: .starburst
+        case 9431: .starfish
+        case 9432: .starsOff
+        case 9433: .statDown
+        case 9434: .statUp
+        case 9435: .statsDownSquare
+        case 9436: .statsReport
+        case 9437: .statsUpSquare
+        case 9438: .statusChange
+        case 9439: .steam
+        case 9440: .steeringWheel
+        case 9441: .steeringWheelOff
+        case 9442: .stepBack
+        case 9443: .stepForward
+        case 9444: .stepInto
+        case 9445: .stepOut
+        case 9446: .stereoGlasses
+        case 9447: .stethoscope
+        case 9448: .stethoscopeOff
+        case 9449: .sticker
+        default: nil
+        }
+    }
 }

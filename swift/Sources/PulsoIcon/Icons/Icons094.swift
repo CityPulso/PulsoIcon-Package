@@ -577,4 +577,60 @@ extension PulsoIcon {
         .path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion: IconMotion(.pop, ox: 19, oy: 19)),
         .path("M17 21l4 -4", motion: IconMotion(.draw, d: 0.25), role: .line),
     ])
+
+    static func icons094(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4700: .clock9
+        case 4701: .clockAfternoon
+        case 4702: .clockAlert
+        case 4703: .clockArrowDown
+        case 4704: .clockArrowLeft
+        case 4705: .clockArrowRight
+        case 4706: .clockArrowUp
+        case 4707: .clockBitcoin
+        case 4708: .clockBolt
+        case 4709: .clockCancel
+        case 4710: .clockCheck
+        case 4711: .clockCode
+        case 4712: .clockCog
+        case 4713: .clockCountdown
+        case 4714: .clockDollar
+        case 4715: .clockEdit
+        case 4716: .clockFading
+        case 4717: .clockFlame
+        case 4718: .clockHeart
+        case 4719: .clockKey
+        case 4720: .clockMinus
+        case 4721: .clockOff
+        case 4722: .clockPause
+        case 4723: .clockPin
+        case 4724: .clockPlay
+        case 4725: .clockPlus
+        case 4726: .clockQuestion
+        case 4727: .clockRecord
+        case 4728: .clockRotateRight
+        case 4729: .clockSearch
+        case 4730: .clockShare
+        case 4731: .clockShield
+        case 4732: .clockSleep
+        case 4733: .clockSpark
+        case 4734: .clockStar
+        case 4735: .clockStop
+        case 4736: .clockUser
+        case 4737: .clockX
+        case 4738: .closedCaption
+        case 4739: .closedCaptionAi
+        case 4740: .closet
+        case 4741: .clothesRack
+        case 4742: .clothesRackOff
+        case 4743: .cloud
+        case 4744: .cloudAlert
+        case 4745: .cloudBackup
+        case 4746: .cloudBitcoin
+        case 4747: .cloudBolt
+        case 4748: .cloudBookmark
+        case 4749: .cloudCancel
+        default: nil
+        }
+    }
 }

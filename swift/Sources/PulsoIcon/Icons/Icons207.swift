@@ -333,4 +333,40 @@ extension PulsoIcon {
         .path("M14 4h6l-6 8h6", motion: IconMotion(.float, d: 0.15, y: -1, a: 1.5, ox: 17, oy: 8), fill: false),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.2), role: .line),
     ])
+
+    static func icons207(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 10350: .zapOff
+        case 10351: .zeppelin
+        case 10352: .zeppelinOff
+        case 10353: .zeroConfig
+        case 10354: .zip
+        case 10355: .zodiacAquarius
+        case 10356: .zodiacAries
+        case 10357: .zodiacCancer
+        case 10358: .zodiacCapricorn
+        case 10359: .zodiacGemini
+        case 10360: .zodiacLeo
+        case 10361: .zodiacLibra
+        case 10362: .zodiacOphiuchus
+        case 10363: .zodiacPisces
+        case 10364: .zodiacSagittarius
+        case 10365: .zodiacScorpio
+        case 10366: .zodiacTaurus
+        case 10367: .zodiacVirgo
+        case 10368: .zoomIn
+        case 10369: .zoomInArea
+        case 10370: .zoomMoney
+        case 10371: .zoomOut
+        case 10372: .zoomOutArea
+        case 10373: .zoomPan
+        case 10374: .zoomQuestion
+        case 10375: .zoomReplace
+        case 10376: .zoomReset
+        case 10377: .zsh
+        case 10378: .zzz
+        case 10379: .zzzOff
+        default: nil
+        }
+    }
 }

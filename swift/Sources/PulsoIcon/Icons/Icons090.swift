@@ -692,4 +692,60 @@ extension PulsoIcon {
         .path("M2 12h12", motion: IconMotion(.bounce, x: 1, a: 2, ox: 8, oy: 12), role: .line),
         .path("m10 8 4 4-4 4", motion: IconMotion(.bounce, x: 1, a: 2, ox: 8, oy: 12), role: .line),
     ])
+
+    static func icons090(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4500: .circleDottedLetterR
+        case 4501: .circleDottedLetterS
+        case 4502: .circleDottedLetterT
+        case 4503: .circleDottedLetterU
+        case 4504: .circleDottedLetterV
+        case 4505: .circleDottedLetterW
+        case 4506: .circleDottedLetterX
+        case 4507: .circleDottedLetterY
+        case 4508: .circleDottedLetterZ
+        case 4509: .circleEllipsis
+        case 4510: .circleEqual
+        case 4511: .circleEuro
+        case 4512: .circleFadingArrowUp
+        case 4513: .circleFadingPlay
+        case 4514: .circleFadingPlus
+        case 4515: .circleGauge
+        case 4516: .circleHalf
+        case 4517: .circleHalf2
+        case 4518: .circleHalfTilt
+        case 4519: .circleHalfVertical
+        case 4520: .circleHeart
+        case 4521: .circleKey
+        case 4522: .circleLetterA
+        case 4523: .circleLetterB
+        case 4524: .circleLetterC
+        case 4525: .circleLetterD
+        case 4526: .circleLetterE
+        case 4527: .circleLetterF
+        case 4528: .circleLetterG
+        case 4529: .circleLetterH
+        case 4530: .circleLetterI
+        case 4531: .circleLetterJ
+        case 4532: .circleLetterK
+        case 4533: .circleLetterL
+        case 4534: .circleLetterM
+        case 4535: .circleLetterN
+        case 4536: .circleLetterO
+        case 4537: .circleLetterP
+        case 4538: .circleLetterPOff
+        case 4539: .circleLetterQ
+        case 4540: .circleLetterR
+        case 4541: .circleLetterS
+        case 4542: .circleLetterT
+        case 4543: .circleLetterU
+        case 4544: .circleLetterV
+        case 4545: .circleLetterW
+        case 4546: .circleLetterX
+        case 4547: .circleLetterY
+        case 4548: .circleLetterZ
+        case 4549: .circleLogIn
+        default: nil
+        }
+    }
 }

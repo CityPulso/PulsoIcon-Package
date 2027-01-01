@@ -664,4 +664,60 @@ extension PulsoIcon {
         .path("M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z", motion: IconMotion(.swing, a: 6, ox: 2, oy: 12)),
         .path("M9 12h6", motion: IconMotion(.growX, d: 0.1, ox: 12, oy: 12), role: .line),
     ])
+
+    static func icons194(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9700: .textOrientation
+        case 9701: .textOutline
+        case 9702: .textPlus
+        case 9703: .textQuote
+        case 9704: .textRegexAsterisk
+        case 9705: .textRegexEnd
+        case 9706: .textRegexPlus
+        case 9707: .textRegexQuestion
+        case 9708: .textRegexStart
+        case 9709: .textResize
+        case 9710: .textScan2
+        case 9711: .textScanAi
+        case 9712: .textSearch
+        case 9713: .textSize
+        case 9714: .textSquare
+        case 9715: .textTOff
+        case 9716: .textToSpeech
+        case 9717: .textWidth
+        case 9718: .textWrap
+        case 9719: .textWrapColumn
+        case 9720: .textWrapDisabled
+        case 9721: .texture
+        case 9722: .theater
+        case 9723: .thermometer
+        case 9724: .thermometerCelsius
+        case 9725: .thermometerFahrenheit
+        case 9726: .thermometerGun
+        case 9727: .thermometerHot
+        case 9728: .thermometerMedical
+        case 9729: .thermometerMinus
+        case 9730: .thermometerOff
+        case 9731: .thermometerPlus
+        case 9732: .thermometerSnowflake
+        case 9733: .thermometerSun
+        case 9734: .thief
+        case 9735: .thinkingHigh
+        case 9736: .thinkingLow
+        case 9737: .thinkingMedium
+        case 9738: .threeD
+        case 9739: .threePointsCircle
+        case 9740: .threeStars
+        case 9741: .thumbDownOff
+        case 9742: .thumbUpOff
+        case 9743: .thumbsDown
+        case 9744: .thumbsUp
+        case 9745: .ticTac
+        case 9746: .ticTacToe
+        case 9747: .ticket
+        case 9748: .ticketCheck
+        case 9749: .ticketMinus
+        default: nil
+        }
+    }
 }

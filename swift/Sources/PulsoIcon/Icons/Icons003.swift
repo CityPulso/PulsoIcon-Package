@@ -658,4 +658,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M16.375 6.22l-4.375 3.498l-4.375 -3.5a1 1 0 0 0 -1.625 .782v6a1 1 0 0 0 .375 .78l5 4a1 1 0 0 0 1.25 0l5 -4a1 1 0 0 0 .375 -.78v-6a1 1 0 0 0 -1.625 -.78z", motion: IconMotion(.bounce, y: 1, a: 2, ox: 12, oy: 12), stroke: false),
     ])
+
+    static func icons003(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 150: .anvil
+        case 151: .aperture
+        case 152: .apertureAi
+        case 153: .apertureOff
+        case 154: .api
+        case 155: .apiApp
+        case 156: .apiAppOff
+        case 157: .apiBook
+        case 158: .apiOff
+        case 159: .appNotification
+        case 160: .appWindow
+        case 161: .appWindowBottom
+        case 162: .appWindowBottomLeft
+        case 163: .appWindowBottomRight
+        case 164: .appWindowCenter
+        case 165: .appWindowMac
+        case 166: .apple
+        case 167: .appleHalf
+        case 168: .appleImac2021Side
+        case 169: .apps
+        case 170: .appsOff
+        case 171: .appsSparkle
+        case 172: .arTag
+        case 173: .arc3d
+        case 174: .arc3dCenterPoint
+        case 175: .arcade
+        case 176: .archery
+        case 177: .archeryArrow
+        case 178: .archeryMatch
+        case 179: .archive
+        case 180: .archiveArrowDown
+        case 181: .archiveArrowUp
+        case 182: .archiveOff
+        case 183: .archiveStack
+        case 184: .archiveX
+        case 185: .areaSearch
+        case 186: .armchair
+        case 187: .armchair2
+        case 188: .armchair2Off
+        case 189: .armchairOff
+        case 190: .armenianDram
+        case 191: .arrowAutofitContent
+        case 192: .arrowAutofitDown
+        case 193: .arrowAutofitHeight
+        case 194: .arrowAutofitLeft
+        case 195: .arrowAutofitRight
+        case 196: .arrowAutofitUp
+        case 197: .arrowAutofitWidth
+        case 198: .arrowBackUpDouble
+        case 199: .arrowBadgeDown
+        default: nil
+        }
+    }
 }

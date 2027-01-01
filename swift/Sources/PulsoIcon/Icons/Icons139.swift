@@ -661,4 +661,60 @@ extension PulsoIcon {
         .path("M3 5h18", motion: IconMotion(.growX, ox: 3, oy: 12), fill: false),
         .circle(16, 15, 6, motion: IconMotion(.pulse, d: 0.1, a: 0.05, ox: 16, oy: 15)),
     ])
+
+    static func icons139(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6950: .lightbulbFilament
+        case 6951: .lightbulbOff
+        case 6952: .lightbulbSparkle
+        case 6953: .lighter
+        case 6954: .lighthouse
+        case 6955: .lightningA
+        case 6956: .line
+        case 6957: .lineDashed
+        case 6958: .lineDotBottomVertical
+        case 6959: .lineDotLeftHorizontal
+        case 6960: .lineDotRightHorizontal
+        case 6961: .lineDotTopVertical
+        case 6962: .lineDotted
+        case 6963: .lineHeight
+        case 6964: .lineSegments
+        case 6965: .lineSquiggle
+        case 6966: .lineStyle
+        case 6967: .linear
+        case 6968: .link
+        case 6969: .link2
+        case 6970: .link2Off
+        case 6971: .linkBolt
+        case 6972: .linkCancel
+        case 6973: .linkCheck
+        case 6974: .linkCode
+        case 6975: .linkCog
+        case 6976: .linkDollar
+        case 6977: .linkDown
+        case 6978: .linkExclamation
+        case 6979: .linkHeart
+        case 6980: .linkMinus
+        case 6981: .linkPause
+        case 6982: .linkPin
+        case 6983: .linkPlus
+        case 6984: .linkQuestion
+        case 6985: .linkSearch
+        case 6986: .linkShare
+        case 6987: .linkSimpleHorizontalBreak
+        case 6988: .linkStar
+        case 6989: .linkUp
+        case 6990: .linkX
+        case 6991: .linkXmark
+        case 6992: .lion
+        case 6993: .list
+        case 6994: .listAi
+        case 6995: .listCheck
+        case 6996: .listChecks
+        case 6997: .listChevronsDownUp
+        case 6998: .listChevronsUpDown
+        case 6999: .listClock
+        default: nil
+        }
+    }
 }

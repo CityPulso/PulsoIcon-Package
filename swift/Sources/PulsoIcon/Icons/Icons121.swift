@@ -588,4 +588,60 @@ extension PulsoIcon {
         .path("M3 16c5 0 5.5 -12 9 -12s4 12 9 12", motion: IconMotion(.draw), fill: false),
         .path("M3 20h18", fill: false),
     ])
+
+    static func icons121(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6050: .funnelDollar
+        case 6051: .funnelDown
+        case 6052: .funnelEdit
+        case 6053: .funnelExclamation
+        case 6054: .funnelHeart
+        case 6055: .funnelMinus
+        case 6056: .funnelOff
+        case 6057: .funnelPause
+        case 6058: .funnelPin
+        case 6059: .funnelPlus
+        case 6060: .funnelQuestion
+        case 6061: .funnelSearch
+        case 6062: .funnelShare
+        case 6063: .funnelSpark
+        case 6064: .funnelStar
+        case 6065: .funnelUp
+        case 6066: .funnelX
+        case 6067: .fx
+        case 6068: .fxTag
+        case 6069: .galaxy
+        case 6070: .galleryHorizontal
+        case 6071: .galleryHorizontalEnd
+        case 6072: .galleryThumbnails
+        case 6073: .galleryVertical
+        case 6074: .galleryVerticalEnd
+        case 6075: .gamepad
+        case 6076: .gamepad2
+        case 6077: .gamepad3
+        case 6078: .gamepadButtonA
+        case 6079: .gamepadButtonB
+        case 6080: .gamepadButtonX
+        case 6081: .gamepadButtonY
+        case 6082: .gamepadDirectional
+        case 6083: .gapHorizontal
+        case 6084: .gapVertical
+        case 6085: .garage
+        case 6086: .gardenCart
+        case 6087: .gardenCartOff
+        case 6088: .gardenHose
+        case 6089: .gas
+        case 6090: .gasStationOff
+        case 6091: .gasStationPin
+        case 6092: .gasTank
+        case 6093: .gasTankDroplet
+        case 6094: .gate
+        case 6095: .gauge
+        case 6096: .gaugeHigh
+        case 6097: .gaugeLow
+        case 6098: .gaugeOff
+        case 6099: .gaussianDistribution
+        default: nil
+        }
+    }
 }

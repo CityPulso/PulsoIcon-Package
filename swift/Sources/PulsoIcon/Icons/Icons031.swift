@@ -583,4 +583,60 @@ extension PulsoIcon {
         .path("M17.637 7.416a7.907 7.907 0 0 1 1.76 8.666a8 8 0 0 1 -7.397 4.918a8 8 0 0 1 -7.396 -4.918a7.907 7.907 0 0 1 1.759 -8.666l5.637 -5.416l5.637 5.416", motion: IconMotion(.drop, a: 3)),
         .path("M14.466 10.923a3.595 3.595 0 0 1 .77 3.877a3.5 3.5 0 0 1 -3.236 2.2a3.5 3.5 0 0 1 -3.236 -2.2a3.595 3.595 0 0 1 .77 -3.877l2.466 -2.423l2.466 2.423", motion: IconMotion(.pop, d: 0.2, ox: 12, oy: 14), role: .cut),
     ])
+
+    static func icons031(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1550: .brandDigg
+        case 1551: .brandDigiKeyElectronics
+        case 1552: .brandDigitalocean
+        case 1553: .brandDinersClub
+        case 1554: .brandDingtalk
+        case 1555: .brandDior
+        case 1556: .brandDirectus
+        case 1557: .brandDiscogs
+        case 1558: .brandDiscord
+        case 1559: .brandDiscordJs
+        case 1560: .brandDiscourse
+        case 1561: .brandDiscover
+        case 1562: .brandDisney
+        case 1563: .brandDisqus
+        case 1564: .brandDisroot
+        case 1565: .brandDistrobox
+        case 1566: .brandDistrokid
+        case 1567: .brandDjango
+        case 1568: .brandDji
+        case 1569: .brandDlib
+        case 1570: .brandDlna
+        case 1571: .brandDlthub
+        case 1572: .brandDm
+        case 1573: .brandDocker
+        case 1574: .brandDocsRs
+        case 1575: .brandDocsify
+        case 1576: .brandDoctrine
+        case 1577: .brandDocusaurus
+        case 1578: .brandDodoPayments
+        case 1579: .brandDogecoin
+        case 1580: .brandDoi
+        case 1581: .brandDolbyDigital
+        case 1582: .brandDolphin
+        case 1583: .brandDoordash
+        case 1584: .brandDotNet
+        case 1585: .brandDota2
+        case 1586: .brandDouban
+        case 1587: .brandDovecot
+        case 1588: .brandDovetail
+        case 1589: .brandDowndetector
+        case 1590: .brandDoxygen
+        case 1591: .brandDpd
+        case 1592: .brandDragonframe
+        case 1593: .brandDraugiemLv
+        case 1594: .brandDreamstime
+        case 1595: .brandDribbble
+        case 1596: .brandDrizzle
+        case 1597: .brandDrone
+        case 1598: .brandDropbox
+        case 1599: .brandDrops
+        default: nil
+        }
+    }
 }

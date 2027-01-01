@@ -575,4 +575,60 @@ extension PulsoIcon {
         .path("M9.01 11.5a9.696 9.696 0 0 1 .163 -2.318m1.082 -2.942a9.696 9.696 0 0 1 1.745 -2.24", motion: IconMotion(.sway, a: 5, ox: 12, oy: 19), role: .line),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.2), fill: false),
     ])
+
+    static func icons163(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8150: .pi
+        case 8151: .piano
+        case 8152: .pianoKeys
+        case 8153: .pickaxe
+        case 8154: .picnicTable
+        case 8155: .pictureInPicture
+        case 8156: .pictureInPicture2
+        case 8157: .pictureInPictureExit
+        case 8158: .pictureInPictureOff
+        case 8159: .pictureInPictureTop
+        case 8160: .pig
+        case 8161: .pigOff
+        case 8162: .piggyBank
+        case 8163: .pilcrow
+        case 8164: .pilcrowLeft
+        case 8165: .pilcrowRight
+        case 8166: .pill
+        case 8167: .pillBottle
+        case 8168: .pillOff
+        case 8169: .pillow
+        case 8170: .pills
+        case 8171: .pin
+        case 8172: .pinEnd
+        case 8173: .pinInvoke
+        case 8174: .pinOff
+        case 8175: .pinecone
+        case 8176: .pingPong
+        case 8177: .pintGlass
+        case 8178: .pinwheel
+        case 8179: .pipe
+        case 8180: .pipe3d
+        case 8181: .pipeWrench
+        case 8182: .pipeline
+        case 8183: .pipette
+        case 8184: .pizza
+        case 8185: .pizzaOff
+        case 8186: .placeholder
+        case 8187: .plane
+        case 8188: .planeInflight
+        case 8189: .planeLanding
+        case 8190: .planeOff
+        case 8191: .planePin
+        case 8192: .planeTakeoff
+        case 8193: .planet
+        case 8194: .planetOff
+        case 8195: .planetSat
+        case 8196: .planimetry
+        case 8197: .plant
+        case 8198: .plant2
+        case 8199: .plant2Off
+        default: nil
+        }
+    }
 }

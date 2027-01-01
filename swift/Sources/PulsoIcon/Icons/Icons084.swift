@@ -792,4 +792,60 @@ extension PulsoIcon {
         .path("M14 17h 6", motion: IconMotion(.spin, d: 0.1, a: 180, ox: 17, oy: 17), fill: false),
         .path("M17 14v 6", motion: IconMotion(.spin, d: 0.1, a: 180, ox: 17, oy: 17), fill: false),
     ])
+
+    static func icons084(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4200: .cashBanknoteEdit
+        case 4201: .cashBanknoteExclamation
+        case 4202: .cashBanknoteHeart
+        case 4203: .cashBanknoteMinus
+        case 4204: .cashBanknoteMove
+        case 4205: .cashBanknoteMoveBack
+        case 4206: .cashBanknoteOff
+        case 4207: .cashBanknotePause
+        case 4208: .cashBanknotePin
+        case 4209: .cashBanknotePlus
+        case 4210: .cashBanknoteQuestion
+        case 4211: .cashBanknoteSearch
+        case 4212: .cashBanknoteShare
+        case 4213: .cashBanknoteStar
+        case 4214: .cashBanknoteUp
+        case 4215: .cashBanknoteX
+        case 4216: .cashBolt
+        case 4217: .cashCancel
+        case 4218: .cashCheck
+        case 4219: .cashCode
+        case 4220: .cashCog
+        case 4221: .cashCoin
+        case 4222: .cashDollar
+        case 4223: .cashDown
+        case 4224: .cashEdit
+        case 4225: .cashExclamation
+        case 4226: .cashHeart
+        case 4227: .cashMinus
+        case 4228: .cashMove
+        case 4229: .cashMoveBack
+        case 4230: .cashOff
+        case 4231: .cashPause
+        case 4232: .cashPin
+        case 4233: .cashPlus
+        case 4234: .cashQuestion
+        case 4235: .cashRegister
+        case 4236: .cashSearch
+        case 4237: .cashShare
+        case 4238: .cashStar
+        case 4239: .cashUp
+        case 4240: .cashX
+        case 4241: .cassetteTape
+        case 4242: .cast
+        case 4243: .castOff
+        case 4244: .castle
+        case 4245: .cat
+        case 4246: .category
+        case 4247: .category2
+        case 4248: .categoryMinus
+        case 4249: .categoryPlus
+        default: nil
+        }
+    }
 }

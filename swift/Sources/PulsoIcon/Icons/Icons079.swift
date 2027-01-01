@@ -903,4 +903,60 @@ extension PulsoIcon {
         .path("M18 21l0 -9", fill: false),
         .path("M6 12h12a3 3 0 0 0 3 -3a9 8 0 0 1 -9 -6a9 8 0 0 1 -9 6a3 3 0 0 0 3 3", motion: IconMotion(.bounce, y: -1, a: 1.5)),
     ])
+
+    static func icons079(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3950: .bubbleIncome
+        case 3951: .bubbleMinus
+        case 3952: .bubbleOutcome
+        case 3953: .bubblePlus
+        case 3954: .bubbleTea
+        case 3955: .bubbleTea2
+        case 3956: .bubbleText
+        case 3957: .bubbleX
+        case 3958: .bubbles
+        case 3959: .bucket
+        case 3960: .bucketOff
+        case 3961: .bug
+        case 3962: .bugBeetle
+        case 3963: .bugDroid
+        case 3964: .bugOff
+        case 3965: .bugPlay
+        case 3966: .building
+        case 3967: .buildingAirport
+        case 3968: .buildingApartment
+        case 3969: .buildingArch
+        case 3970: .buildingBolt
+        case 3971: .buildingBridge2
+        case 3972: .buildingBurjAlArab
+        case 3973: .buildingCancel
+        case 3974: .buildingCapitol
+        case 3975: .buildingCarousel
+        case 3976: .buildingCheck
+        case 3977: .buildingCircus
+        case 3978: .buildingCode
+        case 3979: .buildingCog
+        case 3980: .buildingCommunity
+        case 3981: .buildingComplex
+        case 3982: .buildingComplexPlus
+        case 3983: .buildingCottage
+        case 3984: .buildingDollar
+        case 3985: .buildingDown
+        case 3986: .buildingEiffelTower
+        case 3987: .buildingEstate
+        case 3988: .buildingExclamation
+        case 3989: .buildingFactory2
+        case 3990: .buildingFortress
+        case 3991: .buildingGarage
+        case 3992: .buildingHeart
+        case 3993: .buildingHospitalPin
+        case 3994: .buildingMinus
+        case 3995: .buildingMonument
+        case 3996: .buildingOff
+        case 3997: .buildingOffice
+        case 3998: .buildingPause
+        case 3999: .buildingPavilion
+        default: nil
+        }
+    }
 }

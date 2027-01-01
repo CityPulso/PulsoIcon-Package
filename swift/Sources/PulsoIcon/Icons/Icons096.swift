@@ -639,4 +639,60 @@ extension PulsoIcon {
         .rect(14, 14, 7, 7, rx: 1, ry: 1, motion: IconMotion(.stamp, d: 0.2, a: 0.3, ox: 17.5, oy: 17.5), fill: false),
         .rect(3, 3, 7, 7, rx: 1, ry: 1, motion: IconMotion(.slide, x: 1, y: 1, a: 1.5, ox: 6.5, oy: 6.5), fill: false),
     ])
+
+    static func icons096(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4800: .codeAsterisk
+        case 4801: .codeBracketsSquare
+        case 4802: .codeCircle
+        case 4803: .codeCircle2
+        case 4804: .codeDots
+        case 4805: .codeMinus
+        case 4806: .codeOff
+        case 4807: .codePlus
+        case 4808: .codeVariable
+        case 4809: .codeVariableMinus
+        case 4810: .codeVariablePlus
+        case 4811: .codeXml
+        case 4812: .codeblock
+        case 4813: .coffee
+        case 4814: .coffeeBean
+        case 4815: .coffeeOff
+        case 4816: .coffeePin
+        case 4817: .coffin
+        case 4818: .cog
+        case 4819: .coinBitcoin
+        case 4820: .coinMonero
+        case 4821: .coinOff
+        case 4822: .coinRupee
+        case 4823: .coinSquareHole
+        case 4824: .coinTaka
+        case 4825: .coinVertical
+        case 4826: .coinYen
+        case 4827: .coinYuan
+        case 4828: .coins
+        case 4829: .coinsSwap
+        case 4830: .collageFrame
+        case 4831: .colorFilter
+        case 4832: .colorFilterSparkle
+        case 4833: .colorPickerOff
+        case 4834: .colorSwatchOff
+        case 4835: .colorWheel
+        case 4836: .columnInsertLeft
+        case 4837: .columnInsertRight
+        case 4838: .columnRemove
+        case 4839: .columns1
+        case 4840: .columns2
+        case 4841: .columns3
+        case 4842: .columns3Cog
+        case 4843: .columns4
+        case 4844: .columnsBalanced
+        case 4845: .columnsOff
+        case 4846: .columnsPlusLeft
+        case 4847: .columnsPlusRight
+        case 4848: .columnsUnbalanced
+        case 4849: .combine
+        default: nil
+        }
+    }
 }

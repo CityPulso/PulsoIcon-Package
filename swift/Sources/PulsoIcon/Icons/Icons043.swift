@@ -627,4 +627,60 @@ extension PulsoIcon {
         .path("M12 10c-3-2-6-3.5-8.5-3C2 7.5 2 16.5 3.5 17c2.5.5 5.5-1 8.5-3 3 2 6 3.5 8.5 3 1.5-.5 1.5-9.5 0-10-2.5-.5-5.5 1-8.5 3z", motion: IconMotion(.wobble, ox: 12, oy: 12)),
         .path("M12 10v4", motion: IconMotion(.wobble, ox: 12, oy: 12), role: .line),
     ])
+
+    static func icons043(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2150: .brandIntellijIdea
+        case 2151: .brandInteractionDesignFoundation
+        case 2152: .brandInteractjs
+        case 2153: .brandInterbase
+        case 2154: .brandIntercom
+        case 2155: .brandIntermarche
+        case 2156: .brandInternetArchive
+        case 2157: .brandInternetComputer
+        case 2158: .brandInternetExplorer
+        case 2159: .brandIntigriti
+        case 2160: .brandIntuit
+        case 2161: .brandInvidious
+        case 2162: .brandInvision
+        case 2163: .brandInvoiceNinja
+        case 2164: .brandIonic
+        case 2165: .brandIonos
+        case 2166: .brandIos
+        case 2167: .brandIris
+        case 2168: .brandIrobot
+        case 2169: .brandIsc2
+        case 2170: .brandIsro
+        case 2171: .brandIssuu
+        case 2172: .brandIstio
+        case 2173: .brandItch
+        case 2174: .brandItchIo
+        case 2175: .brandIterm2
+        case 2176: .brandItunes
+        case 2177: .brandItvx
+        case 2178: .brandIveco
+        case 2179: .brandJabber
+        case 2180: .brandJaeger
+        case 2181: .brandJamstack
+        case 2182: .brandJapanAirlines
+        case 2183: .brandJasmine
+        case 2184: .brandJava
+        case 2185: .brandJavascript
+        case 2186: .brandJbl
+        case 2187: .brandJcb
+        case 2188: .brandJdoodle
+        case 2189: .brandJeep
+        case 2190: .brandJekyll
+        case 2191: .brandJellyfin
+        case 2192: .brandJest
+        case 2193: .brandJet
+        case 2194: .brandJetblue
+        case 2195: .brandJetbrains
+        case 2196: .brandJetpackCompose
+        case 2197: .brandJfrog
+        case 2198: .brandJfrogPipelines
+        case 2199: .brandJhipster
+        default: nil
+        }
+    }
 }

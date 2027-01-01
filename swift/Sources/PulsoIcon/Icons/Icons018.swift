@@ -561,4 +561,60 @@ extension PulsoIcon {
         .path("M3 11.5l4.5 4.5h9l-9 -9l-4.5 4.5", motion: IconMotion(.slide, x: -1, a: 1.5)),
         .path("M16.5 16l4.5 -4.5l-4.5 -4.5l-4.5 4.5", motion: IconMotion(.slide, d: 0.1, x: 1, a: 1.5)),
     ])
+
+    static func icons018(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 900: .brandAdroll
+        case 901: .brandAdventOfCode
+        case 902: .brandAdyen
+        case 903: .brandAeroflot
+        case 904: .brandAeromexico
+        case 905: .brandAfdian
+        case 906: .brandAffine
+        case 907: .brandAfterEffects
+        case 908: .brandAfterpay
+        case 909: .brandAftership
+        case 910: .brandAgentSkills
+        case 911: .brandAgora
+        case 912: .brandAiDungeon
+        case 913: .brandAib
+        case 914: .brandAiohttp
+        case 915: .brandAiqfome
+        case 916: .brandAirCanada
+        case 917: .brandAirChina
+        case 918: .brandAirFrance
+        case 919: .brandAirIndia
+        case 920: .brandAirSerbia
+        case 921: .brandAirTransat
+        case 922: .brandAirbnb
+        case 923: .brandAirbus
+        case 924: .brandAirbyte
+        case 925: .brandAirplayAudio
+        case 926: .brandAirtable
+        case 927: .brandAirtel
+        case 928: .brandAistudio
+        case 929: .brandAjv
+        case 930: .brandAkamai
+        case 931: .brandAkasaAir
+        case 932: .brandAlbertHeijn
+        case 933: .brandAlbumOfTheYear
+        case 934: .brandAlby
+        case 935: .brandAlchemy
+        case 936: .brandAldiNord
+        case 937: .brandAldiSud
+        case 938: .brandAlfred
+        case 939: .brandAlgolia
+        case 940: .brandAlibabaCloud
+        case 941: .brandAlibabaCom
+        case 942: .brandAlienware
+        case 943: .brandAliexpress
+        case 944: .brandAlipay
+        case 945: .brandAllegro
+        case 946: .brandAlltrails
+        case 947: .brandAlmalinux
+        case 948: .brandAlphaxiv
+        case 949: .brandAlpineJs
+        default: nil
+        }
+    }
 }

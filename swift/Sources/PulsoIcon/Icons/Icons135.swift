@@ -652,4 +652,60 @@ extension PulsoIcon {
         .path("M19 8.268a2 2 0 0 1 1 1.732v8a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-8a2 2 0 0 1 2 -2h3", motion: IconMotion(.slide, x: 1, y: 1, a: 1), fill: false),
         .path("M5 15.734a2 2 0 0 1 -1 -1.734v-8a2 2 0 0 1 2 -2h8a2 2 0 0 1 2 2v8a2 2 0 0 1 -2 2h-3", motion: IconMotion(.slide, x: -1, y: -1, a: 1), fill: false),
     ])
+
+    static func icons135(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6750: .ladder
+        case 6751: .ladderOff
+        case 6752: .ladle
+        case 6753: .lake
+        case 6754: .lambda
+        case 6755: .lamp
+        case 6756: .lamp2
+        case 6757: .lampCeiling
+        case 6758: .lampDesk
+        case 6759: .lampFloor
+        case 6760: .lampOff
+        case 6761: .lampPendant
+        case 6762: .lampWallDown
+        case 6763: .lampWallUp
+        case 6764: .landPlot
+        case 6765: .landmark
+        case 6766: .landscape
+        case 6767: .landscapeAi
+        case 6768: .lane
+        case 6769: .languageHiragana
+        case 6770: .languageKatakana
+        case 6771: .languageOff
+        case 6772: .languages
+        case 6773: .lantern
+        case 6774: .laptop
+        case 6775: .laptopCharging
+        case 6776: .laptopDevMode
+        case 6777: .laptopFix
+        case 6778: .laptopMinimal
+        case 6779: .laptopMinimalCheck
+        case 6780: .laptopOff
+        case 6781: .laptopWarning
+        case 6782: .laser
+        case 6783: .lasso
+        case 6784: .lassoOff
+        case 6785: .lassoPolygon
+        case 6786: .lassoSelect
+        case 6787: .laurelWreath
+        case 6788: .laurelWreath1
+        case 6789: .laurelWreath2
+        case 6790: .laurelWreath3
+        case 6791: .lawnMower
+        case 6792: .layerArrowDown
+        case 6793: .layerArrowUp
+        case 6794: .layers
+        case 6795: .layers2
+        case 6796: .layersArrowDown
+        case 6797: .layersArrowUp
+        case 6798: .layersIntersect2
+        case 6799: .layersLinked
+        default: nil
+        }
+    }
 }

@@ -733,4 +733,60 @@ extension PulsoIcon {
         .path("M17 17v5", motion: IconMotion(.press, d: 0.1, a: 0.25, ox: 19, oy: 19.5), fill: false),
         .path("M21 17v5", motion: IconMotion(.press, d: 0.1, a: 0.25, ox: 19, oy: 19.5), fill: false),
     ])
+
+    static func icons191(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9550: .tableAlias
+        case 9551: .tableBolt
+        case 9552: .tableCancel
+        case 9553: .tableCellsMerge
+        case 9554: .tableCellsSplit
+        case 9555: .tableCheck
+        case 9556: .tableCode
+        case 9557: .tableCog
+        case 9558: .tableColumn
+        case 9559: .tableColumnsSplit
+        case 9560: .tableDashed
+        case 9561: .tableDollar
+        case 9562: .tableDown
+        case 9563: .tableExclamation
+        case 9564: .tableExport
+        case 9565: .tableHeart
+        case 9566: .tableImport
+        case 9567: .tableMinus
+        case 9568: .tableOfContents
+        case 9569: .tableOff
+        case 9570: .tableOptions
+        case 9571: .tablePause
+        case 9572: .tablePin
+        case 9573: .tablePlus
+        case 9574: .tableProperties
+        case 9575: .tableQuestion
+        case 9576: .tableRow
+        case 9577: .tableRows
+        case 9578: .tableRowsSplit
+        case 9579: .tableSearch
+        case 9580: .tableShare
+        case 9581: .tableShortcut
+        case 9582: .tableSpark
+        case 9583: .tableStar
+        case 9584: .tableUp
+        case 9585: .tableX
+        case 9586: .tablet
+        case 9587: .tabletHorizontal
+        case 9588: .tabletHorizontalBolt
+        case 9589: .tabletHorizontalCancel
+        case 9590: .tabletHorizontalCheck
+        case 9591: .tabletHorizontalCode
+        case 9592: .tabletHorizontalCog
+        case 9593: .tabletHorizontalDollar
+        case 9594: .tabletHorizontalDown
+        case 9595: .tabletHorizontalExclamation
+        case 9596: .tabletHorizontalHeart
+        case 9597: .tabletHorizontalMinus
+        case 9598: .tabletHorizontalOff
+        case 9599: .tabletHorizontalPause
+        default: nil
+        }
+    }
 }

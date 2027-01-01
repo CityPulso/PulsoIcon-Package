@@ -605,4 +605,60 @@ extension PulsoIcon {
         .path("M16 22l5 -5", motion: IconMotion(.slide, d: 0.1, x: 0.7, y: -0.7, a: 2), fill: false),
         .path("M21 21.5v-4.5h-4.5", motion: IconMotion(.slide, d: 0.1, x: 0.7, y: -0.7, a: 2), fill: false),
     ])
+
+    static func icons144(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7200: .mapKey
+        case 7201: .mapLock
+        case 7202: .mapMinus
+        case 7203: .mapNorth
+        case 7204: .mapOff
+        case 7205: .mapPause
+        case 7206: .mapPin
+        case 7207: .mapPin2
+        case 7208: .mapPinArea
+        case 7209: .mapPinBolt
+        case 7210: .mapPinCancel
+        case 7211: .mapPinCheck
+        case 7212: .mapPinCheckInside
+        case 7213: .mapPinClock
+        case 7214: .mapPinCode
+        case 7215: .mapPinCog
+        case 7216: .mapPinDistance
+        case 7217: .mapPinDollar
+        case 7218: .mapPinDown
+        case 7219: .mapPinExclamation
+        case 7220: .mapPinFlame
+        case 7221: .mapPinHeart
+        case 7222: .mapPinHouse
+        case 7223: .mapPinKey
+        case 7224: .mapPinMinus
+        case 7225: .mapPinMinusInside
+        case 7226: .mapPinOff
+        case 7227: .mapPinPause
+        case 7228: .mapPinPen
+        case 7229: .mapPinPin
+        case 7230: .mapPinPlus
+        case 7231: .mapPinPlusInside
+        case 7232: .mapPinQuestion
+        case 7233: .mapPinSearch
+        case 7234: .mapPinShare
+        case 7235: .mapPinSpark
+        case 7236: .mapPinSquareUser
+        case 7237: .mapPinStar
+        case 7238: .mapPinUp
+        case 7239: .mapPinUser
+        case 7240: .mapPinX
+        case 7241: .mapPinXInside
+        case 7242: .mapPinned
+        case 7243: .mapPins
+        case 7244: .mapPinsOff
+        case 7245: .mapPlus
+        case 7246: .mapQuestion
+        case 7247: .mapRoute
+        case 7248: .mapSearch
+        case 7249: .mapShare
+        default: nil
+        }
+    }
 }

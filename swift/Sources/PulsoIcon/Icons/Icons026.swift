@@ -594,4 +594,60 @@ extension PulsoIcon {
         .path("M8 6.5c1.5-1.5 6.5-1.5 8 0a3.5 3.5 0 0 1 3.5 5.5 3.5 3.5 0 0 1-3.5 5.5c-1.5 1.5-6.5 1.5-8 0A3.5 3.5 0 0 1 4.5 12 3.5 3.5 0 0 1 8 6.5z", motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12)),
         .circle(12, 12, 2.5, motion: IconMotion(.pulse, d: 0.1, a: 0.25, ox: 12, oy: 12), role: .cut),
     ])
+
+    static func icons026(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1300: .brandCheckmk
+        case 1301: .brandChedraui
+        case 1302: .brandChef
+        case 1303: .brandChemex
+        case 1304: .brandChessCom
+        case 1305: .brandChevrolet
+        case 1306: .brandChinaEasternAirlines
+        case 1307: .brandChinaRailway
+        case 1308: .brandChinaSouthernAirlines
+        case 1309: .brandChocolatey
+        case 1310: .brandChromatic
+        case 1311: .brandChrome
+        case 1312: .brandChromeWebStore
+        case 1313: .brandChromecast
+        case 1314: .brandChromium
+        case 1315: .brandChrysler
+        case 1316: .brandChupaChups
+        case 1317: .brandCilium
+        case 1318: .brandCinema4d
+        case 1319: .brandCineplex
+        case 1320: .brandCinnamon
+        case 1321: .brandCinny
+        case 1322: .brandCircle
+        case 1323: .brandCircleci
+        case 1324: .brandCircuitverse
+        case 1325: .brandCirrusCi
+        case 1326: .brandCisco
+        case 1327: .brandCitrix
+        case 1328: .brandCitroen
+        case 1329: .brandCitymapper
+        case 1330: .brandCitypulso
+        case 1331: .brandCivicrm
+        case 1332: .brandCivo
+        case 1333: .brandClarifai
+        case 1334: .brandClaris
+        case 1335: .brandClarivate
+        case 1336: .brandClaude
+        case 1337: .brandClaudeCode
+        case 1338: .brandClerk
+        case 1339: .brandCleverCloud
+        case 1340: .brandClickhouse
+        case 1341: .brandClickup
+        case 1342: .brandCline
+        case 1343: .brandClion
+        case 1344: .brandClockify
+        case 1345: .brandCloud66
+        case 1346: .brandCloudFoundry
+        case 1347: .brandCloudNativeBuild
+        case 1348: .brandCloudbees
+        case 1349: .brandCloudcannon
+        default: nil
+        }
+    }
 }

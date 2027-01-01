@@ -585,4 +585,60 @@ extension PulsoIcon {
         .path("M12 7.5c-1-1.5-4.5-1.5-4.5 1s4.5 2 4.5 4.5S8.5 16.5 7 14.5", motion: IconMotion(.draw), role: .line),
         .path("M17 15a1.75 1.75 0 1 1-1.75-1.75c1.75 0 2.75 1.5 1.75 3.5", motion: IconMotion(.draw, d: 0.15), role: .line),
     ])
+
+    static func icons069(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3450: .brandTaobao
+        case 3451: .brandTapas
+        case 3452: .brandTarget
+        case 3453: .brandTarom
+        case 3454: .brandTarteaucitron
+        case 3455: .brandTask
+        case 3456: .brandTasmota
+        case 3457: .brandTataConsultancyServices
+        case 3458: .brandTaxbuzz
+        case 3459: .brandTeal
+        case 3460: .brandTeamcity
+        case 3461: .brandTeams
+        case 3462: .brandTeamspeak
+        case 3463: .brandTeamviewer
+        case 3464: .brandTechcrunch
+        case 3465: .brandTed
+        case 3466: .brandTeepublic
+        case 3467: .brandTeespring
+        case 3468: .brandTekton
+        case 3469: .brandTele5
+        case 3470: .brandTeleQuebec
+        case 3471: .brandTelefonica
+        case 3472: .brandTelegram
+        case 3473: .brandTelenor
+        case 3474: .brandTemporal
+        case 3475: .brandTencentHy
+        case 3476: .brandTensorflow
+        case 3477: .brandTeratail
+        case 3478: .brandTermius
+        case 3479: .brandTerraform
+        case 3480: .brandTesla
+        case 3481: .brandTestcafe
+        case 3482: .brandTestin
+        case 3483: .brandTestingLibrary
+        case 3484: .brandTestrail
+        case 3485: .brandTether
+        case 3486: .brandTextpattern
+        case 3487: .brandTga
+        case 3488: .brandThangs
+        case 3489: .brandTheAlgorithms
+        case 3490: .brandTheBoringCompany
+        case 3491: .brandTheConversation
+        case 3492: .brandTheFinals
+        case 3493: .brandTheIrishTimes
+        case 3494: .brandTheMovieDatabase
+        case 3495: .brandTheNorthFace
+        case 3496: .brandTheOdinProject
+        case 3497: .brandThePlanetarySociety
+        case 3498: .brandTheRegister
+        case 3499: .brandTheSoundsResource
+        default: nil
+        }
+    }
 }

@@ -539,4 +539,60 @@ extension PulsoIcon {
         .path("M2 6.5l2 11 3-7 3 7 2-11", motion: IconMotion(.draw), fill: false),
         .path("M14.5 6.5h6l-3.5 4.5a3.25 3.25 0 1 1-3 5", motion: IconMotion(.draw, d: 0.2), fill: false),
     ])
+
+    static func icons074(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3700: .brandVisualParadigm
+        case 3701: .brandVisualStudio
+        case 3702: .brandVisx
+        case 3703: .brandVite
+        case 3704: .brandVitepress
+        case 3705: .brandVitest
+        case 3706: .brandVivaldi
+        case 3707: .brandVivino
+        case 3708: .brandVivint
+        case 3709: .brandVivo
+        case 3710: .brandVk
+        case 3711: .brandVlc
+        case 3712: .brandVmware
+        case 3713: .brandVodafone
+        case 3714: .brandVoidLinux
+        case 3715: .brandVoipMs
+        case 3716: .brandVolkswagen
+        case 3717: .brandVolvo
+        case 3718: .brandVoronDesign
+        case 3719: .brandVowpalWabbit
+        case 3720: .brandVox
+        case 3721: .brandVrchat
+        case 3722: .brandVsco
+        case 3723: .brandVscode
+        case 3724: .brandVscodium
+        case 3725: .brandVue
+        case 3726: .brandVuetify
+        case 3727: .brandVulkan
+        case 3728: .brandVultr
+        case 3729: .brandW3schools
+        case 3730: .brandWagmi
+        case 3731: .brandWagtail
+        case 3732: .brandWails
+        case 3733: .brandWalkman
+        case 3734: .brandWallabag
+        case 3735: .brandWalletconnect
+        case 3736: .brandWalmart
+        case 3737: .brandWantedly
+        case 3738: .brandWappalyzer
+        case 3739: .brandWarp
+        case 3740: .brandWasabi
+        case 3741: .brandWasmer
+        case 3742: .brandWatchtower
+        case 3743: .brandWaze
+        case 3744: .brandWazirx
+        case 3745: .brandWearOs
+        case 3746: .brandWeasyl
+        case 3747: .brandWebAwesome
+        case 3748: .brandWebDe
+        case 3749: .brandWeb3Js
+        default: nil
+        }
+    }
 }

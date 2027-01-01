@@ -576,4 +576,60 @@ extension PulsoIcon {
         .path("M12 8l 3.5 2 v 4 L 12 16 l -3.5 -2 v -4 z", motion: IconMotion(.spin, ox: 12, oy: 12)),
         .path("M15.5 14l 2 1.2", motion: IconMotion(.spin, ox: 12, oy: 12), fill: false),
     ])
+
+    static func icons059(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2950: .brandPrivateDivision
+        case 2951: .brandPrivateInternetAccess
+        case 2952: .brandProTools
+        case 2953: .brandProbot
+        case 2954: .brandProcesson
+        case 2955: .brandProducthunt
+        case 2956: .brandProgate
+        case 2957: .brandProgress
+        case 2958: .brandPrometheus
+        case 2959: .brandPronounsPage
+        case 2960: .brandProsemirror
+        case 2961: .brandProsieben
+        case 2962: .brandProteus
+        case 2963: .brandProtoIo
+        case 2964: .brandProtocolsIo
+        case 2965: .brandProtonCalendar
+        case 2966: .brandProtonDrive
+        case 2967: .brandProtonMail
+        case 2968: .brandProtonVpn
+        case 2969: .brandProtondb
+        case 2970: .brandProtractor
+        case 2971: .brandProxmox
+        case 2972: .brandPterodactyl
+        case 2973: .brandPubg
+        case 2974: .brandPug
+        case 2975: .brandPulumi
+        case 2976: .brandPuma
+        case 2977: .brandPuppet
+        case 2978: .brandPuppeteer
+        case 2979: .brandPurescript
+        case 2980: .brandPurism
+        case 2981: .brandPushbullet
+        case 2982: .brandPusher
+        case 2983: .brandPushover
+        case 2984: .brandPwa
+        case 2985: .brandPycharm
+        case 2986: .brandPydantic
+        case 2987: .brandPyg
+        case 2988: .brandPypi
+        case 2989: .brandPypy
+        case 2990: .brandPyscaffold
+        case 2991: .brandPysyft
+        case 2992: .brandPytest
+        case 2993: .brandPython
+        case 2994: .brandPythonanywhere
+        case 2995: .brandPytorch
+        case 2996: .brandQantas
+        case 2997: .brandQatarAirways
+        case 2998: .brandQbittorrent
+        case 2999: .brandQdrant
+        default: nil
+        }
+    }
 }

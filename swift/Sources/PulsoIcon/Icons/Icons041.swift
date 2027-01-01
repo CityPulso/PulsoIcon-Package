@@ -588,4 +588,60 @@ extension PulsoIcon {
         .path("M10 8.5l 2 -2 2 2", motion: IconMotion(.draw, d: 0.1), role: .line),
         .path("M15 11.3c1 .4 1.5.9 1.5 1.4 0 1.2-2 2-4.5 2s-4.5-.8-4.5-2c0-.5.5-1 1.5-1.4", motion: IconMotion(.turn, d: 0.2, a: 20, ox: 12, oy: 12.7), role: .line),
     ])
+
+    static func icons041(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2050: .brandHomebrew
+        case 2051: .brandHomebridge
+        case 2052: .brandHomepage
+        case 2053: .brandHomify
+        case 2054: .brandHoneybadger
+        case 2055: .brandHoneygain
+        case 2056: .brandHono
+        case 2057: .brandHonor
+        case 2058: .brandHootsuite
+        case 2059: .brandHoppscotch
+        case 2060: .brandHotelsCom
+        case 2061: .brandHotjar
+        case 2062: .brandHotwire
+        case 2063: .brandHoudini
+        case 2064: .brandHp
+        case 2065: .brandHsbc
+        case 2066: .brandHtc
+        case 2067: .brandHtcVive
+        case 2068: .brandHtmlAcademy
+        case 2069: .brandHtml5
+        case 2070: .brandHtmx
+        case 2071: .brandHtop
+        case 2072: .brandHttpie
+        case 2073: .brandHuawei
+        case 2074: .brandHubspot
+        case 2075: .brandHuggingFace
+        case 2076: .brandHungryJackS
+        case 2077: .brandHusqvarna
+        case 2078: .brandHyper
+        case 2079: .brandHyperskill
+        case 2080: .brandHyperx
+        case 2081: .brandHypit
+        case 2082: .brandHyprland
+        case 2083: .brandI18next
+        case 2084: .brandI3
+        case 2085: .brandIata
+        case 2086: .brandIbeacon
+        case 2087: .brandIberia
+        case 2088: .brandIced
+        case 2089: .brandIceland
+        case 2090: .brandIcinga
+        case 2091: .brandIcloud
+        case 2092: .brandIcomoon
+        case 2093: .brandIcon
+        case 2094: .brandIconfinder
+        case 2095: .brandIconify
+        case 2096: .brandIconjar
+        case 2097: .brandIcons8
+        case 2098: .brandIcq
+        case 2099: .brandIeee
+        default: nil
+        }
+    }
 }

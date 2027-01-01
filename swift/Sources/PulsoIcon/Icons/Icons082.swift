@@ -678,4 +678,60 @@ extension PulsoIcon {
         .path("M17 21v-4a2 2 0 1 1 4 0v4", motion: IconMotion(.pop, d: 0.3, ox: 19, oy: 19), fill: false),
         .path("M17 19h4", motion: IconMotion(.pop, d: 0.3, ox: 19, oy: 19), fill: false),
     ])
+
+    static func icons082(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4100: .cameraFlame
+        case 4101: .cameraHeart
+        case 4102: .cameraKey
+        case 4103: .cameraMinus
+        case 4104: .cameraMoon
+        case 4105: .cameraOff
+        case 4106: .cameraPause
+        case 4107: .cameraPin
+        case 4108: .cameraPlus
+        case 4109: .cameraQuestion
+        case 4110: .cameraSearch
+        case 4111: .cameraSelfie
+        case 4112: .cameraShare
+        case 4113: .cameraSpark
+        case 4114: .cameraStar
+        case 4115: .cameraUp
+        case 4116: .cameraX
+        case 4117: .camper
+        case 4118: .can
+        case 4119: .canSoda
+        case 4120: .canary
+        case 4121: .candle
+        case 4122: .candy
+        case 4123: .candyCane
+        case 4124: .candyOff
+        case 4125: .cane
+        case 4126: .cannabis
+        case 4127: .cannabisOff
+        case 4128: .cap
+        case 4129: .capProjecting
+        case 4130: .capRounded
+        case 4131: .capStraight
+        case 4132: .capsule
+        case 4133: .capsuleHorizontal
+        case 4134: .captions
+        case 4135: .captionsOff
+        case 4136: .capture
+        case 4137: .captureOff
+        case 4138: .car
+        case 4139: .car4wd
+        case 4140: .carBattery
+        case 4141: .carConvertible
+        case 4142: .carCrane
+        case 4143: .carCrash
+        case 4144: .carDoor
+        case 4145: .carFan
+        case 4146: .carFan1
+        case 4147: .carFan2
+        case 4148: .carFan3
+        case 4149: .carFanAuto
+        default: nil
+        }
+    }
 }

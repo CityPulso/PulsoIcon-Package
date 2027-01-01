@@ -597,4 +597,60 @@ extension PulsoIcon {
         .path("M6 3l5 4v6", motion: IconMotion(.draw, d: 0.1), fill: false),
         .path("M19 7.5 11 13l8 6", motion: IconMotion(.slide, d: 0.2, x: -1, a: 1), fill: false),
     ])
+
+    static func icons029(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1450: .brandCrayon
+        case 1451: .brandCreality
+        case 1452: .brandCreateReactApp
+        case 1453: .brandCreativeTechnology
+        case 1454: .brandCrewUnited
+        case 1455: .brandCrewai
+        case 1456: .brandCriticalRole
+        case 1457: .brandCrowdin
+        case 1458: .brandCrowdsource
+        case 1459: .brandCrunchbase
+        case 1460: .brandCrunchyroll
+        case 1461: .brandCryengine
+        case 1462: .brandCryptomator
+        case 1463: .brandCryptpad
+        case 1464: .brandCrystal
+        case 1465: .brandCsdn
+        case 1466: .brandCssDesignAwards
+        case 1467: .brandCssModules
+        case 1468: .brandCssWizardry
+        case 1469: .brandCss3
+        case 1470: .brandCtemplar
+        case 1471: .brandCts
+        case 1472: .brandCucumber
+        case 1473: .brandCultura
+        case 1474: .brandCupra
+        case 1475: .brandCurl
+        case 1476: .brandCurseforge
+        case 1477: .brandCursor
+        case 1478: .brandCustomInk
+        case 1479: .brandCyberdefenders
+        case 1480: .brandCycling74
+        case 1481: .brandCypress
+        case 1482: .brandCytoscapeJs
+        case 1483: .brandDWaveSystems
+        case 1484: .brandD3
+        case 1485: .brandDacia
+        case 1486: .brandDaf
+        case 1487: .brandDailyDev
+        case 1488: .brandDaisyui
+        case 1489: .brandDapr
+        case 1490: .brandDarkReader
+        case 1491: .brandDart
+        case 1492: .brandDash
+        case 1493: .brandDash0
+        case 1494: .brandDashlane
+        case 1495: .brandDask
+        case 1496: .brandDassaultSystemes
+        case 1497: .brandDataAi
+        case 1498: .brandDatabricks
+        case 1499: .brandDatacamp
+        default: nil
+        }
+    }
 }

@@ -611,4 +611,60 @@ extension PulsoIcon {
         .path("M20 10.5V7a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v10a4 4 0 0 0 4 4h9a4 4 0 0 0 4-4v-2.5", motion: IconMotion(.press, a: 0.05, ox: 12, oy: 12), fill: false),
         .path("M8 12l3 3 5-6", motion: IconMotion(.draw, d: 0.1), role: .cut),
     ])
+
+    static func icons025(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1250: .brandCSharp
+        case 1251: .brandCachet
+        case 1252: .brandCachyos
+        case 1253: .brandCaddy
+        case 1254: .brandCadillac
+        case 1255: .brandCafepress
+        case 1256: .brandCairoGraphics
+        case 1257: .brandCaixabank
+        case 1258: .brandCake
+        case 1259: .brandCakephp
+        case 1260: .brandCalCom
+        case 1261: .brandCampaignmonitor
+        case 1262: .brandCanvas
+        case 1263: .brandCapacitor
+        case 1264: .brandCaprover
+        case 1265: .brandCarThrottle
+        case 1266: .brandCarbon
+        case 1267: .brandCardano
+        case 1268: .brandCardmarket
+        case 1269: .brandCarlsbergGroup
+        case 1270: .brandCarrd
+        case 1271: .brandCarrefour
+        case 1272: .brandCarto
+        case 1273: .brandCashapp
+        case 1274: .brandCastbox
+        case 1275: .brandCastorama
+        case 1276: .brandCastro
+        case 1277: .brandCaterpillar
+        case 1278: .brandCbc
+        case 1279: .brandCbs
+        case 1280: .brandCcc
+        case 1281: .brandCcleaner
+        case 1282: .brandCdProjekt
+        case 1283: .brandCe
+        case 1284: .brandCelestron
+        case 1285: .brandCentos
+        case 1286: .brandCeph
+        case 1287: .brandCesium
+        case 1288: .brandChainguard
+        case 1289: .brandChainlink
+        case 1290: .brandChakraUi
+        case 1291: .brandChangeDetection
+        case 1292: .brandCharles
+        case 1293: .brandChartJs
+        case 1294: .brandChartmogul
+        case 1295: .brandChase
+        case 1296: .brandChatbot
+        case 1297: .brandChatwoot
+        case 1298: .brandCheckio
+        case 1299: .brandCheckmarx
+        default: nil
+        }
+    }
 }

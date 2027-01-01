@@ -636,4 +636,60 @@ extension PulsoIcon {
         .path("M10 17a2 2 0 0 1 4 0", motion: IconMotion(.draw, d: 0.16), role: .line),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.15), role: .line),
     ])
+
+    static func icons167(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8350: .projectorScreen
+        case 8351: .projectorScreenChart
+        case 8352: .prong
+        case 8353: .propeller
+        case 8354: .propellerOff
+        case 8355: .proportions
+        case 8356: .`protocol`
+        case 8357: .protractor
+        case 8358: .pumpkinScary
+        case 8359: .pushPinSimple
+        case 8360: .pushPinSimpleOff
+        case 8361: .puzzle
+        case 8362: .puzzle2
+        case 8363: .puzzleOff
+        case 8364: .pyramid
+        case 8365: .pyramidOff
+        case 8366: .pyramidPlus
+        case 8367: .qrCode
+        case 8368: .qrCodeFrame
+        case 8369: .qrcodeOff
+        case 8370: .questionMark
+        case 8371: .queuePopIn
+        case 8372: .queuePopOut
+        case 8373: .quillPen
+        case 8374: .quillPenAi
+        case 8375: .quote
+        case 8376: .quoteOff
+        case 8377: .quoteOpen
+        case 8378: .quotes
+        case 8379: .rabbit
+        case 8380: .racquet
+        case 8381: .radar
+        case 8382: .radar2
+        case 8383: .radarOff
+        case 8384: .radiation
+        case 8385: .radical
+        case 8386: .radio
+        case 8387: .radioOff
+        case 8388: .radioReceiver
+        case 8389: .radioTower
+        case 8390: .radioactiveOff
+        case 8391: .radius
+        case 8392: .radiusBottomLeft
+        case 8393: .radiusBottomRight
+        case 8394: .radiusTopLeft
+        case 8395: .radiusTopRight
+        case 8396: .railSymbol
+        case 8397: .rainbow
+        case 8398: .rainbowCloud
+        case 8399: .rainbowOff
+        default: nil
+        }
+    }
 }

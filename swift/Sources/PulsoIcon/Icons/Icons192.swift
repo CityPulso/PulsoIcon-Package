@@ -565,4 +565,60 @@ extension PulsoIcon {
         .path("M6 12l1 -5h5l3 5", motion: IconMotion(.turn, a: -8, ox: 10, oy: 12), fill: false),
         .path("M21 9l-7.8 0", motion: IconMotion(.turn, a: -8, ox: 10, oy: 12), fill: false),
     ])
+
+    static func icons192(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9600: .tabletHorizontalPin
+        case 9601: .tabletHorizontalPlus
+        case 9602: .tabletHorizontalQuestion
+        case 9603: .tabletHorizontalSearch
+        case 9604: .tabletHorizontalShare
+        case 9605: .tabletHorizontalStar
+        case 9606: .tabletHorizontalUp
+        case 9607: .tabletHorizontalX
+        case 9608: .tabletSmartphone
+        case 9609: .tablets
+        case 9610: .tabs
+        case 9611: .taco
+        case 9612: .tag
+        case 9613: .tagBolt
+        case 9614: .tagCancel
+        case 9615: .tagCheck
+        case 9616: .tagChevron
+        case 9617: .tagCode
+        case 9618: .tagCog
+        case 9619: .tagDollar
+        case 9620: .tagDown
+        case 9621: .tagExclamation
+        case 9622: .tagHeart
+        case 9623: .tagMinus
+        case 9624: .tagOff
+        case 9625: .tagPause
+        case 9626: .tagPin
+        case 9627: .tagPlus
+        case 9628: .tagQuestion
+        case 9629: .tagSearch
+        case 9630: .tagShare
+        case 9631: .tagStar
+        case 9632: .tagStarred
+        case 9633: .tagUp
+        case 9634: .tagX
+        case 9635: .tags
+        case 9636: .tagsChevronDown
+        case 9637: .tagsChevronLeft
+        case 9638: .tagsChevronRight
+        case 9639: .tagsChevronUp
+        case 9640: .tagsOff
+        case 9641: .taiwanDollar
+        case 9642: .takeoutBox
+        case 9643: .tally1
+        case 9644: .tally2
+        case 9645: .tally3
+        case 9646: .tally4
+        case 9647: .tally5
+        case 9648: .tangent
+        case 9649: .tank
+        default: nil
+        }
+    }
 }

@@ -508,4 +508,60 @@ extension PulsoIcon {
         .circle(9.5, 11, 1.5, motion: IconMotion(.blink, d: 0.2, ox: 12, oy: 11), role: .line),
         .circle(14.5, 11, 1.5, motion: IconMotion(.blink, d: 0.2, ox: 12, oy: 11), role: .line),
     ])
+
+    static func icons036(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1800: .brandFramework
+        case 1801: .brandFranprix
+        case 1802: .brandFraunhoferGesellschaft
+        case 1803: .brandFreebsd
+        case 1804: .brandFreecad
+        case 1805: .brandFreelancer
+        case 1806: .brandFreelancermap
+        case 1807: .brandFreenas
+        case 1808: .brandFreenet
+        case 1809: .brandFreepik
+        case 1810: .brandFreetube
+        case 1811: .brandFresh
+        case 1812: .brandFreshrss
+        case 1813: .brandFrigate
+        case 1814: .brandFritz
+        case 1815: .brandFrontendMentor
+        case 1816: .brandFrontify
+        case 1817: .brandFsharp
+        case 1818: .brandFubo
+        case 1819: .brandFueler
+        case 1820: .brandFugaCloud
+        case 1821: .brandFujifilm
+        case 1822: .brandFujitsu
+        case 1823: .brandFunimation
+        case 1824: .brandFurAffinity
+        case 1825: .brandFurryNetwork
+        case 1826: .brandFusionauth
+        case 1827: .brandFuturelearn
+        case 1828: .brandG2
+        case 1829: .brandG2a
+        case 1830: .brandGalaxus
+        case 1831: .brandGameJolt
+        case 1832: .brandGameScience
+        case 1833: .brandGarmin
+        case 1834: .brandGatling
+        case 1835: .brandGatsby
+        case 1836: .brandGdal
+        case 1837: .brandGeeksforgeeks
+        case 1838: .brandGemini
+        case 1839: .brandGeneralElectric
+        case 1840: .brandGeneralMotors
+        case 1841: .brandGenius
+        case 1842: .brandGeocaching
+        case 1843: .brandGeode
+        case 1844: .brandGeopandas
+        case 1845: .brandGerrit
+        case 1846: .brandGetx
+        case 1847: .brandGhost
+        case 1848: .brandGhostery
+        case 1849: .brandGhostfolio
+        default: nil
+        }
+    }
 }

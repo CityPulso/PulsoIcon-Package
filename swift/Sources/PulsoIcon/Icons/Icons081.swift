@@ -805,4 +805,60 @@ extension PulsoIcon {
         .path("M19 16v3", motion: IconMotion(.draw, ox: 19, oy: 17.5), fill: false),
         .path("M19 22v.01", motion: IconMotion(.pop, d: 0.25, ox: 19, oy: 22), fill: false),
     ])
+
+    static func icons081(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4050: .calendarCode
+        case 4051: .calendarCog
+        case 4052: .calendarDays
+        case 4053: .calendarDollar
+        case 4054: .calendarDot
+        case 4055: .calendarDown
+        case 4056: .calendarDue
+        case 4057: .calendarEvent
+        case 4058: .calendarExclamation
+        case 4059: .calendarFlame
+        case 4060: .calendarFold
+        case 4061: .calendarHeart
+        case 4062: .calendarKey
+        case 4063: .calendarMinus
+        case 4064: .calendarMinus2
+        case 4065: .calendarMonth
+        case 4066: .calendarOff
+        case 4067: .calendarPause
+        case 4068: .calendarPin
+        case 4069: .calendarPlus
+        case 4070: .calendarPlus2
+        case 4071: .calendarQuestion
+        case 4072: .calendarRange
+        case 4073: .calendarSad
+        case 4074: .calendarSearch
+        case 4075: .calendarShare
+        case 4076: .calendarSmile
+        case 4077: .calendarSpark
+        case 4078: .calendarStar
+        case 4079: .calendarStats
+        case 4080: .calendarSync
+        case 4081: .calendarTodo
+        case 4082: .calendarUp
+        case 4083: .calendarUser
+        case 4084: .calendarWeek
+        case 4085: .calendarX
+        case 4086: .calendarX2
+        case 4087: .calendars
+        case 4088: .caliper
+        case 4089: .camera
+        case 4090: .cameraAi
+        case 4091: .cameraBitcoin
+        case 4092: .cameraBolt
+        case 4093: .cameraCancel
+        case 4094: .cameraCheck
+        case 4095: .cameraCode
+        case 4096: .cameraCog
+        case 4097: .cameraDollar
+        case 4098: .cameraDown
+        case 4099: .cameraExclamation
+        default: nil
+        }
+    }
 }

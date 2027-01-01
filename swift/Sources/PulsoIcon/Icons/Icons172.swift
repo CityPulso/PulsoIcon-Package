@@ -749,4 +749,60 @@ extension PulsoIcon {
         .circle(5.496, 3.76, 3.696, motion: IconMotion(.jelly, ox: 12, oy: 13), role: .cut),
         .path("M18.482 18.225l1.989 -1.243a1 1 0 0 1 1.53 .848v1.392a1 1 0 0 1 -1.53 .848l-1.991 -1.245", motion: IconMotion(.jelly, ox: 12, oy: 13)),
     ])
+
+    static func icons172(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8600: .rowInsertTop
+        case 8601: .rowRemove
+        case 8602: .rows2
+        case 8603: .rows3
+        case 8604: .rows4
+        case 8605: .rowsPlusBottom
+        case 8606: .rowsPlusTop
+        case 8607: .rss
+        case 8608: .rssFeedTag
+        case 8609: .rubberStampOff
+        case 8610: .rubikCube
+        case 8611: .rugby
+        case 8612: .rugbyBall
+        case 8613: .ruler
+        case 8614: .ruler2
+        case 8615: .ruler2Off
+        case 8616: .ruler3
+        case 8617: .rulerArrows
+        case 8618: .rulerCombine
+        case 8619: .rulerDimensionLine
+        case 8620: .rulerMeasure
+        case 8621: .rulerMeasure2
+        case 8622: .rulerMinus
+        case 8623: .rulerOff
+        case 8624: .rulerPlus
+        case 8625: .runSprint
+        case 8626: .running
+        case 8627: .russianRuble
+        case 8628: .rvTruck
+        case 8629: .sTurnDown
+        case 8630: .sTurnLeft
+        case 8631: .sTurnRight
+        case 8632: .sTurnUp
+        case 8633: .safeArrowLeft
+        case 8634: .safeArrowRight
+        case 8635: .safeOpen
+        case 8636: .sailboat
+        case 8637: .sailboat2
+        case 8638: .sailboatOff
+        case 8639: .salad
+        case 8640: .salt
+        case 8641: .sandals
+        case 8642: .sandbox
+        case 8643: .sandwich
+        case 8644: .satellite
+        case 8645: .satelliteDish
+        case 8646: .satelliteOff
+        case 8647: .saturn
+        case 8648: .saudiRiyal
+        case 8649: .sausage
+        default: nil
+        }
+    }
 }

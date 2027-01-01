@@ -693,4 +693,60 @@ extension PulsoIcon {
         .path("M12 17v4", motion: IconMotion(.fade, d: 0.1, ox: 12, oy: 19), fill: false),
         .path("M8 21h8", motion: IconMotion(.fade, d: 0.1, ox: 12, oy: 19), fill: false),
     ])
+
+    static func icons150(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7500: .microphoneCheck
+        case 7501: .microphoneMinus
+        case 7502: .microphonePlus
+        case 7503: .microphoneSpeaking
+        case 7504: .microphoneStage
+        case 7505: .microphoneWarning
+        case 7506: .microscope
+        case 7507: .microscopeOff
+        case 7508: .microwave
+        case 7509: .microwaveOff
+        case 7510: .middleware
+        case 7511: .midiPort
+        case 7512: .milestone
+        case 7513: .militaryAward
+        case 7514: .militaryRank
+        case 7515: .milk
+        case 7516: .milkOff
+        case 7517: .milkshake
+        case 7518: .minimize
+        case 7519: .minimize2
+        case 7520: .minus
+        case 7521: .minusSquareDashed
+        case 7522: .minusVertical
+        case 7523: .mirror
+        case 7524: .mirrorRectangular
+        case 7525: .mirrorRound
+        case 7526: .mist
+        case 7527: .mistOff
+        case 7528: .mobileDevMode
+        case 7529: .mobileFingerprint
+        case 7530: .mobileVoice
+        case 7531: .mobiledata
+        case 7532: .mobiledataOff
+        case 7533: .modelAi
+        case 7534: .molecule
+        case 7535: .moneyBag
+        case 7536: .moneySquare
+        case 7537: .moneyWavy
+        case 7538: .moneybagEdit
+        case 7539: .moneybagHeart
+        case 7540: .moneybagMinus
+        case 7541: .moneybagMove
+        case 7542: .moneybagMoveBack
+        case 7543: .moneybagPlus
+        case 7544: .monitor
+        case 7545: .monitorActivity
+        case 7546: .monitorAnalytics
+        case 7547: .monitorBolt
+        case 7548: .monitorCancel
+        case 7549: .monitorCheck
+        default: nil
+        }
+    }
 }

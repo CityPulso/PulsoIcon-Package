@@ -531,4 +531,60 @@ extension PulsoIcon {
         .circle(12, 12, 10, motion: IconMotion(.press, a: 0.04, ox: 12, oy: 12)),
         .path("M12 2a7 7 0 1 0 10 10", motion: IconMotion(.slide, x: -1, y: 1, a: 2, ox: 15.964, oy: 8.036), role: .line),
     ])
+
+    static func icons108(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5400: .dropletBolt
+        case 5401: .dropletCancel
+        case 5402: .dropletCheck
+        case 5403: .dropletCode
+        case 5404: .dropletCog
+        case 5405: .dropletDollar
+        case 5406: .dropletDown
+        case 5407: .dropletExclamation
+        case 5408: .dropletFlame
+        case 5409: .dropletHalf
+        case 5410: .dropletHalf2
+        case 5411: .dropletHeart
+        case 5412: .dropletKey
+        case 5413: .dropletMinus
+        case 5414: .dropletOff
+        case 5415: .dropletPause
+        case 5416: .dropletPercent
+        case 5417: .dropletPin
+        case 5418: .dropletPlus
+        case 5419: .dropletQuestion
+        case 5420: .dropletSearch
+        case 5421: .dropletShare
+        case 5422: .dropletSnowFlakeIn
+        case 5423: .dropletSpark
+        case 5424: .dropletStar
+        case 5425: .dropletUp
+        case 5426: .dropletX
+        case 5427: .droplets
+        case 5428: .drum
+        case 5429: .drumstick
+        case 5430: .dualScreen
+        case 5431: .dumbbell
+        case 5432: .dumpling
+        case 5433: .ePassport
+        case 5434: .ear
+        case 5435: .earOff
+        case 5436: .earScan
+        case 5437: .earbuds
+        case 5438: .earbudsOff
+        case 5439: .earphoneBluetooth
+        case 5440: .earth
+        case 5441: .earthLock
+        case 5442: .earthquake
+        case 5443: .easeCurveControlPoints
+        case 5444: .easeIn
+        case 5445: .easeInControlPoint
+        case 5446: .easeInOut
+        case 5447: .easeOut
+        case 5448: .easeOutControlPoint
+        case 5449: .eclipse
+        default: nil
+        }
+    }
 }

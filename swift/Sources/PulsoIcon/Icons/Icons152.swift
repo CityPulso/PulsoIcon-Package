@@ -590,4 +590,60 @@ extension PulsoIcon {
         .path("M16 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0", motion: IconMotion(.pop, ox: 19, oy: 19), fill: false),
         .path("M17 21l4 -4", motion: IconMotion(.draw, d: 0.15, ox: 19, oy: 19), role: .cut),
     ])
+
+    static func icons152(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7600: .mouse
+        case 7601: .mouse2
+        case 7602: .mouseLeft
+        case 7603: .mouseMiddleClick
+        case 7604: .mouseOff
+        case 7605: .mousePointer
+        case 7606: .mousePointer2
+        case 7607: .mousePointer2Off
+        case 7608: .mousePointerBan
+        case 7609: .mousePointerClick
+        case 7610: .mouseRight
+        case 7611: .mouseScrollWheel
+        case 7612: .moustache
+        case 7613: .mouth
+        case 7614: .mouthOff
+        case 7615: .move
+        case 7616: .move3D
+        case 7617: .moveDiagonal
+        case 7618: .moveDiagonal2
+        case 7619: .moveDot
+        case 7620: .moveDown
+        case 7621: .moveDownLeft
+        case 7622: .moveDownRight
+        case 7623: .moveHorizontal
+        case 7624: .moveLeft
+        case 7625: .moveRight
+        case 7626: .moveUp
+        case 7627: .moveUpLeft
+        case 7628: .moveUpRight
+        case 7629: .moveVertical
+        case 7630: .movieCamera
+        case 7631: .movieOff
+        case 7632: .mpegFormat
+        case 7633: .mug
+        case 7634: .mugOff
+        case 7635: .multiMacOsWindow
+        case 7636: .multiWindow
+        case 7637: .multiplePagesEmpty
+        case 7638: .multiplePagesMinus
+        case 7639: .multiplePagesPlus
+        case 7640: .multiplePagesXmark
+        case 7641: .multiplier05x
+        case 7642: .multiplier15x
+        case 7643: .multiplier1x
+        case 7644: .multiplier2x
+        case 7645: .mushroom
+        case 7646: .mushroomOff
+        case 7647: .musicAi
+        case 7648: .musicBolt
+        case 7649: .musicCancel
+        default: nil
+        }
+    }
 }

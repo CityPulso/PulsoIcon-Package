@@ -669,4 +669,60 @@ extension PulsoIcon {
         .path("M17 17v5", motion: IconMotion(.press, a: 0.25, ox: 19, oy: 19.5), fill: false),
         .path("M21 17v5", motion: IconMotion(.press, a: 0.25, ox: 19, oy: 19.5), fill: false),
     ])
+
+    static func icons153(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7650: .musicCheck
+        case 7651: .musicCode
+        case 7652: .musicCog
+        case 7653: .musicDiscount
+        case 7654: .musicDollar
+        case 7655: .musicDoubleNote
+        case 7656: .musicDown
+        case 7657: .musicExclamation
+        case 7658: .musicFlame
+        case 7659: .musicHeart
+        case 7660: .musicKey
+        case 7661: .musicMinus
+        case 7662: .musicNote
+        case 7663: .musicNotePlus
+        case 7664: .musicNotesMinus
+        case 7665: .musicNotesPlus
+        case 7666: .musicOff
+        case 7667: .musicPause
+        case 7668: .musicPin
+        case 7669: .musicPlus
+        case 7670: .musicQuestion
+        case 7671: .musicSearch
+        case 7672: .musicShare
+        case 7673: .musicSpark
+        case 7674: .musicStar
+        case 7675: .musicUp
+        case 7676: .musicVideo
+        case 7677: .musicVideoAi
+        case 7678: .musicX
+        case 7679: .navigation
+        case 7680: .navigation2
+        case 7681: .navigation2Off
+        case 7682: .navigationBolt
+        case 7683: .navigationBroken
+        case 7684: .navigationCancel
+        case 7685: .navigationCheck
+        case 7686: .navigationCode
+        case 7687: .navigationCog
+        case 7688: .navigationDiscount
+        case 7689: .navigationDollar
+        case 7690: .navigationDown
+        case 7691: .navigationEast
+        case 7692: .navigationExclamation
+        case 7693: .navigationFlame
+        case 7694: .navigationHeart
+        case 7695: .navigationKey
+        case 7696: .navigationMinus
+        case 7697: .navigationNorth
+        case 7698: .navigationOff
+        case 7699: .navigationPause
+        default: nil
+        }
+    }
 }

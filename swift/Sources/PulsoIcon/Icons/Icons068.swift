@@ -572,4 +572,60 @@ extension PulsoIcon {
         .path("M7 16c1.7-1 3.3 1 5 0s3.3 1 5 0", motion: IconMotion(.slide, x: 1, a: 0.6), role: .line),
         .path("M8.5 19c1.2-.7 2.3.7 3.5 0s2.3.7 3.5 0", motion: IconMotion(.slide, x: -1, a: 0.6), role: .line),
     ])
+
+    static func icons068(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3400: .brandSui
+        case 3401: .brandSuitest
+        case 3402: .brandSumoLogic
+        case 3403: .brandSumup
+        case 3404: .brandSuno
+        case 3405: .brandSunrise
+        case 3406: .brandSupabase
+        case 3407: .brandSuperUser
+        case 3408: .brandSupercrease
+        case 3409: .brandSuperhuman
+        case 3410: .brandSupernova
+        case 3411: .brandSurfshark
+        case 3412: .brandSurveymonkey
+        case 3413: .brandSuse
+        case 3414: .brandSvelte
+        case 3415: .brandSvgJs
+        case 3416: .brandSvgo
+        case 3417: .brandSvgtrace
+        case 3418: .brandSwagger
+        case 3419: .brandSwarm
+        case 3420: .brandSway
+        case 3421: .brandSwc
+        case 3422: .brandSwiggy
+        case 3423: .brandSwisscows
+        case 3424: .brandSwr
+        case 3425: .brandSymantec
+        case 3426: .brandSymbolab
+        case 3427: .brandSymfony
+        case 3428: .brandSymphony
+        case 3429: .brandSympy
+        case 3430: .brandSyncthing
+        case 3431: .brandSynology
+        case 3432: .brandSystem76
+        case 3433: .brandTabelog
+        case 3434: .brandTablecheck
+        case 3435: .brandTabler
+        case 3436: .brandTabnine
+        case 3437: .brandTacoBell
+        case 3438: .brandTado
+        case 3439: .brandTaichiGraphics
+        case 3440: .brandTaichiLang
+        case 3441: .brandTails
+        case 3442: .brandTailscale
+        case 3443: .brandTailwind
+        case 3444: .brandTakeTwoInteractiveSoftware
+        case 3445: .brandTalos
+        case 3446: .brandTamiya
+        case 3447: .brandTampermonkey
+        case 3448: .brandTangled
+        case 3449: .brandTanstack
+        default: nil
+        }
+    }
 }

@@ -647,4 +647,60 @@ extension PulsoIcon {
         .path("M17 13h4", motion: IconMotion(.draw, d: 0.16, ox: 19, oy: 12), fill: false),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.15), role: .line),
     ])
+
+    static func icons130(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6500: .hours24
+        case 6501: .house
+        case 6502: .house2
+        case 6503: .houseBitcoin
+        case 6504: .houseBolt
+        case 6505: .houseCancel
+        case 6506: .houseCheck
+        case 6507: .houseCog
+        case 6508: .houseDollar
+        case 6509: .houseDot
+        case 6510: .houseDown
+        case 6511: .houseEco
+        case 6512: .houseEdit
+        case 6513: .houseExclamation
+        case 6514: .houseHand
+        case 6515: .houseHeart
+        case 6516: .houseInfinity
+        case 6517: .houseLaptop
+        case 6518: .houseLink
+        case 6519: .houseLock
+        case 6520: .houseMinus
+        case 6521: .houseMove
+        case 6522: .houseOff
+        case 6523: .housePlug
+        case 6524: .housePlus
+        case 6525: .houseQuestion
+        case 6526: .houseRibbon
+        case 6527: .houseRooms
+        case 6528: .houseSearch
+        case 6529: .houseShare
+        case 6530: .houseShield
+        case 6531: .houseSignal
+        case 6532: .houseSmile
+        case 6533: .houseSpark
+        case 6534: .houseStar
+        case 6535: .houseStats
+        case 6536: .houseUp
+        case 6537: .houseWifi
+        case 6538: .houseX
+        case 6539: .houses
+        case 6540: .hq
+        case 6541: .html
+        case 6542: .httpConnect
+        case 6543: .httpConnectOff
+        case 6544: .httpDelete
+        case 6545: .httpDeleteOff
+        case 6546: .httpGet
+        case 6547: .httpGetOff
+        case 6548: .httpHead
+        case 6549: .httpHeadOff
+        default: nil
+        }
+    }
 }

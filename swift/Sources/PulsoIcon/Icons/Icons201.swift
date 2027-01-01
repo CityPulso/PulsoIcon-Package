@@ -720,4 +720,60 @@ extension PulsoIcon {
         .path("m13.4 13.4 2.7 2.7", motion: IconMotion(.spin, d: 0.05, a: 180, ox: 12, oy: 12), role: .line),
         .circle(12, 12, 2, motion: IconMotion(.spin, d: 0.05, a: 180, ox: 12, oy: 12), role: .cut),
     ])
+
+    static func icons201(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 10050: .userShield
+        case 10051: .userSmile
+        case 10052: .userSound
+        case 10053: .userSpark
+        case 10054: .userStar
+        case 10055: .userSwitch
+        case 10056: .userUp
+        case 10057: .userX
+        case 10058: .users
+        case 10059: .usersAi
+        case 10060: .usersBolt
+        case 10061: .usersCancel
+        case 10062: .usersCheck
+        case 10063: .usersCode
+        case 10064: .usersCog
+        case 10065: .usersCollaboration
+        case 10066: .usersDollar
+        case 10067: .usersDown
+        case 10068: .usersExclamation
+        case 10069: .usersFour
+        case 10070: .usersHeart
+        case 10071: .usersMinus
+        case 10072: .usersPause
+        case 10073: .usersPin
+        case 10074: .usersPlus
+        case 10075: .usersQuestion
+        case 10076: .usersRound
+        case 10077: .usersRoundCollaboration
+        case 10078: .usersSearch
+        case 10079: .usersShare
+        case 10080: .usersStar
+        case 10081: .usersThree
+        case 10082: .usersUp
+        case 10083: .usersX
+        case 10084: .utensils
+        case 10085: .utensilsCrossed
+        case 10086: .utilityPole
+        case 10087: .utilityTrailer
+        case 10088: .uvIndex
+        case 10089: .uxCircle
+        case 10090: .vaccineBottle
+        case 10091: .vaccineBottleOff
+        case 10092: .vaccineOff
+        case 10093: .vacuumCleaner
+        case 10094: .van
+        case 10095: .variable
+        case 10096: .variableMinus
+        case 10097: .variableOff
+        case 10098: .variablePlus
+        case 10099: .vault
+        default: nil
+        }
+    }
 }

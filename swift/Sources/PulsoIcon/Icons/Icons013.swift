@@ -606,4 +606,60 @@ extension PulsoIcon {
         .path("M21 6v11", motion: IconMotion(.float, ox: 12, oy: 12), fill: false),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.15), fill: false),
     ])
+
+    static func icons013(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 650: .bleachNoChlorine
+        case 651: .bleachOff
+        case 652: .blend
+        case 653: .blender
+        case 654: .blind
+        case 655: .blinds
+        case 656: .blob
+        case 657: .blobDashed
+        case 658: .blocks
+        case 659: .bloodPressure
+        case 660: .blueprint
+        case 661: .bluetooth
+        case 662: .bluetoothConnected
+        case 663: .bluetoothOff
+        case 664: .bluetoothSearching
+        case 665: .bluetoothTag
+        case 666: .bluetoothX
+        case 667: .blur
+        case 668: .blurOff
+        case 669: .bmp
+        case 670: .boat
+        case 671: .bodyScan
+        case 672: .boldOff
+        case 673: .boldSquare
+        case 674: .bolt
+        case 675: .bomb
+        case 676: .bone
+        case 677: .boneFracture
+        case 678: .boneOff
+        case 679: .bonfire
+        case 680: .bong
+        case 681: .bongOff
+        case 682: .book
+        case 683: .book2
+        case 684: .bookA
+        case 685: .bookAlert
+        case 686: .bookAudio
+        case 687: .bookBookmark
+        case 688: .bookCheck
+        case 689: .bookCopy
+        case 690: .bookDashed
+        case 691: .bookDown
+        case 692: .bookHeadphones
+        case 693: .bookHeart
+        case 694: .bookImage
+        case 695: .bookKey
+        case 696: .bookLock
+        case 697: .bookMedical
+        case 698: .bookMinus
+        case 699: .bookOff
+        default: nil
+        }
+    }
 }

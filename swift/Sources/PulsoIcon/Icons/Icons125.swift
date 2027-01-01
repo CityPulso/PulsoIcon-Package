@@ -709,4 +709,60 @@ extension PulsoIcon {
         .path("M12 8V3", motion: IconMotion(.slide, y: 1, a: 1.5, ox: 12, oy: 5), fill: false),
         .path("M9 3h6a2 2 0 0 1 2 2v1", motion: IconMotion(.slide, y: 1, a: 1.5, ox: 12, oy: 5), fill: false),
     ])
+
+    static func icons125(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 6250: .gripVertical
+        case 6251: .groceries
+        case 6252: .group
+        case 6253: .growth
+        case 6254: .guitar
+        case 6255: .guitarElectric
+        case 6256: .guitarPick
+        case 6257: .gym
+        case 6258: .gymnastics
+        case 6259: .hairDryer
+        case 6260: .halfCookie
+        case 6261: .halfNote
+        case 6262: .ham
+        case 6263: .hamburger
+        case 6264: .hammer
+        case 6265: .hammerDrill
+        case 6266: .hammerOff
+        case 6267: .hand
+        case 6268: .handArrowDown
+        case 6269: .handArrowUp
+        case 6270: .handBrake
+        case 6271: .handCard
+        case 6272: .handCash
+        case 6273: .handClick
+        case 6274: .handClickOff
+        case 6275: .handCoins
+        case 6276: .handContactless
+        case 6277: .handDeposit
+        case 6278: .handEye
+        case 6279: .handFingerDown
+        case 6280: .handFingerLeft
+        case 6281: .handFingerOff
+        case 6282: .handFingerRight
+        case 6283: .handFist
+        case 6284: .handGrab
+        case 6285: .handHeart
+        case 6286: .handHelping
+        case 6287: .handLittleFinger
+        case 6288: .handLoveYou
+        case 6289: .handMetal
+        case 6290: .handMiddleFinger
+        case 6291: .handMove
+        case 6292: .handOff
+        case 6293: .handPeace
+        case 6294: .handPinch
+        case 6295: .handPlatter
+        case 6296: .handReminder
+        case 6297: .handRingFinger
+        case 6298: .handSanitizer
+        case 6299: .handSoap
+        default: nil
+        }
+    }
 }

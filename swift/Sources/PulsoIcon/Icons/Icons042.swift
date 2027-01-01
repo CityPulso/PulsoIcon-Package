@@ -602,4 +602,60 @@ extension PulsoIcon {
         .path("M15 14.5h4.5a2.25 2.25 0 1 0-.66 1.6", motion: IconMotion(.draw, d: 0.24), fill: false),
         .path("M21.5 8v9", motion: IconMotion(.draw, d: 0.32), fill: false),
     ])
+
+    static func icons042(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 2100: .brandIfixit
+        case 2101: .brandIfood
+        case 2102: .brandIfttt
+        case 2103: .brandIgdb
+        case 2104: .brandIgn
+        case 2105: .brandIheartradio
+        case 2106: .brandIkea
+        case 2107: .brandIleDeFranceMobilites
+        case 2108: .brandIllustrator
+        case 2109: .brandIlovepdf
+        case 2110: .brandImageSc
+        case 2111: .brandImageToolbox
+        case 2112: .brandImagej
+        case 2113: .brandImdb
+        case 2114: .brandImessage
+        case 2115: .brandImgur
+        case 2116: .brandImmer
+        case 2117: .brandImmersiveTranslate
+        case 2118: .brandImmich
+        case 2119: .brandImou
+        case 2120: .brandImprovmx
+        case 2121: .brandIndeed
+        case 2122: .brandIndesign
+        case 2123: .brandIndianSuperLeague
+        case 2124: .brandIndieHackers
+        case 2125: .brandIndieweb
+        case 2126: .brandIndigo
+        case 2127: .brandInductiveAutomation
+        case 2128: .brandInertia
+        case 2129: .brandInfakt
+        case 2130: .brandInfiniti
+        case 2131: .brandInfinityfree
+        case 2132: .brandInfluxdb
+        case 2133: .brandInfoq
+        case 2134: .brandInfosys
+        case 2135: .brandInfracost
+        case 2136: .brandInfuse
+        case 2137: .brandIngress
+        case 2138: .brandInkdrop
+        case 2139: .brandInoreader
+        case 2140: .brandInquirer
+        case 2141: .brandInsomnia
+        case 2142: .brandInspire
+        case 2143: .brandInsta360
+        case 2144: .brandInstacart
+        case 2145: .brandInstagram
+        case 2146: .brandInstatus
+        case 2147: .brandInstructables
+        case 2148: .brandInstructure
+        case 2149: .brandIntel
+        default: nil
+        }
+    }
 }

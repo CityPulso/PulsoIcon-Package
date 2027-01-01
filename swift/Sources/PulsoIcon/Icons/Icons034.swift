@@ -677,4 +677,60 @@ extension PulsoIcon {
         .path("M6 16.5h.01", motion: IconMotion(.blink, d: 0.3, ox: 7.5, oy: 16.5), role: .cut),
         .path("M9 16.5h.01", motion: IconMotion(.blink, d: 0.3, ox: 7.5, oy: 16.5), role: .cut),
     ])
+
+    static func icons034(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1700: .brandFacebook
+        case 1701: .brandFacebookGaming
+        case 1702: .brandFacebookLive
+        case 1703: .brandFaceit
+        case 1704: .brandFacepunch
+        case 1705: .brandFacetime
+        case 1706: .brandFairphone
+        case 1707: .brandFaker
+        case 1708: .brandFalco
+        case 1709: .brandFalcon
+        case 1710: .brandFampay
+        case 1711: .brandFandom
+        case 1712: .brandFanfou
+        case 1713: .brandFantom
+        case 1714: .brandFarcaster
+        case 1715: .brandFareharbor
+        case 1716: .brandFarfetch
+        case 1717: .brandFastapi
+        case 1718: .brandFastify
+        case 1719: .brandFastlane
+        case 1720: .brandFastly
+        case 1721: .brandFathom
+        case 1722: .brandFauna
+        case 1723: .brandFavro
+        case 1724: .brandFawry
+        case 1725: .brandFedex
+        case 1726: .brandFediverse
+        case 1727: .brandFedora
+        case 1728: .brandFeedly
+        case 1729: .brandFerrari
+        case 1730: .brandFerrariNV
+        case 1731: .brandFerretdb
+        case 1732: .brandFfmpeg
+        case 1733: .brandFi
+        case 1734: .brandFiat
+        case 1735: .brandFidoAlliance
+        case 1736: .brandFifa
+        case 1737: .brandFigma
+        case 1738: .brandFigshare
+        case 1739: .brandFila
+        case 1740: .brandFilament
+        case 1741: .brandFileIo
+        case 1742: .brandFilen
+        case 1743: .brandFiles
+        case 1744: .brandFilezilla
+        case 1745: .brandFillout
+        case 1746: .brandFineco
+        case 1747: .brandFing
+        case 1748: .brandFirebase
+        case 1749: .brandFirefish
+        default: nil
+        }
+    }
 }

@@ -589,4 +589,60 @@ extension PulsoIcon {
         .circle(12, 12, 10, motion: IconMotion(.press, a: 0.04, ox: 12, oy: 12)),
         .path("M12 6v6l-4 2", motion: IconMotion(.spin, a: 360, ox: 12, oy: 12), role: .line),
     ])
+
+    static func icons093(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 4650: .circuitTransistorNpn
+        case 4651: .circuitTransistorPnp
+        case 4652: .circuitTriac
+        case 4653: .circuitVoltmeter
+        case 4654: .circuitWattmeter
+        case 4655: .circuitWireCrossing
+        case 4656: .citrus
+        case 4657: .city
+        case 4658: .clap
+        case 4659: .clapperboard
+        case 4660: .clapperboardAi
+        case 4661: .clearAll
+        case 4662: .clef
+        case 4663: .clefAlto
+        case 4664: .clefBass
+        case 4665: .clefStaff
+        case 4666: .clefTreble
+        case 4667: .cliffJumping
+        case 4668: .clipboard
+        case 4669: .clipboardCheck
+        case 4670: .clipboardChecklist
+        case 4671: .clipboardClock
+        case 4672: .clipboardCopy
+        case 4673: .clipboardData
+        case 4674: .clipboardHeart
+        case 4675: .clipboardList
+        case 4676: .clipboardMinus
+        case 4677: .clipboardOff
+        case 4678: .clipboardPaste
+        case 4679: .clipboardPen
+        case 4680: .clipboardPenLine
+        case 4681: .clipboardPlus
+        case 4682: .clipboardSearch
+        case 4683: .clipboardSmile
+        case 4684: .clipboardText
+        case 4685: .clipboardType
+        case 4686: .clipboardX
+        case 4687: .clock
+        case 4688: .clock1
+        case 4689: .clock10
+        case 4690: .clock11
+        case 4691: .clock12
+        case 4692: .clock2
+        case 4693: .clock24
+        case 4694: .clock3
+        case 4695: .clock4
+        case 4696: .clock5
+        case 4697: .clock6
+        case 4698: .clock7
+        case 4699: .clock8
+        default: nil
+        }
+    }
 }

@@ -1,5 +1,5 @@
 #if canImport(SwiftUI)
-import SVGPath
+internal import SVGPath
 import SwiftUI
 
 /// Plays an icon from code, like the React package's ref: `startAnimation()` plays its motion and `stopAnimation()`
@@ -113,13 +113,21 @@ public struct PulsoIconView: View {
             .accessibilityHidden(label == nil)
     }
 
+    /// A pointer over the icon plays it. watchOS and tvOS have no pointer (`onHover` does not exist there).
+    @ViewBuilder private func hover(_ content: some View) -> some View {
+        #if os(watchOS) || os(tvOS)
+        content
+        #else
+        content.onHover { (inside: Bool) in
+            guard animated, autoAnimated else { return }
+            if inside { start() } else { stop() }
+        }
+        #endif
+    }
+
     /// What plays and stops the motion: hover, `play`, the handle.
     private func triggers(_ content: some View) -> some View {
-        content
-            .onHover { (inside: Bool) in
-                guard animated, autoAnimated else { return }
-                if inside { start() } else { stop() }
-            }
+        hover(content)
             .onChange(of: play, initial: true) { (_: Bool?, play: Bool?) in
                 guard animated, let play else { return }
                 if play { start() } else { stop() }

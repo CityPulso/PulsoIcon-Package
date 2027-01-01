@@ -560,4 +560,60 @@ extension PulsoIcon {
         .path("M20 4v9", motion: IconMotion(.grow, d: 0.15, ox: 20, oy: 4), fill: false),
         .path("M20 19v.01", motion: IconMotion(.pop, d: 0.3, ox: 20, oy: 19), fill: false),
     ])
+
+    static func icons063(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3150: .brandRtlzwei
+        case 3151: .brandRtm
+        case 3152: .brandRubyOnRails
+        case 3153: .brandRubySinatra
+        case 3154: .brandRubygems
+        case 3155: .brandRubymine
+        case 3156: .brandRumahweb
+        case 3157: .brandRumble
+        case 3158: .brandRundeck
+        case 3159: .brandRunkeeper
+        case 3160: .brandRunkit
+        case 3161: .brandRust
+        case 3162: .brandRustdesk
+        case 3163: .brandRxdb
+        case 3164: .brandRyanair
+        case 3165: .brandRye
+        case 3166: .brandS7Airlines
+        case 3167: .brandSabanci
+        case 3168: .brandSafari
+        case 3169: .brandSage
+        case 3170: .brandSailfishOs
+        case 3171: .brandSailsJs
+        case 3172: .brandSalla
+        case 3173: .brandSaltProject
+        case 3174: .brandSamSClub
+        case 3175: .brandSamsungPay
+        case 3176: .brandSamsungpass
+        case 3177: .brandSanFranciscoMunicipalRailway
+        case 3178: .brandSanity
+        case 3179: .brandSaoPauloMetro
+        case 3180: .brandSap
+        case 3181: .brandSass
+        case 3182: .brandSat1
+        case 3183: .brandSatellite
+        case 3184: .brandSaturn
+        case 3185: .brandSauceLabs
+        case 3186: .brandSaudia
+        case 3187: .brandScala
+        case 3188: .brandScalar
+        case 3189: .brandScaleway
+        case 3190: .brandScania
+        case 3191: .brandScikitLearn
+        case 3192: .brandScilab
+        case 3193: .brandScopus
+        case 3194: .brandScpFoundation
+        case 3195: .brandScrapbox
+        case 3196: .brandScrapy
+        case 3197: .brandScreencastify
+        case 3198: .brandScrimba
+        case 3199: .brandScrollreveal
+        default: nil
+        }
+    }
 }

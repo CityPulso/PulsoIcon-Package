@@ -502,4 +502,60 @@ extension PulsoIcon {
         .path("M7 12h3l3.5 6h3.5", motion: IconMotion(.draw, d: 0.1), fill: false),
         .path("M17 6h-3.5l-3.5 6", motion: IconMotion(.draw, d: 0.1), fill: false),
     ])
+
+    static func icons066(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 3300: .brandSongkick
+        case 3301: .brandSonicwall
+        case 3302: .brandSonos
+        case 3303: .brandSony
+        case 3304: .brandSoriana
+        case 3305: .brandSoundcharts
+        case 3306: .brandSoundcloud
+        case 3307: .brandSourceEngine
+        case 3308: .brandSourceforge
+        case 3309: .brandSourcehut
+        case 3310: .brandSourcetree
+        case 3311: .brandSouthwestAirlines
+        case 3312: .brandSpacehey
+        case 3313: .brandSpaceship
+        case 3314: .brandSpacex
+        case 3315: .brandSpacy
+        case 3316: .brandSparkAr
+        case 3317: .brandSparkfun
+        case 3318: .brandSparkpost
+        case 3319: .brandSpdx
+        case 3320: .brandSpeakerDeck
+        case 3321: .brandSpectrum
+        case 3322: .brandSpeedtest
+        case 3323: .brandSphinx
+        case 3324: .brandSpigotmc
+        case 3325: .brandSpine
+        case 3326: .brandSpinnaker
+        case 3327: .brandSplunk
+        case 3328: .brandSpotify
+        case 3329: .brandSpreadshirt
+        case 3330: .brandSpreaker
+        case 3331: .brandSpring
+        case 3332: .brandSpringBoot
+        case 3333: .brandSpringSecurity
+        case 3334: .brandSpyderIde
+        case 3335: .brandSqlalchemy
+        case 3336: .brandSqlite
+        case 3337: .brandSquare
+        case 3338: .brandSquarespace
+        case 3339: .brandSrgSsr
+        case 3340: .brandSsrn
+        case 3341: .brandSst
+        case 3342: .brandStabilityAi
+        case 3343: .brandStackExchange
+        case 3344: .brandStackbit
+        case 3345: .brandStackblitz
+        case 3346: .brandStackedit
+        case 3347: .brandStackhawk
+        case 3348: .brandStackoverflow
+        case 3349: .brandStackshare
+        default: nil
+        }
+    }
 }

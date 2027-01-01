@@ -645,4 +645,60 @@ extension PulsoIcon {
         .path("M9.5 14.5 15 11l6 3-5.5 3.5z", motion: IconMotion(.bounce, d: 0.12, y: -1, a: 1, ox: 15, oy: 15)),
         .path("M9.5 14.5V17l6 3 5.5-3.5V14", motion: IconMotion(.bounce, d: 0.12, y: -1, a: 1, ox: 15, oy: 15), fill: false),
     ])
+
+    static func icons039(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1950: .brandGoogleSummerOfCode
+        case 1951: .brandGoogleTagManager
+        case 1952: .brandGoogleTasks
+        case 1953: .brandGoogleTranslate
+        case 1954: .brandGoogleTv
+        case 1955: .brandGotomeeting
+        case 1956: .brandGplv3
+        case 1957: .brandGrab
+        case 1958: .brandGradio
+        case 1959: .brandGradle
+        case 1960: .brandGradlePlayPublisher
+        case 1961: .brandGrafana
+        case 1962: .brandGrammarly
+        case 1963: .brandGrandFrais
+        case 1964: .brandGrapheneos
+        case 1965: .brandGraphite
+        case 1966: .brandGraphql
+        case 1967: .brandGrav
+        case 1968: .brandGravatar
+        case 1969: .brandGraylog
+        case 1970: .brandGreensock
+        case 1971: .brandGreptimedb
+        case 1972: .brandGridAi
+        case 1973: .brandGrindr
+        case 1974: .brandGrok
+        case 1975: .brandGroupme
+        case 1976: .brandGrunt
+        case 1977: .brandGsap
+        case 1978: .brandGsk
+        case 1979: .brandGsma
+        case 1980: .brandGsmarenaCom
+        case 1981: .brandGstreamer
+        case 1982: .brandGuangzhouMetro
+        case 1983: .brandGuardian
+        case 1984: .brandGuitarPro
+        case 1985: .brandGumroad
+        case 1986: .brandGumtree
+        case 1987: .brandGunicorn
+        case 1988: .brandGurobi
+        case 1989: .brandGutenberg
+        case 1990: .brandHAndM
+        case 1991: .brandH2Database
+        case 1992: .brandH3
+        case 1993: .brandHabr
+        case 1994: .brandHackTheBox
+        case 1995: .brandHackaday
+        case 1996: .brandHackerNoon
+        case 1997: .brandHackerone
+        case 1998: .brandHackerrank
+        case 1999: .brandHackmd
+        default: nil
+        }
+    }
 }

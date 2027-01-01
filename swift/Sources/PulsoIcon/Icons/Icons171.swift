@@ -619,4 +619,60 @@ extension PulsoIcon {
         .path("M12 15l0 4", motion: IconMotion(.pop, d: 0.1, ox: 12, oy: 17), fill: false),
         .path("M14 17l-4 0", motion: IconMotion(.pop, d: 0.1, ox: 12, oy: 17), fill: false),
     ])
+
+    static func icons171(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 8550: .rose
+        case 8551: .rosetteAsterisk
+        case 8552: .rosetteDiscountCheckOff
+        case 8553: .rosetteDiscountOff
+        case 8554: .rosetteNumber0
+        case 8555: .rosetteNumber1
+        case 8556: .rosetteNumber2
+        case 8557: .rosetteNumber3
+        case 8558: .rosetteNumber4
+        case 8559: .rosetteNumber5
+        case 8560: .rosetteNumber6
+        case 8561: .rosetteNumber7
+        case 8562: .rosetteNumber8
+        case 8563: .rosetteNumber9
+        case 8564: .rotate2
+        case 8565: .rotate360
+        case 8566: .rotate3D
+        case 8567: .rotateCameraLeft
+        case 8568: .rotateCameraRight
+        case 8569: .rotateCcw
+        case 8570: .rotateCcwClock
+        case 8571: .rotateCcwKey
+        case 8572: .rotateCcwSparkle
+        case 8573: .rotateCcwSquare
+        case 8574: .rotateClockwise2
+        case 8575: .rotateCw
+        case 8576: .rotateCwClock
+        case 8577: .rotateCwFadingClock
+        case 8578: .rotateCwSparkle
+        case 8579: .rotateCwSquare
+        case 8580: .rotateDot
+        case 8581: .rotateKey
+        case 8582: .rotateLock
+        case 8583: .rotateRectangle
+        case 8584: .roulette
+        case 8585: .roundedMirror
+        case 8586: .route
+        case 8587: .route2
+        case 8588: .routeAltLeft
+        case 8589: .routeAltRight
+        case 8590: .routeOff
+        case 8591: .routeScan
+        case 8592: .routeSquare
+        case 8593: .routeSquare2
+        case 8594: .routeText
+        case 8595: .routeX
+        case 8596: .routeX2
+        case 8597: .router
+        case 8598: .routerOff
+        case 8599: .rowInsertBottom
+        default: nil
+        }
+    }
 }

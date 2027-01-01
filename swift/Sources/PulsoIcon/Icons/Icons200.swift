@@ -654,4 +654,60 @@ extension PulsoIcon {
         .path("M16 22l5 -5", motion: IconMotion(.slide, d: 0.1, x: 1, y: -1, a: 1.5, ox: 19, oy: 19), fill: false),
         .path("M21 21.5v-4.5h-4.5", motion: IconMotion(.slide, d: 0.1, x: 1, y: -1, a: 1.5, ox: 19, oy: 19), fill: false),
     ])
+
+    static func icons200(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 10000: .userBag
+        case 10001: .userBan
+        case 10002: .userBitcoin
+        case 10003: .userBolt
+        case 10004: .userCancel
+        case 10005: .userCart
+        case 10006: .userCheck
+        case 10007: .userCircleCheck
+        case 10008: .userCircleDashed
+        case 10009: .userCircleGear
+        case 10010: .userCircleMinus
+        case 10011: .userCirclePlus
+        case 10012: .userCode
+        case 10013: .userCog
+        case 10014: .userCrown
+        case 10015: .userDollar
+        case 10016: .userDown
+        case 10017: .userExclamation
+        case 10018: .userFlame
+        case 10019: .userGroup
+        case 10020: .userHeart
+        case 10021: .userHexagon
+        case 10022: .userKey
+        case 10023: .userList
+        case 10024: .userLock
+        case 10025: .userMinus
+        case 10026: .userOff
+        case 10027: .userPause
+        case 10028: .userPen
+        case 10029: .userPentagon
+        case 10030: .userPin
+        case 10031: .userPlus
+        case 10032: .userQuestion
+        case 10033: .userRound
+        case 10034: .userRoundArrowLeft
+        case 10035: .userRoundCheck
+        case 10036: .userRoundCog
+        case 10037: .userRoundGroup
+        case 10038: .userRoundKey
+        case 10039: .userRoundMinus
+        case 10040: .userRoundPen
+        case 10041: .userRoundPlus
+        case 10042: .userRoundSearch
+        case 10043: .userRoundShield
+        case 10044: .userRoundStar
+        case 10045: .userRoundX
+        case 10046: .userScan
+        case 10047: .userScreen
+        case 10048: .userSearch
+        case 10049: .userShare
+        default: nil
+        }
+    }
 }

@@ -629,4 +629,60 @@ extension PulsoIcon {
         .path("M8 8v6", motion: IconMotion(.ring, a: 8, ox: 6, oy: 10), fill: false),
         .path("M8 8.75L8 14", motion: IconMotion(.ring, a: 8, ox: 6, oy: 10), role: .cut),
     ])
+
+    static func icons146(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 7300: .mathFunctionSparkle
+        case 7301: .mathFunctionY
+        case 7302: .mathIntegral
+        case 7303: .mathIntegralX
+        case 7304: .mathIntegrals
+        case 7305: .mathMax
+        case 7306: .mathMaxMin
+        case 7307: .mathMin
+        case 7308: .mathNot
+        case 7309: .mathOff
+        case 7310: .mathPiDivide2
+        case 7311: .mathSec
+        case 7312: .mathSin
+        case 7313: .mathSymbols
+        case 7314: .mathTg
+        case 7315: .mathXDivide2
+        case 7316: .mathXDivideY
+        case 7317: .mathXDivideY2
+        case 7318: .mathXFloorDivideY
+        case 7319: .mathXMinusX
+        case 7320: .mathXMinusY
+        case 7321: .mathXPlusX
+        case 7322: .mathXPlusY
+        case 7323: .mathXy
+        case 7324: .mathYMinusY
+        case 7325: .mathYPlusY
+        case 7326: .matrix
+        case 7327: .maximize
+        case 7328: .maximize2
+        case 7329: .maximizeOff
+        case 7330: .mcp
+        case 7331: .meat
+        case 7332: .meatOff
+        case 7333: .medal
+        case 7334: .medal1st
+        case 7335: .medal2
+        case 7336: .medalMilitary
+        case 7337: .mediaImageFolder
+        case 7338: .mediaImageList
+        case 7339: .mediaVideoFolder
+        case 7340: .mediaVideoList
+        case 7341: .mediaVideoPlus
+        case 7342: .mediaVideoXmark
+        case 7343: .medicalCross
+        case 7344: .medicalCrossCircle
+        case 7345: .medicalCrossOff
+        case 7346: .medicineSyrup
+        case 7347: .meeple
+        case 7348: .megaphone
+        case 7349: .megaphoneOff
+        default: nil
+        }
+    }
 }

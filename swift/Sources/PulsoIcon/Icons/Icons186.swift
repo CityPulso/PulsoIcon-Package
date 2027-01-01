@@ -465,4 +465,60 @@ extension PulsoIcon {
         .path("M10 8v6a2 2 0 1 0 4 0v-6", motion: IconMotion(.draw), role: .line),
         .path("M12 3c7.2 0 9 1.8 9 9c0 7.2 -1.8 9 -9 9c-7.2 0 -9 -1.8 -9 -9c0 -7.2 1.8 -9 9 -9"),
     ])
+
+    static func icons186(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9300: .squarePi
+        case 9301: .squarePilcrow
+        case 9302: .squarePlay
+        case 9303: .squarePlus
+        case 9304: .squarePlus2
+        case 9305: .squarePlusMinus
+        case 9306: .squarePoundSterling
+        case 9307: .squarePower
+        case 9308: .squareQuestionMark
+        case 9309: .squareRadical
+        case 9310: .squareRoot2
+        case 9311: .squareRotatedAsterisk
+        case 9312: .squareRotatedForbid
+        case 9313: .squareRotatedForbid2
+        case 9314: .squareRotatedOff
+        case 9315: .squareRoundCorner
+        case 9316: .squareRoundedArrowDown
+        case 9317: .squareRoundedArrowLeft
+        case 9318: .squareRoundedArrowRight
+        case 9319: .squareRoundedArrowUp
+        case 9320: .squareRoundedCheck
+        case 9321: .squareRoundedChevronDown
+        case 9322: .squareRoundedChevronLeft
+        case 9323: .squareRoundedChevronRight
+        case 9324: .squareRoundedChevronUp
+        case 9325: .squareRoundedChevronsDown
+        case 9326: .squareRoundedChevronsLeft
+        case 9327: .squareRoundedChevronsRight
+        case 9328: .squareRoundedChevronsUp
+        case 9329: .squareRoundedLetterA
+        case 9330: .squareRoundedLetterB
+        case 9331: .squareRoundedLetterC
+        case 9332: .squareRoundedLetterD
+        case 9333: .squareRoundedLetterE
+        case 9334: .squareRoundedLetterF
+        case 9335: .squareRoundedLetterG
+        case 9336: .squareRoundedLetterH
+        case 9337: .squareRoundedLetterI
+        case 9338: .squareRoundedLetterJ
+        case 9339: .squareRoundedLetterK
+        case 9340: .squareRoundedLetterL
+        case 9341: .squareRoundedLetterM
+        case 9342: .squareRoundedLetterN
+        case 9343: .squareRoundedLetterO
+        case 9344: .squareRoundedLetterP
+        case 9345: .squareRoundedLetterQ
+        case 9346: .squareRoundedLetterR
+        case 9347: .squareRoundedLetterS
+        case 9348: .squareRoundedLetterT
+        case 9349: .squareRoundedLetterU
+        default: nil
+        }
+    }
 }

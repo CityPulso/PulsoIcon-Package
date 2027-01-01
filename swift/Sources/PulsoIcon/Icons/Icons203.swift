@@ -781,4 +781,60 @@ extension PulsoIcon {
         .path("M21 16L21 18", motion: IconMotion(.draw), fill: false),
         .path("M21 22.01L21.01 21.9989", motion: IconMotion(.pop, d: 0.2, ox: 21, oy: 22), fill: false),
     ])
+
+    static func icons203(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 10150: .vip
+        case 10151: .vip2
+        case 10152: .vipOff
+        case 10153: .virtualSpace
+        case 10154: .virus
+        case 10155: .virusOff
+        case 10156: .virusSearch
+        case 10157: .visor
+        case 10158: .vocabulary
+        case 10159: .vocabularyOff
+        case 10160: .voice
+        case 10161: .voice2
+        case 10162: .voiceCheck
+        case 10163: .voiceCircle
+        case 10164: .voiceLockCircle
+        case 10165: .voiceScan
+        case 10166: .voiceSquare
+        case 10167: .voiceXmark
+        case 10168: .voicemail
+        case 10169: .volcano
+        case 10170: .volleyball
+        case 10171: .volume
+        case 10172: .volume1
+        case 10173: .volume2
+        case 10174: .volumeMinus
+        case 10175: .volumeOff
+        case 10176: .volumePlus
+        case 10177: .volumeX
+        case 10178: .vote
+        case 10179: .vrTag
+        case 10180: .vs
+        case 10181: .vueJs
+        case 10182: .waist
+        case 10183: .walker
+        case 10184: .walking
+        case 10185: .wallOff
+        case 10186: .wallOutlet
+        case 10187: .wallet
+        case 10188: .walletCards
+        case 10189: .walletMinimal
+        case 10190: .walletMinus
+        case 10191: .walletOff
+        case 10192: .walletPlus
+        case 10193: .wallpaper
+        case 10194: .wallpaperOff
+        case 10195: .wand
+        case 10196: .wandOff
+        case 10197: .wandSparkles
+        case 10198: .warehouse
+        case 10199: .warningWindow
+        default: nil
+        }
+    }
 }

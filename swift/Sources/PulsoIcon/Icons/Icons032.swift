@@ -556,4 +556,60 @@ extension PulsoIcon {
     ], solid: [
         .path("M13 2.5C9.5 6 6 10.5 6 15a6 6 0 0 0 12 0c0-4.5-2.5-8.5-5-12.5z", motion: IconMotion(.drop, a: 4)),
     ])
+
+    static func icons032(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 1600: .brandDrupal
+        case 1601: .brandDsAutomobiles
+        case 1602: .brandDts
+        case 1603: .brandDtube
+        case 1604: .brandDucati
+        case 1605: .brandDuckdb
+        case 1606: .brandDuckduckgo
+        case 1607: .brandDungeonsAndDragons
+        case 1608: .brandDunked
+        case 1609: .brandDuolingo
+        case 1610: .brandDuplicati
+        case 1611: .brandDvc
+        case 1612: .brandDwm
+        case 1613: .brandDynatrace
+        case 1614: .brandE3
+        case 1615: .brandEac
+        case 1616: .brandEagle
+        case 1617: .brandEasyeda
+        case 1618: .brandEasyjet
+        case 1619: .brandEbay
+        case 1620: .brandEbox
+        case 1621: .brandEclipseAdoptium
+        case 1622: .brandEclipseChe
+        case 1623: .brandEclipseIde
+        case 1624: .brandEclipseJetty
+        case 1625: .brandEclipseMosquitto
+        case 1626: .brandEclipseVertX
+        case 1627: .brandEcosia
+        case 1628: .brandEdge
+        case 1629: .brandEdgeImpulse
+        case 1630: .brandEditorconfig
+        case 1631: .brandEducative
+        case 1632: .brandEdx
+        case 1633: .brandEgghead
+        case 1634: .brandEgnyte
+        case 1635: .brandEight
+        case 1636: .brandEjs
+        case 1637: .brandElastic
+        case 1638: .brandElasticStack
+        case 1639: .brandElasticsearch
+        case 1640: .brandElavon
+        case 1641: .brandElectron
+        case 1642: .brandElectronBuilder
+        case 1643: .brandElectronicArts
+        case 1644: .brandElegoo
+        case 1645: .brandElement
+        case 1646: .brandElevenlabs
+        case 1647: .brandEleventy
+        case 1648: .brandElgato
+        case 1649: .brandElixir
+        default: nil
+        }
+    }
 }

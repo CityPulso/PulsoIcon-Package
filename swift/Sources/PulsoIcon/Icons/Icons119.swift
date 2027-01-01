@@ -526,4 +526,60 @@ extension PulsoIcon {
         .path("M3 16h18v2a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-2"),
         .path("M3 3l18 18", motion: IconMotion(.draw, d: 0.15, ox: 12, oy: 12), role: .line),
     ])
+
+    static func icons119(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 5950: .folderInput
+        case 5951: .folderKanban
+        case 5952: .folderKey
+        case 5953: .folderKeyhole
+        case 5954: .folderLock
+        case 5955: .folderMedical
+        case 5956: .folderMinus
+        case 5957: .folderMusic
+        case 5958: .folderOff
+        case 5959: .folderOpen
+        case 5960: .folderOpenDot
+        case 5961: .folderOutput
+        case 5962: .folderPause
+        case 5963: .folderPen
+        case 5964: .folderPin
+        case 5965: .folderPlus
+        case 5966: .folderQuestion
+        case 5967: .folderRoot
+        case 5968: .folderSearch
+        case 5969: .folderSearch2
+        case 5970: .folderShare
+        case 5971: .folderShield
+        case 5972: .folderSpark
+        case 5973: .folderSparkle
+        case 5974: .folderStar
+        case 5975: .folderStats
+        case 5976: .folderSymlink
+        case 5977: .folderSync
+        case 5978: .folderTransfer
+        case 5979: .folderTree
+        case 5980: .folderUp
+        case 5981: .folderUser
+        case 5982: .folderUsers
+        case 5983: .folderVideo
+        case 5984: .folderX
+        case 5985: .folders
+        case 5986: .foldersOff
+        case 5987: .fontQuestion
+        case 5988: .football
+        case 5989: .footballHelmet
+        case 5990: .footprints
+        case 5991: .forbid
+        case 5992: .forbid2
+        case 5993: .forklift
+        case 5994: .form
+        case 5995: .forward
+        case 5996: .forward15
+        case 5997: .fossil
+        case 5998: .fountain
+        case 5999: .fountainOff
+        default: nil
+        }
+    }
 }

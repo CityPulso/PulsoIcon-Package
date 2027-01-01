@@ -690,4 +690,60 @@ extension PulsoIcon {
         .path("m21 3-9 9-4-4-6 6", motion: IconMotion(.slide, x: 1, y: -1, a: 1.5, ox: 11.5, oy: 8.5), fill: false),
         .path("M21 8V3h-5", motion: IconMotion(.slide, x: 1, y: -1, a: 1.5, ox: 11.5, oy: 8.5), fill: false),
     ])
+
+    static func icons197(_ index: Int) -> PulsoIcon? {
+        switch index {
+        case 9850: .trainTrack
+        case 9851: .trainWifi
+        case 9852: .tramFront
+        case 9853: .transactionBitcoin
+        case 9854: .transactionDollar
+        case 9855: .transactionEuro
+        case 9856: .transactionPound
+        case 9857: .transactionRupee
+        case 9858: .transactionYen
+        case 9859: .transactionYuan
+        case 9860: .transfer
+        case 9861: .transferIn
+        case 9862: .transferOut
+        case 9863: .transferVertical
+        case 9864: .transform
+        case 9865: .transformPoint
+        case 9866: .transformPointBottomLeft
+        case 9867: .transformPointBottomRight
+        case 9868: .transformPointTopLeft
+        case 9869: .transformPointTopRight
+        case 9870: .transgender
+        case 9871: .transitionBottom
+        case 9872: .transitionDown
+        case 9873: .transitionLeft
+        case 9874: .transitionRight
+        case 9875: .transitionTop
+        case 9876: .transitionUp
+        case 9877: .trapezoid
+        case 9878: .trash
+        case 9879: .trashOff
+        case 9880: .trashX
+        case 9881: .trayEmpty
+        case 9882: .trayFilled
+        case 9883: .treadmill
+        case 9884: .treasureChest
+        case 9885: .treasureMap
+        case 9886: .tree
+        case 9887: .treeDeciduous
+        case 9888: .treePalm
+        case 9889: .treePine
+        case 9890: .treeView
+        case 9891: .treemap
+        case 9892: .trees
+        case 9893: .trendingDown
+        case 9894: .trendingDown2
+        case 9895: .trendingDown3
+        case 9896: .trendingUp
+        case 9897: .trendingUp2
+        case 9898: .trendingUp3
+        case 9899: .trendingUpDown
+        default: nil
+        }
+    }
 }
