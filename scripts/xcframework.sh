@@ -45,11 +45,12 @@ compile() {
   (cd "$dir" && mkdir -p svg icon \
     && cd svg && xcrun swiftc "${flags[@]}" -module-name PulsoIconSVGPath -emit-module-path "$dir/PulsoIconSVGPath.swiftmodule" "$svgpath"/*.swift \
     && cd ../icon && xcrun swiftc "${flags[@]}" -swift-version 6 -module-name PulsoIcon -module-alias SVGPath=PulsoIconSVGPath -I "$dir" \
-      -emit-module-path "$dir/PulsoIcon.swiftmodule" -emit-module-interface-path "$dir/PulsoIcon.swiftinterface" \
+      -emit-module-path "$dir/PulsoIcon.swiftmodule" -emit-module-interface-path "$dir/PulsoIcon.swiftinterface" -no-verify-emitted-module-interface \
       "$root"/swift/Sources/PulsoIcon/*.swift "$root"/swift/Sources/PulsoIcon/Icons/*.swift)
 
   # The module and its main type share the name PulsoIcon. The interface writes names as `PulsoIcon.Recipe` (or, since
   # Swift 6.3, `PulsoIcon::Recipe`), which a compiler reads as a member of the type or cannot parse: drop the prefix.
+  # The compiler would check the interface before this, so its own check is off and the one below replaces it.
   sed -i '' -E 's/ -module-alias [^ ]+//; /^\/\//!{ s/PulsoIcon::([A-Za-z_])/\1/g; s/([A-Za-z_]+)::([A-Za-z_])/\1.\2/g; s/(^|[^A-Za-z_.])PulsoIcon\.([A-Z][A-Za-z]*)/\1\2/g; }' "$dir/PulsoIcon.swiftinterface"
   if grep -n "SVGPath" "$dir/PulsoIcon.swiftinterface"; then echo "error: SVGPath is in the public interface" >&2; return 1; fi
   xcrun --sdk "$sdk" swift-frontend -typecheck-module-from-interface "$dir/PulsoIcon.swiftinterface" -module-name PulsoIcon "${platform[@]}"
