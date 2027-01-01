@@ -104,16 +104,44 @@ jobs:
       - uses: actions/checkout@v5
       - run: swift test
 
-  swift-apple:
-    name: Swift (compiled for every Apple platform)
+  # Every icon is compiled for 17 architectures; five machines share them.
+  swift-build:
+    name: Swift (compile ${{ matrix.platforms }})
     needs: status
     # Only while the SwiftPM tag of this version is missing; pull requests are always tested.
     if: github.event_name == 'pull_request' || needs.status.outputs.tag != 'true'
     runs-on: macos-26
+    strategy:
+      matrix:
+        platforms:
+          - iphoneos iphonesimulator
+          - maccatalyst appletvos
+          - macosx appletvsimulator
+          - watchos watchsimulator
+          - xros xrsimulator
     steps:
       - uses: actions/checkout@v5
-      - name: Build PulsoIcon.xcframework
-        run: JOBS=3 scripts/xcframework.sh
+      - name: Compile
+        run: PLATFORMS="${{ matrix.platforms }}" scripts/xcframework.sh build
+      - uses: actions/upload-artifact@v5
+        with:
+          name: xcframework-part-${{ strategy.job-index }}
+          path: dist/parts
+          if-no-files-found: error
+
+  swift-apple:
+    name: Swift (package and use it)
+    needs: [status, swift-build]
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with:
+          pattern: xcframework-part-*
+          merge-multiple: true
+          path: dist/parts
+      - name: Package PulsoIcon.xcframework
+        run: scripts/xcframework.sh package
       - name: Use it from an app
         run: tests/tools/check-xcframework.sh
       - uses: actions/upload-artifact@v5
@@ -191,7 +219,7 @@ jobs:
 
   release-tag:
     name: Release SwiftPM tag
-    needs: [status, swift-linux, swift-apple, release-npm, release-maven]
+    needs: [status, swift-linux, swift-build, swift-apple, release-npm, release-maven]
     # Runs when npm and Maven were released here or were already out (skipped), never after one of them failed.
     if: >-
       !cancelled() && !contains(needs.*.result, 'failure') &&

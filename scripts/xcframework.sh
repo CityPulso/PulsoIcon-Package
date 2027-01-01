@@ -2,8 +2,10 @@
 # Builds dist/PulsoIcon.xcframework.zip, the compiled Swift package that SwiftPM downloads (like the AAR on Maven Central),
 # and prints its checksum. Without it every app compiles all icons again in each release build.
 #
-#   scripts/xcframework.sh                        every platform
-#   PLATFORMS="macosx iphoneos" scripts/xcframework.sh   only these
+#   scripts/xcframework.sh                          every platform
+#   PLATFORMS="macosx iphoneos" scripts/xcframework.sh     only these
+#
+# CI runs the two halves on different machines: `build` leaves each platform in dist/parts/, `package` packs what is there.
 #
 # A static library per platform, compiled with library evolution, so it works with this and later Swift compilers.
 # SVGPath is compiled in under another module name: nobody sees it and it never clashes with an app's own SVGPath.
@@ -12,6 +14,8 @@ set -euo pipefail
 root=$(cd "$(dirname "$0")/.." && pwd)
 work="$root/.build/xcframework"
 out="$root/dist"
+parts="$out/parts"
+svgpath="$root/.build/checkouts/SVGPath/Sources"
 jobs=${JOBS:-2}
 
 # name | SDK | Swift targets, one per architecture (the minimum versions are those of Package.swift)
@@ -57,41 +61,50 @@ compile() {
 
   for ext in swiftdoc swiftinterface; do cp "$dir/PulsoIcon.$ext" "$modules/$triple.$ext"; done
   xcrun libtool -static -no_warning_for_no_symbols -o "$dir/libPulsoIcon.a" "$dir"/svg/*.o "$dir"/icon/*.o
-  echo "built $target"
 }
 
-rm -rf "$work" "$out/PulsoIcon.xcframework" "$out/PulsoIcon.xcframework.zip"
-mkdir -p "$work" "$out"
-cd "$root"
-swift package resolve
-svgpath="$root/.build/checkouts/SVGPath/Sources"
+build() {
+  rm -rf "$work" "$parts"
+  mkdir -p "$work" "$parts"
+  (cd "$root" && swift package resolve)
+  local selected="" list="" name sdk targets target
+  while IFS='|' read -r name sdk targets; do
+    [[ " ${PLATFORMS:-$name} " == *" $name "* ]] || continue
+    selected="$selected $name"
+    for target in $targets; do list="$list$name $sdk $target"$'\n'; done
+  done <<< "$all"
+  # One process per architecture, $JOBS at a time; xargs fails when any of them failed.
+  printf '%s' "$list" | xargs -P "$jobs" -L 1 "$root/scripts/xcframework.sh" compile
 
-pids=()
-selected=""
-while IFS='|' read -r name sdk targets; do
-  [[ " ${PLATFORMS:-$name} " == *" $name "* ]] || continue
-  selected="$selected $name"
-  for target in $targets; do
-    while [ "$(jobs -rp | wc -l)" -ge "$jobs" ]; do sleep 1; done
-    compile "$name" "$sdk" "$target" > "$work/$name-$target.log" 2>&1 &
-    pids+=("$!|$work/$name-$target.log")
+  for name in $selected; do
+    mkdir -p "$parts/$name"
+    xcrun lipo -create "$work/$name"/*/libPulsoIcon.a -output "$parts/$name/libPulsoIcon.a"
+    cp -R "$work/$name/PulsoIcon.swiftmodule" "$parts/$name/"
   done
-done <<< "$all"
-failed=0
-for entry in "${pids[@]}"; do
-  wait "${entry%%|*}" || { failed=1; echo "failed: ${entry#*|}"; cat "${entry#*|}"; }
-done
-[ "$failed" = 0 ] || exit 1
+}
 
-# create-xcframework takes the PulsoIcon.swiftmodule folder next to each library along with it.
-args=()
-for name in $selected; do
-  xcrun lipo -create "$work/$name"/*/libPulsoIcon.a -output "$work/$name/libPulsoIcon.a"
-  args+=(-library "$work/$name/libPulsoIcon.a")
-done
-xcodebuild -create-xcframework "${args[@]}" -output "$out/PulsoIcon.xcframework"
-cp "$root/.build/checkouts/SVGPath/LICENSE.md" "$out/PulsoIcon.xcframework/SVGPath-LICENSE.md"
-cp "$root/LICENSE" "$out/PulsoIcon.xcframework/LICENSE"
-(cd "$out" && ditto -c -k --keepParent PulsoIcon.xcframework PulsoIcon.xcframework.zip)
-du -sh "$out/PulsoIcon.xcframework" "$out/PulsoIcon.xcframework.zip"
-swift package compute-checksum "$out/PulsoIcon.xcframework.zip"
+package() {
+  rm -rf "$out/PulsoIcon.xcframework" "$out/PulsoIcon.xcframework.zip"
+  # create-xcframework takes the PulsoIcon.swiftmodule folder next to each library along with it.
+  local args=() library
+  for library in "$parts"/*/libPulsoIcon.a; do args+=(-library "$library"); done
+  xcodebuild -create-xcframework "${args[@]}" -output "$out/PulsoIcon.xcframework"
+  (cd "$root" && swift package resolve)
+  cp "$root/.build/checkouts/SVGPath/LICENSE.md" "$out/PulsoIcon.xcframework/SVGPath-LICENSE.md"
+  cp "$root/LICENSE" "$out/PulsoIcon.xcframework/LICENSE"
+  (cd "$out" && ditto -c -k --keepParent PulsoIcon.xcframework PulsoIcon.xcframework.zip)
+  du -sh "$out/PulsoIcon.xcframework" "$out/PulsoIcon.xcframework.zip"
+  (cd "$root" && swift package compute-checksum "$out/PulsoIcon.xcframework.zip")
+}
+
+case "${1:-all}" in
+  compile)
+    log="$work/$2-$4.log"
+    # set -e does not apply inside a tested function, so the compile runs as a process of its own.
+    if "$0" compile-one "$2" "$3" "$4" > "$log" 2>&1; then echo "built $4"; else echo "failed: $4"; cat "$log"; exit 1; fi ;;
+  compile-one) compile "$2" "$3" "$4" ;;
+  build) build ;;
+  package) package ;;
+  all) "$0" build; package ;;
+  *) echo "usage: $0 [build | package]" >&2; exit 2 ;;
+esac
