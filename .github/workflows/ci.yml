@@ -110,7 +110,8 @@ jobs:
     needs: status
     # Only while the SwiftPM tag of this version is missing; pull requests are always tested.
     if: github.event_name == 'pull_request' || needs.status.outputs.tag != 'true'
-    runs-on: macos-26
+    # Intel: GitHub often has no free arm64 Mac for five jobs, and cancels them after 15 minutes. Same Xcode.
+    runs-on: macos-26-intel
     strategy:
       matrix:
         platforms:
@@ -222,7 +223,7 @@ jobs:
     needs: [status, swift-linux, swift-build, swift-apple, release-npm, release-maven]
     # Runs when npm and Maven were released here or were already out (skipped), never after one of them failed.
     if: >-
-      !cancelled() && !contains(needs.*.result, 'failure') &&
+      !cancelled() && needs.swift-apple.result == 'success' && !contains(needs.*.result, 'failure') &&
       github.event_name == 'push' && github.ref == 'refs/heads/main' && needs.status.outputs.tag != 'true'
     runs-on: ubuntu-latest
     permissions:
