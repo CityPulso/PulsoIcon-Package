@@ -236,6 +236,7 @@ jobs:
           path: dist
       # The tag is a commit of its own on top of main: the same sources, with the Package.swift that downloads the release.
       # The zip is uploaded to a draft first, so the tag never points at a file that is not there.
+      # (gh refuses a draft while the tag exists only on this machine, so it is made after the draft.)
       - name: Release the XCFramework and tag for SwiftPM
         env:
           GH_TOKEN: ${{ github.token }}
@@ -245,8 +246,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Swift package $v" Package.swift
-          git tag "$v"
           gh release delete "$v" --yes 2>/dev/null || true
           gh release create "$v" dist/PulsoIcon.xcframework.zip --draft --title "$v" --notes "See CHANGELOG.md. PulsoIcon.xcframework.zip is the compiled Swift package; Swift Package Manager downloads it."
+          git tag "$v"
           git push origin "refs/tags/$v"
           gh release edit "$v" --draft=false --latest
